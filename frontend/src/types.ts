@@ -29,9 +29,9 @@ export interface SearchResult { kind: string; heading: string; body: string; lin
 /** Brano citato in una risposta: n è il numero usato nel testo. */
 export interface Ref { n: number; kind: string; heading: string; text: string; link: string; lab: string | null; sources: { title: string; author?: string | null; url: string }[] }
 
-export interface ChatMessage { id: number; role: 'UTENTE' | 'APP'; title: string | null; body: string; sources: Ref[]; note: string | null }
+export interface ChatMessage { id: number; role: 'UTENTE' | 'APP'; title: string | null; body: string; sources: Ref[]; note: string | null; person?: string | null; personName?: string | null; missing?: string | null }
 
-export interface Reply { id: number; conversation: string | null; title: string; body: string; sources: Ref[]; note: string | null; refused: boolean; consumption: Consumption }
+export interface Reply { id: number; conversation: string | null; title: string; body: string; sources: Ref[]; note: string | null; person: string | null; personName: string | null; missing: string | null; refused: boolean; consumption: Consumption }
 
 export interface ConversationItem { id: string; title: string; updated: string }
 
@@ -46,6 +46,8 @@ export interface Scientist {
   year: number | null
   event: string | null
   concepts: string[]
+  /** Creata dall'AI su richiesta: contenuti da Wikipedia, non rivisti. */
+  generated: boolean
 }
 
 export interface Source { key: string; title: string; author: string; url: string; license: string }
@@ -62,3 +64,11 @@ export interface Card {
 }
 /** card è vuota finché la scheda non è scritta. */
 export interface ScientistDetail { scientist: Scientist; card: Card | null; cited: Source[] }
+
+export type QuizArea = 'ONDE' | 'DIRAC' | 'INFORMAZIONE' | 'RELATIVITA' | 'ATOMI' | 'STORIA'
+/** options: la prima è quella giusta. last: ultimo esito, null se mai vista. */
+export interface QuizQuestion { id: string; area: QuizArea; question: string; options: string[]; explanation: string; lab: string | null; link: string; sources: { title: string; author: string; url: string }[]; last: boolean | null }
+
+export interface MapNode { id: string; type: string; name: string; group: string; link: string; x: number; y: number; z: number }
+export interface MapLink { from: string; to: string; kind: string; description: string; sources: Source[] }
+export interface MapData { semantic: boolean; nodes: MapNode[]; similar: { a: string; b: string; similarity: number }[]; links: MapLink[] }

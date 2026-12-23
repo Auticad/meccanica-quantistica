@@ -90,6 +90,21 @@ public class ExternalSearch {
         return out;
     }
 
+    /** Voci intere di Wikipedia, in italiano e in inglese, solo se il titolo contiene il cognome cercato. */
+    public List<Found> biography(String name) {
+        List<Page> pages = new ArrayList<>();
+        add(pages, () -> wikipedia("it.wikipedia.org", name));
+        add(pages, () -> wikipedia("en.wikipedia.org", name));
+        String surname = plain(name).replaceFirst(".* ", "");
+        return pages.stream().filter(p -> (" " + plain(p.title()) + " ").contains(" " + surname + " "))
+                .map(p -> new Found(p.title(), URI.create(p.url()).getHost(), p.url(), p.text())).toList();
+    }
+
+    /** Minuscolo, senza accenti, con un solo spazio al posto di ogni altro segno. */
+    public static String plain(String s) {
+        return Normalizer.normalize(s, Normalizer.Form.NFD).replaceAll("\\p{M}", "").toLowerCase(Locale.ROOT).replaceAll("[^\\p{L}\\p{N}]+", " ").strip();
+    }
+
     private interface Loader {
         Page load() throws IOException, InterruptedException;
     }

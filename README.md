@@ -21,9 +21,11 @@ I laboratori sulle equazioni hanno la teoria su due livelli, intuizione e deriva
 
 **Cerca:** trova teoria, formule, esperimenti e schede in tutta l'app, senza costi.
 
-**Chat:** risponde sui contenuti dell'app e cita il brano usato; la domanda si può dettare. Per i numeri rimanda ai laboratori. Serve una chiave Anthropic oppure OpenAI; la ricerca per significato usa OpenAI. Tetti: 3 € a settimana e 20 domande al giorno.
+**Chat:** risponde sui contenuti dell'app e cita il brano usato; la domanda si può dettare. Per i numeri rimanda ai laboratori. Serve una chiave Anthropic oppure OpenAI; la ricerca per significato usa OpenAI. Capisce anche i nomi scritti male («Paoli» per Pauli). Tetti: 3 € a settimana e 20 domande al giorno.
 
-In preparazione: quiz e mappa 3D dei concetti.
+**Schede su richiesta:** se chiedi di uno scienziato in tema che manca, puoi crearne la scheda da Wikipedia. Entra solo ciò che ha una frase di riscontro nella fonte; la scheda resta segnata come generata e si può eliminare.
+
+**Quiz:** 96 domande con spiegazione, fonte e ripasso degli errori. **Mappa 3D:** legami documentati tra scienziati e laboratori e, separata, la somiglianza calcolata sui testi.
 
 I testi sono scritti con l'aiuto dell'AI e non rivisti da uno specialista. Decisioni e fasi: [docs/progetto.md](docs/progetto.md).
 

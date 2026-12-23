@@ -19,7 +19,7 @@ public class ScientistController {
 
     /** rightsProtected = opere ancora protette: solo sintesi originali, nessun estratto. ready = scheda scritta. */
     public record Scientist(String slug, String name, String field, boolean rightsProtected, String thesis, boolean ready,
-                            Integer year, String event, List<String> concepts) {
+                            Integer year, String event, List<String> concepts, boolean generated) {
     }
 
     /** cited = fonti usate nella scheda, nell'ordine in cui compaiono. */
@@ -28,7 +28,7 @@ public class ScientistController {
 
     private static final String SELECT = """
             SELECT s.id, s.slug, s.name, f.name AS field, rights_protected(s.died) AS rights_protected, s.thesis,
-                   s.content_hash IS NOT NULL AS ready, s.year, s.event, s.concepts, s.born, s.death, s.places, s.nobel
+                   s.content_hash IS NOT NULL AS ready, s.year, s.event, s.concepts, s.generated, s.born, s.death, s.places, s.nobel
             FROM scientist s JOIN field f ON f.id = s.field_id
             """;
 
@@ -89,6 +89,6 @@ public class ScientistController {
     private static Scientist scientist(ResultSet rs) throws SQLException {
         return new Scientist(rs.getString("slug"), rs.getString("name"), rs.getString("field"),
                 rs.getBoolean("rights_protected"), rs.getString("thesis"), rs.getBoolean("ready"),
-                rs.getObject("year", Integer.class), rs.getString("event"), Sources.strings(rs.getArray("concepts")));
+                rs.getObject("year", Integer.class), rs.getString("event"), Sources.strings(rs.getArray("concepts")), rs.getBoolean("generated"));
     }
 }

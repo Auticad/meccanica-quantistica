@@ -69,7 +69,7 @@ class AiIntegrationTest {
 
     @BeforeEach
     void clean() throws Exception {
-        for (String t : List.of("ai_usage", "ai_request", "conversation")) {
+        for (String t : List.of("ai_usage", "ai_request", "conversation", "quiz_attempt")) {
             jdbc.sql("DELETE FROM " + t).update();
         }
         indexer.sync();
@@ -292,5 +292,119 @@ class AiIntegrationTest {
         assertThat(q.get("reasoning_effort").asString()).isEqualTo("none");
         assertThat(q.get("max_completion_tokens").asInt()).isEqualTo(50);
         assertThat(jdbc.sql("SELECT input_tokens FROM ai_usage ORDER BY id DESC LIMIT 1").query(Integer.class).single()).isEqualTo(500);
+    }
+
+    // --- persone e schede generate
+
+    @Test
+    void unNomeScrittoMaleApreLaSchedaGiusta() throws Exception {
+        AI.gate = "{\"esito\":\"ok\",\"ricerca\":\"chi è Wolfgang Pauli\",\"inglese\":\"Pauli\",\"scheda\":\"pauli\",\"nuovo\":\"\"}";
+        JsonNode fine = last(ask(Map.of("text", "Parlami di Paoli")), "fine");
+        assertThat(fine.get("person").asString()).isEqualTo("pauli");
+        assertThat(fine.get("personName").asString()).isEqualTo("Wolfgang Pauli");
+        assertThat(fine.get("note").asString()).isEqualTo("Ho inteso Wolfgang Pauli.");
+        assertThat(AI.chats.get(0).get("system").asString()).contains("Wolfgang Pauli = pauli");
+        assertThat(AI.chats.get(1).get("system").asString()).contains("Chi è");
+        assertThat(AI.chats.get(1).get("messages").toString()).contains("Wolfgang Pauli, profilo").doesNotContain("Bohr, profilo");
+        assertThat(AI.embeddings).as("la scheda si legge direttamente").isEmpty();
+        var saved = json("GET", "/api/conversations/" + fine.get("conversation").asString(), null).get("messages").get(1);
+        assertThat(saved.get("personName").asString()).isEqualTo("Wolfgang Pauli");
+
+        AI.gate = AI.gate.replace("\"pauli\"", "\"inventato\"").replace("\"nuovo\":\"\"", "\"nuovo\":\"Lise Meitner\"");
+        fine = last(ask(Map.of("text", "Chi era Lise Meitner?")), "fine");
+        assertThat(fine.get("person").isNull()).as("una scheda inesistente si ignora").isTrue();
+        assertThat(fine.get("missing").asString()).isEqualTo("Lise Meitner");
+        AI.gate = AI.gate.replace("Lise Meitner", "Niels Bohr");
+        assertThat(last(ask(Map.of("text", "Chi era Bohr?")), "fine").get("missing").isNull()).isTrue();
+    }
+
+    static final String VOICE = "Lise Meitner (Vienna, 7 novembre 1878 – Cambridge, 27 ottobre 1968) è stata una fisica austriaca. "
+            + "Lavorò per trent'anni a Berlino insieme al chimico Otto Hahn. Nel 1939 spiegò con Otto Frisch la fissione del nucleo di uranio. "
+            + "Il premio Nobel per la chimica del 1944 fu assegnato al solo Hahn. Fu assistente di Max Planck a Berlino.";
+
+    static String card(String proof) {
+        return ("""
+                {"adatto":true,"nome":"Lise Meitner","area":3,"tesi":"La spiegazione della fissione nucleare.","anno":1939,"evento":"La fissione spiegata",
+                 "concetti":["fissione","nucleo","uranio"],"nascita":"7 novembre 1878, Vienna","morte":"27 ottobre 1968, Cambridge","annoMorte":1968,
+                 "luoghi":"Vienna, Berlino","nobel":"",
+                 "sezioni":[{"tipo":"VITA","titolo":"Da Vienna a Berlino","testo":"Lavora a lungo a Berlino.","fonte":1,"prova":"Lavorò per trent’anni a Berlino insieme al chimico"},
+                  {"tipo":"CONTRIBUTO","titolo":"La fissione","testo":"Nel 1939 la spiega.","fonte":1,"prova":"PROVA"},
+                  {"tipo":"CONTRIBUTO","titolo":"Inventata","testo":"Scoprì il neutrone.","fonte":1,"prova":"Scoprì il neutrone nel suo laboratorio privato"},
+                  {"tipo":"DISCUSSIONE","titolo":"Anno sbagliato","testo":"Nel 1951 accadde altro.","fonte":1,"prova":"Il premio Nobel per la chimica del 1944 fu"}],
+                 "opere":[],
+                 "legami":[{"scheda":"planck","tipo":"RIPRENDE","descrizione":"È sua assistente a Berlino.","fonte":1,"prova":"Fu assistente di Max Planck a Berlino"},
+                  {"scheda":"bohr","tipo":"COLLABORA","descrizione":"Mai citato.","fonte":1,"prova":"Fu assistente di Max Planck a Berlino"}]}""").replace("PROVA", proof);
+    }
+
+    @Test
+    void laSchedaNuovaContieneSoloCioCheHaUnaProva() throws Exception {
+        when(external.enabled()).thenReturn(true);
+        when(external.biography(any())).thenReturn(List.of());
+        assertThat(call("POST", "/api/scientists", Map.of("name", "Nessuno Qualunque")).statusCode()).isEqualTo(404);
+        assertThat(limits.consumption().todayRequests()).as("senza voce non si spende").isZero();
+        assertThat(json("POST", "/api/scientists", Map.of("name", "Pauli")).get("created").asBoolean()).isFalse();
+
+        when(external.biography(any())).thenReturn(List.of(new ExternalSearch.Found("Lise Meitner", "it.wikipedia.org", "https://it.wikipedia.org/wiki/Lise_Meitner", VOICE)));
+        AI.reply = q -> card("una frase che nella voce non esiste affatto");
+        assertThat(call("POST", "/api/scientists", Map.of("name", "Lise Meitner")).statusCode()).as("contributo senza prova").isEqualTo(409);
+        assertThat(AI.chats).as("un solo secondo tentativo").hasSize(2);
+        assertThat(AI.chats.get(1).get("messages").toString()).contains("prova non trovata").contains("almeno un contributo");
+        assertThat(limits.consumption().todayRequests()).as("i due tentativi sono una domanda").isEqualTo(1);
+        AI.reply = q -> "{\"adatto\":false}";
+        assertThat(call("POST", "/api/scientists", Map.of("name", "Lise Meitner")).statusCode()).isEqualTo(409);
+        assertThat(call("GET", "/api/scientists/lise-meitner", null).statusCode()).isEqualTo(404);
+
+        // prima risposta sbagliata, seconda corretta dopo l'indicazione di che cosa manca
+        AI.reply = q -> q.get("messages").size() == 1 ? card("una frase inventata di sana pianta senza riscontro")
+                : card("spiegò con Otto Frisch la fissione del nucleo di uranio");
+        try {
+            assertThat(json("POST", "/api/scientists", Map.of("name", "Lise Meitner")).get("slug").asString()).isEqualTo("lise-meitner");
+            JsonNode d = json("GET", "/api/scientists/lise-meitner", null);
+            assertThat(d.get("scientist").get("generated").asBoolean()).isTrue();
+            assertThat(d.get("card").get("sections").size()).as("la sezione inventata e quella con l'anno sbagliato cadono").isEqualTo(2);
+            assertThat(d.get("card").get("relations").size()).as("Bohr non e' nella voce").isEqualTo(1);
+            assertThat(d.get("cited").get(0).get("license").asString()).isEqualTo("CC BY-SA 4.0");
+            assertThat(json("POST", "/api/scientists", Map.of("name", "lise meitner")).get("created").asBoolean()).isFalse();
+            indexer.sync();
+            assertThat(json("GET", "/api/search?q=Meitner", null).size()).isPositive();
+        } finally {
+            assertThat(call("DELETE", "/api/scientists/lise-meitner", null).statusCode()).isEqualTo(204);
+        }
+        assertThat(call("GET", "/api/scientists/lise-meitner", null).statusCode()).isEqualTo(404);
+        assertThat(call("DELETE", "/api/scientists/pauli", null).statusCode()).as("le schede del progetto non si eliminano").isEqualTo(409);
+    }
+
+    // --- F8
+
+    @Test
+    void ogniDomandaDelQuizHaSpiegazioneEFonte() throws Exception {
+        JsonNode q = json("GET", "/api/quiz", null);
+        assertThat(q.size()).isEqualTo(96);
+        for (JsonNode x : q) {
+            String id = x.get("id").asString();
+            assertThat(x.get("options").size()).as(id).isEqualTo(4);
+            assertThat(x.get("explanation").asString().length()).as(id).isGreaterThan(20);
+            assertThat(x.get("link").asString()).as(id).startsWith("/");
+            assertThat(x.get("sources").size()).as(id).isPositive();
+            assertThat(x.get("last").isNull()).as(id).isTrue();
+        }
+        assertThat(call("POST", "/api/quiz/onde-01", Map.of("correct", false)).statusCode()).isEqualTo(204);
+        assertThat(call("POST", "/api/quiz/onde-01", Map.of("correct", true)).statusCode()).isEqualTo(204);
+        assertThat(json("GET", "/api/quiz", null).get(0).get("last").asBoolean()).as("vale l'ultima risposta").isTrue();
+        assertThat(call("POST", "/api/quiz/inventata", Map.of("correct", true)).statusCode()).isEqualTo(404);
+        assertThat(call("DELETE", "/api/quiz", null).statusCode()).isEqualTo(204);
+    }
+
+    @Test
+    void laMappaCollegaSoloPuntiEsistenti() throws Exception {
+        JsonNode m = json("GET", "/api/map", null);
+        assertThat(m.get("semantic").asBoolean()).isTrue();
+        var ids = new java.util.HashSet<String>();
+        m.get("nodes").forEach(n -> ids.add(n.get("id").asString()));
+        assertThat(ids).hasSize(109).contains("scienziato:pauli", "teoria:schrodinger/tunnel", "esperimento:young");
+        assertThat(m.get("nodes").toString()).contains("\"Effetto tunnel\"").doesNotContain("intuizione").doesNotContain("esercizio svolto");
+        m.get("links").forEach(l -> assertThat(ids).contains(l.get("from").asString(), l.get("to").asString()));
+        m.get("similar").forEach(l -> assertThat(ids).contains(l.get("a").asString(), l.get("b").asString()));
+        assertThat(m.get("links").valueStream().filter(l -> l.get("kind").asString().equals("LABORATORIO")).count()).isGreaterThan(40);
     }
 }

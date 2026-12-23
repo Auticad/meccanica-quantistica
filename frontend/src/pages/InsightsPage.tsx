@@ -119,7 +119,9 @@ function Formulary() {
 
 const LABS: LabEntry[] = [
   { id: 'tempo', label: 'Linea del tempo', lab: lazy(() => import('./TimelineLab')) },
-  { id: 'esperimenti', label: 'Esperimenti storici', lab: Experiments },
+  { id: 'mappa', label: 'Mappa 3D', lab: lazy(() => import('./MapLab')) },
+  { id: 'quiz', label: 'Quiz', lab: lazy(() => import('./QuizLab')) },
+  { id: 'esperimenti', label: 'Esperimenti', lab: Experiments },
   { id: 'miti', label: 'Falsi miti', lab: Myths },
   { id: 'interpretazioni', label: 'Interpretazioni', lab: Interpretations },
   { id: 'applicazioni', label: 'Applicazioni', lab: Applications },

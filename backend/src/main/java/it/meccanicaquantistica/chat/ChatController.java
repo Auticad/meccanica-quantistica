@@ -31,7 +31,8 @@ public class ChatController {
     public record Item(UUID id, String title, String updated) {
     }
 
-    public record Message(long id, String role, String title, String body, JsonNode sources, String note) {
+    public record Message(long id, String role, String title, String body, JsonNode sources, String note,
+                          String person, String personName, String missing) {
     }
 
     public record Conversation(UUID id, String title, List<Message> messages) {
@@ -90,9 +91,12 @@ public class ChatController {
 
     @GetMapping("/api/conversations/{id}")
     public Conversation get(@PathVariable UUID id) {
-        var messages = jdbc.sql("SELECT * FROM message WHERE conversation_id = ? ORDER BY id").param(id)
+        var messages = jdbc.sql("""
+                        SELECT m.*, s.name AS person_name FROM message m LEFT JOIN scientist s ON s.slug = m.person
+                        WHERE m.conversation_id = ? ORDER BY m.id""").param(id)
                 .query((rs, n) -> new Message(rs.getLong("id"), rs.getString("role"), rs.getString("title"), rs.getString("body"),
-                        json.readTree(rs.getString("sources")), rs.getString("note"))).list();
+                        json.readTree(rs.getString("sources")), rs.getString("note"), rs.getString("person"), rs.getString("person_name"),
+                        rs.getString("missing"))).list();
         return jdbc.sql("SELECT * FROM conversation WHERE id = ?").param(id)
                 .query((rs, n) -> new Conversation(id, rs.getString("title"), messages)).optional()
                 .orElseThrow(() -> ApiException.notFound("Conversazione"));

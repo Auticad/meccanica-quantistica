@@ -1,7 +1,7 @@
 import { plain } from './text'
-import type { Scientist, ScientistDetail, SearchResult } from './types'
+import type { MapData, QuizQuestion, Scientist, ScientistDetail, SearchResult } from './types'
 
-interface Exported { scientists: Scientist[]; cards: Record<string, ScientistDetail>; pages: SearchResult[] }
+interface Exported { scientists: Scientist[]; cards: Record<string, ScientistDetail>; pages: SearchResult[]; quiz: QuizQuestion[]; map: MapData }
 let data: Promise<Exported> | null = null
 
 const TABS: Record<string, string> = { VITA: 'vita', CONTRIBUTO: 'contributi', DISCUSSIONE: 'discussione' }
@@ -32,6 +32,9 @@ export async function demoApi<T>(path: string): Promise<T> {
   })
   data.catch(() => { data = null })
   if (path === '/api/scientists') return (await data).scientists as T
+  if (path === '/api/map') return (await data).map as T
+  if (path === '/api/quiz') return (await data).quiz as T
+  if (path.startsWith('/api/quiz/')) return undefined as T //  i progressi restano nella pagina
   if (path.startsWith('/api/search?q=')) return search(await data, decodeURIComponent(path.slice(14))) as T
   const slug = path.match(/^\/api\/scientists\/([a-z-]+)$/)?.[1]
   if (slug) {

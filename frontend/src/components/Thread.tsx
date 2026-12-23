@@ -2,7 +2,7 @@ import { IconMicrophone, IconPlayerStop, IconPrinter, IconSend } from '@tabler/i
 import { useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from 'react'
 import { api, sse } from '../api'
 import { useDictation } from '../useDictation'
-import type { ChatMessage, Consumption, Ref, Reply } from '../types'
+import type { ChatMessage, Consumption, Reply } from '../types'
 import AnswerCard from './AnswerCard'
 
 interface Props {
@@ -79,7 +79,7 @@ export default function Thread({ conversation, messages, empty, onReply }: Props
           setUsage(r.consumption)
           if (r.refused) { undo(); setRefused(r.body) }
           else {
-            setList((l) => [...l, { id: r.id, role: 'APP', title: r.title, body: r.body, sources: r.sources, note: r.note }])
+            setList((l) => [...l, { id: r.id, role: 'APP', title: r.title, body: r.body, sources: r.sources, note: r.note, person: r.person, personName: r.personName, missing: r.missing }])
             if (!conversation && r.conversation) onReply(r.conversation)
           }
         }
@@ -101,7 +101,6 @@ export default function Thread({ conversation, messages, empty, onReply }: Props
     }
   }
   const now = split(live)
-  const card = (id: string, title: string | null, body: string, refs: Ref[], note?: string | null, actions?: ReactNode) => <AnswerCard id={id} title={title} body={body} refs={refs} note={note} actions={actions} />
 
   return (
     <div className="thread">
@@ -111,11 +110,15 @@ export default function Thread({ conversation, messages, empty, onReply }: Props
           <div key={m.id} className={'mine' + (printing !== null && list[i + 1]?.id !== printing ? ' no-print' : '')}>{m.body}</div>
         ) : (
           <div key={m.id} className={printing !== null && m.id !== printing ? 'no-print' : ''}>
-            {card(String(m.id), m.title, m.body, m.sources, m.note, <button type="button" className="btn btn-sm" onClick={() => setPrinting(m.id)}><IconPrinter size={16} className="me-1" />Stampa</button>)}
+            <AnswerCard
+              id={String(m.id)} title={m.title} body={m.body} refs={m.sources} note={m.note} missing={m.missing}
+              person={m.person && m.personName ? { slug: m.person, name: m.personName } : null}
+              actions={<button type="button" className="btn btn-sm" onClick={() => setPrinting(m.id)}><IconPrinter size={16} className="me-1" />Stampa</button>}
+            />
           </div>
         ))}
         {busy && <div className="busy"><span className="spinner-border spinner-border-sm text-primary" aria-hidden="true" /> {busy}</div>}
-        {live && card('viva', now.title, now.body, [])}
+        {live && <AnswerCard id="viva" title={now.title} body={now.body} refs={[]} />}
       </div>
       <div ref={end} />
 

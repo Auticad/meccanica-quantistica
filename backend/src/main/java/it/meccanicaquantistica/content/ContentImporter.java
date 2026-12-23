@@ -143,7 +143,7 @@ public class ContentImporter implements ApplicationRunner {
         return l == null ? List.of() : l;
     }
 
-    private void saveSource(Card.Source s) {
+    public void saveSource(Card.Source s) {
         jdbc.sql("""
                         INSERT INTO source (key, title, author, url, license, accessed) VALUES (?, ?, ?, ?, ?, ?)
                         ON CONFLICT (key) DO UPDATE SET title = excluded.title, author = excluded.author,
@@ -151,7 +151,8 @@ public class ContentImporter implements ApplicationRunner {
                 .params(s.key(), s.title(), s.author(), s.url(), s.license(), LocalDate.parse(s.accessed())).update();
     }
 
-    private void save(int id, Card c, String hash) {
+    /** Usato anche per le schede generate. */
+    public void save(int id, Card c, String hash) {
         for (String table : List.of("section", "work", "excerpt", "exercise")) {
             jdbc.sql("DELETE FROM " + table + " WHERE scientist_id = ?").param(id).update();
         }

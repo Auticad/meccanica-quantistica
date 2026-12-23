@@ -69,8 +69,8 @@ public class PassageIndexer {
         syncLater();
     }
 
-    /** In un altro thread: l'avvio non aspetta OpenAI. */
-    void syncLater() {
+    /** In un altro thread: chi avvia o crea una scheda non aspetta OpenAI. */
+    public void syncLater() {
         Thread.ofVirtual().name("indice").start(() -> {
             try {
                 sync();
@@ -163,6 +163,13 @@ public class PassageIndexer {
                 .query((rs, n) -> new Passage(card(rs) + "/brano/" + rs.getInt("position"), "BRANO", "scienziato:" + rs.getString("slug"),
                         rs.getString("name") + ", brano: " + rs.getString("locus"), "«" + rs.getString("translation") + "»",
                         sources.of(List.of(rs.getString("source_key"))), "/" + card(rs) + "?vista=opere", null)).list());
+        out.addAll(jdbc.sql("""
+                        SELECT p.slug, p.name, x.*, (SELECT s.source_keys FROM section s WHERE s.scientist_id = p.id ORDER BY s.position LIMIT 1) AS keys
+                        FROM exercise x JOIN scientist p ON p.id = x.scientist_id ORDER BY p.id, x.position""")
+                .query((rs, n) -> new Passage(card(rs) + "/esercizio/" + rs.getInt("position"), "ESERCIZIO", "scienziato:" + rs.getString("slug"),
+                        rs.getString("name") + ", esercizio svolto: " + rs.getString("title"),
+                        rs.getString("question") + "\n\nSoluzione. " + rs.getString("answer"), sources.of(Sources.strings(rs.getArray("keys"))),
+                        "/" + card(rs) + "?vista=esercizi", rs.getString("lab"))).list());
         out.addAll(jdbc.sql("""
                         SELECT a.slug, a.name, b.name AS other, b.slug AS other_slug, r.kind, r.description, r.source_keys
                         FROM relation r JOIN scientist a ON a.id = r.from_id JOIN scientist b ON b.id = r.to_id ORDER BY r.id""")

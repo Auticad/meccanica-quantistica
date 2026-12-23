@@ -1,5 +1,7 @@
 package it.meccanicaquantistica.search;
 
+import java.sql.ResultSet;
+import java.sql.SQLException;
 import java.util.List;
 import java.util.UUID;
 
@@ -49,6 +51,14 @@ public class SearchService {
         return semantic() ? search(text, ai.embed(request, List.of(text)).getFirst(), k) : search(text, (float[]) null, k);
     }
 
+    /** Brani della scheda di una persona: profilo, poi idee, discussione e vita. */
+    public List<Hit> person(String slug, int k) {
+        return jdbc.sql("""
+                        SELECT *, NULL::float8 AS similarity FROM passage WHERE node = 'scienziato:' || ? AND kind = 'SCHEDA'
+                        ORDER BY key NOT LIKE '%/profilo', link LIKE '%vista=vita', link LIKE '%vista=discussione', id LIMIT ?""")
+                .params(slug, k).query(SearchService::hit).list();
+    }
+
     /** Solo parole: immediata e gratuita, per la pagina Cerca. */
     public List<Hit> words(String text, int k) {
         return search(text, (float[]) null, k);
@@ -68,9 +78,13 @@ public class SearchService {
         if (vector != null) {
             q = q.param("vector", Vectors.literal(vector));
         }
-        return q.query((rs, n) -> new Hit(rs.getLong("id"), rs.getString("key"), rs.getString("kind"), rs.getString("node"),
+        return q.query(SearchService::hit).list();
+    }
+
+    private static Hit hit(ResultSet rs, int n) throws SQLException {
+        return new Hit(rs.getLong("id"), rs.getString("key"), rs.getString("kind"), rs.getString("node"),
                 rs.getString("heading"), rs.getString("body"), JSON.readValue(rs.getString("sources"), new TypeReference<List<Card.Source>>() {
                 }), rs.getString("link"), rs.getString("lab"),
-                (Double) rs.getObject("similarity"))).list();
+                (Double) rs.getObject("similarity"));
     }
 }

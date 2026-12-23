@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F8: quiz, mappa 3D e schede su richiesta</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+html, body { background: #fff; }
+body { margin: 0; color: #1c1c1c; font: 16px/1.62 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
+.page { max-width: 860px; margin: 0 auto; padding: 40px 28px 72px; }
+.cover { border-bottom: 3px solid #e6a817; padding-bottom: 20px; margin-bottom: 24px; }
+.kicker, .meta { font-size: 13px; color: #5f5f5f; margin: 0; }
+h1 { font-size: 36px; line-height: 1.15; margin: 10px 0; color: #e6a817; }
+.subtitle { font-size: 18px; margin: 0 0 8px; }
+h2 { font-size: 25px; line-height: 1.25; color: #e6a817; margin: 46px 0 14px; }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+li { margin: 4px 0; }
+a { color: #8a6200; }
+.summary, .toc { background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 20px; margin: 0 0 24px; }
+.summary p { margin: 0; }
+.toc ol { margin: 4px 0 0; padding-left: 22px; }
+.toc a { color: #1c1c1c; text-decoration: none; }
+code { font-family: "IBM Plex Mono", Consolas, monospace; font-size: .88em; background: #f0ede8; color: #8b4513; padding: 1px 5px; border-radius: 3px; }
+.label { display: inline-block; background: #f5edd8; color: #5c4a14; font: 12px "IBM Plex Mono", Consolas, monospace; padding: 3px 10px; border-left: 3px solid #e6a817; }
+pre { margin: 0 0 18px; background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 16px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; }
+pre code { background: none; color: #000; padding: 0; font-size: inherit; }
+pre .k { color: #b8860b; font-weight: 600; }
+pre .s { color: #2e7d32; }
+pre .v { color: #6a1b9a; font-style: italic; }
+pre .c { color: #6a6a6a; font-style: italic; }
+pre .f { color: #1565c0; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 14.5px; }
+thead th { background: #e6a817; color: #1c1c1c; text-align: left; padding: 8px 10px; }
+td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
+.warn { background: #fff8e1; border-left: 3px solid #e6a817; padding: 12px 16px; margin: 0 0 18px; }
+.ok { background: #e8f5e9; border-left: 3px solid #2e7d32; padding: 12px 16px; margin: 0 0 18px; }
+@media print {
+  @page { size: A4; margin: 14mm 0; }
+  body { font-size: 11pt; }
+  .page { max-width: none; padding: 0 12mm; }
+  pre { white-space: pre-wrap; }
+  pre, table, .warn, .ok, .summary, .toc { break-inside: avoid; }
+}
+p code, li code { overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<div class="page">
+<header class="cover">
+<p class="kicker">Meccanica Quantistica</p>
+<h1>F8: quiz, mappa 3D e schede su richiesta</h1>
+<p class="subtitle">Mettersi alla prova, vedere chi ha influenzato chi, aggiungere chi manca.</p>
+<p class="meta">23 dicembre 2026</p>
+</header>
+
+<div class="summary"><p><strong>In sintesi.</strong> In Approfondimenti ci sono due schede nuove, Quiz e Mappa 3D. La chat riconosce i nomi scritti male e porta alla scheda. Se uno scienziato manca ed è in tema, puoi crearne la scheda con un clic: è un riassunto dell'AI da Wikipedia, da controllare.</p></div>
+
+<nav class="toc"><strong>Indice</strong>
+<ol>
+<li><a href="#s1">Avvio</a></li>
+<li><a href="#s2">Chiedere di una persona</a></li>
+<li><a href="#s3">Creare una scheda che manca</a></li>
+<li><a href="#s4">Quiz</a></li>
+<li><a href="#s5">Mappa 3D</a></li>
+<li><a href="#s6">Che cosa è stato provato</a></li>
+<li><a href="#s7">Limiti</a></li>
+</ol></nav>
+
+<h2 id="s1">1. Avvio</h2>
+<pre>docker compose up -d --build</pre>
+<p>La migrazione <code>V8</code> si applica da sola. I brani passano da 606 a 696, perché ora si cercano anche gli esercizi delle schede. Il calcolo dei nuovi brani parte al primo avvio.</p>
+
+<h2 id="s2">2. Chiedere di una persona</h2>
+<table>
+<thead><tr><th>Scrivi</th><th>Succede</th></tr></thead>
+<tbody>
+<tr><td>parlami di Paoli</td><td>«Ho inteso Wolfgang Pauli», le sue idee in breve e il pulsante per la scheda</td></tr>
+<tr><td>chi era Lise Meitner?</td><td>risposta dai siti ammessi e proposta di creare la scheda</td></tr>
+<tr><td>parlami di un cantante</td><td>rifiuto: fuori dal campo dell'app</td></tr>
+</tbody>
+</table>
+
+<h2 id="s3">3. Creare una scheda che manca</h2>
+<p>Il pulsante compare in chat, oppure in Scienziati quando cerchi nome e cognome e non c'è nessun risultato. Non parte mai da solo e conta come una domanda.</p>
+<ol>
+<li>L'app legge le voci di Wikipedia in italiano e in inglese, fino a 60.000 caratteri ciascuna.</li>
+<li>Il modello scrive le parti e, per ognuna, copia la frase che la sostiene.</li>
+<li>Il programma cerca quella frase nella voce e controlla che gli anni vi compaiano. Tollera piccole differenze di trascrizione nelle frasi lunghe; ciò che non si ritrova viene scartato.</li>
+<li>Se non restano almeno una parte sulla vita e una sui contributi, con date e anni riscontrati, il modello riprova una volta. Se non basta, non si crea nulla e il messaggio dice che cosa manca.</li>
+</ol>
+<div class="warn"><p><strong>Che cosa garantisce il controllo.</strong> Che la frase di appoggio esiste. Non garantisce che il riassunto la interpreti bene. Per questo la scheda porta un avviso, non ha esercizi e si può eliminare.</p></div>
+<p>Le schede generate entrano in ricerca, chat, linea del tempo e mappa. Restano nel database del tuo PC: non finiscono nel repository né nella demo.</p>
+
+<h2 id="s4">4. Quiz</h2>
+<p>96 domande, 16 per ognuno dei sei argomenti. Dopo ogni risposta trovi spiegazione, fonte e, quando serve, il laboratorio. Vengono proposte prima le domande mai viste, poi quelle sbagliate. «Ripassa» riprende solo gli errori. Il quiz non usa le chiavi.</p>
+<p>Le domande stanno in <code>backend/src/main/resources/content/quiz.yml</code>. La prima opzione è quella giusta: la pagina le mescola.</p>
+
+<h2 id="s5">5. Mappa 3D</h2>
+<table>
+<thead><tr><th>Vista</th><th>Che cosa significa</th></tr></thead>
+<tbody>
+<tr><td>Legami documentati</td><td>rapporti tra scienziati, ognuno con la sua fonte</td></tr>
+<tr><td>Somiglianza</td><td>da 5 a 8 testi più vicini per significato; non prova un'influenza</td></tr>
+</tbody>
+</table>
+<p>Una casella aggiunge laboratori, esperimenti e argomenti. Se scegli un punto, il pannello elenca i suoi legami. La demo pubblica mostra solo i legami documentati.</p>
+
+<h2 id="s6">6. Che cosa è stato provato</h2>
+<table>
+<thead><tr><th>Prova</th><th>Esito</th></tr></thead>
+<tbody>
+<tr><td>Test del backend</td><td>29 superati</td></tr>
+<tr><td>Test di calcolo, ricerca e indice</td><td>48 superati</td></tr>
+<tr><td>Ogni domanda ha 4 opzioni, spiegazione, pagina e fonte</td><td>96 su 96</td></tr>
+<tr><td>Risposta giusta più lunga delle altre</td><td>20 casi su 96: non è un indizio utile</td></tr>
+<tr><td>Scheda con parti inventate o anni sbagliati</td><td>le parti cadono, le altre restano</td></tr>
+<tr><td>Pagine nuove, a schermo largo e da telefono</td><td>nessun errore</td></tr>
+<tr><td>«Paoli» con il modello vero</td><td>riuscito sul PC il 23 dicembre 2026</td></tr>
+<tr><td>Scheda di Lise Meitner, prima versione</td><td>rifiutata sul PC: l'app leggeva solo i primi 16.000 caratteri di ogni voce e scartava frasi vere scritte più avanti</td></tr>
+<tr><td>Scheda di Lise Meitner, dopo la correzione</td><td>controllo provato sulle voci vere; la creazione completa è <strong>da riprovare sul PC</strong></td></tr>
+<tr><td>Se mancano prove</td><td>un secondo tentativo automatico nella stessa domanda; se fallisce, il messaggio dice che cosa manca</td></tr>
+</tbody>
+</table>
+
+<h2 id="s7">7. Limiti</h2>
+<ul>
+<li>Le domande del quiz sono scritte dall'AI e non riviste da uno specialista.</li>
+<li>Con una sola domanda la chat può scegliere la persona sbagliata tra due nomi simili, come Bohr e Bohm. La frase «Ho inteso» serve ad accorgersene.</li>
+<li>Se Wikipedia sbaglia, sbaglia anche la scheda generata.</li>
+</ul>
+
+<h2>Prossimo passo</h2>
+<p>F9: verifica finale, formulario ricontrollato, demo pubblica e icona sul desktop.</p>
+</div>
+</body>
+</html>

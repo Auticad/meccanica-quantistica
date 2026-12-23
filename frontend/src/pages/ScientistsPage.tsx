@@ -1,7 +1,8 @@
 import { IconChevronRight } from '@tabler/icons-react'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useLocation, useSearchParams } from 'react-router-dom'
-import { api } from '../api'
+import { api, DEMO } from '../api'
+import CreateCard from '../components/CreateCard'
 import Fold from '../components/Fold'
 import Spinner from '../components/Spinner'
 import { matches } from '../text'
@@ -32,7 +33,7 @@ export default function ScientistsPage() {
         return (
           <li key={p.slug}>
             <Link to={`/scienziati/${p.slug}`} state={{ from: search }}>
-              <strong>{p.name}</strong>
+              <strong>{p.name}{p.generated && <span className="badge bg-orange-lt ms-2">Generata</span>}</strong>
               <span className="row-thesis">{p.thesis}{hits.length > 0 && <span className="hits">{hits.join(', ')}</span>}</span>
               <IconChevronRight size={18} aria-hidden="true" />
             </Link>
@@ -53,7 +54,7 @@ export default function ScientistsPage() {
         <Link to="/approfondimenti/tempo" className="ms-auto">Vedi la linea del tempo</Link>
       </p>
       <div className="card">
-        {searching && found.length === 0 && <p className="pending">Nessuno scienziato corrisponde. Prova con una parola sola, per esempio «onda».</p>}
+        {searching && found.length === 0 && <div className="pending"><p>Nessuno scienziato corrisponde. Prova con una parola sola, per esempio «onda».</p>{!DEMO && /^[\p{L}.'’-]+( [\p{L}.'’-]+)+$/u.test(text.trim()) && <CreateCard key={text.trim()} name={text.trim()} />}</div>}
         {searching ? list(found) : fields.map((f) => {
           const some = people.filter((p) => p.field === f)
           return <Fold key={f} title={f} note={some.length} open={area === f} onToggle={() => setParams(area === f ? {} : { area: f }, { replace: true })}>{list(some)}</Fold>

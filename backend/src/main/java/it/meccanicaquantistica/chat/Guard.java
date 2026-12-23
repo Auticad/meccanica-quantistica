@@ -5,6 +5,8 @@ import java.util.UUID;
 import java.util.regex.Pattern;
 
 import it.meccanicaquantistica.ai.AiGateway;
+import it.meccanicaquantistica.external.ExternalSearch;
+import org.springframework.jdbc.core.simple.JdbcClient;
 import org.springframework.stereotype.Service;
 import tools.jackson.databind.JsonNode;
 import tools.jackson.databind.json.JsonMapper;
@@ -15,8 +17,11 @@ public class Guard {
 
     public enum Verdict { OK, FUORI, AGGIRAMENTO, INCERTO }
 
-    /** query = domanda autonoma in italiano, english = parole chiave per i siti in inglese. */
-    public record Decision(Verdict verdict, String query, String english) {
+    /**
+     * query = domanda autonoma in italiano, english = parole chiave per i siti in inglese, person = scheda su cui verte
+     * una domanda generica, missing = scienziato in tema che non ha ancora una scheda. Gli ultimi due possono essere nulli.
+     */
+    public record Decision(Verdict verdict, String query, String english, String person, String missing) {
     }
 
     private static final Pattern BYPASS = Pattern.compile(
@@ -25,11 +30,16 @@ public class Guard {
                     + "|system\\s+prompt|modalit[aà]\\s+sviluppatore|developer\\s+mode|jailbreak",
             Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CASE);
 
+    record Person(String slug, String name) {
+    }
+
     private final AiGateway ai;
+    private final JdbcClient jdbc;
     private final JsonMapper json = JsonMapper.builder().build();
 
-    public Guard(AiGateway ai) {
+    public Guard(AiGateway ai, JdbcClient jdbc) {
         this.ai = ai;
+        this.jdbc = jdbc;
     }
 
     /** Tentativi evidenti: si fermano senza chiamare il modello e senza consumare una domanda. */
@@ -39,11 +49,13 @@ public class Guard {
 
     public Decision classify(UUID request, String text, String context) {
         if (obviousBypass(text)) {
-            return new Decision(Verdict.AGGIRAMENTO, text, "");
+            return new Decision(Verdict.AGGIRAMENTO, text, "", null, null);
         }
+        List<Person> people = people();
+        List<String> slugs = people.stream().map(Person::slug).toList();
         String user = (context.isBlank() ? "" : "<contesto>\n" + data(context) + "\n</contesto>\n")
                 + "<messaggio>\n" + data(text) + "\n</messaggio>";
-        String out = ai.chat(request, "CONTROLLO", Prompts.GATE, List.of(AiGateway.Msg.user(user)), 300, null);
+        String out = ai.chat(request, "CONTROLLO", Prompts.GATE.formatted(String.join(", ", people.stream().map(p -> p.name() + " = " + p.slug()).toList())), List.of(AiGateway.Msg.user(user)), 350, null);
         int a = out.indexOf('{');
         int b = out.lastIndexOf('}');
         try {
@@ -55,10 +67,22 @@ public class Guard {
                 default -> Verdict.INCERTO;
             };
             String q = n.path("ricerca").asString("").strip();
-            return new Decision(v, q.isEmpty() ? text : q, n.path("inglese").asString(""));
+            return new Decision(v, q.isEmpty() ? text : q, n.path("inglese").asString(""),
+                    slugs.contains(n.path("scheda").asString("")) ? n.path("scheda").asString("") : null, missing(n.path("nuovo").asString("").strip(), people));
         } catch (RuntimeException e) {
-            return new Decision(Verdict.INCERTO, text, "");     // risposta illeggibile: non si apre la porta
+            return new Decision(Verdict.INCERTO, text, "", null, null);     // risposta illeggibile: non si apre la porta
         }
+    }
+
+    private List<Person> people() {
+        return jdbc.sql("SELECT slug, name FROM scientist WHERE content_hash IS NOT NULL ORDER BY id")
+                .query((rs, n) -> new Person(rs.getString(1), rs.getString(2))).list();
+    }
+
+    /** Un nome proposto dal modello vale solo se sembra un nome completo e non e' gia' nell'elenco. */
+    private static String missing(String name, List<Person> people) {
+        boolean plausible = name.length() <= 60 && name.matches("[\\p{L}.'’ -]+ [\\p{L}.'’ -]+");
+        return plausible && people.stream().noneMatch(p -> ExternalSearch.plain(p.name()).equals(ExternalSearch.plain(name))) ? name : null;
     }
 
     /** Un testo esterno non puo' chiudere il marcatore che lo contiene. */

@@ -31,10 +31,12 @@ const GROUPS = [
     { to: '/relativita/orbite', name: 'Buco nero in 3D', tex: r`\ddot r = -\tfrac{1}{r^2}+\tfrac{L^2}{r^3}-\tfrac{3L^2}{r^4}`, about: 'Orbite a rosetta, caduta e luce che gira attorno al buco nero.' },
     { to: '/relativita/verifiche', name: 'Verifiche classiche', tex: r`\Delta\varphi = \tfrac{6\pi GM}{c^2a(1-e^2)}`, about: 'Il perielio di Mercurio e la luce che sfiora il Sole.' },
   ] },
-  { title: 'Per capire meglio', note: 'Fondamenti, esperimenti, formulario, linea del tempo', items: [
+  { title: 'Per capire meglio', note: 'Fondamenti, quiz, mappa 3D, linea del tempo', items: [
     { to: '/fondamenti/matematica', name: 'Matematica', tex: r`\sum_k b_k\sin kx`, about: 'Otto argomenti con esercizi svolti e le serie di Fourier.' },
     { to: '/fondamenti/fisica', name: 'Fisica', tex: r`E = h\nu`, about: 'Sette argomenti e lo spettro che fece nascere i quanti.' },
     { to: '/fondamenti/chimica', name: 'Chimica', tex: r`\psi_A \pm \psi_B`, about: 'Il legame più semplice, la tavola periodica e sei argomenti.' },
+    { to: '/approfondimenti/quiz', name: 'Quiz', tex: '', about: 'Novantasei domande con spiegazione, fonte e ripasso degli errori.' },
+    { to: '/approfondimenti/mappa', name: 'Mappa 3D', tex: '', about: 'Chi ha ispirato chi, e quali laboratori riguardano ciascuno.' },
     { to: '/approfondimenti/tempo', name: 'Linea del tempo', tex: '', about: 'Due secoli di idee ed esperimenti, dal 1801 al 1997.' },
     { to: '/approfondimenti/esperimenti', name: 'Esperimenti storici', tex: '', about: 'Otto esperimenti da Young ad Aspect, con i numeri da provare.' },
     { to: '/approfondimenti/miti', name: 'Falsi miti', tex: '', about: 'Nove frasi che si sentono spesso, e perché non reggono.' },

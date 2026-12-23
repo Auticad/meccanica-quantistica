@@ -16,14 +16,15 @@
     "@react-three/fiber": "^9.8.2",
     "@tabler/core": "^1.8.4",
     "@tabler/icons-react": "^3.59.0",
+    "d3-force-3d": "^3.0.9",
+    "katex": "^0.16.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-markdown": "^10.1.0",
     "react-router-dom": "^7.18.8",
-    "three": "^0.187.0",
-    "katex": "^0.16.0",
+    "rehype-katex": "^7.0.0",
     "remark-math": "^6.0.0",
-    "rehype-katex": "^7.0.0"
+    "three": "^0.187.0"
   },
   "devDependencies": {
     "@types/react": "^19.3.4",

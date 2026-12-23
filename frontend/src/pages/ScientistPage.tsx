@@ -1,6 +1,6 @@
-import { IconArrowLeft, IconFlask, IconPrinter } from '@tabler/icons-react'
+import { IconArrowLeft, IconFlask, IconPrinter, IconTrash } from '@tabler/icons-react'
 import { useEffect, useState, type ReactNode } from 'react'
-import { Link, useLocation, useParams, useSearchParams } from 'react-router-dom'
+import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { api } from '../api'
 import Fold from '../components/Fold'
 import Spinner from '../components/Spinner'
@@ -41,10 +41,15 @@ export default function ScientistPage() {
   const { slug } = useParams()
   const [params] = useSearchParams()
   const { state } = useLocation()
+  const navigate = useNavigate()
   const from: string = state?.from ?? '' //  ricerca o area da cui si arriva
   const [d, setD] = useState<ScientistDetail | null>(null)
   const [error, setError] = useState<string | null>(null)
-  const tab: Tab = TABS.find(([id]) => id === params.get('vista'))?.[0] ?? 'vita'
+  // una scheda generata può non avere discussione, opere, legami o esercizi
+  const c = d?.scientist.generated ? d.card : null
+  const empty = c ? { discussione: !c.sections.some((s) => s.kind === 'DISCUSSIONE'), opere: !c.works.length, legami: !c.relations.length, esercizi: !c.exercises.length } as Partial<Record<Tab, boolean>> : {}
+  const tabs = TABS.filter(([id]) => !empty[id])
+  const tab: Tab = tabs.find(([id]) => id === params.get('vista'))?.[0] ?? 'vita'
   const nav = useActiveInView(d && tab)
   useEffect(() => {
     let alive = true
@@ -54,6 +59,15 @@ export default function ScientistPage() {
     return () => { alive = false }
   }, [slug])
 
+  async function remove() {
+    if (!window.confirm('Eliminare questa scheda generata?')) return
+    try {
+      await api(`/api/scientists/${slug}`, { method: 'DELETE' })
+      navigate('/scienziati')
+    } catch (e) {
+      setError((e as Error).message)
+    }
+  }
   const back = <Link to={{ pathname: '/scienziati', search: from }} className="btn btn-sm mb-3 no-print"><IconArrowLeft size={16} className="me-1" />Tutti gli scienziati</Link>
   if (error) return <>{back}<div className="alert alert-danger" role="alert">{error}</div></>
   if (!d) return <Spinner />
@@ -63,8 +77,9 @@ export default function ScientistPage() {
       {back}
       <div className="person-head">
         <div><h1 className="page-title">{p.name}</h1><p className="text-secondary mb-0">{p.thesis}</p></div>
-        {card && <button type="button" className="btn btn-sm no-print" onClick={() => window.print()}><IconPrinter size={16} className="me-1" />Stampa</button>}
+        {card && <div className="d-flex gap-2 no-print">{p.generated && <button type="button" className="btn btn-sm" onClick={() => void remove()}><IconTrash size={16} className="me-1" />Elimina</button>}<button type="button" className="btn btn-sm no-print" onClick={() => window.print()}><IconPrinter size={16} className="me-1" />Stampa</button></div>}
       </div>
+      {p.generated && <div className="alert alert-warning mt-3 mb-0">Scheda creata dall’AI da Wikipedia e non rivista. Ogni parte ha una frase di riscontro nella fonte, ma il riassunto può contenere errori: controlla le voci indicate.</div>}
     </>
   )
   if (!card) return <>{head}<div className="card card-body text-secondary mt-3">Questa scheda è in preparazione.</div></>
@@ -115,12 +130,12 @@ export default function ScientistPage() {
     <>
       {head}
       <nav ref={nav} className="sub-nav no-print mt-2" aria-label="Parti della scheda">
-        {TABS.map(([id, label]) => <Link key={id} to={{ search: id === 'vita' ? '' : `?vista=${id}` }} replace state={state} className={tab === id ? 'active' : ''} aria-current={tab === id ? 'page' : undefined}>{label}</Link>)}
+        {tabs.map(([id, label]) => <Link key={id} to={{ search: id === 'vita' ? '' : `?vista=${id}` }} replace state={state} className={tab === id ? 'active' : ''} aria-current={tab === id ? 'page' : undefined}>{label}</Link>)}
       </nav>
       <div className="person">
         <div className="card"><div className="card-body reading">
           {/* in stampa esce la scheda intera */}
-          {TABS.map(([id, label]) => <div key={id} className={tab === id ? '' : 'print-only'}><div className="print-only print-label">{label}</div>{content[id]}</div>)}
+          {tabs.map(([id, label]) => <div key={id} className={tab === id ? '' : 'print-only'}><div className="print-only print-label">{label}</div>{content[id]}</div>)}
         </div></div>
         <aside>
           <div className="card mb-3"><div className="card-body">

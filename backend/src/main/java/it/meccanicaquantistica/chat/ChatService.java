@@ -41,7 +41,7 @@ public class ChatService {
     public record Ref(int n, String kind, String heading, String text, String link, String lab, Double similarity, List<Card.Source> sources) {
     }
 
-    public record Reply(long id, UUID conversation, String title, String body, List<Ref> sources, String note, boolean refused,
+    public record Reply(long id, UUID conversation, String title, String body, List<Ref> sources, String note, String person, String personName, String missing, boolean refused,
                         LimitService.Consumption consumption) {
     }
 
@@ -91,14 +91,18 @@ public class ChatService {
         }
 
         sink.send("stato", "Cerco nella base");
-        List<SearchService.Hit> hits = search.search(request, d.query(), TOP_K);
+        List<SearchService.Hit> hits = d.person() == null ? search.search(request, d.query(), TOP_K) : search.person(d.person(), TOP_K);
         List<Ref> refs = new ArrayList<>();
         for (var h : hits) {
             refs.add(new Ref(refs.size() + 1, h.kind(), h.heading(), h.body(), h.link(), h.lab(), h.similarity(), h.sources()));
         }
         boolean full = Boolean.TRUE.equals(in.full());
-        String system = full ? Prompts.FULL : Prompts.SIMPLE;
+        String system = d.person() != null ? Prompts.PERSON : full ? Prompts.FULL : Prompts.SIMPLE;
         Set<String> notes = new LinkedHashSet<>();
+        String personName = d.person() == null ? null : jdbc.sql("SELECT name FROM scientist WHERE slug = ?").param(d.person()).query(String.class).single();
+        if (personName != null && !(" " + ExternalSearch.plain(text) + " ").contains(" " + ExternalSearch.plain(personName).replaceFirst(".* ", "") + " ")) {
+            notes.add("Ho inteso " + personName + ".");
+        }
         sink.send("stato", "Scrivo la risposta");
         String out = write(request, system, full, history, text, refs, sink);
 
@@ -134,7 +138,7 @@ public class ChatService {
         }
         Set<Integer> cited = new HashSet<>();
         body = checkCitations(body, refs.size(), cited);
-        if (cited.isEmpty() && notes.isEmpty()) {
+        if (cited.isEmpty() && !refs.isEmpty() && !notes.contains("Nessuna fonte usata.")) {
             notes.add("Questa risposta non cita fonti: prendila come spunto, non come informazione verificata.");
         }
         List<Ref> used = refs.stream().filter(r -> cited.contains(r.n())).toList();
@@ -145,14 +149,15 @@ public class ChatService {
             conversation = jdbc.sql("INSERT INTO conversation (title) VALUES (?) RETURNING id").param(cut(text, 90)).query(UUID.class).single();
         }
         jdbc.sql("INSERT INTO message (conversation_id, role, body) VALUES (?, 'UTENTE', ?)").params(conversation, text).update();
-        long id = jdbc.sql("INSERT INTO message (conversation_id, role, title, body, sources, note) VALUES (?, 'APP', ?, ?, ?::jsonb, ?) RETURNING id")
-                .param(conversation).param(title).param(body).param(json.writeValueAsString(used)).param(note).query(Long.class).single();
+        long id = jdbc.sql("INSERT INTO message (conversation_id, role, title, body, sources, note, person, missing) VALUES (?, 'APP', ?, ?, ?::jsonb, ?, ?, ?) RETURNING id")
+                .param(conversation).param(title).param(body).param(json.writeValueAsString(used)).param(note)
+                .param(d.person()).param(d.missing()).query(Long.class).single();
         jdbc.sql("UPDATE conversation SET updated_at = now() WHERE id = ?").param(conversation).update();
-        sink.send("fine", new Reply(id, conversation, title, body, used, note, false, limits.consumption()));
+        sink.send("fine", new Reply(id, conversation, title, body, used, note, d.person(), personName, d.missing(), false, limits.consumption()));
     }
 
     private void refuse(Ask in, Guard.Verdict why, Sink sink) {
-        sink.send("fine", new Reply(0, in.conversation(), "Fuori tema", Guard.refusal(why), List.of(), null, true, limits.consumption()));
+        sink.send("fine", new Reply(0, in.conversation(), "Fuori tema", Guard.refusal(why), List.of(), null, null, null, null, true, limits.consumption()));
     }
 
     /** I primi caratteri si trattengono finche' non e' chiaro che non si tratta della sentinella. */
