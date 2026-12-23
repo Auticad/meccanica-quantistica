@@ -17,15 +17,23 @@ Laboratori che risolvono le equazioni della fisica quantistica e confrontano il 
 
 I laboratori sulle equazioni hanno la teoria su due livelli, intuizione e derivazione. I grafici si esportano in CSV e PNG.
 
-**Scienziati:** 44 schede con vita, contributi, discussione, opere, legami ed esercizi. Si cercano per nome o concetto e una linea del tempo le unisce agli esperimenti.
+**Scienziati:** 45 schede con vita, contributi, discussione, opere, legami ed esercizi. Si cercano per nome o concetto e una linea del tempo le unisce agli esperimenti.
 
-In preparazione: chat con citazioni, voce e quiz.
+**Cerca:** trova teoria, formule, esperimenti e schede in tutta l'app, senza costi.
+
+**Chat:** risponde sui contenuti dell'app e cita il brano usato; la domanda si può dettare. Per i numeri rimanda ai laboratori. Serve una chiave Anthropic oppure OpenAI; la ricerca per significato usa OpenAI. Tetti: 3 € a settimana e 20 domande al giorno.
+
+In preparazione: quiz e mappa 3D dei concetti.
 
 I testi sono scritti con l'aiuto dell'AI e non rivisti da uno specialista. Decisioni e fasi: [docs/progetto.md](docs/progetto.md).
 
 ## Schede degli scienziati
 
 Sono file YAML in `backend/src/main/resources/content/scienziati/`, con le fonti in `content/fonti.yml`. Dopo una modifica: `docker compose up -d --build`. Una scheda senza fonti, o con brani di un autore ancora protetto, ferma l'avvio e il messaggio indica il file.
+
+## Testi delle pagine
+
+Teoria, esperimenti, formule e fondamenti stanno in `frontend/src`. Dopo una modifica: `npm run indice` nella cartella `frontend`, che aggiorna il file letto da ricerca e chat. Un test avvisa se te ne dimentichi.
 
 ## Quanto è preciso
 

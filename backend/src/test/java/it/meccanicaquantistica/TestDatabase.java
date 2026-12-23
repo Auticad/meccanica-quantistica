@@ -5,14 +5,14 @@ import org.testcontainers.postgresql.PostgreSQLContainer;
 import org.testcontainers.utility.DockerImageName;
 
 /** Un solo database per tutte le prove: quello di MQ_TEST_JDBC_URL oppure un container pgvector. */
-final class TestDatabase {
+public final class TestDatabase {
 
     private static PostgreSQLContainer container;
 
     private TestDatabase() {
     }
 
-    static synchronized void register(DynamicPropertyRegistry r) {
+    public static synchronized void register(DynamicPropertyRegistry r) {
         String url = System.getenv("MQ_TEST_JDBC_URL");
         if (url != null && !url.isBlank()) {
             r.add("spring.datasource.url", () -> url);

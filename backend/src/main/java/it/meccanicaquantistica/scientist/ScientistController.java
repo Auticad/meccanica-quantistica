@@ -1,6 +1,5 @@
 package it.meccanicaquantistica.scientist;
 
-import java.sql.Array;
 import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.util.LinkedHashSet;
@@ -9,6 +8,7 @@ import java.util.Set;
 
 import it.meccanicaquantistica.common.ApiException;
 import it.meccanicaquantistica.content.Card;
+import it.meccanicaquantistica.content.Sources;
 import org.springframework.jdbc.core.simple.JdbcClient;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -33,9 +33,11 @@ public class ScientistController {
             """;
 
     private final JdbcClient jdbc;
+    private final Sources sources;
 
-    public ScientistController(JdbcClient jdbc) {
+    public ScientistController(JdbcClient jdbc, Sources sources) {
         this.jdbc = jdbc;
+        this.sources = sources;
     }
 
     @GetMapping("/api/scientists")
@@ -56,10 +58,10 @@ public class ScientistController {
         }
         var sections = jdbc.sql("SELECT * FROM section WHERE scientist_id = ? ORDER BY position").param(r.id())
                 .query((rs, n) -> new Card.Section(rs.getString("kind"), rs.getString("title"), rs.getString("body"),
-                        rs.getString("lab"), strings(rs.getArray("source_keys")))).list();
+                        rs.getString("lab"), Sources.strings(rs.getArray("source_keys")))).list();
         var works = jdbc.sql("SELECT * FROM work WHERE scientist_id = ? ORDER BY position").param(r.id())
                 .query((rs, n) -> new Card.Work(rs.getString("title"), rs.getString("original_title"),
-                        rs.getString("dating"), rs.getString("summary"), strings(rs.getArray("source_keys")))).list();
+                        rs.getString("dating"), rs.getString("summary"), Sources.strings(rs.getArray("source_keys")))).list();
         var excerpts = jdbc.sql("SELECT * FROM excerpt WHERE scientist_id = ? ORDER BY position").param(r.id())
                 .query((rs, n) -> new Card.Excerpt(rs.getString("locus"), rs.getString("lang"), rs.getString("original"),
                         rs.getString("translation"), rs.getString("translator"), rs.getString("source_key"))).list();
@@ -67,7 +69,7 @@ public class ScientistController {
                         SELECT x.*, t.slug, t.name FROM relation x JOIN scientist t ON t.id = x.to_id
                         WHERE x.from_id = ? ORDER BY x.id""").param(r.id())
                 .query((rs, n) -> new Card.Relation(rs.getString("slug"), rs.getString("name"), rs.getString("kind"),
-                        rs.getString("description"), strings(rs.getArray("source_keys")))).list();
+                        rs.getString("description"), Sources.strings(rs.getArray("source_keys")))).list();
         var exercises = jdbc.sql("SELECT * FROM exercise WHERE scientist_id = ? ORDER BY position").param(r.id())
                 .query((rs, n) -> new Card.Exercise(rs.getString("title"), rs.getString("question"),
                         rs.getString("answer"), rs.getString("lab"))).list();
@@ -81,18 +83,12 @@ public class ScientistController {
         c.works().forEach(w -> keys.addAll(w.sources()));
         c.excerpts().forEach(e -> keys.add(e.source()));
         c.relations().forEach(x -> keys.addAll(x.sources()));
-        return keys.stream().map(k -> jdbc.sql("SELECT * FROM source WHERE key = ?").param(k)
-                .query((rs, n) -> new Card.Source(rs.getString("key"), rs.getString("title"), rs.getString("author"),
-                        rs.getString("url"), rs.getString("license"), rs.getString("accessed"))).single()).toList();
-    }
-
-    private static List<String> strings(Array a) throws SQLException {
-        return List.of((String[]) a.getArray());
+        return sources.of(keys);
     }
 
     private static Scientist scientist(ResultSet rs) throws SQLException {
         return new Scientist(rs.getString("slug"), rs.getString("name"), rs.getString("field"),
                 rs.getBoolean("rights_protected"), rs.getString("thesis"), rs.getBoolean("ready"),
-                rs.getObject("year", Integer.class), rs.getString("event"), strings(rs.getArray("concepts")));
+                rs.getObject("year", Integer.class), rs.getString("event"), Sources.strings(rs.getArray("concepts")));
     }
 }

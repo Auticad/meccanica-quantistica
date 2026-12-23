@@ -32,6 +32,9 @@ services:
       DB_URL: jdbc:postgresql://postgres:5432/meccanicaquantistica
       DB_USER: meccanicaquantistica
       CHAT_PROVIDER: ${CHAT_PROVIDER:-anthropic}
+      ANTHROPIC_CHAT_MODEL: ${ANTHROPIC_CHAT_MODEL:-claude-haiku-5-5}
+      OPENAI_CHAT_MODEL: ${OPENAI_CHAT_MODEL:-gpt-6-luna}
+      EXTERNAL_SEARCH: ${EXTERNAL_SEARCH:-true}
       WEEKLY_MAX_EUR: ${WEEKLY_MAX_EUR:-3}
       DAILY_MAX_REQUESTS: ${DAILY_MAX_REQUESTS:-20}
       TZ: Europe/Rome

@@ -8,11 +8,32 @@ export interface Status {
   postgres: string
   pgvector: string
   chatProvider: 'anthropic' | 'openai'
+  chatModel: string
   chatKey: boolean
+  embeddingModel: string
   embeddingKey: boolean
-  weeklyMaxEur: number
-  dailyMaxRequests: number
+  consumption: Consumption
+  passages: number
+  embedded: number
+  externalSearch: boolean
+  allowedSites: string[]
 }
+
+export interface Consumption { weekEur: number; weekMaxEur: number; todayRequests: number; dayMaxRequests: number }
+
+/** Esito delle prove di qualità. */
+export interface Report { name: string; method: string; passed: number; total: number; target: number; misses: { input: string; expected: string; got: string }[] }
+
+export interface SearchResult { kind: string; heading: string; body: string; link: string }
+
+/** Brano citato in una risposta: n è il numero usato nel testo. */
+export interface Ref { n: number; kind: string; heading: string; text: string; link: string; lab: string | null; sources: { title: string; author?: string | null; url: string }[] }
+
+export interface ChatMessage { id: number; role: 'UTENTE' | 'APP'; title: string | null; body: string; sources: Ref[]; note: string | null }
+
+export interface Reply { id: number; conversation: string | null; title: string; body: string; sources: Ref[]; note: string | null; refused: boolean; consumption: Consumption }
+
+export interface ConversationItem { id: string; title: string; updated: string }
 
 export interface Scientist {
   slug: string

@@ -1,0 +1,2159 @@
+[
+ {
+  "key": "teoria/onde/intuizione/1",
+  "kind": "TEORIA",
+  "node": "teoria:onde",
+  "heading": "Equazione delle onde: intuizione",
+  "body": "Pizzica una corda tesa: ogni tratto viene tirato dai tratti vicini. Più la corda è **curva** in un punto, più forte è la spinta che la raddrizza. L'equazione delle onde dice solo questo: l'accelerazione è proporzionale alla curvatura.\n\nL'impulso si divide in due metà che corrono in versi opposti senza cambiare forma. Agli estremi, che sono fissi, tornano indietro capovolte.\n\nL'equazione di Schrödinger sembra simile, ma ha una differenza decisiva: contiene la derivata **prima** nel tempo e un numero complesso. Per questo un pacchetto quantistico libero si allarga, mentre l'impulso sulla corda resta uguale.",
+  "sources": [],
+  "link": "/onde",
+  "lab": "/onde"
+ },
+ {
+  "key": "teoria/onde/derivazione/1",
+  "kind": "TEORIA",
+  "node": "teoria:onde",
+  "heading": "Equazione delle onde: derivazione",
+  "body": "Per una corda con tensione $T$ e densità lineare $\\mu$, la forza verticale su un tratto $dx$ è $T\\,[u_x(x+dx)-u_x(x)] = T\\,u_{xx}\\,dx$. Con la legge di Newton, per spostamenti piccoli:\n\n$$\\frac{\\partial^2 u}{\\partial t^2} = c^2\\,\\frac{\\partial^2 u}{\\partial x^2}, \\qquad c = \\sqrt{T/\\mu}$$\n\n**Soluzione di d'Alembert.** Ogni soluzione è la somma di due profili che viaggiano: $u(x,t) = f(x-ct) + g(x+ct)$. Se la corda parte ferma con forma $u_0$, allora $f = g = u_0/2$.\n\n**Modi normali.** Con estremi fissi in $0$ e $L$ si prova $u = X(x)\\,\\Theta(t)$. Le condizioni ai bordi ammettono solo\n\n$$X_n(x) = \\sin\\frac{n\\pi x}{L}, \\qquad \\omega_n = \\frac{n\\pi c}{L}, \\qquad n = 1, 2, 3, \\dots$$\n\nSono le stesse funzioni della particella in una buca infinita: i bordi rendono discrete le frequenze qui e le energie là.\n\n**Dispersione.** Inserisci $e^{i(kx-\\omega t)}$ nelle due equazioni:\n\n$$\\text{corda: } \\omega = ck \\qquad\\qquad \\text{particella libera: } \\omega = \\frac{\\hbar k^2}{2m}$$\n\nNel primo caso tutte le componenti hanno la stessa velocità. Nel secondo la velocità di gruppo $v_g = d\\omega/dk = \\hbar k/m$ dipende da $k$, quindi il pacchetto si allarga.\n\n**Calcolo.** $u_i^{j+1} = u_{i-1}^{j} + u_{i+1}^{j} - u_i^{j-1}$, con passo temporale $\\Delta x/c$. Con questa scelta lo schema è esatto sui punti della griglia.",
+  "sources": [],
+  "link": "/onde",
+  "lab": "/onde"
+ },
+ {
+  "key": "teoria/schrodinger/livelli/intuizione/1",
+  "kind": "TEORIA",
+  "node": "teoria:schrodinger/livelli",
+  "heading": "Livelli di energia: intuizione",
+  "body": "Una particella confinata si comporta come una corda tra due estremi: si adattano solo certe onde. Ogni onda permessa ha la sua energia, quindi l'energia è a **gradini**.\n\nTre fatti da verificare con i cursori:\n\n- **Più stringi la buca, più i livelli salgono.** Confinare costa energia.\n- **Il livello più basso non è mai sul fondo.** Una particella ferma in un punto preciso violerebbe il principio di indeterminazione.\n- **Se le pareti hanno altezza finita, l'onda sporge oltre il bordo.** È l'origine dell'effetto tunnel.\n\nLa curva $|\\psi|^2$ indica dove è probabile trovare la particella, non una particella spalmata nello spazio.",
+  "sources": [],
+  "link": "/schrodinger/livelli",
+  "lab": "/schrodinger/livelli"
+ },
+ {
+  "key": "teoria/schrodinger/livelli/derivazione/1",
+  "kind": "TEORIA",
+  "node": "teoria:schrodinger/livelli",
+  "heading": "Livelli di energia: derivazione (1 di 2)",
+  "body": "Si parte dall'equazione dipendente dal tempo, in una dimensione:\n\n$$i\\hbar\\,\\frac{\\partial \\Psi}{\\partial t} = -\\frac{\\hbar^2}{2m}\\frac{\\partial^2 \\Psi}{\\partial x^2} + V(x)\\,\\Psi$$\n\nSe $V$ non dipende dal tempo si cerca $\\Psi(x,t) = \\psi(x)\\,e^{-iEt/\\hbar}$. Resta un problema agli autovalori:\n\n$$-\\frac{\\hbar^2}{2m}\\,\\psi'' + V(x)\\,\\psi = E\\,\\psi$$\n\n**Buca infinita larga $L$.** Dentro $V=0$, quindi $\\psi'' = -k^2\\psi$ con $k = \\sqrt{2mE}/\\hbar$. Le condizioni $\\psi(0)=\\psi(L)=0$ impongono $kL = n\\pi$:\n\n$$\\psi_n = \\sqrt{\\tfrac{2}{L}}\\,\\sin\\frac{n\\pi x}{L}, \\qquad E_n = \\frac{\\hbar^2\\pi^2 n^2}{2mL^2}$$\n\n**Buca finita di profondità $V_0$.** Fuori l'onda decade come $e^{-\\kappa|x|}$, con $\\kappa = \\sqrt{2m(V_0-E)}/\\hbar$. Si impone la continuità di $\\psi$ e $\\psi'$ ai bordi. Con $z = kL/2$ e $z_0 = \\tfrac{L}{2\\hbar}\\sqrt{2mV_0}$:\n\n$$z\\tan z = \\sqrt{z_0^2 - z^2}\\ \\text{(pari)}, \\qquad -z\\cot z = \\sqrt{z_0^2 - z^2}\\ \\text{(dispari)}$$\n\nC'è sempre almeno uno stato legato, e il loro numero è finito.\n\n**Oscillatore armonico.** Con $V = \\tfrac12 m\\omega^2x^2$ si definisce $\\hat a = \\sqrt{\\tfrac{m\\omega}{2\\hbar}}\\left(\\hat x + \\tfrac{i\\hat p}{m\\omega}\\right)$. Da $[\\hat x,\\hat p]=i\\hbar$ segue $[\\hat a,\\hat a^\\dagger]=1$ e $\\hat H = \\hbar\\omega(\\hat a^\\dagger\\hat a + \\tfrac12)$, quindi\n\n$$E_n = \\hbar\\omega\\left(n + \\tfrac12\\right), \\qquad n = 0, 1, 2, \\dots$$",
+  "sources": [],
+  "link": "/schrodinger/livelli",
+  "lab": "/schrodinger/livelli"
+ },
+ {
+  "key": "teoria/schrodinger/livelli/derivazione/2",
+  "kind": "TEORIA",
+  "node": "teoria:schrodinger/livelli",
+  "heading": "Livelli di energia: derivazione (2 di 2)",
+  "body": "**Calcolo.** La derivata seconda diventa $(\\psi_{i+1}-2\\psi_i+\\psi_{i-1})/h^2$. L'equazione si riduce agli autovalori di una matrice tridiagonale simmetrica, trovati per bisezione. L'errore scende come $h^2$.",
+  "sources": [],
+  "link": "/schrodinger/livelli",
+  "lab": "/schrodinger/livelli"
+ },
+ {
+  "key": "teoria/schrodinger/tunnel/intuizione/1",
+  "kind": "TEORIA",
+  "node": "teoria:schrodinger/tunnel",
+  "heading": "Effetto tunnel: intuizione",
+  "body": "Lancia una pallina contro un muro più alto della sua energia: torna sempre indietro. Un elettrone a volte si trova dall'altra parte. È l'**effetto tunnel**.\n\nL'onda non si ferma di colpo sulla barriera: si attenua. Se la barriera è sottile, dall'altro lato resta un'ampiezza non nulla.\n\n- **Raddoppia la larghezza:** la probabilità di passare crolla, circa in modo esponenziale.\n- **Sali sopra la barriera:** una parte viene comunque riflessa. Classicamente non succede.\n- **Prova le due barriere:** a certe energie il passaggio è quasi completo. È il principio del diodo a effetto tunnel risonante.\n\nL'elettrone non si divide in due: a dividersi è l'onda di probabilità. Una misura lo trova intero, da una parte o dall'altra.",
+  "sources": [],
+  "link": "/schrodinger/tunnel",
+  "lab": "/schrodinger/tunnel"
+ },
+ {
+  "key": "teoria/schrodinger/tunnel/derivazione/1",
+  "kind": "TEORIA",
+  "node": "teoria:schrodinger/tunnel",
+  "heading": "Effetto tunnel: derivazione",
+  "body": "Per una barriera rettangolare di altezza $V_0$ e larghezza $d$, con $E<V_0$:\n\n$$\\psi = \\begin{cases} e^{ikx} + r\\,e^{-ikx} & x<0 \\\\ A\\,e^{\\kappa x} + B\\,e^{-\\kappa x} & 0<x<d \\\\ t\\,e^{ikx} & x>d \\end{cases} \\qquad k = \\frac{\\sqrt{2mE}}{\\hbar}, \\quad \\kappa = \\frac{\\sqrt{2m(V_0-E)}}{\\hbar}$$\n\nLe quattro condizioni di continuità di $\\psi$ e $\\psi'$ determinano $r, A, B, t$. Eliminando $A$ e $B$:\n\n$$T = |t|^2 = \\left[1 + \\frac{V_0^2\\,\\sinh^2(\\kappa d)}{4E(V_0-E)}\\right]^{-1}$$\n\nSe $\\kappa d \\gg 1$ si ottiene $T \\approx 16\\,\\tfrac{E}{V_0}\\left(1-\\tfrac{E}{V_0}\\right)e^{-2\\kappa d}$. Per $E>V_0$ si sostituisce $\\sinh$ con $\\sin$: $T=1$ quando nella barriera entra un numero intero di mezze onde.\n\n**Conservazione.** La corrente $j = \\tfrac{\\hbar}{m}\\,\\mathrm{Im}(\\psi^*\\psi')$ è uguale ai due lati, quindi $R + T = 1$.\n\n**Un pacchetto non ha un'energia sola.** La probabilità di passare è la media di $T$ sulle sue componenti:\n\n$$P = \\int |\\tilde\\psi(k)|^2\\,T(k)\\,dk$$\n\nL'app calcola $P$ e la confronta con la simulazione nel tempo: sono due strade indipendenti.\n\n**Calcolo.** Il pacchetto evolve con lo schema\n\n$$e^{-i\\hat H\\Delta t/\\hbar} \\approx e^{-i\\hat V\\Delta t/2\\hbar}\\; e^{-i\\hat p^2\\Delta t/2m\\hbar}\\; e^{-i\\hat V\\Delta t/2\\hbar}$$\n\ndove il fattore centrale è esatto dopo una trasformata di Fourier. La curva $T(E)$ usa le matrici di trasferimento.",
+  "sources": [],
+  "link": "/schrodinger/tunnel",
+  "lab": "/schrodinger/tunnel"
+ },
+ {
+  "key": "teoria/schrodinger/fenditure/intuizione/1",
+  "kind": "TEORIA",
+  "node": "teoria:schrodinger/fenditure",
+  "heading": "Doppia fenditura: intuizione",
+  "body": "Un elettrone alla volta attraversa una parete con due aperture. Sullo schermo, dopo molti arrivi, compaiono **frange**: zone dove arrivano in tanti e zone dove non arriva quasi nessuno.\n\nOgni apertura diventa la sorgente di una nuova onda. Dove le due onde arrivano in fase si rinforzano; dove arrivano opposte si cancellano.\n\nChiudi una fenditura: le frange principali spariscono. Aprire una seconda strada può quindi **diminuire** gli arrivi in un punto. Con probabilità ordinarie sarebbe impossibile: qui si sommano le ampiezze, non le probabilità.",
+  "sources": [],
+  "link": "/schrodinger/fenditure",
+  "lab": "/schrodinger/fenditure"
+ },
+ {
+  "key": "teoria/schrodinger/fenditure/derivazione/1",
+  "kind": "TEORIA",
+  "node": "teoria:schrodinger/fenditure",
+  "heading": "Doppia fenditura: derivazione",
+  "body": "Dietro la parete l'ampiezza è la somma dei contributi delle due aperture:\n\n$$\\psi = \\psi_1 + \\psi_2 \\quad\\Rightarrow\\quad |\\psi|^2 = |\\psi_1|^2 + |\\psi_2|^2 + 2\\,\\mathrm{Re}(\\psi_1^*\\psi_2)$$\n\nL'ultimo termine è l'interferenza. Con cammini $r_1$ e $r_2$ la differenza di fase è $k(r_1-r_2)$, quindi\n\n$$r_1 - r_2 = n\\lambda \\ \\text{(massimi)}, \\qquad r_1 - r_2 = \\left(n+\\tfrac12\\right)\\lambda \\ \\text{(minimi)}, \\qquad \\lambda = \\frac{h}{p} = \\frac{2\\pi\\hbar}{\\sqrt{2mE}}$$\n\nLontano dalle fenditure, a distanza $D \\gg d$, la distanza tra le frange è $\\Delta y \\approx \\lambda D/d$. Qui lo schermo è vicino (12 nm): l'app usa la differenza di cammino esatta.\n\n**Sapere da dove passa.** Se un rivelatore registra il cammino negli stati $|D_1\\rangle$ e $|D_2\\rangle$, il termine di interferenza si moltiplica per $\\langle D_1|D_2\\rangle$. Se i due stati sono distinguibili il prodotto è zero e le frange spariscono.\n\n**Calcolo.** È l'equazione di Schrödinger in due dimensioni su una griglia di 256 × 256 punti. La parete è una barriera di 6 eV. Ai bordi l'onda viene assorbita per non tornare indietro.",
+  "sources": [],
+  "link": "/schrodinger/fenditure",
+  "lab": "/schrodinger/fenditure"
+ },
+ {
+  "key": "teoria/schrodinger/idrogeno/intuizione/1",
+  "kind": "TEORIA",
+  "node": "teoria:schrodinger/idrogeno",
+  "heading": "Atomo di idrogeno: intuizione",
+  "body": "L'elettrone non gira intorno al nucleo come un pianeta. Si trova in uno stato la cui forma dice dove è probabile trovarlo: un **orbitale**.\n\nOgni punto della nuvola è un possibile esito di una misura di posizione. Dove i punti sono fitti, l'elettrone si trova spesso.\n\n- $n$ fissa l'energia e la dimensione.\n- $l$ fissa la forma: 0 è s, 1 è p, 2 è d, 3 è f.\n- $m$ fissa l'orientamento.\n\nI due colori indicano il **segno** di $\\psi$, non la carica elettrica. Il segno conta quando due atomi si avvicinano: decide se gli orbitali si rinforzano, formando un legame, oppure si cancellano.",
+  "sources": [],
+  "link": "/schrodinger/idrogeno",
+  "lab": "/schrodinger/idrogeno"
+ },
+ {
+  "key": "teoria/schrodinger/idrogeno/derivazione/1",
+  "kind": "TEORIA",
+  "node": "teoria:schrodinger/idrogeno",
+  "heading": "Atomo di idrogeno: derivazione",
+  "body": "Con $\\mu = \\tfrac{m_e m_p}{m_e+m_p}$ e potenziale coulombiano:\n\n$$\\left[-\\frac{\\hbar^2}{2\\mu}\\nabla^2 - \\frac{e^2}{4\\pi\\varepsilon_0 r}\\right]\\psi = E\\,\\psi$$\n\nIl potenziale dipende solo da $r$, quindi si separa $\\psi = R_{nl}(r)\\,Y_{lm}(\\theta,\\varphi)$. La parte angolare è comune a tutti i potenziali centrali:\n\n$$\\hat L^2\\,Y_{lm} = \\hbar^2\\,l(l+1)\\,Y_{lm}, \\qquad \\hat L_z\\,Y_{lm} = \\hbar m\\,Y_{lm}$$\n\nCon $u(r) = r\\,R(r)$ resta un problema in una dimensione, con una barriera centrifuga:\n\n$$-\\frac{\\hbar^2}{2\\mu}\\,u'' + \\left[-\\frac{e^2}{4\\pi\\varepsilon_0 r} + \\frac{\\hbar^2\\,l(l+1)}{2\\mu r^2}\\right]u = E\\,u, \\qquad u(0)=0$$\n\nPer grandi $r$ la soluzione decade, vicino a zero va come $r^{l+1}$. Il polinomio che collega i due andamenti deve terminare, altrimenti $u$ diverge. Questo dà\n\n$$E_n = -\\frac{\\mu}{m_e}\\,\\frac{R_\\infty hc}{n^2} \\approx -\\frac{13{,}598\\ \\text{eV}}{n^2}, \\qquad R_{nl} \\propto e^{-r/na}\\left(\\tfrac{2r}{na}\\right)^{l} L_{n-l-1}^{2l+1}\\!\\left(\\tfrac{2r}{na}\\right)$$\n\ncon $l = 0,\\dots,n-1$ e $m = -l,\\dots,l$. Contando lo spin, il livello $n$ ha $2n^2$ stati.\n\n**Orbitali reali.** Gli stati con $m \\neq 0$ sono complessi. Come si usa in chimica, qui sono combinati a coppie in funzioni reali, con $\\cos m\\varphi$ e $\\sin m\\varphi$.\n\n**Limiti.** Mancano struttura fine, effetto Lamb e struttura iperfina. La prima arriva con l'equazione di Dirac.",
+  "sources": [],
+  "link": "/schrodinger/idrogeno",
+  "lab": "/schrodinger/idrogeno"
+ },
+ {
+  "key": "teoria/dirac/energie/intuizione/1",
+  "kind": "TEORIA",
+  "node": "teoria:dirac/energie",
+  "heading": "Energie e antiparticelle: intuizione",
+  "body": "Schrödinger parte dall'energia cinetica $p^2/2m$, che vale solo per velocità piccole. La relatività ne chiede un'altra: $E^2 = (pc)^2 + (mc^2)^2$. Dirac cercò nel 1928 un'equazione che la rispettasse e restasse del primo ordine nel tempo.\n\nL'equazione che trovò ammette **due superfici** di energia: una sopra e una sotto. Tra le due c'è un intervallo vietato largo $2mc^2$, cioè 1,022 MeV per l'elettrone.\n\nLa superficie inferiore sembrava un difetto. Era una previsione: descrive l'antiparticella. Il **positrone** fu osservato da Anderson nel 1932.\n\nPorta la massa a zero: l'intervallo si chiude e le superfici diventano due coni. È la forma delle energie nel grafene, dove gli elettroni si comportano come se non avessero massa.",
+  "sources": [],
+  "link": "/dirac/energie",
+  "lab": "/dirac/energie"
+ },
+ {
+  "key": "teoria/dirac/energie/derivazione/1",
+  "kind": "TEORIA",
+  "node": "teoria:dirac/energie",
+  "heading": "Energie e antiparticelle: derivazione (1 di 2)",
+  "body": "Si cerca una hamiltoniana lineare nella quantità di moto, il cui quadrato dia l'energia relativistica:\n\n$$\\hat H = c\\,\\boldsymbol\\alpha\\cdot\\hat{\\mathbf p} + \\beta mc^2, \\qquad \\hat H^2 = c^2\\hat{\\mathbf p}^2 + m^2c^4$$\n\nSviluppando il quadrato, i termini misti si annullano solo se\n\n$$\\alpha_i\\alpha_j + \\alpha_j\\alpha_i = 2\\delta_{ij}, \\qquad \\alpha_i\\beta + \\beta\\alpha_i = 0, \\qquad \\alpha_i^2 = \\beta^2 = 1$$\n\nI numeri ordinari non possono soddisfare queste regole, le matrici sì. In tre dimensioni servono matrici almeno $4\\times4$:\n\n$$\\alpha_i = \\begin{pmatrix} 0 & \\sigma_i \\\\ \\sigma_i & 0 \\end{pmatrix}, \\qquad \\beta = \\begin{pmatrix} 1 & 0 \\\\ 0 & -1 \\end{pmatrix}$$\n\nLa funzione d'onda ha quindi quattro componenti: due stati di spin per ciascun segno dell'energia. Lo spin ½ non è aggiunto a mano, **viene fuori dall'equazione**.\n\n**Forma covariante.** Con $\\gamma^0 = \\beta$ e $\\gamma^i = \\beta\\alpha_i$:\n\n$$\\left(i\\hbar\\,\\gamma^\\mu\\partial_\\mu - mc\\right)\\psi = 0$$\n\n**Una dimensione.** Lungo un solo asse bastano due matrici che anticommutano. I laboratori usano $\\hat H = c\\hat p\\,\\sigma_x + mc^2\\sigma_z$, con autovalori $\\pm\\sqrt{(pc)^2+(mc^2)^2}$ e velocità di gruppo $v = pc^2/E$, sempre minore di $c$. In questa versione le due componenti distinguono il segno dell'energia, non lo spin.",
+  "sources": [],
+  "link": "/dirac/energie",
+  "lab": "/dirac/energie"
+ },
+ {
+  "key": "teoria/dirac/energie/derivazione/2",
+  "kind": "TEORIA",
+  "node": "teoria:dirac/energie",
+  "heading": "Energie e antiparticelle: derivazione (2 di 2)",
+  "body": "**Limite non relativistico.** Per $p \\ll mc$ si ha $E \\approx mc^2 + p^2/2m - p^4/8m^3c^2$. In un campo magnetico si ottiene l'equazione di Pauli, con fattore giromagnetico $g = 2$. Il valore misurato è circa 2,00232: la differenza è spiegata dall'elettrodinamica quantistica.",
+  "sources": [],
+  "link": "/dirac/energie",
+  "lab": "/dirac/energie"
+ },
+ {
+  "key": "teoria/dirac/zitterbewegung/intuizione/1",
+  "kind": "TEORIA",
+  "node": "teoria:dirac/zitterbewegung",
+  "heading": "Zitterbewegung: intuizione",
+  "body": "Prepara un pacchetto in modo che abbia velocità media $c$. Un elettrone ha massa e non può mantenerla: la posizione media avanza **tremando**. Schrödinger chiamò questo effetto Zitterbewegung.\n\nIl tremolio nasce dall'interferenza tra la parte di energia positiva e quella di energia negativa. Scegli \"solo energia positiva\": sparisce.\n\nÈ rapidissimo e minuscolo: per l'elettrone la pulsazione è circa $1{,}6\\cdot10^{21}$ radianti al secondo e l'ampiezza non supera circa 193 femtometri. Nell'elettrone libero non è mai stato osservato direttamente. Nel 2010 è stato riprodotto con uno ione intrappolato, governato da un'equazione con la stessa forma.",
+  "sources": [],
+  "link": "/dirac/zitterbewegung",
+  "lab": "/dirac/zitterbewegung"
+ },
+ {
+  "key": "teoria/dirac/zitterbewegung/derivazione/1",
+  "kind": "TEORIA",
+  "node": "teoria:dirac/zitterbewegung",
+  "heading": "Zitterbewegung: derivazione",
+  "body": "Nel quadro di Heisenberg, per $\\hat H = c\\hat p\\,\\sigma_x + mc^2\\sigma_z$:\n\n$$\\frac{d\\hat x}{dt} = \\frac{i}{\\hbar}[\\hat H, \\hat x] = c\\,\\sigma_x$$\n\nLa velocità istantanea ha autovalori $\\pm c$, ma $\\sigma_x$ non commuta con $\\hat H$ e cambia nel tempo. Integrando:\n\n$$\\hat x(t) = \\hat x(0) + c^2\\hat p\\,\\hat H^{-1}t + \\frac{i\\hbar c}{2}\\,\\hat H^{-1}\\left(e^{-2i\\hat Ht/\\hbar} - 1\\right)\\left(\\sigma_x - c\\hat p\\hat H^{-1}\\right)$$\n\nIl secondo termine è il moto uniforme atteso, con velocità $c^2p/E$. Il terzo oscilla con pulsazione $2E/\\hbar \\geq 2mc^2/\\hbar$.\n\n**Perché servono entrambe le energie.** L'operatore $\\sigma_x - c\\hat p\\hat H^{-1}$ anticommuta con $\\hat H$, quindi collega solo stati con energie opposte. Se il pacchetto contiene un solo segno, il suo valore medio è zero.\n\n**Perché si smorza.** Ogni componente oscilla con la propria frequenza $2E(k)/\\hbar$. Con il tempo le fasi si disperdono e resta il moto uniforme.\n\n**Calcolo.** Il passo libero è esatto nello spazio dei numeri d'onda: $e^{-i\\hat Ht/\\hbar} = \\cos\\tfrac{Et}{\\hbar} - i\\,\\tfrac{\\hat H}{E}\\sin\\tfrac{Et}{\\hbar}$. La curva arancione usa la formula, quella blu la simulazione.",
+  "sources": [],
+  "link": "/dirac/zitterbewegung",
+  "lab": "/dirac/zitterbewegung"
+ },
+ {
+  "key": "teoria/dirac/klein/intuizione/1",
+  "kind": "TEORIA",
+  "node": "teoria:dirac/klein",
+  "heading": "Paradosso di Klein: intuizione",
+  "body": "Manda un elettrone contro un gradino più alto della sua energia. Per Schrödinger viene riflesso. Per Dirac la risposta dipende dall'altezza:\n\n- **gradino basso:** passa, rallentando;\n- **gradino medio:** viene riflesso del tutto;\n- **gradino altissimo,** oltre $E + mc^2$: **torna a passare.**\n\nÈ il paradosso di Klein, del 1929. Un gradino così alto solleva gli stati di energia negativa fino all'energia dell'elettrone, che trova così una strada.\n\nAttenzione a come lo si racconta. Il passaggio è forte solo se il gradino sale in uno spazio paragonabile a $\\hbar/mc$, circa 386 femtometri. Allarga il gradino e il passaggio si spegne. Con campi così intensi, inoltre, il vuoto produce coppie elettrone-positrone, e la teoria a una sola particella non basta più.\n\nNel grafene un effetto analogo si osserva davvero, perché lì gli elettroni seguono un'equazione simile con massa nulla.",
+  "sources": [],
+  "link": "/dirac/klein",
+  "lab": "/dirac/klein"
+ },
+ {
+  "key": "teoria/dirac/klein/derivazione/1",
+  "kind": "TEORIA",
+  "node": "teoria:dirac/klein",
+  "heading": "Paradosso di Klein: derivazione (1 di 2)",
+  "body": "In unità $\\hbar = c = m = 1$, a sinistra $E^2 = p^2 + 1$ e a destra $(E-V_0)^2 = q^2 + 1$. Quindi $q$ è reale, e l'onda si propaga, in due casi:\n\n$$E > V_0 + 1 \\qquad\\text{oppure}\\qquad V_0 > E + 1$$\n\nGli spinori sono\n\n$$\\psi_{\\text{sx}} = \\begin{pmatrix} 1 \\\\ \\tfrac{p}{E+1} \\end{pmatrix}e^{ipx} + r\\begin{pmatrix} 1 \\\\ \\tfrac{-p}{E+1} \\end{pmatrix}e^{-ipx}, \\qquad \\psi_{\\text{dx}} = t\\begin{pmatrix} 1 \\\\ \\tfrac{q}{E-V_0+1} \\end{pmatrix}e^{iqx}$$\n\nL'equazione è del primo ordine: basta la continuità dello spinore, senza condizioni sulla derivata. Con\n\n$$\\rho = \\frac{q}{p}\\,\\frac{E+1}{E-V_0+1} \\quad\\Rightarrow\\quad R = \\left(\\frac{1-\\rho}{1+\\rho}\\right)^2, \\qquad T = \\frac{4\\rho}{(1+\\rho)^2}$$\n\n**Il segno di $q$.** La velocità di gruppo a destra è $v = q/(E-V_0)$. Nella zona di Klein $E-V_0<0$, quindi un'onda che si allontana dal gradino ha $q<0$. Con questa scelta $\\rho>0$ e $R+T=1$. Se si prende $q>0$ si trova $R>1$: è la forma paradossale che si legge spesso, e corrisponde a un'onda che arriva da destra.\n\nLa simulazione non richiede di scegliere un segno: evolve il pacchetto e misura quanto è passato. Concorda con la prima scelta.\n\n**Gradino graduale.** Per un campo uniforme lungo un tratto $w$ la trasmissione è soppressa come $e^{-\\pi m^2c^3/(\\hbar\\,|F|)}$, dove $F \\approx V_0/w$ è la forza (Sauter, 1931). Lo stesso esponente compare nella produzione di coppie di Schwinger.",
+  "sources": [],
+  "link": "/dirac/klein",
+  "lab": "/dirac/klein"
+ },
+ {
+  "key": "teoria/dirac/klein/derivazione/2",
+  "kind": "TEORIA",
+  "node": "teoria:dirac/klein",
+  "heading": "Paradosso di Klein: derivazione (2 di 2)",
+  "body": "**Calcolo.** Il valore atteso è la media di $T$ sullo spettro del pacchetto, ottenuta dividendo il gradino in strati sottili. Un gradino perfettamente netto non si può rappresentare su una griglia: per questo la larghezza minima è $0{,}4\\,\\hbar/mc$.",
+  "sources": [],
+  "link": "/dirac/klein",
+  "lab": "/dirac/klein"
+ },
+ {
+  "key": "teoria/dirac/struttura-fine/intuizione/1",
+  "kind": "TEORIA",
+  "node": "teoria:dirac/struttura-fine",
+  "heading": "Struttura fine: intuizione",
+  "body": "Per Schrödinger l'energia dell'idrogeno dipende solo da $n$. Uno spettroscopio preciso mostra che alcune righe sono **doppie**: è la struttura fine.\n\nL'equazione di Dirac la spiega senza aggiunte. L'energia dipende anche da $j$, il momento angolare totale: orbitale più spin.\n\nNell'idrogeno la separazione è minuscola: per $n = 2$ sono 45 milionesimi di elettronvolt. Cresce però come $Z^4$. Sposta il cursore verso gli elementi pesanti: nell'uranio, con un solo elettrone, arriva a migliaia di elettronvolt.\n\nDirac prevede che 2s ½ e 2p ½ abbiano la **stessa** energia. Nel 1947 Lamb e Retherford misurarono una piccola differenza, circa 1058 MHz. Da lì è nata l'elettrodinamica quantistica moderna.",
+  "sources": [],
+  "link": "/dirac/struttura-fine",
+  "lab": "/dirac/struttura-fine"
+ },
+ {
+  "key": "teoria/dirac/struttura-fine/derivazione/1",
+  "kind": "TEORIA",
+  "node": "teoria:dirac/struttura-fine",
+  "heading": "Struttura fine: derivazione (1 di 2)",
+  "body": "In un potenziale centrale $V = -Z\\alpha\\hbar c/r$ si separano le due parti radiali $G(r)$ e $F(r)$. Con $\\kappa = -(l+1)$ se $j = l+\\tfrac12$ e $\\kappa = l$ se $j = l-\\tfrac12$:\n\n$$\\hbar c\\left(\\frac{dG}{dr} + \\frac{\\kappa}{r}G\\right) = (E - V + mc^2)\\,F, \\qquad \\hbar c\\left(\\frac{dF}{dr} - \\frac{\\kappa}{r}F\\right) = -(E - V - mc^2)\\,G$$\n\nVicino al nucleo le soluzioni vanno come $r^\\gamma$, con $\\gamma = \\sqrt{\\kappa^2 - (Z\\alpha)^2}$. Imponendo che decadano all'infinito:\n\n$$E_{nj} = mc^2\\left[1 + \\left(\\frac{Z\\alpha}{n - \\delta_j}\\right)^2\\right]^{-1/2}, \\qquad \\delta_j = j + \\tfrac12 - \\sqrt{\\left(j+\\tfrac12\\right)^2 - (Z\\alpha)^2}$$\n\n**Sviluppo per $Z\\alpha$ piccolo:**\n\n$$E_{nj} - mc^2 \\approx -\\frac{mc^2(Z\\alpha)^2}{2n^2}\\left[1 + \\frac{(Z\\alpha)^2}{n^2}\\left(\\frac{n}{j+\\frac12} - \\frac34\\right)\\right]$$\n\nIl primo termine è Schrödinger. Il secondo riunisce tre effetti: correzione relativistica all'energia cinetica, interazione spin-orbita e termine di Darwin.\n\n**Limite di validità.** Per $j = \\tfrac12$ la radice diventa immaginaria quando $Z\\alpha > 1$, cioè $Z > 137$. Con un nucleo di dimensioni finite il limite si sposta a circa 170.\n\n**Che cosa manca.** Effetto Lamb, struttura iperfina, dimensioni e moto del nucleo. Il nucleo qui è fermo, quindi i valori differiscono di circa lo 0,05% da quelli del laboratorio Schrödinger, che usa la massa ridotta.",
+  "sources": [],
+  "link": "/dirac/struttura-fine",
+  "lab": "/dirac/struttura-fine"
+ },
+ {
+  "key": "teoria/dirac/struttura-fine/derivazione/2",
+  "kind": "TEORIA",
+  "node": "teoria:dirac/struttura-fine",
+  "heading": "Struttura fine: derivazione (2 di 2)",
+  "body": "**Calcolo.** Con $G = \\varrho\\cos\\theta$ e $F = Z\\alpha\\,\\varrho\\sin\\theta$ resta una sola equazione per $\\theta$. Si integra dal nucleo verso l'esterno e dall'infinito verso l'interno: l'energia è giusta quando i due rami si raccordano. La formula esatta non entra nel calcolo.",
+  "sources": [],
+  "link": "/dirac/struttura-fine",
+  "lab": "/dirac/struttura-fine"
+ },
+ {
+  "key": "teoria/notazione/intuizione/1",
+  "kind": "TEORIA",
+  "node": "teoria:notazione",
+  "heading": "Notazione di Dirac: intuizione",
+  "body": "Uno stato quantistico è una freccia in uno spazio astratto. Dirac la scrisse $|\\psi\\rangle$ e la chiamò **ket**. Dentro il simbolo va qualsiasi etichetta utile: $|0\\rangle$, $|{\\uparrow}\\rangle$, $|2p\\rangle$.\n\nA ogni ket corrisponde un **bra**, $\\langle\\psi|$. Accostandoli si chiude una parentesi, in inglese *bracket*:\n\n- $\\langle\\varphi|\\psi\\rangle$ è un **numero**: quanto i due stati si somigliano. Il suo modulo quadro è la probabilità di trovare $\\varphi$ quando il sistema è in $\\psi$.\n- $|\\psi\\rangle\\langle\\varphi|$ è un **operatore**: aspetta un ket a destra e ne produce un altro.\n\nIl vantaggio è che la forma dell'espressione dice già che cosa si ottiene. Prova nel calcolatore a scrivere qualcosa di sbagliato, come |0> + <0|: ti spiega perché non ha senso.\n\n**La sfera di Bloch.** Ogni stato di un qubit è un punto della sfera. Stati opposti sulla sfera sono ortogonali, cioè perfettamente distinguibili.",
+  "sources": [],
+  "link": "/notazione",
+  "lab": "/notazione"
+ },
+ {
+  "key": "teoria/notazione/derivazione/1",
+  "kind": "TEORIA",
+  "node": "teoria:notazione",
+  "heading": "Notazione di Dirac: derivazione (1 di 2)",
+  "body": "**Dai simboli alle matrici.** Scelta una base ortonormale $\\{|n\\rangle\\}$, un ket diventa una colonna e un bra una riga coniugata:\n\n$$|\\psi\\rangle = \\sum_n c_n|n\\rangle \\;\\to\\; \\begin{pmatrix} c_0 \\\\ c_1 \\\\ \\vdots \\end{pmatrix}, \\qquad \\langle\\psi| = \\sum_n c_n^*\\langle n| \\;\\to\\; \\begin{pmatrix} c_0^* & c_1^* & \\cdots \\end{pmatrix}$$\n\n**Completezza.** $\\sum_n |n\\rangle\\langle n| = \\hat I$. Inserire questa somma in un'espressione è il modo per cambiare base:\n\n$$\\langle\\varphi|\\hat A|\\psi\\rangle = \\sum_{m,n}\\langle\\varphi|m\\rangle\\,A_{mn}\\,\\langle n|\\psi\\rangle, \\qquad A_{mn} = \\langle m|\\hat A|n\\rangle$$\n\n**La funzione d'onda è una componente.** Nella base delle posizioni $\\psi(x) = \\langle x|\\psi\\rangle$. In quella degli impulsi $\\tilde\\psi(p) = \\langle p|\\psi\\rangle$, e il passaggio è una trasformata di Fourier perché $\\langle x|p\\rangle = e^{ipx/\\hbar}/\\sqrt{2\\pi\\hbar}$.\n\n**Aggiunto.** $(\\hat A\\hat B|\\psi\\rangle)^\\dagger = \\langle\\psi|\\hat B^\\dagger\\hat A^\\dagger$: l'ordine si inverte.\n\n**Tre famiglie di operatori:**\n\n- hermitiani, $\\hat A^\\dagger = \\hat A$: autovalori reali, rappresentano grandezze misurabili;\n- unitari, $\\hat U^\\dagger\\hat U = \\hat I$: conservano la norma, descrivono l'evoluzione nel tempo e le porte quantistiche;\n- proiettori, $\\hat P^2 = \\hat P = \\hat P^\\dagger$: selezionano un esito di misura, con probabilità $\\langle\\psi|\\hat P|\\psi\\rangle$.\n\n**Sfera di Bloch.** A meno di una fase globale, che non ha effetti osservabili, ogni stato di un qubit è",
+  "sources": [],
+  "link": "/notazione",
+  "lab": "/notazione"
+ },
+ {
+  "key": "teoria/notazione/derivazione/2",
+  "kind": "TEORIA",
+  "node": "teoria:notazione",
+  "heading": "Notazione di Dirac: derivazione (2 di 2)",
+  "body": "$$|\\psi\\rangle = \\cos\\tfrac\\theta2\\,|0\\rangle + e^{i\\varphi}\\sin\\tfrac\\theta2\\,|1\\rangle$$\n\ne corrisponde al punto di coordinate $(\\langle X\\rangle, \\langle Y\\rangle, \\langle Z\\rangle)$.\n\n**Più qubit.** $|0\\rangle\\otimes|1\\rangle$ si abbrevia $|01\\rangle$. Lo spazio di $N$ qubit ha dimensione $2^N$.",
+  "sources": [],
+  "link": "/notazione",
+  "lab": "/notazione"
+ },
+ {
+  "key": "teoria/entanglement/correlazioni/intuizione/1",
+  "kind": "TEORIA",
+  "node": "teoria:entanglement/correlazioni",
+  "heading": "Entanglement: intuizione",
+  "body": "Due qubit possono trovarsi in uno stato che non si può descrivere guardandoli uno alla volta. È l'**entanglement**: la coppia ha uno stato preciso, i singoli no. Per questo, con il grado al massimo, la freccia di ciascuno ha lunghezza zero.\n\nL'informazione sta nelle **correlazioni**. Alice sceglie una direzione e misura: a ogni esito corrisponde uno stato preciso di Bob, blu per +1 e arancione per −1.\n\nLa superficie azzurra raccoglie tutti gli stati in cui Bob può trovarsi, al variare della direzione scelta da Alice.\n\n- **Entanglement puro:** riempie l'intera sfera.\n- **Abbassa il grado a zero:** si riduce a un punto.\n- **Aggiungi rumore:** si restringe. Sotto una certa soglia l'entanglement scompare, anche se resta una correlazione.\n\n**Non si può usare per comunicare.** Bob non sa quale esito ha ottenuto Alice. In media il suo stato è sempre lo stesso, qualunque direzione lei scelga: lo leggi nell'ultima riga dei valori.",
+  "sources": [],
+  "link": "/entanglement/correlazioni",
+  "lab": "/entanglement/correlazioni"
+ },
+ {
+  "key": "teoria/entanglement/correlazioni/derivazione/1",
+  "kind": "TEORIA",
+  "node": "teoria:entanglement/correlazioni",
+  "heading": "Entanglement: derivazione (1 di 2)",
+  "body": "Uno stato puro di due qubit è separabile se si scrive $|\\alpha\\rangle\\otimes|\\beta\\rangle$, altrimenti è entangled. I quattro **stati di Bell** hanno entanglement massimo:\n\n$$|\\Phi^\\pm\\rangle = \\frac{|00\\rangle \\pm |11\\rangle}{\\sqrt2}, \\qquad |\\Psi^\\pm\\rangle = \\frac{|01\\rangle \\pm |10\\rangle}{\\sqrt2}$$\n\n**Stato generale.** Ogni stato di due qubit, anche con rumore, si scrive con due vettori e una matrice $3\\times3$:\n\n$$\\rho = \\frac14\\Big(I\\otimes I + \\mathbf a\\cdot\\boldsymbol\\sigma\\otimes I + I\\otimes\\mathbf b\\cdot\\boldsymbol\\sigma + \\sum_{ij}T_{ij}\\,\\sigma_i\\otimes\\sigma_j\\Big)$$\n\n$\\mathbf a$ e $\\mathbf b$ sono le frecce delle due sfere, $T_{ij} = \\langle\\sigma_i\\otimes\\sigma_j\\rangle$ contiene le correlazioni. Per $\\cos\\theta|00\\rangle + \\sin\\theta|11\\rangle$:\n\n$$\\mathbf a = \\mathbf b = (0,0,\\cos2\\theta), \\qquad T = \\mathrm{diag}(\\sin2\\theta,\\,-\\sin2\\theta,\\,1)$$\n\n**Dopo la misura di Alice** lungo $\\mathbf n$, con esito $\\pm1$:\n\n$$p_\\pm = \\frac{1\\pm\\mathbf a\\cdot\\mathbf n}{2}, \\qquad \\mathbf b_\\pm = \\frac{\\mathbf b \\pm T^{\\mathsf T}\\mathbf n}{1\\pm\\mathbf a\\cdot\\mathbf n}$$\n\nAl variare di $\\mathbf n$, $\\mathbf b_\\pm$ descrive un ellissoide: è la superficie azzurra.\n\n**Nessun segnale.** $p_+\\mathbf b_+ + p_-\\mathbf b_- = \\mathbf b$, che non dipende da $\\mathbf n$. Bob, da solo, non può accorgersi di nulla.\n\n**Quanto entanglement.** La concorrenza va da 0 a 1. Con visibilità $v$, cioè $\\rho = v|\\psi\\rangle\\langle\\psi| + (1-v)I/4$:",
+  "sources": [],
+  "link": "/entanglement/correlazioni",
+  "lab": "/entanglement/correlazioni"
+ },
+ {
+  "key": "teoria/entanglement/correlazioni/derivazione/2",
+  "kind": "TEORIA",
+  "node": "teoria:entanglement/correlazioni",
+  "heading": "Entanglement: derivazione (2 di 2)",
+  "body": "$$C = \\max\\left(0,\\; v\\sin2\\theta - \\frac{1-v}{2}\\right)$$\n\nPer uno stato di Bell si annulla a $v = 1/3$: sotto quella soglia lo stato è separabile.",
+  "sources": [],
+  "link": "/entanglement/correlazioni",
+  "lab": "/entanglement/correlazioni"
+ },
+ {
+  "key": "teoria/entanglement/bell/intuizione/1",
+  "kind": "TEORIA",
+  "node": "teoria:entanglement/bell",
+  "heading": "Test di Bell: intuizione",
+  "body": "Einstein, Podolsky e Rosen pensavano nel 1935 che le correlazioni si potessero spiegare così: ogni coppia parte con istruzioni nascoste, come due guanti in due scatole. Nessun mistero, solo informazione che ci manca.\n\nNel 1964 John Bell trovò che questa idea si può **mettere alla prova**. Alice e Bob scelgono ciascuno tra due direzioni e combinano i risultati in un numero, $S$:\n\n- con istruzioni nascoste e nessuna influenza a distanza, $S$ non supera **2**;\n- la meccanica quantistica arriva a **2√2 ≈ 2,83**.\n\nAvvia l'esperimento con le due sorgenti. Con poche coppie il valore oscilla, poi si assesta: la sorgente quantistica supera 2, l'altra no.\n\nGli esperimenti danno ragione alla meccanica quantistica: Freedman e Clauser nel 1972, Aspect nel 1982, e dal 2015 prove che chiudono insieme le principali scappatoie. Clauser, Aspect e Zeilinger hanno ricevuto il Nobel nel 2022.",
+  "sources": [],
+  "link": "/entanglement/bell",
+  "lab": "/entanglement/bell"
+ },
+ {
+  "key": "teoria/entanglement/bell/derivazione/1",
+  "kind": "TEORIA",
+  "node": "teoria:entanglement/bell",
+  "heading": "Test di Bell: derivazione (1 di 2)",
+  "body": "Ogni coppia ha una variabile nascosta $\\lambda$ e gli esiti sono $A(a,\\lambda) = \\pm1$ e $B(b,\\lambda) = \\pm1$. **Località:** $A$ non dipende da $b$, $B$ non dipende da $a$. Per ogni $\\lambda$:\n\n$$A(a)\\,[B(b)+B(b')] + A(a')\\,[B(b)-B(b')] = \\pm2$$\n\nperché una delle due parentesi vale zero e l'altra $\\pm2$. Mediando su $\\lambda$ si ottiene la **disuguaglianza CHSH** (Clauser, Horne, Shimony, Holt, 1969):\n\n$$|S| = |E(a,b) + E(a,b') + E(a',b) - E(a',b')| \\leq 2$$\n\nSi assume anche che la scelta delle direzioni sia indipendente da $\\lambda$.\n\n**Previsione quantistica.** Per $|\\Phi^+\\rangle$ con direzioni nel piano $x$-$z$ si ha $E(a,b) = \\cos(a-b)$. Con $a=0°$, $a'=90°$, $b=45°$, $b'=-45°$:\n\n$$S = 3\\cos45° - \\cos135° = 2\\sqrt2$$\n\n**Limite di Tsirelson.** Nessuno stato e nessuna misura quantistica superano $2\\sqrt2$. Si vede dal quadrato dell'operatore: $\\hat S^2 = 4 - [\\hat A,\\hat A']\\otimes[\\hat B,\\hat B']$, e ogni commutatore ha norma al massimo 2.\n\n**Con il rumore** $S = 2\\sqrt2\\,v$, quindi la violazione richiede $v > 1/\\sqrt2 \\approx 0{,}707$. Tra $1/3$ e $1/\\sqrt2$ lo stato è ancora entangled, ma questo test non lo rivela.\n\n**Il modello locale dell'app.** Ogni coppia porta una direzione casuale $\\lambda$ e ciascun lato risponde con il segno di $\\cos(a-\\lambda)$. La correlazione è una retta spezzata, $E = 1 - 2|a-b|/\\pi$, e raggiunge al massimo $S = 2$.",
+  "sources": [],
+  "link": "/entanglement/bell",
+  "lab": "/entanglement/bell"
+ },
+ {
+  "key": "teoria/entanglement/bell/derivazione/2",
+  "kind": "TEORIA",
+  "node": "teoria:entanglement/bell",
+  "heading": "Test di Bell: derivazione (2 di 2)",
+  "body": "**Che cosa si conclude.** Non possono essere vere insieme località, esiti prestabiliti e scelte indipendenti. Quale abbandonare è materia di interpretazione. In nessun caso si può inviare un segnale più veloce della luce.\n\nGli angoli sono quelli sulla sfera di Bloch. Per la polarizzazione dei fotoni gli angoli dei filtri sono la metà.",
+  "sources": [],
+  "link": "/entanglement/bell",
+  "lab": "/entanglement/bell"
+ },
+ {
+  "key": "teoria/computer/circuiti/intuizione/1",
+  "kind": "TEORIA",
+  "node": "teoria:computer/circuiti",
+  "heading": "Circuiti quantistici: intuizione",
+  "body": "Un computer quantistico non prova tutte le risposte insieme per poi scegliere quella giusta. Se fosse così, la misura darebbe una risposta a caso.\n\nIl lavoro vero è far **interferire** le ampiezze: quelle delle risposte sbagliate si cancellano, quelle delle risposte giuste si rinforzano. Un algoritmo quantistico è un modo ingegnoso di ottenere questo effetto, e se ne conoscono pochi.\n\nLe porte sono di due tipi:\n\n- **su un qubit:** ruotano la freccia sulla sfera;\n- **su due qubit:** possono creare entanglement, e allora le frecce si accorciano.\n\nSegui la ricerca di Grover un passo alla volta: fino a metà circuito le probabilità sono tutte uguali. Cambia solo un segno, invisibile a una misura. Poi quel segno diventa certezza.",
+  "sources": [],
+  "link": "/computer/circuiti",
+  "lab": "/computer/circuiti"
+ },
+ {
+  "key": "teoria/computer/circuiti/derivazione/1",
+  "kind": "TEORIA",
+  "node": "teoria:computer/circuiti",
+  "heading": "Circuiti quantistici: derivazione",
+  "body": "Lo stato di $n$ qubit ha $2^n$ ampiezze complesse. Una porta è un operatore unitario, quindi reversibile. Le più comuni:\n\n$$H = \\frac{1}{\\sqrt2}\\begin{pmatrix}1&1\\\\1&-1\\end{pmatrix}, \\qquad T = \\begin{pmatrix}1&0\\\\0&e^{i\\pi/4}\\end{pmatrix}, \\qquad \\mathrm{CX}|c,t\\rangle = |c,\\,t\\oplus c\\rangle$$\n\n$H$, $T$ e $\\mathrm{CX}$ sono un insieme **universale**: con abbastanza porte approssimano qualunque operazione.\n\n**Trasformata di Fourier quantistica:**\n\n$$|j\\rangle \\;\\to\\; \\frac{1}{\\sqrt{2^n}}\\sum_{k=0}^{2^n-1} e^{2\\pi i\\,jk/2^n}\\,|k\\rangle$$\n\nRichiede circa $n^2/2$ porte, contro le $n2^n$ operazioni della versione classica veloce. Non la sostituisce: il risultato sta nelle ampiezze e una misura non le legge. È utile come passaggio interno di un algoritmo.\n\n**Grover.** Con $N$ possibilità servono circa $\\tfrac{\\pi}{4}\\sqrt N$ passi al posto di $N/2$ in media. Il vantaggio è quadratico, non esponenziale. Con $N=4$ basta un passo.\n\n**Teletrasporto.** Lo stato passa da q0 a q2 usando una coppia di Bell. Qui le correzioni sono porte controllate; in laboratorio si misurano q0 e q1 e si inviano due bit ordinari. L'originale viene distrutto, come impone il teorema di non clonazione.\n\n**Freccia ridotta.** Per ogni qubit $\\mathbf r = (\\langle X\\rangle, \\langle Y\\rangle, \\langle Z\\rangle)$. In uno stato puro globale, $|\\mathbf r|<1$ indica entanglement con il resto del registro.\n\n**Convenzione.** q0 è la linea in alto e il bit più a sinistra, come nel simulatore QFT.",
+  "sources": [],
+  "link": "/computer/circuiti",
+  "lab": "/computer/circuiti"
+ },
+ {
+  "key": "teoria/computer/shor/intuizione/1",
+  "kind": "TEORIA",
+  "node": "teoria:computer/shor",
+  "heading": "Algoritmo di Shor: intuizione",
+  "body": "Moltiplicare due numeri primi è facile, tornare indietro è difficile. Su questa differenza si regge la crittografia RSA. Nel 1994 Peter Shor mostrò che un computer quantistico potrebbe colmarla.\n\nL'idea è trasformare la fattorizzazione nella ricerca di un **periodo**. Le potenze di un numero, divise per $N$, danno resti che si ripetono: 7, 4, 13, 1, 7, 4, 13, 1… Trovato il periodo, i fattori si ricavano con un calcolo da scuola.\n\nLa trasformata di Fourier quantistica fa emergere il periodo come una serie di **picchi**. Ogni misura cade quasi sempre su un picco, e una frazione rivela il periodo.\n\nA volte non funziona: il periodo può essere dispari o la misura poco utile. Si ripete, e bastano pochi tentativi.\n\n**Quanto è vicino il pericolo?** Le dimostrazioni fatte finora riguardano numeri piccolissimi. Per una chiave RSA da 2048 bit una stima del 2025 parla di meno di un milione di qubit fisici, molti più di quelli disponibili. Gli standard di crittografia resistente sono già pubblicati, perché i dati copiati oggi si potrebbero decifrare domani.",
+  "sources": [],
+  "link": "/computer/shor",
+  "lab": "/computer/shor"
+ },
+ {
+  "key": "teoria/computer/shor/derivazione/1",
+  "kind": "TEORIA",
+  "node": "teoria:computer/shor",
+  "heading": "Algoritmo di Shor: derivazione",
+  "body": "Si vuole un fattore di $N$, dispari e non potenza di un primo.\n\n**1. Base.** Si sceglie $a<N$ con $\\gcd(a,N)=1$. Se il massimo comun divisore non è 1, è già un fattore.\n\n**2. Periodo.** Sia $r$ il più piccolo intero con $a^r \\equiv 1 \\pmod N$. Se $r$ è pari e $a^{r/2}\\not\\equiv-1$, allora\n\n$$(a^{r/2}-1)(a^{r/2}+1) \\equiv 0 \\pmod N$$\n\ne $\\gcd(a^{r/2}\\pm1,\\,N)$ dà fattori non banali. Per una base casuale succede con probabilità almeno $\\tfrac12$.\n\n**3. Parte quantistica.** Con un registro di $Q = 2^m \\geq N^2$ stati:\n\n$$\\frac{1}{\\sqrt Q}\\sum_{x=0}^{Q-1}|x\\rangle|a^x \\bmod N\\rangle$$\n\nIl secondo registro fissa un resto: nel primo restano solo gli $x = x_0 + jr$. Dopo la QFT:\n\n$$P(k) \\propto \\left|\\sum_j e^{2\\pi i\\,jrk/Q}\\right|^2$$\n\nche è grande solo se $k \\approx sQ/r$, con $s$ intero.\n\n**4. Frazioni continue.** Poiché $Q\\geq N^2$, la frazione $s/r$ è l'unica con denominatore minore di $N$ che dista da $k/Q$ meno di $1/2Q$. Si trova tra i convergenti di $k/Q$. Se $s$ e $r$ hanno un divisore comune si ottiene un divisore di $r$: l'app prova anche i primi multipli.\n\n**Costo.** Circa $O((\\log N)^3)$ operazioni, contro il tempo quasi esponenziale del miglior metodo classico noto. La parte costosa è l'elevamento a potenza, non la QFT.\n\n**Che cosa fa l'app.** Calcola la distribuzione $P(k)$ in modo esatto ed estrae le misure da quella. Per farlo elenca tutte le potenze di $a$, quindi non ha alcun vantaggio quantistico. La decodifica invece usa solo $k$, come nell'algoritmo reale.",
+  "sources": [],
+  "link": "/computer/shor",
+  "lab": "/computer/shor"
+ },
+ {
+  "key": "teoria/relativita/spaziotempo/intuizione/1",
+  "kind": "TEORIA",
+  "node": "teoria:relativita/spaziotempo",
+  "heading": "Spazio-tempo: intuizione",
+  "body": "Einstein parte da due affermazioni. Le leggi della fisica sono le stesse per tutti gli osservatori in moto uniforme. La luce nel vuoto ha la stessa velocità per tutti, anche per chi le corre dietro.\n\nLa seconda ha un prezzo: **spazio e tempo non possono essere uguali per tutti**. Se due persone misurano la stessa velocità per lo stesso raggio, devono essere in disaccordo su distanze e durate.\n\nNel diagramma il tempo sale e lo spazio va di lato. La luce corre sulle diagonali gialle. Gli assi blu sono quelli di chi si muove: si chiudono a forbice verso la luce, senza mai raggiungerla.\n\n**Prova.** Lascia B fuori dalla zona gialla e aumenta la velocità: a un certo punto B avviene *prima* di A. Non è un paradosso, perché nessun segnale può collegare i due eventi. Porta B dentro la zona gialla: ora l'ordine è lo stesso per tutti. **Causa ed effetto sono al sicuro.**\n\n**Che cosa resta uguale per tutti.** L'intervallo, una specie di distanza che tiene insieme spazio e tempo. La relatività, nonostante il nome, è costruita su ciò che non è relativo.",
+  "sources": [],
+  "link": "/relativita/spaziotempo",
+  "lab": "/relativita/spaziotempo"
+ },
+ {
+  "key": "teoria/relativita/spaziotempo/derivazione/1",
+  "kind": "TEORIA",
+  "node": "teoria:relativita/spaziotempo",
+  "heading": "Spazio-tempo: derivazione",
+  "body": "Per un osservatore che si muove con velocità $v = \\beta c$ lungo $x$:\n\n$$ct' = \\gamma\\,(ct - \\beta x), \\qquad x' = \\gamma\\,(x - \\beta\\, ct), \\qquad \\gamma = \\frac{1}{\\sqrt{1-\\beta^2}}$$\n\n**Intervallo.** Sostituendo si vede che non cambia:\n\n$$s^2 = (ct)^2 - x^2 = (ct')^2 - x'^2$$\n\n- $s^2 > 0$, tipo tempo: un orologio può andare da A a B e segna $\\tau = s/c$.\n- $s^2 < 0$, tipo spazio: esiste un osservatore per cui i due eventi sono simultanei, con $\\beta = ct/x$.\n- $s^2 = 0$, tipo luce.\n\n**Forma compatta.** Con la rapidità $\\eta = \\operatorname{artanh}\\beta$ la trasformazione è una rotazione iperbolica:\n\n$$\\begin{pmatrix}ct'\\\\x'\\end{pmatrix} = \\begin{pmatrix}\\cosh\\eta&-\\sinh\\eta\\\\-\\sinh\\eta&\\cosh\\eta\\end{pmatrix}\\begin{pmatrix}ct\\\\x\\end{pmatrix}$$\n\nLe rapidità si sommano, le velocità no:\n\n$$w = \\frac{u+v}{1+uv/c^2}$$\n\nSe $u=c$ si ottiene $w=c$, qualunque sia $v$.\n\n**Energia e impulso.** Anche $(E/c,\\,p)$ si trasforma così. L'invariante è la massa: $E^2 = (pc)^2 + (mc^2)^2$. È la relazione da cui parte [l'equazione di Dirac](/dirac/energie).\n\n**Legame con i quanti.** Le misure di Alice e Bob in un [test di Bell](/entanglement/bell) possono essere separate da un intervallo di tipo spazio. Allora non esiste un «prima» valido per tutti, ed è un motivo per cui il collasso non può essere un segnale.",
+  "sources": [],
+  "link": "/relativita/spaziotempo",
+  "lab": "/relativita/spaziotempo"
+ },
+ {
+  "key": "teoria/relativita/orologi/intuizione/1",
+  "kind": "TEORIA",
+  "node": "teoria:relativita/orologi",
+  "heading": "Orologi: intuizione",
+  "body": "Un orologio in movimento batte più lentamente di uno fermo. Non è un difetto dell'orologio: rallentano allo stesso modo gli atomi, il cuore, tutto.\n\n**Gemelli.** Chi parte e torna trova il fratello più vecchio. Non è una situazione simmetrica, perché solo chi viaggia inverte la rotta. Chi va dritto nello spazio-tempo è chi invecchia di più.\n\n**Muoni.** Nascono in alto nell'atmosfera e vivono in media circa due milionesimi di secondo. Alla velocità della luce farebbero poco più di 600 metri. Eppure arrivano a terra, perché per noi il loro orologio va piano. Dal loro punto di vista è l'atmosfera a essere sottile.\n\n**Satelliti.** Qui si aggiunge la gravità: **più sei in alto, più il tempo corre**. Per un satellite GPS la velocità toglie circa 7 microsecondi al giorno e la gravità ne aggiunge circa 45. Restano 38 microsecondi, che senza correzione diventerebbero un errore di chilometri ogni giorno.\n\nLa relatività generale, quindi, lavora ogni volta che apri una mappa.",
+  "sources": [],
+  "link": "/relativita/orologi",
+  "lab": "/relativita/orologi"
+ },
+ {
+  "key": "teoria/relativita/orologi/derivazione/1",
+  "kind": "TEORIA",
+  "node": "teoria:relativita/orologi",
+  "heading": "Orologi: derivazione",
+  "body": "Il tempo segnato da un orologio è la lunghezza del suo percorso nello spazio-tempo:\n\n$$\\tau = \\int \\sqrt{1 - \\frac{v(t)^2}{c^2}}\\;dt$$\n\nA velocità costante $\\Delta\\tau = \\Delta t/\\gamma$. Un percorso con una svolta è sempre più corto, in tempo proprio, di quello dritto tra gli stessi eventi.\n\n**Muoni.** Con vita media $\\tau_\\mu$ e quota $h$:\n\n$$\\frac{N}{N_0} = \\exp\\left(-\\frac{h}{\\beta c\\,\\gamma\\,\\tau_\\mu}\\right)$$\n\nSenza relatività si toglie $\\gamma$ dall'esponente.\n\n**Satelliti.** Per un orologio in orbita circolare di raggio $r$ nel campo di una massa $M$:\n\n$$\\frac{d\\tau}{dt} = \\sqrt{1 - \\frac{3GM}{rc^2}}$$\n\nIl 3 raccoglie i due effetti: $2GM/rc^2$ dalla gravità e $v^2/c^2 = GM/rc^2$ dalla velocità. Per l'orologio a terra, all'equatore:\n\n$$\\frac{d\\tau_0}{dt} = \\sqrt{1 - \\frac{2GM}{Rc^2} - \\frac{(\\Omega R)^2}{c^2}}$$\n\nIl grafico mostra $(d\\tau/d\\tau_0 - 1)$ per un giorno. I due effetti si annullano a circa $r = \\tfrac32R$, cioè a quota 3200 km.\n\n**Limiti.** La Terra è trattata come una sfera e l'orbita come circolare. Il sistema reale corregge anche l'eccentricità e l'effetto Sagnac.",
+  "sources": [],
+  "link": "/relativita/orologi",
+  "lab": "/relativita/orologi"
+ },
+ {
+  "key": "teoria/relativita/orbite/intuizione/1",
+  "kind": "TEORIA",
+  "node": "teoria:relativita/orbite",
+  "heading": "Buco nero: intuizione",
+  "body": "Per Newton la gravità è una forza. Per Einstein **non c'è forza**: la massa curva lo spazio-tempo e i corpi seguono la via più dritta possibile. In uno spazio curvo, la via più dritta può chiudersi in un'orbita.\n\nQuasi tutto si vede dalle differenze con la linea grigia di Newton.\n\n- **La rosetta.** L'orbita non si chiude: a ogni giro il punto più vicino avanza. Per Mercurio l'effetto è minuscolo, qui è di molti gradi.\n- **Il limite.** Sotto una certa distanza le orbite stabili non esistono più. Per un buco nero che non ruota è tre volte il raggio dell'orizzonte.\n- **La luce.** Non ha massa, ma piega comunque. Se mira troppo vicino può fare uno o più giri prima di scappare, oppure non scappare più.\n\n**Attenzione all'imbuto.** La superficie mostra la geometria dello spazio, cioè quanto le distanze vere superano quelle disegnate su un foglio. **Non è una buca in cui si scivola.** Le orbite dipendono soprattutto da come cambia il tempo, che qui non si vede.",
+  "sources": [],
+  "link": "/relativita/orbite",
+  "lab": "/relativita/orbite"
+ },
+ {
+  "key": "teoria/relativita/orbite/derivazione/1",
+  "kind": "TEORIA",
+  "node": "teoria:relativita/orbite",
+  "heading": "Buco nero: derivazione",
+  "body": "Fuori da una massa sferica vale la metrica di Schwarzschild. Con $G=c=M=1$:\n\n$$ds^2 = \\left(1-\\frac2r\\right)dt^2 - \\frac{dr^2}{1-2/r} - r^2 d\\varphi^2$$\n\nLe simmetrie danno due quantità conservate, $E = (1-2/r)\\,\\dot t$ e $L = r^2\\dot\\varphi$. Ne segue\n\n$$\\dot r^2 + V(r) = E^2, \\qquad V(r) = \\left(1-\\frac2r\\right)\\left(\\epsilon + \\frac{L^2}{r^2}\\right)$$\n\ncon $\\epsilon = 1$ per una particella e $\\epsilon = 0$ per la luce. Derivando:\n\n$$\\ddot r = -\\frac{\\epsilon}{r^2} + \\frac{L^2}{r^3} - \\frac{3L^2}{r^4}$$\n\nI primi due termini sono Newton. **L'ultimo è tutta la differenza.** È questa l'equazione che l'app integra, con Runge-Kutta del quarto ordine nel tempo proprio, controllando che $E^2$ resti costante.\n\n**Orbite circolari.** Da $V'=0$:\n\n$$r = \\frac{L^2}{2}\\left(1 \\pm \\sqrt{1-\\frac{12}{L^2}}\\right)$$\n\nPer $L=\\sqrt{12}$ le due soluzioni coincidono a $r=6$: è l'ultima orbita circolare stabile, $6GM/c^2$.\n\n**Luce.** La barriera $V = b^2(1-2/r)/r^2$ ha il massimo a $r=3$, la sfera dei fotoni. Un raggio con parametro d'impatto minore di $b_c = 3\\sqrt3 \\simeq 5{,}196$ viene catturato.\n\n**Superficie.** Il piano equatoriale a tempo fissato ha la stessa geometria del paraboloide di Flamm:\n\n$$z(r) = \\sqrt{8\\,(r-2)}$$\n\nÈ solo una parte della metrica: contiene la curvatura dello spazio e non quella del tempo.\n\n**Unità.** $GM/c^2$ vale 1,48 km per il Sole e circa 6,3 milioni di km per Sagittarius A*. L'orizzonte è a 2.",
+  "sources": [],
+  "link": "/relativita/orbite",
+  "lab": "/relativita/orbite"
+ },
+ {
+  "key": "teoria/relativita/verifiche/intuizione/1",
+  "kind": "TEORIA",
+  "node": "teoria:relativita/verifiche",
+  "heading": "Verifiche della relatività generale: intuizione",
+  "body": "Una teoria nuova deve spiegare ciò che la vecchia non spiegava, e poi rischiare con una previsione.\n\n**Mercurio.** L'ellisse di Mercurio ruota lentamente. Quasi tutto l'effetto viene dagli altri pianeti, ma nell'Ottocento avanzavano circa 43 secondi d'arco per secolo. Qualcuno ipotizzò un pianeta nascosto, Vulcano. Nel 1915 Einstein ottenne quel numero **senza aggiungere nulla e senza parametri da regolare**.\n\n**La luce.** La previsione era che una stella vista accanto al Sole apparisse spostata di 1,75 secondi d'arco. Durante l'eclissi del 1919 due spedizioni inglesi misurarono valori compatibili con quello e non con la metà, che ci si aspetterebbe da Newton. Le misure moderne con le onde radio confermano con precisione molto maggiore.\n\n**Oggi.** La stella S2 gira in 16 anni attorno al buco nero al centro della galassia. Nel 2020 è stata misurata la sua rosetta: circa 12 primi d'arco per orbita, come previsto.\n\nUn secondo d'arco è la larghezza di una moneta da un euro vista da quasi cinque chilometri.",
+  "sources": [],
+  "link": "/relativita/verifiche",
+  "lab": "/relativita/verifiche"
+ },
+ {
+  "key": "teoria/relativita/verifiche/derivazione/1",
+  "kind": "TEORIA",
+  "node": "teoria:relativita/verifiche",
+  "heading": "Verifiche della relatività generale: derivazione (1 di 2)",
+  "body": "**Perielio.** Con $u = 1/r$ l'equazione dell'orbita è\n\n$$\\frac{d^2u}{d\\varphi^2} + u = \\frac{GM}{L^2} + \\frac{3GM}{c^2}\\,u^2$$\n\nIl termine in $u^2$ sposta il perielio. Al primo ordine\n\n$$\\Delta\\varphi = \\frac{6\\pi GM}{c^2 a(1-e^2)}$$\n\n**Che cosa calcola l'app.** Non usa questa formula, ma l'integrale esatto tra i due estremi. Se $u_1<u_2$ sono i reciproci delle distanze massima e minima:\n\n$$\\Delta\\varphi + 2\\pi = 2\\int_{-\\pi/2}^{\\pi/2}\\frac{d\\chi}{\\sqrt{1 - \\frac{2GM}{c^2}(u_1+u_2+u(\\chi))}}, \\qquad u(\\chi) = \\frac{u_1+u_2}{2} + \\frac{u_2-u_1}{2}\\sin\\chi$$\n\nIntegra solo la parte che supera $2\\pi$: per Mercurio è mezzo milionesimo di radiante, e sottrarre dopo farebbe perdere cifre. Lo scarto dalla formula di Einstein è nella tabella.\n\n**Luce.** Per distanza minima $R$, con $x=\\sin\\theta$ e $h = 2GM/c^2R$:\n\n$$\\alpha = 2\\int_0^{\\pi/2}\\left[\\left(1 - h\\,\\frac{1+x+x^2}{1+x}\\right)^{-1/2} - 1\\right]d\\theta \\;\\simeq\\; \\frac{4GM}{c^2R}$$\n\nMetà dell'effetto viene dalla curvatura del tempo e coincide con il valore di Newton. L'altra metà viene dalla curvatura dello spazio.\n\n**Fonti dei numeri osservati.** Mercurio: 42,98″ previsti ([Will, 2018](https://link.aps.org/accepted/10.1103/PhysRevLett.120.191101)). Bilancio 574 e 531: [OpenStax Astronomy](https://courses.lumenlearning.com/suny-ncc-astronomy/chapter/tests-of-general-relativity/). S2: [collaborazione GRAVITY, 2020](https://arxiv.org/abs/2004.07187v1), accordo $1{,}10\\pm0{,}19$ con 1 come valore di Einstein.",
+  "sources": [],
+  "link": "/relativita/verifiche",
+  "lab": "/relativita/verifiche"
+ },
+ {
+  "key": "teoria/relativita/verifiche/derivazione/2",
+  "kind": "TEORIA",
+  "node": "teoria:relativita/verifiche",
+  "heading": "Verifiche della relatività generale: derivazione (2 di 2)",
+  "body": "**Limiti.** Il Sole è trattato come una sfera che non ruota. Il suo schiacciamento e la rotazione contribuiscono molto meno.",
+  "sources": [],
+  "link": "/relativita/verifiche",
+  "lab": "/relativita/verifiche"
+ },
+ {
+  "key": "fondamenti/numeri-complessi/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:numeri-complessi",
+  "heading": "Numeri complessi",
+  "body": "Un numero complesso $z = a+ib$ è un punto nel piano. Si può scrivere anche con distanza e angolo:\n\n$$z = \\rho\\,e^{i\\theta} = \\rho\\,(\\cos\\theta + i\\sin\\theta)$$\n\nMoltiplicare per $e^{i\\theta}$ significa ruotare di $\\theta$. Il modulo quadro è $|z|^2 = z^*z = a^2+b^2$.\n\n**Perché serve.** La funzione d'onda è complessa. L'angolo, la **fase**, non si misura da solo, ma decide come due ampiezze si sommano. L'interferenza è tutta qui.",
+  "sources": [],
+  "link": "/fondamenti/matematica?apri=numeri-complessi",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/numeri-complessi/esercizio/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:numeri-complessi",
+  "heading": "Numeri complessi, esercizio svolto",
+  "body": "Due ampiezze valgono $\\psi_1 = \\tfrac12$ e $\\psi_2 = \\tfrac12e^{i\\theta}$. Quanto vale $|\\psi_1+\\psi_2|^2$ per $\\theta = 0$, $90°$ e $180°$?\n\nSoluzione. $|\\psi_1+\\psi_2|^2 = \\tfrac14|1+e^{i\\theta}|^2 = \\tfrac12(1+\\cos\\theta)$. Quindi $1$, $\\tfrac12$ e $0$. Sommando le probabilità invece delle ampiezze si otterrebbe sempre $\\tfrac12$.",
+  "sources": [],
+  "link": "/fondamenti/matematica?apri=numeri-complessi",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/derivate-parziali/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:derivate-parziali",
+  "heading": "Derivate parziali",
+  "body": "Se una funzione dipende da più variabili, la derivata parziale ne muove una sola e tiene ferme le altre:\n\n$$\\frac{\\partial}{\\partial x}\\,\\sin(kx-\\omega t) = k\\cos(kx-\\omega t)$$\n\nLa derivata prima è una pendenza, la seconda una **curvatura**.\n\n**Perché serve.** Nell'equazione di Schrödinger la curvatura nello spazio misura l'energia cinetica. Una funzione d'onda molto ondulata ha molta energia.",
+  "sources": [],
+  "link": "/fondamenti/matematica?apri=derivate-parziali",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/derivate-parziali/esercizio/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:derivate-parziali",
+  "heading": "Derivate parziali, esercizio svolto",
+  "body": "Per $\\psi = e^{i(kx-\\omega t)}$ calcola $-\\frac{\\hbar^2}{2m}\\frac{\\partial^2\\psi}{\\partial x^2}$ e $i\\hbar\\frac{\\partial\\psi}{\\partial t}$. Quando sono uguali?\n\nSoluzione. La prima dà $\\frac{\\hbar^2k^2}{2m}\\psi$, la seconda $\\hbar\\omega\\,\\psi$. Sono uguali se $\\hbar\\omega = \\hbar^2k^2/2m$, cioè $E = p^2/2m$: è l'energia di una particella libera.",
+  "sources": [],
+  "link": "/fondamenti/matematica?apri=derivate-parziali",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/integrali-e-normalizzazione/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:integrali-e-normalizzazione",
+  "heading": "Integrali e normalizzazione",
+  "body": "L'integrale somma infiniti contributi. Se $|\\psi(x)|^2$ è una densità di probabilità, la probabilità di trovare la particella tra $a$ e $b$ è\n\n$$P = \\int_a^b|\\psi(x)|^2\\,dx$$\n\nSu tutto lo spazio deve fare 1. Molti calcoli iniziano così, scegliendo la costante davanti a $\\psi$.\n\nL'integrale più usato è quello gaussiano: $\\int_{-\\infty}^{\\infty}e^{-ax^2}dx = \\sqrt{\\pi/a}$.",
+  "sources": [],
+  "link": "/fondamenti/matematica?apri=integrali-e-normalizzazione",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/integrali-e-normalizzazione/esercizio/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:integrali-e-normalizzazione",
+  "heading": "Integrali e normalizzazione, esercizio svolto",
+  "body": "Trova $A$ perché $\\psi = A\\sin(\\pi x/L)$ sia normalizzata tra $0$ e $L$. Quanto vale la probabilità nel terzo centrale?\n\nSoluzione. $A^2\\cdot\\tfrac L2 = 1$, quindi $A = \\sqrt{2/L}$. Nel terzo centrale $P = \\tfrac13+\\tfrac{\\sqrt3}{2\\pi} \\simeq 0{,}609$: quasi il doppio di una distribuzione uniforme.",
+  "sources": [],
+  "link": "/fondamenti/matematica?apri=integrali-e-normalizzazione",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/vettori-e-prodotto-interno/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:vettori-e-prodotto-interno",
+  "heading": "Vettori e prodotto interno",
+  "body": "Uno stato quantistico è un vettore in uno spazio con numeri complessi. Il prodotto interno misura la somiglianza:\n\n$$\\langle\\varphi|\\psi\\rangle = \\sum_i\\varphi_i^*\\psi_i \\quad\\text{oppure}\\quad \\int\\varphi^*(x)\\,\\psi(x)\\,dx$$\n\nVale zero se i due stati sono **ortogonali**, cioè perfettamente distinguibili. Una base ortonormale permette di scrivere ogni stato come somma:\n\n$$|\\psi\\rangle = \\sum_n c_n|n\\rangle, \\qquad c_n = \\langle n|\\psi\\rangle$$\n\n**Perché serve.** $|c_n|^2$ è la probabilità di ottenere il risultato $n$.",
+  "sources": [],
+  "link": "/fondamenti/matematica?apri=vettori-e-prodotto-interno",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/vettori-e-prodotto-interno/esercizio/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:vettori-e-prodotto-interno",
+  "heading": "Vettori e prodotto interno, esercizio svolto",
+  "body": "$|\\psi\\rangle = \\tfrac35|0\\rangle + \\tfrac45i\\,|1\\rangle$. È normalizzato? Con che probabilità una misura nella base $|\\pm\\rangle$ dà $|+\\rangle$?\n\nSoluzione. $\\tfrac9{25}+\\tfrac{16}{25} = 1$, sì. $\\langle+|\\psi\\rangle = \\tfrac{1}{\\sqrt2}(\\tfrac35+\\tfrac45i)$, il cui modulo quadro è $\\tfrac12$. Puoi verificarlo nella [notazione di Dirac](/notazione).",
+  "sources": [],
+  "link": "/fondamenti/matematica?apri=vettori-e-prodotto-interno",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/matrici-autovalori-e-operatori/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:matrici-autovalori-e-operatori",
+  "heading": "Matrici, autovalori e operatori",
+  "body": "Una matrice trasforma vettori in vettori. Un **autovettore** cambia solo lunghezza:\n\n$$\\hat A|a\\rangle = a\\,|a\\rangle$$\n\nLe grandezze misurabili sono operatori **hermitiani**, cioè uguali alla propria trasposta coniugata. Hanno due proprietà decisive: autovalori reali e autovettori ortogonali. Gli autovalori sono i risultati possibili di una misura.\n\nDue grandezze si conoscono insieme solo se i loro operatori commutano. Per posizione e impulso\n\n$$[\\hat x,\\hat p] = \\hat x\\hat p-\\hat p\\hat x = i\\hbar$$",
+  "sources": [],
+  "link": "/fondamenti/matematica?apri=matrici-autovalori-e-operatori",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/matrici-autovalori-e-operatori/esercizio/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:matrici-autovalori-e-operatori",
+  "heading": "Matrici, autovalori e operatori, esercizio svolto",
+  "body": "Trova autovalori e autovettori di $X = \\begin{pmatrix}0&1\\\\1&0\\end{pmatrix}$. Commuta con $Z = \\begin{pmatrix}1&0\\\\0&-1\\end{pmatrix}$?\n\nSoluzione. $\\det(X-\\lambda) = \\lambda^2-1$, quindi $\\lambda = \\pm1$ con autovettori $\\tfrac{1}{\\sqrt2}(1,\\pm1)$. $XZ = -ZX$: non commutano. Uno spin definito lungo $z$ è del tutto indefinito lungo $x$.",
+  "sources": [],
+  "link": "/fondamenti/matematica?apri=matrici-autovalori-e-operatori",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/serie-e-trasformata-di-fourier/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:serie-e-trasformata-di-fourier",
+  "heading": "Serie e trasformata di Fourier",
+  "body": "Ogni onda periodica è una somma di seni e coseni. Il laboratorio qui sopra ne ricostruisce tre. Per una funzione non periodica la somma diventa un integrale:\n\n$$\\varphi(k) = \\frac{1}{\\sqrt{2\\pi}}\\int\\psi(x)\\,e^{-ikx}\\,dx$$\n\n$\\varphi(k)$ contiene le stesse informazioni di $\\psi(x)$, ma lette in numeri d'onda, cioè in impulsi.\n\n**Perché serve.** Un impulso stretto richiede molte frequenze, uno largo poche. È un fatto matematico, vero anche per i suoni. Tradotto con $p=\\hbar k$ diventa il **principio di indeterminazione**.",
+  "sources": [],
+  "link": "/fondamenti/matematica?apri=serie-e-trasformata-di-fourier",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/serie-e-trasformata-di-fourier/esercizio/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:serie-e-trasformata-di-fourier",
+  "heading": "Serie e trasformata di Fourier, esercizio svolto",
+  "body": "Una gaussiana $\\psi\\propto e^{-x^2/4\\sigma^2}$ ha $\\Delta x=\\sigma$. La sua trasformata è $\\varphi\\propto e^{-\\sigma^2k^2}$. Quanto vale $\\Delta x\\,\\Delta p$?\n\nSoluzione. $|\\varphi|^2\\propto e^{-2\\sigma^2k^2}$ ha $\\Delta k = 1/2\\sigma$. Quindi $\\Delta x\\,\\Delta p = \\hbar/2$: la gaussiana raggiunge il minimo possibile.",
+  "sources": [],
+  "link": "/fondamenti/matematica?apri=serie-e-trasformata-di-fourier",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/probabilita-media-e-scarto/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:probabilita-media-e-scarto",
+  "heading": "Probabilità, media e scarto",
+  "body": "Con risultati $x_i$ e probabilità $P_i$:\n\n$$\\langle x\\rangle = \\sum_iP_ix_i, \\qquad (\\Delta x)^2 = \\langle x^2\\rangle-\\langle x\\rangle^2$$\n\nLa media non è il risultato più probabile, e può anche non essere un risultato possibile: il valore medio di un dado è 3,5.\n\nCon $N$ misure la media sperimentale ha un errore di circa $\\Delta x/\\sqrt N$. Per dimezzarlo servono quattro volte le misure. Lo vedi all'opera nel [test di Bell](/entanglement/bell).",
+  "sources": [],
+  "link": "/fondamenti/matematica?apri=probabilita-media-e-scarto",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/probabilita-media-e-scarto/esercizio/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:probabilita-media-e-scarto",
+  "heading": "Probabilità, media e scarto, esercizio svolto",
+  "body": "Uno spin dà $+1$ con probabilità $0{,}8$ e $-1$ con probabilità $0{,}2$. Trova media e scarto. Quante misure servono per un errore di $0{,}01$ sulla media?\n\nSoluzione. $\\langle s\\rangle = 0{,}6$, $\\Delta s = \\sqrt{1-0{,}36} = 0{,}8$. Da $0{,}8/\\sqrt N = 0{,}01$ segue $N = 6400$.",
+  "sources": [],
+  "link": "/fondamenti/matematica?apri=probabilita-media-e-scarto",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/equazioni-differenziali-e-condizioni-al-bordo/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:equazioni-differenziali-e-condizioni-al-bordo",
+  "heading": "Equazioni differenziali e condizioni al bordo",
+  "body": "Un'equazione differenziale lega una funzione alle sue derivate. Se il potenziale non dipende dal tempo si cerca $\\Psi(x,t) = \\psi(x)\\,e^{-iEt/\\hbar}$: è la **separazione delle variabili**, e lascia un'equazione solo per $\\psi(x)$.\n\nLe soluzioni sono tantissime, ma quelle accettabili poche: $\\psi$ dev'essere continua e normalizzabile. **Sono le condizioni al bordo a rendere discreti i livelli**, come i due estremi fissi scelgono le note di una corda.",
+  "sources": [],
+  "link": "/fondamenti/matematica?apri=equazioni-differenziali-e-condizioni-al-bordo",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/equazioni-differenziali-e-condizioni-al-bordo/esercizio/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:equazioni-differenziali-e-condizioni-al-bordo",
+  "heading": "Equazioni differenziali e condizioni al bordo, esercizio svolto",
+  "body": "Risolvi $\\psi'' = -k^2\\psi$ con $\\psi(0)=\\psi(L)=0$ e trova le energie.\n\nSoluzione. $\\psi = A\\sin kx$ soddisfa il primo bordo. Il secondo chiede $kL = n\\pi$ con $n=1,2,3,\\dots$ Quindi $E_n = \\hbar^2k^2/2m = n^2\\pi^2\\hbar^2/2mL^2$.",
+  "sources": [],
+  "link": "/fondamenti/matematica?apri=equazioni-differenziali-e-condizioni-al-bordo",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/energia-e-hamiltoniana/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:energia-e-hamiltoniana",
+  "heading": "Energia e hamiltoniana",
+  "body": "In meccanica classica l'energia totale è $H = \\frac{p^2}{2m}+V(x)$. Conoscerla basta a prevedere il moto:\n\n$$\\dot x = \\frac{\\partial H}{\\partial p}, \\qquad \\dot p = -\\frac{\\partial H}{\\partial x}$$\n\nLa meccanica quantistica parte dalla stessa funzione e sostituisce $p$ con l'operatore $-i\\hbar\\,\\partial_x$. Il risultato è l'equazione di Schrödinger.\n\nI valori medi seguono leggi simili a quelle classiche: è il **teorema di Ehrenfest**.",
+  "sources": [],
+  "link": "/fondamenti/fisica?apri=energia-e-hamiltoniana",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/energia-e-hamiltoniana/esercizio/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:energia-e-hamiltoniana",
+  "heading": "Energia e hamiltoniana, esercizio svolto",
+  "body": "Per una molla $V = \\tfrac12m\\omega^2x^2$ ricava l'equazione del moto. Qual è l'energia minima classica? E quella quantistica?\n\nSoluzione. $\\dot p = -m\\omega^2x$, quindi $\\ddot x = -\\omega^2x$. Classicamente il minimo è 0, a riposo. In quella quantistica è $\\tfrac12\\hbar\\omega$: posizione e impulso non possono essere nulli insieme.",
+  "sources": [],
+  "link": "/fondamenti/fisica?apri=energia-e-hamiltoniana",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/onde-e-sovrapposizione/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:onde-e-sovrapposizione",
+  "heading": "Onde e sovrapposizione",
+  "body": "Un'onda ha lunghezza $\\lambda$, frequenza $\\nu$ e velocità $v=\\lambda\\nu$. Due onde si sommano punto per punto: dove sono in accordo si rafforzano, dove sono in opposizione si annullano.\n\nUn gruppo di onde vicine avanza con la **velocità di gruppo** $d\\omega/dk$, che può essere diversa da quella delle singole creste. Per una particella quantistica la velocità di gruppo è $p/m$, cioè la velocità ordinaria.",
+  "sources": [],
+  "link": "/fondamenti/fisica?apri=onde-e-sovrapposizione",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/onde-e-sovrapposizione/esercizio/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:onde-e-sovrapposizione",
+  "heading": "Onde e sovrapposizione, esercizio svolto",
+  "body": "Per una particella libera $\\omega = \\hbar k^2/2m$. Quanto valgono velocità di fase e di gruppo?\n\nSoluzione. Fase: $\\omega/k = \\hbar k/2m = v/2$. Gruppo: $d\\omega/dk = \\hbar k/m = v$. Si muove con la particella il gruppo, non la cresta. Confrontale nel laboratorio delle [onde](/onde).",
+  "sources": [],
+  "link": "/fondamenti/fisica?apri=onde-e-sovrapposizione",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/forza-elettrica-e-potenziale/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:forza-elettrica-e-potenziale",
+  "heading": "Forza elettrica e potenziale",
+  "body": "Elettrone e nucleo si attirano con energia\n\n$$V(r) = -\\frac{Ze^2}{4\\pi\\varepsilon_0r}$$\n\nUn numero comodo da ricordare: $\\frac{e^2}{4\\pi\\varepsilon_0} \\simeq 1{,}44$ eV·nm.\n\nSecondo la fisica classica un elettrone in orbita irradia, perde energia e cade nel nucleo in circa $10^{-11}$ secondi. La materia esiste, quindi serviva un'altra teoria.",
+  "sources": [],
+  "link": "/fondamenti/fisica?apri=forza-elettrica-e-potenziale",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/forza-elettrica-e-potenziale/esercizio/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:forza-elettrica-e-potenziale",
+  "heading": "Forza elettrica e potenziale, esercizio svolto",
+  "body": "Quanto vale $V$ alla distanza di $0{,}0529$ nm da un protone? Confrontala con l'energia dell'idrogeno, $-13{,}6$ eV.\n\nSoluzione. $V = -1{,}44/0{,}0529 \\simeq -27{,}2$ eV, il doppio dell'energia totale. L'altra metà, $+13{,}6$ eV, è energia cinetica: è il **teorema del viriale**.",
+  "sources": [],
+  "link": "/fondamenti/fisica?apri=forza-elettrica-e-potenziale",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/quanti-planck-einstein-de-broglie/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:quanti-planck-einstein-de-broglie",
+  "heading": "Quanti: Planck, Einstein, de Broglie",
+  "body": "Tre passi in ventiquattro anni.\n\n- **1900, Planck.** Lo spettro di un corpo caldo si spiega solo se l'energia viene scambiata a pacchetti $h\\nu$. Il laboratorio qui sopra mostra che cosa succede senza quell'ipotesi.\n- **1905, Einstein.** I pacchetti sono reali: la luce è fatta di quanti.\n- **1924, de Broglie.** Vale anche al contrario: ogni particella ha una lunghezza d'onda $\\lambda = h/p$.\n\nLa lunghezza d'onda di un oggetto quotidiano è così piccola che nessun esperimento la vede.",
+  "sources": [],
+  "link": "/fondamenti/fisica?apri=quanti-planck-einstein-de-broglie",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/quanti-planck-einstein-de-broglie/esercizio/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:quanti-planck-einstein-de-broglie",
+  "heading": "Quanti: Planck, Einstein, de Broglie, esercizio svolto",
+  "body": "Calcola $\\lambda$ per un elettrone da 100 eV e per una palla da tennis di 58 g a 50 m/s.\n\nSoluzione. Elettrone: $\\lambda = h/\\sqrt{2mE} \\simeq 0{,}123$ nm, come la distanza tra gli atomi. Palla: $\\lambda \\simeq 2{,}3\\cdot10^{-34}$ m, circa $10^{19}$ volte più piccola di un protone.",
+  "sources": [],
+  "link": "/fondamenti/fisica?apri=quanti-planck-einstein-de-broglie",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/indeterminazione/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:indeterminazione",
+  "heading": "Indeterminazione",
+  "body": "$$\\Delta x\\,\\Delta p \\geq \\frac\\hbar2$$\n\n**Non riguarda la qualità degli strumenti.** Dice che non esiste uno stato con posizione e impulso entrambi netti. È la proprietà di Fourier vista tra i fondamenti di matematica.\n\nConseguenza concreta: confinare costa energia. Più stretta è la scatola, più alto è il livello più basso. È anche il motivo per cui gli atomi hanno una dimensione.",
+  "sources": [],
+  "link": "/fondamenti/fisica?apri=indeterminazione",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/indeterminazione/esercizio/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:indeterminazione",
+  "heading": "Indeterminazione, esercizio svolto",
+  "body": "Stima l'energia cinetica minima di un elettrone confinato in $\\Delta x = 0{,}05$ nm. E in un nucleo, $\\Delta x = 2$ fm?\n\nSoluzione. $\\Delta p = \\hbar/2\\Delta x$ e $E = \\Delta p^2/2m \\simeq 3{,}8$ eV per dimensione: la scala degli atomi. Nel nucleo $\\Delta p\\,c \\simeq 49$ MeV, molto più dell'energia degli elettroni emessi nei decadimenti: gli elettroni non stanno nel nucleo.",
+  "sources": [],
+  "link": "/fondamenti/fisica?apri=indeterminazione",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/momento-angolare-e-spin/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:momento-angolare-e-spin",
+  "heading": "Momento angolare e spin",
+  "body": "Il momento angolare orbitale ha solo valori discreti: $L^2 = \\hbar^2l(l+1)$ e $L_z = m\\hbar$, con $m$ da $-l$ a $l$.\n\nLo **spin** è un momento angolare che la particella ha da ferma. Per l'elettrone vale $\\tfrac12$ e dà sempre due risultati, $\\pm\\hbar/2$. **Non è una rotazione su sé stessa:** una pallina delle dimensioni compatibili con gli esperimenti dovrebbe girare molto più veloce della luce.\n\nUna rotazione di 360° cambia segno allo stato di uno spin $\\tfrac12$. Ne servono 720° per tornare all'inizio.",
+  "sources": [],
+  "link": "/fondamenti/fisica?apri=momento-angolare-e-spin",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/momento-angolare-e-spin/esercizio/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:momento-angolare-e-spin",
+  "heading": "Momento angolare e spin, esercizio svolto",
+  "body": "Quanti stati ha un elettrone con $n=3$, contando lo spin?\n\nSoluzione. $l = 0, 1, 2$ danno $1+3+5 = 9$ orbitali, per due spin fanno $18$. In generale $2n^2$.",
+  "sources": [],
+  "link": "/fondamenti/fisica?apri=momento-angolare-e-spin",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/particelle-identiche-e-principio-di-pauli/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:particelle-identiche-e-principio-di-pauli",
+  "heading": "Particelle identiche e principio di Pauli",
+  "body": "Due elettroni non hanno targhe: scambiarli non cambia nulla di misurabile. Lo stato può solo restare uguale (**bosoni**) o cambiare segno (**fermioni**):\n\n$$\\psi(1,2) = \\pm\\,\\psi(2,1)$$\n\nCon il segno meno, due fermioni nello stesso stato danno $\\psi = -\\psi = 0$. È il **principio di esclusione**. Senza, tutti gli elettroni starebbero nel livello più basso e non ci sarebbe la chimica.\n\nI bosoni fanno il contrario: preferiscono lo stesso stato. Il laser funziona per questo.",
+  "sources": [],
+  "link": "/fondamenti/fisica?apri=particelle-identiche-e-principio-di-pauli",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/particelle-identiche-e-principio-di-pauli/esercizio/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:particelle-identiche-e-principio-di-pauli",
+  "heading": "Particelle identiche e principio di Pauli, esercizio svolto",
+  "body": "Quattro elettroni senza interazione in una buca infinita con livello base $E_1$. Qual è l'energia totale minima? E con quattro bosoni?\n\nSoluzione. Due per livello: $2E_1+2\\cdot4E_1 = 10E_1$. Quattro bosoni di spin 0 stanno tutti in basso: $4E_1$.",
+  "sources": [],
+  "link": "/fondamenti/fisica?apri=particelle-identiche-e-principio-di-pauli",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/numeri-quantici-e-orbitali/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:numeri-quantici-e-orbitali",
+  "heading": "Numeri quantici e orbitali",
+  "body": "Un orbitale è una soluzione dell'equazione di Schrödinger per un elettrone, indicata da tre numeri.\n\n- $n = 1, 2, 3,\\dots$: energia e dimensione.\n- $l = 0,\\dots,n-1$: forma. Le lettere sono $s$, $p$, $d$, $f$.\n- $m = -l,\\dots,l$: orientazione.\n\nIl quarto numero è lo spin. Le immagini mostrano la probabilità di trovare l'elettrone, **non la sua traiettoria**. Puoi ruotarle nel laboratorio dell'[idrogeno](/schrodinger/idrogeno).",
+  "sources": [],
+  "link": "/fondamenti/chimica?apri=numeri-quantici-e-orbitali",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/numeri-quantici-e-orbitali/esercizio/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:numeri-quantici-e-orbitali",
+  "heading": "Numeri quantici e orbitali, esercizio svolto",
+  "body": "Quante superfici nodali ha un orbitale $3d$? E un $3s$? Quante di tipo sferico?\n\nSoluzione. Sempre $n-1 = 2$ in totale. Le angolari sono $l$, le sferiche $n-l-1$. Il $3d$ ne ha 2 angolari e 0 sferiche, il $3s$ 0 angolari e 2 sferiche.",
+  "sources": [],
+  "link": "/fondamenti/chimica?apri=numeri-quantici-e-orbitali",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/riempimento-e-tavola-periodica/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:riempimento-e-tavola-periodica",
+  "heading": "Riempimento e tavola periodica",
+  "body": "Tre regole per lo stato di energia minima.\n\n- **Riempimento:** prima gli orbitali con $n+l$ più basso; a parità, quelli con $n$ più basso.\n- **Pauli:** al massimo due elettroni per orbitale, con spin opposti.\n- **Hund:** in orbitali di uguale energia gli elettroni si dispongono separati, con spin paralleli.\n\nLa forma della tavola segue da qui: blocchi larghi 2, 6, 10 e 14.\n\n**La prima regola è approssimata.** Venti elementi la violano, come cromo e rame, perché i livelli $s$ e $d$ sono vicini. Nella tavola qui sotto li trovi segnati.",
+  "sources": [],
+  "link": "/fondamenti/chimica?apri=riempimento-e-tavola-periodica",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/riempimento-e-tavola-periodica/esercizio/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:riempimento-e-tavola-periodica",
+  "heading": "Riempimento e tavola periodica, esercizio svolto",
+  "body": "Il ferro ha $Z=26$. Quanti elettroni spaiati? Quali elettroni perde per diventare Fe²⁺?\n\nSoluzione. $[\\mathrm{Ar}]\\,3d^6\\,4s^2$: sei elettroni in cinque orbitali $d$, quindi 4 spaiati. Perde i due $4s$, che stanno più all'esterno: $\\mathrm{Fe}^{2+}$ è $[\\mathrm{Ar}]\\,3d^6$.",
+  "sources": [],
+  "link": "/fondamenti/chimica?apri=riempimento-e-tavola-periodica",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/legame-chimico/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:legame-chimico",
+  "heading": "Legame chimico",
+  "body": "Quando due atomi si avvicinano le loro onde si sovrappongono. Sommate danno un orbitale **legante**, sottratte uno **antilegante**.\n\nIl laboratorio lo calcola per il caso più semplice, un elettrone e due protoni. Nel legante la carica si accumula tra i nuclei e l'energia scende. Nell'antilegante c'è un nodo e l'energia sale.\n\nL'ordine di legame è $\\tfrac12(\\text{leganti}-\\text{antileganti})$.\n\n**Attenzione.** Il legame non nasce solo dall'attrazione: conta molto anche l'energia cinetica, che scende perché l'elettrone ha più spazio.",
+  "sources": [],
+  "link": "/fondamenti/chimica?apri=legame-chimico",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/legame-chimico/esercizio/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:legame-chimico",
+  "heading": "Legame chimico, esercizio svolto",
+  "body": "Qual è l'ordine di legame di $\\mathrm{H_2}$, $\\mathrm{He_2}$ e $\\mathrm{He_2^+}$?\n\nSoluzione. $\\mathrm{H_2}$: $\\tfrac12(2-0) = 1$. $\\mathrm{He_2}$: $\\tfrac12(2-2) = 0$, nessun legame covalente. $\\mathrm{He_2^+}$: $\\tfrac12(2-1) = \\tfrac12$, debole ma esiste.",
+  "sources": [],
+  "link": "/fondamenti/chimica?apri=legame-chimico",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/ibridazione-e-forma-delle-molecole/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:ibridazione-e-forma-delle-molecole",
+  "heading": "Ibridazione e forma delle molecole",
+  "body": "Il carbonio ha un orbitale $2s$ e tre $2p$, eppure nel metano i quattro legami sono uguali. Si possono combinare i quattro orbitali in quattro equivalenti, gli $sp^3$, diretti ai vertici di un tetraedro.\n\nCon tre legami si usano gli $sp^2$, a 120°, e resta un $p$ libero per il doppio legame. Con due gli $sp$, a 180°.\n\n**È un cambio di base, non un processo fisico.** Lo stesso stato si può descrivere con orbitali diffusi su tutta la molecola, che spiegano meglio altri dati, come gli spettri.",
+  "sources": [],
+  "link": "/fondamenti/chimica?apri=ibridazione-e-forma-delle-molecole",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/ibridazione-e-forma-delle-molecole/esercizio/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:ibridazione-e-forma-delle-molecole",
+  "heading": "Ibridazione e forma delle molecole, esercizio svolto",
+  "body": "Calcola l'angolo tra due vertici di un tetraedro regolare.\n\nSoluzione. Con vertici $(1,1,1)$ e $(1,-1,-1)$ il prodotto scalare è $-1$ e i moduli sono $\\sqrt3$. Quindi $\\cos\\theta = -\\tfrac13$ e $\\theta = 109{,}5°$.",
+  "sources": [],
+  "link": "/fondamenti/chimica?apri=ibridazione-e-forma-delle-molecole",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/spettri-e-transizioni/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:spettri-e-transizioni",
+  "heading": "Spettri e transizioni",
+  "body": "Un atomo assorbe o emette luce solo se il fotone ha l'energia giusta:\n\n$$h\\nu = E_{alto}-E_{basso}$$\n\nOgni elemento ha quindi una firma di righe. Una conversione utile: $E\\,[\\mathrm{eV}] = 1239{,}8/\\lambda\\,[\\mathrm{nm}]$.\n\nNon tutti i salti sono permessi. Per la luce ordinaria $l$ cambia di 1, perché il fotone porta con sé momento angolare.\n\nIl righello dell'energia è anche un orologio: il secondo è definito da una transizione del cesio.",
+  "sources": [],
+  "link": "/fondamenti/chimica?apri=spettri-e-transizioni",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/spettri-e-transizioni/esercizio/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:spettri-e-transizioni",
+  "heading": "Spettri e transizioni, esercizio svolto",
+  "body": "Calcola la lunghezza d'onda della riga dell'idrogeno da $n=3$ a $n=2$. Di che colore è?\n\nSoluzione. $\\Delta E = 13{,}606\\,(\\tfrac14-\\tfrac19) = 1{,}890$ eV, quindi $\\lambda \\simeq 656$ nm: rosso. È il colore delle nebulose di idrogeno.",
+  "sources": [],
+  "link": "/fondamenti/chimica?apri=spettri-e-transizioni",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/carica-efficace-e-ionizzazione/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:carica-efficace-e-ionizzazione",
+  "heading": "Carica efficace e ionizzazione",
+  "body": "Con molti elettroni non esiste una soluzione esatta. Un'idea utile: ogni elettrone vede il nucleo schermato dagli altri, con una **carica efficace** $Z_{eff}<Z$:\n\n$$E \\simeq -13{,}6\\,\\mathrm{eV}\\;\\frac{Z_{eff}^2}{n^2}$$\n\nLungo un periodo $Z_{eff}$ cresce: gli atomi si restringono e diventa più difficile strappare un elettrone. Scendendo in un gruppo cresce $n$ e accade il contrario.\n\nÈ un'approssimazione. I calcoli seri usano metodi numerici come Hartree-Fock o il funzionale della densità.",
+  "sources": [],
+  "link": "/fondamenti/chimica?apri=carica-efficace-e-ionizzazione",
+  "lab": null
+ },
+ {
+  "key": "fondamenti/carica-efficace-e-ionizzazione/esercizio/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:carica-efficace-e-ionizzazione",
+  "heading": "Carica efficace e ionizzazione, esercizio svolto",
+  "body": "L'elettrone esterno del sodio ($3s$) si strappa con $5{,}14$ eV. Quanto vale $Z_{eff}$?\n\nSoluzione. $Z_{eff} = 3\\sqrt{5{,}14/13{,}6} \\simeq 1{,}84$. Il nucleo ha carica 11, ma gli altri dieci elettroni ne schermano circa nove.",
+  "sources": [],
+  "link": "/fondamenti/chimica?apri=carica-efficace-e-ionizzazione",
+  "lab": null
+ },
+ {
+  "key": "esperimento/young/1",
+  "kind": "ESPERIMENTO",
+  "node": "esperimento:young",
+  "heading": "Interferenza della luce, Thomas Young, 1801–1803",
+  "body": "Domanda. La luce è fatta di particelle, come pensava Newton, o di onde?\nApparato. Un fascio di luce viene diviso in due parti che poi si sovrappongono su uno schermo.\nRisultato. Compaiono frange chiare e scure. In alcuni punti luce più luce dà buio, cosa impossibile per particelle che si sommano.\nChe cosa cambia. La teoria ondulatoria prende il sopravvento. Un secolo dopo lo stesso schema, ripetuto con elettroni singoli, diventa il simbolo della meccanica quantistica.",
+  "sources": [
+   {
+    "title": "Astronomy, la vera natura della luce",
+    "url": "https://www.astronomy.com/science/finding-lights-true-nature/"
+   },
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 1: comportamento quantistico (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/III_01.html"
+   }
+  ],
+  "link": "/approfondimenti/esperimenti?apri=young",
+  "lab": "/schrodinger/fenditure"
+ },
+ {
+  "key": "esperimento/michelson/1",
+  "kind": "ESPERIMENTO",
+  "node": "esperimento:michelson",
+  "heading": "La ricerca dell’etere, Albert Michelson ed Edward Morley, 1887",
+  "body": "Domanda. Se la luce è un’onda nell’etere, si riesce a misurare la velocità della Terra attraverso di esso?\nApparato. La luce percorre due bracci perpendicolari e torna a sovrapporsi. Ruotando lo strumento, le frange dovrebbero spostarsi.\nRisultato. Attesi circa 0,4 spostamenti di frangia, osservato nulla di distinguibile dall’errore di misura.\nChe cosa cambia. L’etere non serve più. Nel 1905 Einstein parte proprio dalla velocità della luce uguale per tutti. Quanto l’esperimento abbia pesato sulle sue idee è discusso dagli storici.",
+  "sources": [
+   {
+    "title": "HyperPhysics, storia dell’esperimento di Michelson e Morley",
+    "url": "https://hyperphysics.gsu.edu/hbase/Relativ/mmhist.html"
+   },
+   {
+    "title": "Feynman, La fisica, vol. I, cap. 15: relatività ristretta (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/I_15.html"
+   }
+  ],
+  "link": "/approfondimenti/esperimenti?apri=michelson",
+  "lab": "/relativita/spaziotempo"
+ },
+ {
+  "key": "esperimento/fotoelettrico/1",
+  "kind": "ESPERIMENTO",
+  "node": "esperimento:fotoelettrico",
+  "heading": "Effetto fotoelettrico, Heinrich Hertz, Philipp Lenard, Robert Millikan, 1887–1916",
+  "body": "Domanda. Perché la luce strappa elettroni a un metallo, e da che cosa dipende la loro energia?\nApparato. Luce di colore e intensità variabili su una lastra metallica. Si misura l’energia massima degli elettroni emessi.\nRisultato. L’energia dipende dal colore, non dall’intensità. Sotto una certa frequenza non esce nulla, per quanta luce si usi.\nChe cosa cambia. Einstein lo spiega nel 1905 con i quanti di luce. Millikan non ci credeva e lavorò per anni per smentirlo: nel 1916 confermò la formula con precisione.",
+  "sources": [
+   {
+    "title": "Nobel Prize, il Nobel per la fisica 1901–2000",
+    "url": "https://www.nobelprize.org/prizes/themes/the-nobel-prize-in-physics-1901-2000/"
+   },
+   {
+    "title": "Nobel Prize, discorso per Millikan, 1923",
+    "url": "https://www.nobelprize.org/prizes/physics/1923/ceremony-speech/"
+   }
+  ],
+  "link": "/approfondimenti/esperimenti?apri=fotoelettrico",
+  "lab": "/fondamenti/fisica"
+ },
+ {
+  "key": "esperimento/rutherford/1",
+  "kind": "ESPERIMENTO",
+  "node": "esperimento:rutherford",
+  "heading": "Il nucleo, Hans Geiger, Ernest Marsden, Ernest Rutherford, 1909–1911",
+  "body": "Domanda. Come è distribuita la carica positiva dentro l’atomo?\nApparato. Particelle alfa contro una lamina d’oro sottilissima, contando i lampi su uno schermo a tutti gli angoli.\nRisultato. Quasi tutte passano dritte. Circa una su qualche migliaio torna indietro.\nChe cosa cambia. La carica positiva sta in un nucleo minuscolo e l’atomo è quasi tutto vuoto. Nasce un problema nuovo: secondo la fisica classica quell’atomo non è stabile.",
+  "sources": [
+   {
+    "title": "American Physical Society, la scoperta del nucleo",
+    "url": "https://www.aps.org/apsnews/2006/05/rutherford-discovery-atomic-nucleus"
+   },
+   {
+    "title": "Fowler, Rutherford Scattering, University of Virginia",
+    "url": "https://galileo.phys.virginia.edu/classes/252/Rutherford_Scattering/Rutherford_Scattering.html"
+   }
+  ],
+  "link": "/approfondimenti/esperimenti?apri=rutherford",
+  "lab": "/schrodinger/idrogeno"
+ },
+ {
+  "key": "esperimento/stern/1",
+  "kind": "ESPERIMENTO",
+  "node": "esperimento:stern",
+  "heading": "Lo spazio quantizzato, Otto Stern e Walther Gerlach, 1922",
+  "body": "Domanda. Il momento magnetico di un atomo può puntare in qualunque direzione?\nApparato. Atomi d’argento attraversano un campo magnetico non uniforme e si depositano su una lastra.\nRisultato. Due macchie separate, non una striscia continua.\nChe cosa cambia. La misura ha solo due esiti. Gli autori credettero di confermare il modello di Bohr: lo spin dell’elettrone, la spiegazione corretta, fu proposto solo nel 1925.",
+  "sources": [
+   {
+    "title": "Physics World, l’esperimento di Stern e Gerlach",
+    "url": "https://physicsworld.com/a/how-the-stern-gerlach-experiment-made-physicists-believe-in-quantum-mechanics/"
+   },
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 6: spin un mezzo (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/III_06.html"
+   }
+  ],
+  "link": "/approfondimenti/esperimenti?apri=stern",
+  "lab": "/notazione"
+ },
+ {
+  "key": "esperimento/compton/1",
+  "kind": "ESPERIMENTO",
+  "node": "esperimento:compton",
+  "heading": "La luce che rimbalza, Arthur Compton, 1923",
+  "body": "Domanda. I quanti di luce hanno anche un impulso, come le particelle?\nApparato. Raggi X contro la grafite, misurando la lunghezza d’onda a vari angoli.\nRisultato. I raggi diffusi hanno lunghezza d’onda maggiore, e l’aumento dipende solo dall’angolo.\nChe cosa cambia. Il calcolo funziona trattando l’urto come quello tra due biglie, con la relatività. Dopo Compton i fotoni diventano difficili da negare.",
+  "sources": [
+   {
+    "title": "Nobel Prize, Arthur Compton",
+    "url": "https://www.nobelprize.org/prizes/physics/1927/compton/facts/"
+   },
+   {
+    "title": "NIST, costanti CODATA 2022",
+    "url": "https://physics.nist.gov/cuu/pdf/wall_2022.pdf"
+   }
+  ],
+  "link": "/approfondimenti/esperimenti?apri=compton",
+  "lab": "/dirac/energie"
+ },
+ {
+  "key": "esperimento/davisson/1",
+  "kind": "ESPERIMENTO",
+  "node": "esperimento:davisson",
+  "heading": "Gli elettroni sono onde, Clinton Davisson e Lester Germer, 1927",
+  "body": "Domanda. Come si distribuiscono gli elettroni lenti che rimbalzano su un cristallo?\nApparato. Elettroni accelerati contro un cristallo di nichel, con un rivelatore che ruota.\nRisultato. Un picco netto a 50° per 54 volt, dove la lunghezza d’onda di de Broglie prevede interferenza.\nChe cosa cambia. Le onde di materia sono reali. Lo stesso anno George Paget Thomson, figlio dello scopritore dell’elettrone come particella, lo conferma con un altro metodo.",
+  "sources": [
+   {
+    "title": "HyperPhysics, esperimento di Davisson e Germer",
+    "url": "https://hyperphysics.gsu.edu/hbase/quantum/davger2.html"
+   },
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 2: onde e particelle (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/III_02.html"
+   }
+  ],
+  "link": "/approfondimenti/esperimenti?apri=davisson",
+  "lab": "/schrodinger/fenditure"
+ },
+ {
+  "key": "esperimento/aspect/1",
+  "kind": "ESPERIMENTO",
+  "node": "esperimento:aspect",
+  "heading": "Entanglement a distanza, Alain Aspect e collaboratori, 1982",
+  "body": "Domanda. Le correlazioni quantistiche si spiegano con istruzioni nascoste, decise alla partenza?\nApparato. Coppie di fotoni emesse da atomi di calcio, con l’orientamento dei polarizzatori che cambia durante il volo.\nRisultato. La disuguaglianza di Bell è violata, nella misura prevista dalla meccanica quantistica. Il primo test era stato di Freedman e Clauser, nel 1972.\nChe cosa cambia. Nessuna teoria di istruzioni locali è compatibile con i dati. Restavano scappatoie tecniche, chiuse insieme da esperimenti del 2015. Nobel 2022 ad Aspect, Clauser e Zeilinger.",
+  "sources": [
+   {
+    "title": "APS Physics, il Nobel 2022",
+    "url": "https://physics.aps.org/articles/pdf/10.1103/Physics.15.153"
+   },
+   {
+    "title": "Bertlmann, i premi Nobel 2022 e le disuguaglianze di Bell, arXiv 2302.03736",
+    "url": "https://arxiv.org/pdf/2302.03736"
+   }
+  ],
+  "link": "/approfondimenti/esperimenti?apri=aspect",
+  "lab": "/entanglement/bell"
+ },
+ {
+  "key": "mito/l-entanglement-permette-di-comunicare-piu-veloce-della-luce/1",
+  "kind": "MITO",
+  "node": "mito:l-entanglement-permette-di-comunicare-piu-veloce-della-luce",
+  "heading": "Falso mito: L’entanglement permette di comunicare più veloce della luce.",
+  "body": "No. Bob, da solo, vede sempre risultati casuali. La correlazione appare solo confrontando i due elenchi di risultati, e per confrontarli serve un messaggio ordinario. Qualunque cosa faccia Alice, le probabilità di Bob non cambiano.",
+  "sources": [
+   {
+    "title": "Bertlmann, i premi Nobel 2022 e le disuguaglianze di Bell, arXiv 2302.03736",
+    "url": "https://arxiv.org/pdf/2302.03736"
+   }
+  ],
+  "link": "/approfondimenti/miti?apri=l-entanglement-permette-di-comunicare-piu-veloce-della-luce",
+  "lab": "/entanglement/correlazioni"
+ },
+ {
+  "key": "mito/serve-un-osservatore-cosciente-perche-la-realta-si-decida/1",
+  "kind": "MITO",
+  "node": "mito:serve-un-osservatore-cosciente-perche-la-realta-si-decida",
+  "heading": "Falso mito: Serve un osservatore cosciente perché la realtà si decida.",
+  "body": "No. Basta un’interazione che lasci una traccia. Un rivelatore che nessuno guarda cancella le frange allo stesso modo. Il ruolo della misura resta un problema aperto, ma nessun esperimento chiama in causa la coscienza.",
+  "sources": [
+   {
+    "title": "Stanford Encyclopedia of Philosophy: questioni aperte nella teoria quantistica",
+    "url": "https://plato.stanford.edu/entries/qt-issues/"
+   }
+  ],
+  "link": "/approfondimenti/miti?apri=serve-un-osservatore-cosciente-perche-la-realta-si-decida",
+  "lab": "/schrodinger/fenditure"
+ },
+ {
+  "key": "mito/l-indeterminazione-dipende-da-strumenti-che-disturbano-la-particella/1",
+  "kind": "MITO",
+  "node": "mito:l-indeterminazione-dipende-da-strumenti-che-disturbano-la-particella",
+  "heading": "Falso mito: L’indeterminazione dipende da strumenti che disturbano la particella.",
+  "body": "No. Vale anche con strumenti perfetti. È una proprietà dello stato: posizione e impulso sono legati da una trasformata di Fourier. Il disturbo della misura esiste, ma è un’altra cosa.",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 16: ampiezze e posizione (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/III_16.html"
+   }
+  ],
+  "link": "/approfondimenti/miti?apri=l-indeterminazione-dipende-da-strumenti-che-disturbano-la-particella",
+  "lab": "/fondamenti/matematica"
+ },
+ {
+  "key": "mito/l-elettrone-gira-attorno-al-nucleo-come-un-pianeta/1",
+  "kind": "MITO",
+  "node": "mito:l-elettrone-gira-attorno-al-nucleo-come-un-pianeta",
+  "heading": "Falso mito: L’elettrone gira attorno al nucleo come un pianeta.",
+  "body": "No. In uno stato stazionario nulla si muove nel tempo. La distribuzione di probabilità è fissa. Nello stato più basso il momento angolare orbitale è addirittura zero, cosa impossibile per un’orbita.",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 19: idrogeno e tavola periodica (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/III_19.html"
+   }
+  ],
+  "link": "/approfondimenti/miti?apri=l-elettrone-gira-attorno-al-nucleo-come-un-pianeta",
+  "lab": "/schrodinger/idrogeno"
+ },
+ {
+  "key": "mito/nel-tunnel-la-particella-prende-in-prestito-energia/1",
+  "kind": "MITO",
+  "node": "mito:nel-tunnel-la-particella-prende-in-prestito-energia",
+  "heading": "Falso mito: Nel tunnel la particella prende in prestito energia.",
+  "body": "No. L’energia si conserva sempre. La funzione d’onda non si azzera di colpo nella barriera: decade. Se la barriera è sottile, dall’altra parte ne resta un po’. Non serve alcun prestito.",
+  "sources": [
+   {
+    "title": "Branson, Quantum Physics, UC San Diego: barriera di potenziale",
+    "url": "https://quantummechanics.ucsd.edu/ph130a/130_notes/node152.html"
+   }
+  ],
+  "link": "/approfondimenti/miti?apri=nel-tunnel-la-particella-prende-in-prestito-energia",
+  "lab": "/schrodinger/tunnel"
+ },
+ {
+  "key": "mito/il-gatto-di-schrodinger-e-davvero-vivo-e-morto/1",
+  "kind": "MITO",
+  "node": "mito:il-gatto-di-schrodinger-e-davvero-vivo-e-morto",
+  "heading": "Falso mito: Il gatto di Schrödinger è davvero vivo e morto.",
+  "body": "Era una critica, non una previsione. Schrödinger voleva mostrare quanto sia strano applicare la sovrapposizione agli oggetti grandi. Un gatto interagisce di continuo con aria e luce, e in un tempo brevissimo l’interferenza tra i due casi diventa inosservabile. Si chiama decoerenza. Perché si veda un solo esito è una domanda ancora discussa.",
+  "sources": [
+   {
+    "title": "Stanford Encyclopedia of Philosophy: questioni aperte nella teoria quantistica",
+    "url": "https://plato.stanford.edu/entries/qt-issues/"
+   }
+  ],
+  "link": "/approfondimenti/miti?apri=il-gatto-di-schrodinger-e-davvero-vivo-e-morto",
+  "lab": null
+ },
+ {
+  "key": "mito/un-computer-quantistico-prova-tutte-le-risposte-insieme/1",
+  "kind": "MITO",
+  "node": "mito:un-computer-quantistico-prova-tutte-le-risposte-insieme",
+  "heading": "Falso mito: Un computer quantistico prova tutte le risposte insieme.",
+  "body": "È una mezza verità che porta fuori strada. Può preparare una sovrapposizione di tutti i casi, ma una misura ne restituisce uno a caso. Il vantaggio nasce dall’interferenza, che va costruita per far crescere la risposta giusta. Si sa fare solo per alcuni problemi.",
+  "sources": [
+   {
+    "title": "Shor, algoritmo di fattorizzazione, arXiv quant-ph/9508027",
+    "url": "https://arxiv.org/abs/quant-ph/9508027"
+   }
+  ],
+  "link": "/approfondimenti/miti?apri=un-computer-quantistico-prova-tutte-le-risposte-insieme",
+  "lab": "/computer/circuiti"
+ },
+ {
+  "key": "mito/secondo-einstein-tutto-e-relativo/1",
+  "kind": "MITO",
+  "node": "mito:secondo-einstein-tutto-e-relativo",
+  "heading": "Falso mito: Secondo Einstein tutto è relativo.",
+  "body": "No. La teoria è costruita su ciò che è uguale per tutti. Velocità della luce, intervallo e ordine tra causa ed effetto non dipendono da chi guarda. A essere relativi sono durate, lunghezze e simultaneità a distanza.",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. I, cap. 17: spazio-tempo (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/I_17.html"
+   }
+  ],
+  "link": "/approfondimenti/miti?apri=secondo-einstein-tutto-e-relativo",
+  "lab": "/relativita/spaziotempo"
+ },
+ {
+  "key": "mito/la-gravita-e-come-un-telo-elastico-con-una-buca/1",
+  "kind": "MITO",
+  "node": "mito:la-gravita-e-come-un-telo-elastico-con-una-buca",
+  "heading": "Falso mito: La gravità è come un telo elastico con una buca.",
+  "body": "L’immagine aiuta, ma spiega la gravità con la gravità. Sul telo la pallina scende perché sotto c’è la Terra. Nella teoria conta soprattutto come rallenta il tempo vicino alle masse, che il telo non mostra.",
+  "sources": [
+   {
+    "title": "Carroll, Lecture Notes on General Relativity",
+    "url": "https://arxiv.org/abs/gr-qc/9712019"
+   }
+  ],
+  "link": "/approfondimenti/miti?apri=la-gravita-e-come-un-telo-elastico-con-una-buca",
+  "lab": "/relativita/orbite"
+ },
+ {
+  "key": "interpretazione/copenaghen/1",
+  "kind": "INTERPRETAZIONE",
+  "node": "interpretazione:copenaghen",
+  "heading": "Interpretazione: Copenaghen",
+  "body": "La funzione d’onda è: Uno strumento per prevedere i risultati.\nUna misura: Aggiorna la funzione d’onda; serve una descrizione classica dell’apparato.\nIl caso è: Fondamentale.\nCorrelazioni a distanza: Correlazioni senza una storia da raccontare.\nPrevede risultati diversi: No.\nPunto di forza: È il linguaggio usato in laboratorio e non aggiunge nulla al formalismo.\nDifficoltà: Non dice dove finisce il mondo quantistico e inizia quello classico. Sotto lo stesso nome stanno idee diverse di Bohr, Heisenberg e altri.",
+  "sources": [
+   {
+    "title": "Stanford Encyclopedia of Philosophy: Copenaghen",
+    "url": "https://plato.stanford.edu/entries/qm-copenhagen/"
+   }
+  ],
+  "link": "/approfondimenti/interpretazioni",
+  "lab": null
+ },
+ {
+  "key": "interpretazione/molti-mondi/1",
+  "kind": "INTERPRETAZIONE",
+  "node": "interpretazione:molti-mondi",
+  "heading": "Interpretazione: Molti mondi",
+  "body": "La funzione d’onda è: Reale, ed è tutto ciò che esiste.\nUna misura: Nessun collasso: ogni esito avviene in un ramo diverso.\nIl caso è: Apparente, per chi sta in un ramo.\nCorrelazioni a distanza: Nessuna azione a distanza.\nPrevede risultati diversi: No, in pratica.\nPunto di forza: Una sola legge, senza eccezioni per la misura.\nDifficoltà: Se tutto accade, va spiegato perché le probabilità seguono la regola di Born.",
+  "sources": [
+   {
+    "title": "Stanford Encyclopedia of Philosophy: molti mondi",
+    "url": "https://plato.stanford.edu/entries/qm-manyworlds/"
+   }
+  ],
+  "link": "/approfondimenti/interpretazioni",
+  "lab": null
+ },
+ {
+  "key": "interpretazione/de-broglie-bohm/1",
+  "kind": "INTERPRETAZIONE",
+  "node": "interpretazione:de-broglie-bohm",
+  "heading": "Interpretazione: De Broglie-Bohm",
+  "body": "La funzione d’onda è: Reale, e guida particelle con posizioni precise.\nUna misura: Rivela posizioni che c’erano già.\nIl caso è: Ignoranza delle condizioni iniziali.\nCorrelazioni a distanza: Esplicitamente non locale.\nPrevede risultati diversi: No, nelle condizioni ordinarie.\nPunto di forza: Descrizione chiara e deterministica, con traiettorie.\nDifficoltà: La non località è difficile da accordare con la relatività e con la teoria dei campi.",
+  "sources": [
+   {
+    "title": "Stanford Encyclopedia of Philosophy: meccanica bohmiana",
+    "url": "https://plato.stanford.edu/entries/qm-bohm/"
+   }
+  ],
+  "link": "/approfondimenti/interpretazioni",
+  "lab": null
+ },
+ {
+  "key": "interpretazione/collasso-oggettivo/1",
+  "kind": "INTERPRETAZIONE",
+  "node": "interpretazione:collasso-oggettivo",
+  "heading": "Interpretazione: Collasso oggettivo",
+  "body": "La funzione d’onda è: Reale, ma l’equazione va modificata.\nUna misura: Collasso fisico spontaneo, rapido per gli oggetti grandi.\nIl caso è: Fondamentale.\nCorrelazioni a distanza: Non locale.\nPrevede risultati diversi: Sì: prevede piccole deviazioni.\nPunto di forza: Si può smentire con esperimenti, e alcune versioni sono già state escluse.\nDifficoltà: Introduce parametri nuovi senza una ragione più profonda.",
+  "sources": [
+   {
+    "title": "Stanford Encyclopedia of Philosophy: questioni aperte nella teoria quantistica",
+    "url": "https://plato.stanford.edu/entries/qt-issues/"
+   }
+  ],
+  "link": "/approfondimenti/interpretazioni",
+  "lab": null
+ },
+ {
+  "key": "interpretazione/relazionale/1",
+  "kind": "INTERPRETAZIONE",
+  "node": "interpretazione:relazionale",
+  "heading": "Interpretazione: Relazionale",
+  "body": "La funzione d’onda è: Descrive un sistema rispetto a un altro.\nUna misura: Qualunque interazione, vista da chi vi partecipa.\nIl caso è: Fondamentale.\nCorrelazioni a distanza: Nessuna: i fatti valgono in relazione a un sistema.\nPrevede risultati diversi: No.\nPunto di forza: Nessun osservatore privilegiato, come nella relatività.\nDifficoltà: Chiede di rinunciare a fatti validi per tutti in assoluto.",
+  "sources": [
+   {
+    "title": "Stanford Encyclopedia of Philosophy: interpretazione relazionale",
+    "url": "https://plato.stanford.edu/entries/qm-relational/"
+   }
+  ],
+  "link": "/approfondimenti/interpretazioni",
+  "lab": null
+ },
+ {
+  "key": "applicazione/laser/1",
+  "kind": "APPLICAZIONE",
+  "node": "applicazione:laser",
+  "heading": "Applicazione: Laser",
+  "body": "Un fotone che incontra un atomo eccitato può farne uscire un secondo **identico**: stessa energia, stessa direzione, stessa fase. Einstein lo previde nel 1917, il primo laser funzionò nel 1960.\n\nA temperatura ambiente gli atomi stanno quasi tutti nel livello basso e assorbono più di quanto emettano. Serve l'**inversione di popolazione**: più atomi in alto che in basso. Si ottiene fornendo energia dall'esterno e usando almeno tre livelli. Due specchi fanno passare la luce avanti e indietro, e ogni passaggio la amplifica.",
+  "sources": [
+   {
+    "title": "NIST, dall’emissione stimolata al laser",
+    "url": "https://www.nist.gov/nist-and-nobel/context-discovery-jan-hall"
+   },
+   {
+    "title": "National MagLab, Theodore Maiman",
+    "url": "https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/pioneers/theodore-maiman/"
+   },
+   {
+    "title": "Feynman, La fisica, vol. I, cap. 42: applicazioni della teoria cinetica (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/I_42.html"
+   }
+  ],
+  "link": "/approfondimenti/applicazioni?apri=laser",
+  "lab": "/schrodinger/livelli"
+ },
+ {
+  "key": "applicazione/risonanza/1",
+  "kind": "APPLICAZIONE",
+  "node": "applicazione:risonanza",
+  "heading": "Applicazione: Risonanza magnetica",
+  "body": "Lo spin dei nuclei di idrogeno in un campo magnetico ha due livelli. Un'onda radio alla frequenza giusta li fa oscillare tra l'uno e l'altro: è un **qubit** in ogni protone dell'acqua del corpo.\n\nLa frequenza è proporzionale al campo, $\\nu = \\gamma B/2\\pi$. Rendendo il campo un po' diverso da punto a punto, la frequenza rivela la posizione. I tempi con cui gli spin tornano a riposo cambiano da un tessuto all'altro e danno il contrasto. Non c'è radiazione ionizzante: un fotone radio ha miliardi di volte meno energia di un raggio X.",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. II, cap. 35: risonanza magnetica (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/II_35.html"
+   },
+   {
+    "title": "NIST, costanti CODATA 2022",
+    "url": "https://physics.nist.gov/cuu/pdf/wall_2022.pdf"
+   },
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 7: ampiezze nel tempo (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/III_07.html"
+   }
+  ],
+  "link": "/approfondimenti/applicazioni?apri=risonanza",
+  "lab": "/notazione"
+ },
+ {
+  "key": "applicazione/chip/1",
+  "kind": "APPLICAZIONE",
+  "node": "applicazione:chip",
+  "heading": "Applicazione: Chip e transistor",
+  "body": "In un cristallo i livelli degli atomi si fondono in **bande**. Tra quella piena e quella libera c'è un intervallo vietato. Se è piccolo, il materiale è un semiconduttore e la corrente si può comandare.\n\nAggiungendo pochi atomi diversi si ottengono zone con elettroni in più o in meno. Un transistor è un interruttore tra queste zone. Il controllo passa per uno strato isolante: quando diventa sottile come pochi atomi, gli elettroni lo attraversano per **effetto tunnel** e il chip disperde energia. È uno dei motivi per cui i materiali isolanti sono cambiati.",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 14: semiconduttori (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/III_14.html"
+   },
+   {
+    "title": "Branson, Quantum Physics, UC San Diego: barriera di potenziale",
+    "url": "https://quantummechanics.ucsd.edu/ph130a/130_notes/node152.html"
+   }
+  ],
+  "link": "/approfondimenti/applicazioni?apri=chip",
+  "lab": "/schrodinger/tunnel"
+ },
+ {
+  "key": "formula/equazione-delle-onde/1",
+  "kind": "FORMULA",
+  "node": "formula:equazione-delle-onde",
+  "heading": "Formula: Equazione delle onde",
+  "body": "$$\\frac{\\partial^2 u}{\\partial t^2} = v^2\\frac{\\partial^2 u}{\\partial x^2}$$\nSimboli: $u$ spostamento della corda (m); $t$ tempo (s); $v$ velocità (m · s⁻¹); $x$ posizione (m).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. I, cap. 47: equazione delle onde (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/I_47.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Equazione%20delle%20onde",
+  "lab": "/onde"
+ },
+ {
+  "key": "formula/lunghezza-d-onda-e-frequenza/1",
+  "kind": "FORMULA",
+  "node": "formula:lunghezza-d-onda-e-frequenza",
+  "heading": "Formula: Lunghezza d’onda e frequenza",
+  "body": "$$v = \\lambda\\nu$$\nSimboli: $v$ velocità (m · s⁻¹); $\\lambda$ lunghezza d’onda (m); $\\nu$ frequenza (Hz).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. I, cap. 47: equazione delle onde (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/I_47.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Lunghezza%20d%E2%80%99onda%20e%20frequenza",
+  "lab": "/onde"
+ },
+ {
+  "key": "formula/energia-di-un-quanto/1",
+  "kind": "FORMULA",
+  "node": "formula:energia-di-un-quanto",
+  "heading": "Formula: Energia di un quanto",
+  "body": "$$E = h\\nu = \\hbar\\omega$$\nSimboli: $E$ energia (J); $h$ costante di Planck (J · s); $\\nu$ frequenza (Hz); $\\hbar$ costante di Planck ridotta (J · s); $\\omega$ pulsazione (s⁻¹).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 7: ampiezze nel tempo (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/III_07.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Energia%20di%20un%20quanto",
+  "lab": "/fondamenti/fisica"
+ },
+ {
+  "key": "formula/onda-di-de-broglie/1",
+  "kind": "FORMULA",
+  "node": "formula:onda-di-de-broglie",
+  "heading": "Formula: Onda di de Broglie",
+  "body": "$$p = \\frac{h}{\\lambda} = \\hbar k$$\nSimboli: $p$ impulso (kg · m · s⁻¹); $h$ costante di Planck (J · s); $\\lambda$ lunghezza d’onda (m); $\\hbar$ costante di Planck ridotta (J · s); $k$ numero d’onda (m⁻¹).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 2: onde e particelle (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/III_02.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Onda%20di%20de%20Broglie",
+  "lab": "/schrodinger/fenditure"
+ },
+ {
+  "key": "formula/indeterminazione/1",
+  "kind": "FORMULA",
+  "node": "formula:indeterminazione",
+  "heading": "Formula: Indeterminazione",
+  "body": "$$\\Delta x\\,\\Delta p \\geq \\frac{\\hbar}{2}$$\nSimboli: $x$ posizione (m); $p$ impulso (kg · m · s⁻¹); $\\hbar$ costante di Planck ridotta (J · s).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 16: ampiezze e posizione (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/III_16.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Indeterminazione",
+  "lab": "/onde"
+ },
+ {
+  "key": "formula/spettro-di-planck/1",
+  "kind": "FORMULA",
+  "node": "formula:spettro-di-planck",
+  "heading": "Formula: Spettro di Planck",
+  "body": "$$B_\\lambda = \\frac{2hc^2}{\\lambda^5}\\,\\frac{1}{e^{hc/\\lambda kT}-1}$$\nSimboli: $B_\\lambda$ radianza spettrale, per steradiante (W · m⁻³); $h$ costante di Planck (J · s); $c$ velocità della luce (m · s⁻¹); $\\lambda$ lunghezza d’onda (m); $k$ costante di Boltzmann (J · K⁻¹); $T$ temperatura (K).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 4: particelle identiche (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Spettro%20di%20Planck",
+  "lab": "/fondamenti/fisica"
+ },
+ {
+  "key": "formula/legge-di-wien/1",
+  "kind": "FORMULA",
+  "node": "formula:legge-di-wien",
+  "heading": "Formula: Legge di Wien",
+  "body": "$$\\lambda_{max}\\,T = b$$\nSimboli: $\\lambda$ lunghezza d’onda (m); $T$ temperatura (K); $b$ costante di Wien (m · K).",
+  "sources": [
+   {
+    "title": "NIST, costanti CODATA 2022",
+    "url": "https://physics.nist.gov/cuu/pdf/wall_2022.pdf"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Legge%20di%20Wien",
+  "lab": "/fondamenti/fisica"
+ },
+ {
+  "key": "formula/legge-di-stefan-e-boltzmann/1",
+  "kind": "FORMULA",
+  "node": "formula:legge-di-stefan-e-boltzmann",
+  "heading": "Formula: Legge di Stefan e Boltzmann",
+  "body": "$$I = \\sigma T^4$$\nSimboli: $I$ potenza emessa per area (W · m⁻²); $\\sigma$ costante di Stefan e Boltzmann (W · m⁻² · K⁻⁴); $T$ temperatura (K).",
+  "sources": [
+   {
+    "title": "NIST, costanti CODATA 2022",
+    "url": "https://physics.nist.gov/cuu/pdf/wall_2022.pdf"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Legge%20di%20Stefan%20e%20Boltzmann",
+  "lab": "/fondamenti/fisica"
+ },
+ {
+  "key": "formula/effetto-fotoelettrico/1",
+  "kind": "FORMULA",
+  "node": "formula:effetto-fotoelettrico",
+  "heading": "Formula: Effetto fotoelettrico",
+  "body": "$$E_{max} = h\\nu - W$$\nSimboli: $E$ energia (J); $h$ costante di Planck (J · s); $\\nu$ frequenza (Hz); $W$ energia di estrazione (J).",
+  "sources": [
+   {
+    "title": "Nobel Prize, discorso per Millikan, 1923",
+    "url": "https://www.nobelprize.org/prizes/physics/1923/ceremony-speech/"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Effetto%20fotoelettrico",
+  "lab": "/approfondimenti/esperimenti"
+ },
+ {
+  "key": "formula/effetto-compton/1",
+  "kind": "FORMULA",
+  "node": "formula:effetto-compton",
+  "heading": "Formula: Effetto Compton",
+  "body": "$$\\lambda' - \\lambda = \\frac{h}{mc}\\,(1-\\cos\\theta)$$\nSimboli: $\\lambda$ lunghezza d’onda (m); $h$ costante di Planck (J · s); $m$ massa (kg); $c$ velocità della luce (m · s⁻¹); $\\theta$ angolo (numero puro).",
+  "sources": [
+   {
+    "title": "NIST, costanti CODATA 2022",
+    "url": "https://physics.nist.gov/cuu/pdf/wall_2022.pdf"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Effetto%20Compton",
+  "lab": "/approfondimenti/esperimenti"
+ },
+ {
+  "key": "formula/equazione-di-schrodinger/1",
+  "kind": "FORMULA",
+  "node": "formula:equazione-di-schrodinger",
+  "heading": "Formula: Equazione di Schrödinger",
+  "body": "$$i\\hbar\\frac{\\partial\\psi}{\\partial t} = -\\frac{\\hbar^2}{2m}\\frac{\\partial^2\\psi}{\\partial x^2} + V\\psi$$\nSimboli: $\\hbar$ costante di Planck ridotta (J · s); $\\psi$ funzione d’onda in una dimensione (m⁻¹ᐟ²); $t$ tempo (s); $m$ massa (kg); $x$ posizione (m); $V$ energia potenziale (J).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 16: ampiezze e posizione (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/III_16.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Equazione%20di%20Schr%C3%B6dinger",
+  "lab": "/schrodinger/tunnel"
+ },
+ {
+  "key": "formula/stati-stazionari/1",
+  "kind": "FORMULA",
+  "node": "formula:stati-stazionari",
+  "heading": "Formula: Stati stazionari",
+  "body": "$$-\\frac{\\hbar^2}{2m}\\frac{d^2\\psi}{dx^2} + V\\psi = E\\psi$$\nSimboli: $E$ energia (J); $\\psi$ funzione d’onda in una dimensione (m⁻¹ᐟ²); $\\hbar$ costante di Planck ridotta (J · s); $m$ massa (kg); $x$ posizione (m); $V$ energia potenziale (J).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 16: ampiezze e posizione (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/III_16.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Stati%20stazionari",
+  "lab": "/schrodinger/livelli"
+ },
+ {
+  "key": "formula/normalizzazione/1",
+  "kind": "FORMULA",
+  "node": "formula:normalizzazione",
+  "heading": "Formula: Normalizzazione",
+  "body": "$$\\int|\\psi|^2\\,dx = 1$$\nSimboli: $P$ probabilità (numero puro); $\\psi$ funzione d’onda in una dimensione (m⁻¹ᐟ²); $x$ posizione (m).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 16: ampiezze e posizione (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/III_16.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Normalizzazione",
+  "lab": "/schrodinger/livelli"
+ },
+ {
+  "key": "formula/corrente-di-probabilita/1",
+  "kind": "FORMULA",
+  "node": "formula:corrente-di-probabilita",
+  "heading": "Formula: Corrente di probabilità",
+  "body": "$$j = \\frac{\\hbar}{m}\\,\\mathrm{Im}\\left(\\psi^*\\frac{\\partial\\psi}{\\partial x}\\right)$$\nSimboli: $j$ corrente di probabilità (s⁻¹); $\\hbar$ costante di Planck ridotta (J · s); $m$ massa (kg); $\\psi$ funzione d’onda in una dimensione (m⁻¹ᐟ²); $x$ posizione (m).",
+  "sources": [
+   {
+    "title": "Branson, Quantum Physics, UC San Diego: flusso di probabilità",
+    "url": "https://quantummechanics.ucsd.edu/ph130a/130_notes/node159.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Corrente%20di%20probabilit%C3%A0",
+  "lab": "/schrodinger/tunnel"
+ },
+ {
+  "key": "formula/buca-infinita/1",
+  "kind": "FORMULA",
+  "node": "formula:buca-infinita",
+  "heading": "Formula: Buca infinita",
+  "body": "$$E_n = \\frac{n^2\\pi^2\\hbar^2}{2mL^2}$$\nSimboli: $E$ energia (J); $\\hbar$ costante di Planck ridotta (J · s); $m$ massa (kg); $L$ larghezza (m); $n$ numero quantico intero (numero puro).",
+  "sources": [
+   {
+    "title": "Branson, Quantum Physics, UC San Diego: indice",
+    "url": "https://quantummechanics.ucsd.edu/ph130a/130_notes/130_notes.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Buca%20infinita",
+  "lab": "/schrodinger/livelli"
+ },
+ {
+  "key": "formula/oscillatore-armonico/1",
+  "kind": "FORMULA",
+  "node": "formula:oscillatore-armonico",
+  "heading": "Formula: Oscillatore armonico",
+  "body": "$$E_n = \\hbar\\omega\\left(n+\\tfrac12\\right)$$\nSimboli: $E$ energia (J); $\\hbar$ costante di Planck ridotta (J · s); $\\omega$ pulsazione (s⁻¹); $n$ numero quantico intero (numero puro).",
+  "sources": [
+   {
+    "title": "Branson, Quantum Physics, UC San Diego: oscillatore armonico",
+    "url": "https://quantummechanics.ucsd.edu/ph130a/130_notes/node153.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Oscillatore%20armonico",
+  "lab": "/schrodinger/livelli"
+ },
+ {
+  "key": "formula/decadimento-in-una-barriera/1",
+  "kind": "FORMULA",
+  "node": "formula:decadimento-in-una-barriera",
+  "heading": "Formula: Decadimento in una barriera",
+  "body": "$$\\kappa = \\frac{\\sqrt{2m(V-E)}}{\\hbar}$$\nSimboli: $\\kappa$ decadimento nella barriera (m⁻¹); $m$ massa (kg); $V$ energia potenziale (J); $\\hbar$ costante di Planck ridotta (J · s); $E$ energia (J).",
+  "sources": [
+   {
+    "title": "Branson, Quantum Physics, UC San Diego: barriera di potenziale",
+    "url": "https://quantummechanics.ucsd.edu/ph130a/130_notes/node152.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Decadimento%20in%20una%20barriera",
+  "lab": "/schrodinger/tunnel"
+ },
+ {
+  "key": "formula/tunnel-attraverso-una-barriera-spessa/1",
+  "kind": "FORMULA",
+  "node": "formula:tunnel-attraverso-una-barriera-spessa",
+  "heading": "Formula: Tunnel attraverso una barriera spessa",
+  "body": "$$P \\sim e^{-2\\kappa L}$$\nSimboli: $P$ probabilità (numero puro); $\\kappa$ decadimento nella barriera (m⁻¹); $L$ larghezza (m).",
+  "sources": [
+   {
+    "title": "Branson, Quantum Physics, UC San Diego: barriera di potenziale",
+    "url": "https://quantummechanics.ucsd.edu/ph130a/130_notes/node152.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Tunnel%20attraverso%20una%20barriera%20spessa",
+  "lab": "/schrodinger/tunnel"
+ },
+ {
+  "key": "formula/livelli-dell-idrogeno/1",
+  "kind": "FORMULA",
+  "node": "formula:livelli-dell-idrogeno",
+  "heading": "Formula: Livelli dell’idrogeno",
+  "body": "$$E_n = -\\frac{m e^4}{8\\varepsilon_0^2h^2n^2}$$\nSimboli: $E$ energia (J); $m$ massa (kg); $e$ carica elementare (C); $\\varepsilon_0$ costante dielettrica del vuoto (C² · N⁻¹ · m⁻²); $h$ costante di Planck (J · s); $n$ numero quantico intero (numero puro).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 19: idrogeno e tavola periodica (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/III_19.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Livelli%20dell%E2%80%99idrogeno",
+  "lab": "/schrodinger/idrogeno"
+ },
+ {
+  "key": "formula/raggio-di-bohr/1",
+  "kind": "FORMULA",
+  "node": "formula:raggio-di-bohr",
+  "heading": "Formula: Raggio di Bohr",
+  "body": "$$a_0 = \\frac{4\\pi\\varepsilon_0\\hbar^2}{m e^2}$$\nSimboli: $a_0$ raggio di Bohr (m); $\\varepsilon_0$ costante dielettrica del vuoto (C² · N⁻¹ · m⁻²); $\\hbar$ costante di Planck ridotta (J · s); $m$ massa (kg); $e$ carica elementare (C).",
+  "sources": [
+   {
+    "title": "NIST, costanti CODATA 2022",
+    "url": "https://physics.nist.gov/cuu/pdf/wall_2022.pdf"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Raggio%20di%20Bohr",
+  "lab": "/schrodinger/idrogeno"
+ },
+ {
+  "key": "formula/righe-dell-idrogeno/1",
+  "kind": "FORMULA",
+  "node": "formula:righe-dell-idrogeno",
+  "heading": "Formula: Righe dell’idrogeno",
+  "body": "$$\\frac1\\lambda = R_\\infty\\left(\\frac{1}{n_1^2}-\\frac{1}{n_2^2}\\right)$$\nSimboli: $\\lambda$ lunghezza d’onda (m); $R_\\infty$ costante di Rydberg (m⁻¹); $n$ numero quantico intero (numero puro).",
+  "sources": [
+   {
+    "title": "NIST, costanti CODATA 2022",
+    "url": "https://physics.nist.gov/cuu/pdf/wall_2022.pdf"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Righe%20dell%E2%80%99idrogeno",
+  "lab": "/schrodinger/idrogeno"
+ },
+ {
+  "key": "formula/energia-impulso-e-massa/1",
+  "kind": "FORMULA",
+  "node": "formula:energia-impulso-e-massa",
+  "heading": "Formula: Energia, impulso e massa",
+  "body": "$$E^2 = (pc)^2 + (mc^2)^2$$\nSimboli: $E$ energia (J); $p$ impulso (kg · m · s⁻¹); $c$ velocità della luce (m · s⁻¹); $m$ massa (kg).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. I, cap. 16: energia e impulso relativistici (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/I_16.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Energia%2C%20impulso%20e%20massa",
+  "lab": "/dirac/energie"
+ },
+ {
+  "key": "formula/equazione-di-dirac/1",
+  "kind": "FORMULA",
+  "node": "formula:equazione-di-dirac",
+  "heading": "Formula: Equazione di Dirac",
+  "body": "$$i\\hbar\\frac{\\partial\\Psi}{\\partial t} = \\left(c\\,\\boldsymbol\\alpha\\cdot\\hat{\\mathbf p} + \\beta mc^2\\right)\\Psi$$\nSimboli: $\\hbar$ costante di Planck ridotta (J · s); $\\Psi$ funzione d’onda in tre dimensioni (m⁻³ᐟ²); $t$ tempo (s); $c$ velocità della luce (m · s⁻¹); $p$ impulso (kg · m · s⁻¹); $m$ massa (kg).",
+  "sources": [
+   {
+    "title": "Branson, Quantum Physics, UC San Diego: equazione di Dirac",
+    "url": "https://quantummechanics.ucsd.edu/ph130a/130_notes/node480.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Equazione%20di%20Dirac",
+  "lab": "/dirac/energie"
+ },
+ {
+  "key": "formula/corrente-di-dirac/1",
+  "kind": "FORMULA",
+  "node": "formula:corrente-di-dirac",
+  "heading": "Formula: Corrente di Dirac",
+  "body": "$$\\mathbf j = c\\,\\Psi^\\dagger\\boldsymbol\\alpha\\Psi$$\nSimboli: $\\mathbf j$ corrente di probabilità (m⁻² · s⁻¹); $c$ velocità della luce (m · s⁻¹); $\\Psi$ funzione d’onda in tre dimensioni (m⁻³ᐟ²).",
+  "sources": [
+   {
+    "title": "Branson, Quantum Physics, UC San Diego: corrente di probabilità di Dirac",
+    "url": "https://quantummechanics.ucsd.edu/ph130a/130_notes/node481.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Corrente%20di%20Dirac",
+  "lab": "/dirac/zitterbewegung"
+ },
+ {
+  "key": "formula/frequenza-dello-zitterbewegung/1",
+  "kind": "FORMULA",
+  "node": "formula:frequenza-dello-zitterbewegung",
+  "heading": "Formula: Frequenza dello Zitterbewegung",
+  "body": "$$\\omega = \\frac{2mc^2}{\\hbar}$$\nSimboli: $\\omega$ pulsazione (s⁻¹); $m$ massa (kg); $c$ velocità della luce (m · s⁻¹); $\\hbar$ costante di Planck ridotta (J · s).",
+  "sources": [
+   {
+    "title": "Branson, Quantum Physics, UC San Diego: capitolo sull’equazione di Dirac",
+    "url": "https://quantummechanics.ucsd.edu/ph130a/130_notes/node477.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Frequenza%20dello%20Zitterbewegung",
+  "lab": "/dirac/zitterbewegung"
+ },
+ {
+  "key": "formula/momento-magnetico-dell-elettrone/1",
+  "kind": "FORMULA",
+  "node": "formula:momento-magnetico-dell-elettrone",
+  "heading": "Formula: Momento magnetico dell’elettrone",
+  "body": "$$\\boldsymbol\\mu = -g\\,\\frac{e}{2m}\\,\\mathbf S,\\quad g = 2$$\nSimboli: $\\mu$ momento magnetico (J · T⁻¹); $e$ carica elementare (C); $m$ massa (kg); $S$ spin (J · s).",
+  "sources": [
+   {
+    "title": "Branson, Quantum Physics, UC San Diego: limite non relativistico",
+    "url": "https://quantummechanics.ucsd.edu/ph130a/130_notes/node482.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Momento%20magnetico%20dell%E2%80%99elettrone",
+  "lab": "/dirac/struttura-fine"
+ },
+ {
+  "key": "formula/costante-di-struttura-fine/1",
+  "kind": "FORMULA",
+  "node": "formula:costante-di-struttura-fine",
+  "heading": "Formula: Costante di struttura fine",
+  "body": "$$\\alpha = \\frac{e^2}{4\\pi\\varepsilon_0\\hbar c} \\simeq \\frac{1}{137{,}036}$$\nSimboli: $\\alpha$ costante di struttura fine (numero puro); $e$ carica elementare (C); $\\varepsilon_0$ costante dielettrica del vuoto (C² · N⁻¹ · m⁻²); $\\hbar$ costante di Planck ridotta (J · s); $c$ velocità della luce (m · s⁻¹).",
+  "sources": [
+   {
+    "title": "NIST, costanti CODATA 2022",
+    "url": "https://physics.nist.gov/cuu/pdf/wall_2022.pdf"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Costante%20di%20struttura%20fine",
+  "lab": "/dirac/struttura-fine"
+ },
+ {
+  "key": "formula/idrogeno-secondo-dirac/1",
+  "kind": "FORMULA",
+  "node": "formula:idrogeno-secondo-dirac",
+  "heading": "Formula: Idrogeno secondo Dirac",
+  "body": "$$E_{nj} = mc^2\\left[1+\\left(\\frac{Z\\alpha}{n-j-\\frac12+\\sqrt{(j+\\frac12)^2-Z^2\\alpha^2}}\\right)^2\\right]^{-1/2}$$\nSimboli: $E$ energia (J); $m$ massa (kg); $c$ velocità della luce (m · s⁻¹); $Z$ numero atomico (numero puro); $\\alpha$ costante di struttura fine (numero puro); $n$ numero quantico intero (numero puro).",
+  "sources": [
+   {
+    "title": "Branson, Quantum Physics, UC San Diego: Dirac per l’idrogeno",
+    "url": "https://quantummechanics.ucsd.edu/ph130a/130_notes/node501.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Idrogeno%20secondo%20Dirac",
+  "lab": "/dirac/struttura-fine"
+ },
+ {
+  "key": "formula/valore-medio-dell-energia/1",
+  "kind": "FORMULA",
+  "node": "formula:valore-medio-dell-energia",
+  "heading": "Formula: Valore medio dell’energia",
+  "body": "$$\\langle E\\rangle = \\int\\psi^*\\hat H\\psi\\,dx$$\nSimboli: $E$ energia (J); $\\psi$ funzione d’onda in una dimensione (m⁻¹ᐟ²); $x$ posizione (m).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 20: operatori (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/III_20.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Valore%20medio%20dell%E2%80%99energia",
+  "lab": "/notazione"
+ },
+ {
+  "key": "formula/commutatore-di-posizione-e-impulso/1",
+  "kind": "FORMULA",
+  "node": "formula:commutatore-di-posizione-e-impulso",
+  "heading": "Formula: Commutatore di posizione e impulso",
+  "body": "$$[\\hat x,\\hat p] = i\\hbar$$\nSimboli: $x$ posizione (m); $p$ impulso (kg · m · s⁻¹); $\\hbar$ costante di Planck ridotta (J · s).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 20: operatori (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/III_20.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Commutatore%20di%20posizione%20e%20impulso",
+  "lab": "/fondamenti/matematica"
+ },
+ {
+  "key": "formula/evoluzione-nel-tempo/1",
+  "kind": "FORMULA",
+  "node": "formula:evoluzione-nel-tempo",
+  "heading": "Formula: Evoluzione nel tempo",
+  "body": "$$|\\psi(t)\\rangle = e^{-i\\hat Ht/\\hbar}\\,|\\psi(0)\\rangle$$\nSimboli: $\\psi$ funzione d’onda in una dimensione (m⁻¹ᐟ²); $E$ energia (J); $t$ tempo (s); $\\hbar$ costante di Planck ridotta (J · s).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 8: matrice hamiltoniana (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/III_08.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Evoluzione%20nel%20tempo",
+  "lab": "/notazione"
+ },
+ {
+  "key": "formula/variazione-di-un-valore-medio/1",
+  "kind": "FORMULA",
+  "node": "formula:variazione-di-un-valore-medio",
+  "heading": "Formula: Variazione di un valore medio",
+  "body": "$$\\frac{d\\langle\\hat p\\rangle}{dt} = \\frac{i}{\\hbar}\\langle[\\hat H,\\hat p]\\rangle$$\nSimboli: $p$ impulso (kg · m · s⁻¹); $t$ tempo (s); $\\hbar$ costante di Planck ridotta (J · s); $E$ energia (J).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 20: operatori (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/III_20.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Variazione%20di%20un%20valore%20medio",
+  "lab": null
+ },
+ {
+  "key": "formula/da-posizione-a-impulso/1",
+  "kind": "FORMULA",
+  "node": "formula:da-posizione-a-impulso",
+  "heading": "Formula: Da posizione a impulso",
+  "body": "$$\\varphi(k) = \\frac{1}{\\sqrt{2\\pi}}\\int\\psi(x)\\,e^{-ikx}dx$$\nSimboli: $\\varphi(k)$ funzione d’onda negli impulsi (m¹ᐟ²); $\\psi$ funzione d’onda in una dimensione (m⁻¹ᐟ²); $x$ posizione (m); $k$ numero d’onda (m⁻¹).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 16: ampiezze e posizione (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/III_16.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Da%20posizione%20a%20impulso",
+  "lab": "/fondamenti/matematica"
+ },
+ {
+  "key": "formula/spin-un-mezzo/1",
+  "kind": "FORMULA",
+  "node": "formula:spin-un-mezzo",
+  "heading": "Formula: Spin un mezzo",
+  "body": "$$\\hat{\\mathbf S} = \\frac\\hbar2\\,\\boldsymbol\\sigma$$\nSimboli: $S$ spin (J · s); $\\hbar$ costante di Planck ridotta (J · s).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 11: matrici di Pauli (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/III_11.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Spin%20un%20mezzo",
+  "lab": "/notazione"
+ },
+ {
+  "key": "formula/momento-angolare-orbitale/1",
+  "kind": "FORMULA",
+  "node": "formula:momento-angolare-orbitale",
+  "heading": "Formula: Momento angolare orbitale",
+  "body": "$$L^2 = \\hbar^2\\,l(l+1)$$\nSimboli: $L$ momento angolare (J · s); $\\hbar$ costante di Planck ridotta (J · s); $l$ numero quantico orbitale (numero puro).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 18: momento angolare (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/III_18.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Momento%20angolare%20orbitale",
+  "lab": "/schrodinger/idrogeno"
+ },
+ {
+  "key": "formula/precessione-in-un-campo-magnetico/1",
+  "kind": "FORMULA",
+  "node": "formula:precessione-in-un-campo-magnetico",
+  "heading": "Formula: Precessione in un campo magnetico",
+  "body": "$$\\omega = \\gamma B$$\nSimboli: $\\omega$ pulsazione (s⁻¹); $\\gamma$ rapporto giromagnetico (s⁻¹ · T⁻¹); $B$ campo magnetico (T).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. II, cap. 35: risonanza magnetica (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/II_35.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Precessione%20in%20un%20campo%20magnetico",
+  "lab": "/approfondimenti/applicazioni"
+ },
+ {
+  "key": "formula/regola-di-born/1",
+  "kind": "FORMULA",
+  "node": "formula:regola-di-born",
+  "heading": "Formula: Regola di Born",
+  "body": "$$P(\\varphi) = |\\langle\\varphi|\\psi\\rangle|^2$$\nSimboli: $P$ probabilità (numero puro); $\\psi$ funzione d’onda in una dimensione (m⁻¹ᐟ²); $x$ posizione (m).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 3: ampiezze di probabilità (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/III_03.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Regola%20di%20Born",
+  "lab": "/notazione"
+ },
+ {
+  "key": "formula/limite-di-bell-chsh/1",
+  "kind": "FORMULA",
+  "node": "formula:limite-di-bell-chsh",
+  "heading": "Formula: Limite di Bell (CHSH)",
+  "body": "$$|S| \\leq 2,\\qquad |S|_{QM} \\leq 2\\sqrt2$$\nSimboli: $S$ combinazione di Bell (numero puro).",
+  "sources": [
+   {
+    "title": "Bertlmann, i premi Nobel 2022 e le disuguaglianze di Bell, arXiv 2302.03736",
+    "url": "https://arxiv.org/pdf/2302.03736"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Limite%20di%20Bell%20(CHSH)",
+  "lab": "/entanglement/bell"
+ },
+ {
+  "key": "formula/trasformata-di-fourier-quantistica/1",
+  "kind": "FORMULA",
+  "node": "formula:trasformata-di-fourier-quantistica",
+  "heading": "Formula: Trasformata di Fourier quantistica",
+  "body": "$$|j\\rangle \\to \\frac{1}{\\sqrt N}\\sum_k e^{2\\pi i jk/N}|k\\rangle$$\nSimboli: .",
+  "sources": [
+   {
+    "title": "Shor, algoritmo di fattorizzazione, arXiv quant-ph/9508027",
+    "url": "https://arxiv.org/abs/quant-ph/9508027"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Trasformata%20di%20Fourier%20quantistica",
+  "lab": "/computer/circuiti"
+ },
+ {
+  "key": "formula/periodo-e-fattori/1",
+  "kind": "FORMULA",
+  "node": "formula:periodo-e-fattori",
+  "heading": "Formula: Periodo e fattori",
+  "body": "$$a^r \\equiv 1 \\pmod N \\;\\Rightarrow\\; \\gcd(a^{r/2}\\pm1,\\,N)$$\nSimboli: .",
+  "sources": [
+   {
+    "title": "Shor, algoritmo di fattorizzazione, arXiv quant-ph/9508027",
+    "url": "https://arxiv.org/abs/quant-ph/9508027"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Periodo%20e%20fattori",
+  "lab": "/computer/shor"
+ },
+ {
+  "key": "formula/fattore-di-lorentz/1",
+  "kind": "FORMULA",
+  "node": "formula:fattore-di-lorentz",
+  "heading": "Formula: Fattore di Lorentz",
+  "body": "$$\\gamma = \\frac{1}{\\sqrt{1-v^2/c^2}}$$\nSimboli: $\\gamma$ fattore di Lorentz (numero puro); $v$ velocità (m · s⁻¹); $c$ velocità della luce (m · s⁻¹).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. I, cap. 15: relatività ristretta (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/I_15.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Fattore%20di%20Lorentz",
+  "lab": "/relativita/spaziotempo"
+ },
+ {
+  "key": "formula/trasformazione-del-tempo/1",
+  "kind": "FORMULA",
+  "node": "formula:trasformazione-del-tempo",
+  "heading": "Formula: Trasformazione del tempo",
+  "body": "$$t' = \\gamma\\left(t-\\frac{vx}{c^2}\\right)$$\nSimboli: $t$ tempo (s); $\\gamma$ fattore di Lorentz (numero puro); $v$ velocità (m · s⁻¹); $x$ posizione (m); $c$ velocità della luce (m · s⁻¹).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. I, cap. 15: relatività ristretta (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/I_15.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Trasformazione%20del%20tempo",
+  "lab": "/relativita/spaziotempo"
+ },
+ {
+  "key": "formula/trasformazione-dello-spazio/1",
+  "kind": "FORMULA",
+  "node": "formula:trasformazione-dello-spazio",
+  "heading": "Formula: Trasformazione dello spazio",
+  "body": "$$x' = \\gamma\\,(x-vt)$$\nSimboli: $x$ posizione (m); $\\gamma$ fattore di Lorentz (numero puro); $v$ velocità (m · s⁻¹); $t$ tempo (s).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. I, cap. 15: relatività ristretta (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/I_15.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Trasformazione%20dello%20spazio",
+  "lab": "/relativita/spaziotempo"
+ },
+ {
+  "key": "formula/somma-delle-velocita/1",
+  "kind": "FORMULA",
+  "node": "formula:somma-delle-velocita",
+  "heading": "Formula: Somma delle velocità",
+  "body": "$$w = \\frac{u+v}{1+uv/c^2}$$\nSimboli: $v$ velocità (m · s⁻¹); $c$ velocità della luce (m · s⁻¹).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. I, cap. 16: energia e impulso relativistici (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/I_16.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Somma%20delle%20velocit%C3%A0",
+  "lab": "/relativita/spaziotempo"
+ },
+ {
+  "key": "formula/intervallo/1",
+  "kind": "FORMULA",
+  "node": "formula:intervallo",
+  "heading": "Formula: Intervallo",
+  "body": "$$s^2 = c^2t^2 - x^2$$\nSimboli: $s$ intervallo (m); $c$ velocità della luce (m · s⁻¹); $t$ tempo (s); $x$ posizione (m).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. I, cap. 17: spazio-tempo (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/I_17.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Intervallo",
+  "lab": "/relativita/spaziotempo"
+ },
+ {
+  "key": "formula/dilatazione-del-tempo/1",
+  "kind": "FORMULA",
+  "node": "formula:dilatazione-del-tempo",
+  "heading": "Formula: Dilatazione del tempo",
+  "body": "$$\\tau = \\frac{t}{\\gamma}$$\nSimboli: $\\tau$ tempo proprio (s); $t$ tempo (s); $\\gamma$ fattore di Lorentz (numero puro).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. I, cap. 15: relatività ristretta (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/I_15.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Dilatazione%20del%20tempo",
+  "lab": "/relativita/orologi"
+ },
+ {
+  "key": "formula/energia-totale/1",
+  "kind": "FORMULA",
+  "node": "formula:energia-totale",
+  "heading": "Formula: Energia totale",
+  "body": "$$E = \\gamma mc^2$$\nSimboli: $E$ energia (J); $\\gamma$ fattore di Lorentz (numero puro); $m$ massa (kg); $c$ velocità della luce (m · s⁻¹).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. I, cap. 16: energia e impulso relativistici (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/I_16.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Energia%20totale",
+  "lab": "/dirac/energie"
+ },
+ {
+  "key": "formula/equazioni-di-einstein/1",
+  "kind": "FORMULA",
+  "node": "formula:equazioni-di-einstein",
+  "heading": "Formula: Equazioni di Einstein",
+  "body": "$$G_{\\mu\\nu} = \\frac{8\\pi G}{c^4}\\,T_{\\mu\\nu}$$\nSimboli: $G_{\\mu\\nu}$ tensore di Einstein (m⁻²); $G$ costante di gravitazione (N · m² · kg⁻²); $c$ velocità della luce (m · s⁻¹); $T_{\\mu\\nu}$ energia e impulso (Pa).",
+  "sources": [
+   {
+    "title": "Carroll, Lecture Notes on General Relativity",
+    "url": "https://arxiv.org/abs/gr-qc/9712019"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Equazioni%20di%20Einstein",
+  "lab": null
+ },
+ {
+  "key": "formula/orizzonte-di-un-buco-nero/1",
+  "kind": "FORMULA",
+  "node": "formula:orizzonte-di-un-buco-nero",
+  "heading": "Formula: Orizzonte di un buco nero",
+  "body": "$$r_s = \\frac{2GM}{c^2}$$\nSimboli: $r_s$ raggio dell’orizzonte (m); $G$ costante di gravitazione (N · m² · kg⁻²); $M$ massa del corpo centrale (kg); $c$ velocità della luce (m · s⁻¹).",
+  "sources": [
+   {
+    "title": "Carroll, Lecture Notes on General Relativity",
+    "url": "https://arxiv.org/abs/gr-qc/9712019"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Orizzonte%20di%20un%20buco%20nero",
+  "lab": "/relativita/orbite"
+ },
+ {
+  "key": "formula/tempo-in-un-campo-gravitazionale/1",
+  "kind": "FORMULA",
+  "node": "formula:tempo-in-un-campo-gravitazionale",
+  "heading": "Formula: Tempo in un campo gravitazionale",
+  "body": "$$\\tau = t\\,\\sqrt{1-\\frac{2GM}{rc^2}}$$\nSimboli: $\\tau$ tempo proprio (s); $t$ tempo (s); $G$ costante di gravitazione (N · m² · kg⁻²); $M$ massa del corpo centrale (kg); $r$ distanza dal centro (m); $c$ velocità della luce (m · s⁻¹).",
+  "sources": [
+   {
+    "title": "Carroll, Lecture Notes on General Relativity",
+    "url": "https://arxiv.org/abs/gr-qc/9712019"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Tempo%20in%20un%20campo%20gravitazionale",
+  "lab": "/relativita/orologi"
+ },
+ {
+  "key": "formula/avanzamento-del-perielio/1",
+  "kind": "FORMULA",
+  "node": "formula:avanzamento-del-perielio",
+  "heading": "Formula: Avanzamento del perielio",
+  "body": "$$\\theta = \\frac{6\\pi GM}{c^2a(1-e^2)}$$\nSimboli: $\\theta$ angolo (numero puro); $G$ costante di gravitazione (N · m² · kg⁻²); $M$ massa del corpo centrale (kg); $c$ velocità della luce (m · s⁻¹); $a$ semiasse maggiore (m); $e$ eccentricità (numero puro).",
+  "sources": [
+   {
+    "title": "Will, perielio di Mercurio, Physical Review Letters 2018",
+    "url": "https://link.aps.org/accepted/10.1103/PhysRevLett.120.191101"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Avanzamento%20del%20perielio",
+  "lab": "/relativita/verifiche"
+ },
+ {
+  "key": "formula/deviazione-della-luce/1",
+  "kind": "FORMULA",
+  "node": "formula:deviazione-della-luce",
+  "heading": "Formula: Deviazione della luce",
+  "body": "$$\\theta = \\frac{4GM}{c^2R}$$\nSimboli: $\\theta$ angolo (numero puro); $G$ costante di gravitazione (N · m² · kg⁻²); $M$ massa del corpo centrale (kg); $c$ velocità della luce (m · s⁻¹); $R$ distanza (m).",
+  "sources": [
+   {
+    "title": "L’eclissi del 1919 e la deviazione della luce, arXiv 1503.00920",
+    "url": "https://arxiv.org/pdf/1503.00920"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Deviazione%20della%20luce",
+  "lab": "/relativita/verifiche"
+ },
+ {
+  "key": "formula/energia-di-coulomb/1",
+  "kind": "FORMULA",
+  "node": "formula:energia-di-coulomb",
+  "heading": "Formula: Energia di Coulomb",
+  "body": "$$V = -\\frac{Ze^2}{4\\pi\\varepsilon_0r}$$\nSimboli: $V$ energia potenziale (J); $Z$ numero atomico (numero puro); $e$ carica elementare (C); $\\varepsilon_0$ costante dielettrica del vuoto (C² · N⁻¹ · m⁻²); $r$ distanza dal centro (m).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 19: idrogeno e tavola periodica (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/III_19.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Energia%20di%20Coulomb",
+  "lab": "/schrodinger/idrogeno"
+ },
+ {
+  "key": "formula/diffrazione-da-un-cristallo/1",
+  "kind": "FORMULA",
+  "node": "formula:diffrazione-da-un-cristallo",
+  "heading": "Formula: Diffrazione da un cristallo",
+  "body": "$$n\\lambda = 2d\\sin\\theta$$\nSimboli: $n$ numero quantico intero (numero puro); $\\lambda$ lunghezza d’onda (m); $d$ distanza (m); $\\theta$ angolo (numero puro).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 2: onde e particelle (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/III_02.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Diffrazione%20da%20un%20cristallo",
+  "lab": "/approfondimenti/esperimenti"
+ },
+ {
+  "key": "formula/distanza-minima-dal-nucleo/1",
+  "kind": "FORMULA",
+  "node": "formula:distanza-minima-dal-nucleo",
+  "heading": "Formula: Distanza minima dal nucleo",
+  "body": "$$d = \\frac{2Ze^2}{4\\pi\\varepsilon_0E}$$\nSimboli: $d$ distanza (m); $Z$ numero atomico (numero puro); $e$ carica elementare (C); $\\varepsilon_0$ costante dielettrica del vuoto (C² · N⁻¹ · m⁻²); $E$ energia (J).",
+  "sources": [
+   {
+    "title": "Fowler, Rutherford Scattering, University of Virginia",
+    "url": "https://galileo.phys.virginia.edu/classes/252/Rutherford_Scattering/Rutherford_Scattering.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Distanza%20minima%20dal%20nucleo",
+  "lab": "/approfondimenti/esperimenti"
+ },
+ {
+  "key": "formula/sovrapposizione-di-due-orbitali-1s/1",
+  "kind": "FORMULA",
+  "node": "formula:sovrapposizione-di-due-orbitali-1s",
+  "heading": "Formula: Sovrapposizione di due orbitali 1s",
+  "body": "$$S = e^{-R/a_0}\\left(1+\\frac{R}{a_0}+\\frac{R^2}{3a_0^2}\\right)$$\nSimboli: $S$ sovrapposizione (numero puro); $R$ distanza (m); $a_0$ raggio di Bohr (m).",
+  "sources": [
+   {
+    "title": "Branson, Quantum Physics, UC San Diego: lo ione H₂⁺",
+    "url": "https://quantummechanics.ucsd.edu/ph130a/130_notes/node398.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Sovrapposizione%20di%20due%20orbitali%201s",
+  "lab": "/fondamenti/chimica"
+ },
+ {
+  "key": "formula/popolazione-di-due-livelli/1",
+  "kind": "FORMULA",
+  "node": "formula:popolazione-di-due-livelli",
+  "heading": "Formula: Popolazione di due livelli",
+  "body": "$$\\frac{n_2}{n_1} = e^{-h\\nu/kT}$$\nSimboli: $h$ costante di Planck (J · s); $\\nu$ frequenza (Hz); $k$ costante di Boltzmann (J · K⁻¹); $T$ temperatura (K).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. I, cap. 42: applicazioni della teoria cinetica (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/I_42.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Popolazione%20di%20due%20livelli",
+  "lab": "/approfondimenti/applicazioni"
+ },
+ {
+  "key": "formula/portatori-in-un-semiconduttore/1",
+  "kind": "FORMULA",
+  "node": "formula:portatori-in-un-semiconduttore",
+  "heading": "Formula: Portatori in un semiconduttore",
+  "body": "$$n_e n_h = N_cN_v\\,e^{-E_g/kT}$$\nSimboli: $n_e$ elettroni per volume (m⁻³); $n_h$ lacune per volume (m⁻³); $N_c$ stati disponibili in conduzione (m⁻³); $N_v$ stati disponibili in valenza (m⁻³); $E_g$ intervallo tra le bande (J); $k$ costante di Boltzmann (J · K⁻¹); $T$ temperatura (K).",
+  "sources": [
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 14: semiconduttori (in inglese)",
+    "url": "https://www.feynmanlectures.caltech.edu/III_14.html"
+   }
+  ],
+  "link": "/approfondimenti/formulario?cerca=Portatori%20in%20un%20semiconduttore",
+  "lab": "/approfondimenti/applicazioni"
+ }
+]

@@ -1,6 +1,8 @@
 package it.meccanicaquantistica.config;
 
 import java.math.BigDecimal;
+import java.util.List;
+import java.util.Map;
 
 import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotNull;
@@ -12,21 +14,41 @@ import org.springframework.validation.annotation.Validated;
 
 @ConfigurationProperties(prefix = "app")
 @Validated
-public record AppProperties(@NotNull Ai ai, @NotNull Limits limits, @NotNull Bootstrap bootstrap, @NotNull Security security) {
+public record AppProperties(@NotNull Ai ai, @NotNull Limits limits, @NotNull Bootstrap bootstrap,
+                            @NotNull Security security, @NotNull External external) {
+
+    /** Dollari per milione di token. */
+    public record Price(@NotNull BigDecimal input, @NotNull BigDecimal output) {
+    }
+
+    public record External(boolean enabled, @NotNull List<String> allowedHosts) {
+    }
 
     /** Le chiavi restano nel backend: l'interfaccia sa solo se ci sono, mai quali sono. */
-    public record Ai(@Pattern(regexp = "anthropic|openai") String chatProvider, String anthropicApiKey, String openaiApiKey) {
+    public record Ai(@Pattern(regexp = "anthropic|openai") String chatProvider, String anthropicApiKey,
+                     String openaiApiKey, String anthropicModel, String openaiModel, String embeddingModel,
+                     String anthropicBaseUrl, String openaiBaseUrl, String anthropicThinking,
+                     String openaiReasoningEffort,
+                     @NotNull Map<String, Price> prices, @NotNull BigDecimal eurPerUsd) {
+
+        public boolean anthropicChat() {
+            return "anthropic".equals(chatProvider);
+        }
+
+        public String chatModel() {
+            return anthropicChat() ? anthropicModel : openaiModel;
+        }
 
         public boolean hasChatKey() {
-            return "anthropic".equals(chatProvider) ? present(anthropicApiKey) : hasOpenaiKey();
+            return anthropicChat() ? hasAnthropicKey() : hasOpenaiKey();
+        }
+
+        public boolean hasAnthropicKey() {
+            return anthropicApiKey != null && !anthropicApiKey.isBlank();
         }
 
         public boolean hasOpenaiKey() {
-            return present(openaiApiKey);
-        }
-
-        private static boolean present(String key) {
-            return key != null && !key.isBlank();
+            return openaiApiKey != null && !openaiApiKey.isBlank();
         }
 
         @Override

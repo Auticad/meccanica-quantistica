@@ -1,4 +1,4 @@
-import { lazy, useEffect, useState } from 'react'
+import { lazy, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import CalculatorBox from '../components/CalculatorBox'
 import Fold from '../components/Fold'
@@ -8,19 +8,16 @@ import { APPLICATIONS, EXPERIMENTS } from '../content/experiments'
 import { AREAS, FORMULAS, SYMBOLS, symbolsOf, unitText } from '../content/formulary'
 import { INTERPRETATIONS, MYTHS } from '../content/insights'
 import { SOURCES } from '../content/sources'
-import { matches } from '../text'
+import { matches, slugOf } from '../text'
 import LabsPage, { type LabEntry } from './LabsPage'
 
 const LabLink = ({ lab }: { lab: [string, string] }) => <Link to={lab[0]}>Laboratorio: {lab[1]}</Link>
 
 function Experiments() {
-  const asked = useSearchParams()[0].get('apri')
-  useEffect(() => { if (asked) document.getElementById(asked)?.scrollIntoView({ block: 'start' }) }, [asked])
   return (
     <div className="card">
       {EXPERIMENTS.map((x) => (
-        <div key={x.id} id={x.id}>
-          <Fold title={x.name} note={`${x.year}, ${x.who}`} group="esperimenti" open={asked === x.id || undefined}>
+        <Fold key={x.id} id={x.id} title={x.name} note={`${x.year}, ${x.who}`} group="esperimenti">
             <div className="reading">
               <p><strong>Domanda.</strong> {x.question}</p>
               <p><strong>Apparato.</strong> {x.setup}</p>
@@ -30,8 +27,7 @@ function Experiments() {
               {x.lab && <p className="mb-1"><LabLink lab={x.lab} /></p>}
               <Sources keys={x.sources} />
             </div>
-          </Fold>
-        </div>
+        </Fold>
       ))}
     </div>
   )
@@ -41,7 +37,7 @@ function Myths() {
   return (
     <div className="card">
       {MYTHS.map((m) => (
-        <Fold key={m.claim} title={`«${m.claim.replace(/\.$/, '')}»`} group="miti">
+        <Fold key={m.claim} id={slugOf(m.claim)} title={`«${m.claim.replace(/\.$/, '')}»`} group="miti">
           <div className="reading">
             <p><strong>{m.truth}</strong></p>
             <p>{m.why}</p>
@@ -76,7 +72,7 @@ function Applications() {
   return (
     <div className="card">
       {APPLICATIONS.map((a) => (
-        <Fold key={a.id} title={a.name} group="applicazioni">
+        <Fold key={a.id} id={a.id} title={a.name} group="applicazioni">
           <div className="reading">
             <Text>{a.idea}</Text>
             <Text>{a.how}</Text>
@@ -101,7 +97,7 @@ const FormulaRow = ({ f }: { f: (typeof FORMULAS)[number] }) => (
 
 /** Chiuso, il formulario mostra le aree; una ricerca mostra subito le formule trovate. */
 function Formulary() {
-  const [text, setText] = useState('')
+  const [text, setText] = useState(useSearchParams()[0].get('cerca') ?? '')
   const searching = text.trim() !== ''
   const found = FORMULAS.filter((f) => matches(text, [f.name, f.area, ...symbolsOf(f).map((k) => SYMBOLS[k][1])].join(' ')))
   return (

@@ -1,0 +1,91 @@
+slug: goedel
+year: 1949
+event: "Un universo che ruota e ammette ritorni nel passato"
+concepts: ["universo rotante", "viaggi nel tempo", "relatività generale", "incompletezza", "logica", "tempo", "cosmologia"]
+born: "28 aprile 1906, Brünn (oggi Brno)"
+death: "14 gennaio 1978, Princeton"
+places: "Brünn, Vienna, Princeton"
+nobel: null
+sections:
+  - kind: VITA
+    title: "Da Vienna a Princeton"
+    body: |-
+      Studia a Vienna e a venticinque anni pubblica i teoremi che cambiano la logica. Nel 1940 lascia l’Europa passando per la Russia e il Giappone e si stabilisce a Princeton.
+    sources: [mt-goedel]
+  - kind: VITA
+    title: "L’amicizia con Einstein"
+    body: |-
+      Negli anni Quaranta lui ed Einstein diventano amici stretti. Tornano a casa a piedi insieme, parlando di fisica e filosofia. È in quegli anni che Gödel si dedica alla relatività.
+    sources: [goedel-ias, mt-goedel]
+  - kind: CONTRIBUTO
+    title: "Un universo in rotazione"
+    body: |-
+      Nel 1949 trova una soluzione esatta delle equazioni di Einstein in cui tutta la materia ruota rispetto alle bussole inerziali locali:
+
+      $$ds^2 = a^2\left(dx_0^2-dx_1^2+\tfrac12e^{2x_1}dx_2^2-dx_3^2+2e^{x_1}dx_0\,dx_2\right)$$
+
+      La densità $\rho$ fissa tutto: $1/a^2 = 8\pi G\rho/c^2$, con una costante cosmologica negativa.
+    sources: [goedel-grg, goedel-ellis]
+  - kind: CONTRIBUTO
+    title: "Tornare nel passato"
+    body: |-
+      In questo universo i coni di luce si inclinano sempre più, allontanandosi da un punto. Oltre una certa distanza un viaggiatore può descrivere un cerchio e **ritrovarsi nel proprio passato**, senza mai superare la luce.
+
+      Per Gödel era un argomento filosofico: se le equazioni lo permettono, il tempo che scorre non può essere una proprietà fondamentale del mondo.
+    lab: /relativita/spaziotempo
+    sources: [goedel-monin, goedel-ellis]
+  - kind: CONTRIBUTO
+    title: "I teoremi di incompletezza"
+    body: |-
+      Nel 1931 dimostra che ogni teoria coerente, abbastanza ricca da contenere l’aritmetica e con assiomi elencabili da una procedura, lascia indecise alcune affermazioni. Non può nemmeno dimostrare da sola di essere coerente.
+    sources: [mt-goedel]
+  - kind: DISCUSSIONE
+    title: "Che cosa ha dato alla relatività"
+    body: |-
+      Non è un lavoro a quattro mani: la teoria è di Einstein, la soluzione è di Gödel. Quanto abbiano contato le loro conversazioni non è chiaro.
+
+      **Non è il nostro universo.** Il modello non si espande, mentre le galassie si allontanano. Il suo valore è un altro: mostra che le equazioni, da sole, non vietano i paradossi temporali, e ha aperto lo studio moderno della causalità.
+
+      I teoremi di incompletezza riguardano sistemi formali. Usarli per dire che la fisica non potrà mai essere completa, o che la mente supera le macchine, richiede ipotesi in più.
+    sources: [goedel-ellis, goedel-monin, mt-goedel]
+works:
+  - title: "Un esempio di un nuovo tipo di soluzioni cosmologiche delle equazioni di Einstein"
+    originalTitle: "An Example of a New Type of Cosmological Solutions of Einstein’s Field Equations of Gravitation"
+    dating: "1949, Reviews of Modern Physics"
+    summary: "Quattro pagine con la soluzione e le sue proprietà."
+    sources: [goedel-grg]
+  - title: "Universi rotanti nella teoria della relatività generale"
+    originalTitle: "Rotating Universes in General Relativity Theory"
+    dating: "1952, congresso internazionale dei matematici"
+    summary: "Modelli che ruotano e insieme si espandono, più vicini a quello reale."
+    sources: [goedel-grg]
+  - title: "Sulle proposizioni formalmente indecidibili dei Principia Mathematica e di sistemi affini"
+    originalTitle: "Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I"
+    dating: "1931"
+    summary: "I teoremi di incompletezza."
+    sources: [mt-goedel]
+relations:
+  - to: einstein
+    kind: RIPRENDE
+    description: "Risolve le sue equazioni in un caso che Einstein non aveva previsto."
+    sources: [goedel-ias]
+  - to: hilbert
+    kind: DISCUTE
+    description: "Mostra che il suo programma di fondare la matematica non è realizzabile nella forma sperata."
+    sources: [mt-goedel]
+  - to: von-neumann
+    kind: COLLABORA
+    description: "Von Neumann fu tra i primi a capire la portata dei teoremi."
+    sources: [goedel-ias]
+exercises:
+  - title: "Quanto dura un giro"
+    question: |-
+      La materia ruota con velocità angolare $\omega = \sqrt{4\pi G\rho}$. Con $\rho = 10^{-27}$ kg/m³, simile a quella dell’universo, quanto dura un giro?
+    answer: |-
+      $\omega \simeq 9{,}2\cdot10^{-19}$ rad/s, quindi un giro dura circa $2\cdot10^{11}$ anni: sedici volte l’età dell’universo. Una rotazione così lenta sarebbe difficile da notare.
+  - title: "La distanza che apre il passato"
+    question: |-
+      Per un cerchio attorno all’osservatore il termine in $d\varphi^2$ è proporzionale a $\sinh^4r-\sinh^2r$. Da quale $r$ il cerchio diventa un percorso nel tempo? La distanza è $2ar$, con $a \simeq 2{,}4\cdot10^{10}$ anni luce per la densità di prima.
+    answer: |-
+      Serve $\sinh r > 1$, cioè $r > \ln(1+\sqrt2) \simeq 0{,}88$. La distanza è circa 43 miliardi di anni luce: **nessuna macchina del tempo a portata di mano**.
+    lab: /relativita/spaziotempo

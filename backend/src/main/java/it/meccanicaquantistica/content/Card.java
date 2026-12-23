@@ -27,6 +27,7 @@ public record Card(String slug, Integer year, String event, List<String> concept
     public record Exercise(String title, String question, String answer, String lab) {
     }
 
+    /** Per i brani presi dalle pagine dell'app contano solo titolo, autore e indirizzo. */
     public record Source(String key, String title, String author, String url, String license, String accessed) {
     }
 }

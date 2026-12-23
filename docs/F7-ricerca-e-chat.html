@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F7: ricerca, chat, voce e tetti</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+html, body { background: #fff; }
+body { margin: 0; color: #1c1c1c; font: 16px/1.62 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
+.page { max-width: 860px; margin: 0 auto; padding: 40px 28px 72px; }
+.cover { border-bottom: 3px solid #e6a817; padding-bottom: 20px; margin-bottom: 24px; }
+.kicker, .meta { font-size: 13px; color: #5f5f5f; margin: 0; }
+h1 { font-size: 36px; line-height: 1.15; margin: 10px 0; color: #e6a817; }
+.subtitle { font-size: 18px; margin: 0 0 8px; }
+h2 { font-size: 25px; line-height: 1.25; color: #e6a817; margin: 46px 0 14px; }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+li { margin: 4px 0; }
+a { color: #8a6200; }
+.summary, .toc { background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 20px; margin: 0 0 24px; }
+.summary p { margin: 0; }
+.toc ol { margin: 4px 0 0; padding-left: 22px; }
+.toc a { color: #1c1c1c; text-decoration: none; }
+code { font-family: "IBM Plex Mono", Consolas, monospace; font-size: .88em; background: #f0ede8; color: #8b4513; padding: 1px 5px; border-radius: 3px; }
+.label { display: inline-block; background: #f5edd8; color: #5c4a14; font: 12px "IBM Plex Mono", Consolas, monospace; padding: 3px 10px; border-left: 3px solid #e6a817; }
+pre { margin: 0 0 18px; background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 16px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; }
+pre code { background: none; color: #000; padding: 0; font-size: inherit; }
+pre .k { color: #b8860b; font-weight: 600; }
+pre .s { color: #2e7d32; }
+pre .v { color: #6a1b9a; font-style: italic; }
+pre .c { color: #6a6a6a; font-style: italic; }
+pre .f { color: #1565c0; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 14.5px; }
+thead th { background: #e6a817; color: #1c1c1c; text-align: left; padding: 8px 10px; }
+td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
+.warn { background: #fff8e1; border-left: 3px solid #e6a817; padding: 12px 16px; margin: 0 0 18px; }
+.ok { background: #e8f5e9; border-left: 3px solid #2e7d32; padding: 12px 16px; margin: 0 0 18px; }
+@media print {
+  @page { size: A4; margin: 14mm 0; }
+  body { font-size: 11pt; }
+  .page { max-width: none; padding: 0 12mm; }
+  pre { white-space: pre-wrap; }
+  pre, table, .warn, .ok, .summary, .toc { break-inside: avoid; }
+}
+p code, li code { overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<div class="page">
+<header class="cover">
+<p class="kicker">Meccanica Quantistica</p>
+<h1>F7: ricerca, chat, voce e tetti</h1>
+<p class="subtitle">Fare domande all'app e poter controllare da dove viene la risposta.</p>
+<p class="meta">23 dicembre 2026</p>
+</header>
+
+<div class="summary"><p><strong>In sintesi.</strong> In alto ci sono due icone nuove: Cerca, gratuita, e Chat, che usa le tue chiavi. La chat risponde solo con i contenuti dell'app o di quattro siti ammessi, e cita il brano. I tetti sono controllati prima di ogni chiamata. Le risposte vere del modello vanno provate sul tuo PC: qui ho usato fornitori finti.</p></div>
+
+<nav class="toc"><strong>Indice</strong>
+<ol>
+<li><a href="#s1">Avvio e prime prove</a></li>
+<li><a href="#s2">Cerca</a></li>
+<li><a href="#s3">Chat</a></li>
+<li><a href="#s4">Che cosa succede a una domanda</a></li>
+<li><a href="#s5">Tetti e costi</a></li>
+<li><a href="#s6">Modificare i testi</a></li>
+<li><a href="#s7">Che cosa è stato provato</a></li>
+<li><a href="#s8">Limiti</a></li>
+</ol></nav>
+
+<h2 id="s1">1. Avvio e prime prove</h2>
+<pre>docker compose up -d --build</pre>
+<ol>
+<li>Apri <strong>Stato</strong> (l'ingranaggio). Le due chiavi devono risultare presenti e i brani pronti: 606 su 606. Il primo calcolo richiede qualche secondo.</li>
+<li>Nella stessa pagina premi <strong>Esegui</strong> accanto a Ricerca e a Controllo di tema.</li>
+<li>Fai una domanda in chat, prima normale e poi con «Con formule e passaggi».</li>
+</ol>
+<p>Se una chiave manca, laboratori, schede e Cerca funzionano lo stesso.</p>
+
+<h2 id="s2">2. Cerca</h2>
+<p>Cerca le parole in teoria, fondamenti, formule, esperimenti, falsi miti e schede. Il risultato apre la pagina nel punto giusto. Non usa le chiavi e non conta tra le domande. Funziona anche nella demo pubblica, con un metodo più semplice.</p>
+
+<h2 id="s3">3. Chat</h2>
+<table>
+<thead><tr><th>Funzione</th><th>Come si usa</th></tr></thead>
+<tbody>
+<tr><td>Livello</td><td>di base prevale l'intuizione; la casella aggiunge formule e passaggi</td></tr>
+<tr><td>Citazioni</td><td>il numero nel testo porta al brano usato e alla sua fonte</td></tr>
+<tr><td>Laboratori</td><td>sotto la risposta compaiono quelli collegati ai brani citati</td></tr>
+<tr><td>Voce</td><td>il microfono detta la domanda, in Chrome ed Edge</td></tr>
+<tr><td>Cronologia</td><td>le conversazioni si riaprono, si continuano e si eliminano</td></tr>
+<tr><td>Stampa</td><td>una risposta alla volta, con le fonti</td></tr>
+</tbody>
+</table>
+<div class="warn"><p><strong>Voce e riservatezza.</strong> In Chrome ed Edge l'audio passa dal servizio di riconoscimento del browser, quindi esce dal computer.</p></div>
+
+<h2 id="s4">4. Che cosa succede a una domanda</h2>
+<ol>
+<li><strong>Controllo.</strong> Una prima chiamata breve verifica che il tema sia adatto. I tentativi evidenti di aggirare le regole si fermano prima, senza costo.</li>
+<li><strong>Ricerca.</strong> Si scelgono sette brani, per significato e per parole.</li>
+<li><strong>Risposta.</strong> Il modello può usare solo quei brani e non deve calcolare numeri nuovi.</li>
+<li><strong>Siti ammessi.</strong> Solo se la base non basta: Wikipedia in italiano e in inglese, Stanford Encyclopedia, IEP. La risposta lo segnala.</li>
+<li><strong>Verifica.</strong> Le citazioni con un numero inesistente e i collegamenti scritti dal modello vengono tolti.</li>
+</ol>
+
+<h2 id="s5">5. Tetti e costi</h2>
+<table>
+<thead><tr><th>Tetto</th><th>Valore</th><th>Dove si cambia</th></tr></thead>
+<tbody>
+<tr><td>Spesa a settimana, da lunedì</td><td>3 €</td><td><code>WEEKLY_MAX_EUR</code> in <code>.env</code></td></tr>
+<tr><td>Domande al giorno</td><td>20</td><td><code>DAILY_MAX_REQUESTS</code> in <code>.env</code></td></tr>
+</tbody>
+</table>
+<p>Prima di ogni chiamata si prenota il costo massimo possibile. Se supera il tetto, la chiamata non parte. Ai prezzi configurati una domanda dovrebbe costare circa un millesimo di euro: è una stima, il valore reale è nella pagina Stato.</p>
+<p>Questi tetti sono separati da quelli di Best Philosophers: le due app insieme possono arrivare a 6 € a settimana.</p>
+<p>Dal 9 gennaio 2027, per passare a OpenAI, scrivi in <code>.env</code>:</p>
+<pre>CHAT_PROVIDER=openai</pre>
+
+<h2 id="s6">6. Modificare i testi</h2>
+<p>Le schede degli scienziati si indicizzano da sole. Teoria, esperimenti e formule stanno invece nel codice dell'interfaccia. Dopo averli modificati:</p>
+<pre>cd frontend
+npm run indice</pre>
+<p>Se te ne dimentichi, un test lo segnala.</p>
+
+<h2 id="s7">7. Che cosa è stato provato</h2>
+<table>
+<thead><tr><th>Prova</th><th>Esito</th></tr></thead>
+<tbody>
+<tr><td>Test del backend</td><td>25 superati</td></tr>
+<tr><td>Test di calcolo, ricerca e indice</td><td>48 superati</td></tr>
+<tr><td>Ricerca con le sole parole, 48 domande</td><td>41 riuscite, 85%</td></tr>
+<tr><td>Aggiornamento del database da V5 a V7</td><td>riuscito</td></tr>
+<tr><td>Quaranta richieste contemporanee contro il tetto</td><td>ne passano esattamente 20</td></tr>
+<tr><td>Chat, Cerca e Stato, a schermo largo e da telefono</td><td>nessun errore</td></tr>
+<tr><td>Risposte vere, embedding veri, dettatura, Docker</td><td><strong>da provare sul PC</strong></td></tr>
+</tbody>
+</table>
+
+<h2 id="s8">8. Limiti</h2>
+<ul>
+<li>Una citazione dice quale brano è stato usato, non garantisce che sia stato capito bene. Nei passaggi delicati apri il brano.</li>
+<li>Le 48 domande di prova le ho scritte io, conoscendo i contenuti: domande molto diverse possono andare peggio.</li>
+<li>Con le sole parole la ricerca fallisce sulle domande indirette, come «perché l'oro è giallo». Il significato dovrebbe recuperarne una parte, ma va misurato.</li>
+<li>La chat non accetta allegati, a differenza di Best Philosophers.</li>
+</ul>
+
+<h2>Prossimo passo</h2>
+<p>F8: quiz con spiegazioni e fonti, e mappa 3D dei concetti.</p>
+</div>
+</body>
+</html>

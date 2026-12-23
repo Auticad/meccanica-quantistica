@@ -74,3 +74,53 @@ export async function login(username: string, password: string): Promise<void> {
 export async function logout(): Promise<void> {
   await fetch('/api/auth/logout', { method: 'POST', credentials: 'same-origin', headers: { 'X-XSRF-TOKEN': xsrf() } })
 }
+
+export interface SseEvent {
+  event: string
+  data: string
+}
+
+/**
+ * Lettura di uno stream SSE con fetch. EventSource non e' usabile per la chat (richiede POST) e non permette
+ * di controllare gli header; con la sessione a cookie fetch funziona per entrambi i casi.
+ */
+export async function* sse(path: string, init: { method?: string; body?: unknown; signal?: AbortSignal } = {}): AsyncGenerator<SseEvent> {
+  const method = init.method ?? (init.body !== undefined ? 'POST' : 'GET')
+  const res = await fetch(path, {
+    method,
+    credentials: 'same-origin',
+    headers: { ...headers(method, init.body !== undefined), Accept: 'text/event-stream' },
+    body: init.body !== undefined ? JSON.stringify(init.body) : undefined,
+    signal: init.signal,
+  })
+  if (!res.ok) {
+    if (res.status === 401) window.dispatchEvent(new Event('auth:expired'))
+    throw await errorOf(res)
+  }
+  if (!res.body) return
+  const reader = res.body.getReader()
+  const decoder = new TextDecoder()
+  let buffer = ''
+  let event = 'message'
+  let data: string[] = []
+  for (;;) {
+    const { value, done } = await reader.read()
+    if (done) break
+    buffer += decoder.decode(value, { stream: true })
+    let nl: number
+    while ((nl = buffer.indexOf('\n')) >= 0) {
+      const line = buffer.slice(0, nl).replace(/\r$/, '')
+      buffer = buffer.slice(nl + 1)
+      if (line === '') {
+        if (data.length) yield { event, data: data.join('\n') }
+        event = 'message'
+        data = []
+      } else if (line.startsWith('event:')) {
+        event = line.slice(6).trim()
+      } else if (line.startsWith('data:')) {
+        data.push(line.slice(5).replace(/^ /, ''))
+      }
+    }
+  }
+  if (data.length) yield { event, data: data.join('\n') }
+}

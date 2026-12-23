@@ -3,6 +3,7 @@ import { DEMO } from './api'
 import { useAuth } from './auth'
 import Layout from './components/Layout'
 import Spinner from './components/Spinner'
+import ChatPage from './pages/ChatPage'
 import ComputerPage from './pages/ComputerPage'
 import DiracPage from './pages/DiracPage'
 import EntanglementPage from './pages/EntanglementPage'
@@ -15,6 +16,7 @@ import RelativityPage from './pages/RelativityPage'
 import ScientistPage from './pages/ScientistPage'
 import SchrodingerPage from './pages/SchrodingerPage'
 import ScientistsPage from './pages/ScientistsPage'
+import SearchPage from './pages/SearchPage'
 import StatusPage from './pages/StatusPage'
 import WavesPage from './pages/WavesPage'
 
@@ -37,6 +39,8 @@ export default function App() {
         <Route path="/approfondimenti/:lab?" element={<InsightsPage />} />
         <Route path="/scienziati" element={<ScientistsPage />} />
         <Route path="/scienziati/:slug" element={<ScientistPage />} />
+        <Route path="/cerca" element={<SearchPage />} />
+        <Route path="/chat/:id?" element={DEMO ? <Navigate to="/" replace /> : <ChatPage />} />
         <Route path="/stato" element={DEMO ? <Navigate to="/" replace /> : <StatusPage />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>

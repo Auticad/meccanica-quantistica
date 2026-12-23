@@ -1,4 +1,5 @@
 import type { Topic } from '../content/foundations'
+import { slugOf } from '../text'
 import Fold from './Fold'
 import Text from './Text'
 
@@ -7,7 +8,7 @@ export default function Topics({ topics }: { topics: Topic[] }) {
   return (
     <section className="card topics" aria-label="Argomenti">
       {topics.map((t) => (
-        <Fold key={t.title} title={t.title} group="argomenti">
+        <Fold key={t.title} id={slugOf(t.title)} title={t.title} group="argomenti">
           <div className="reading">
             <Text>{t.text}</Text>
             <div className="exercise">

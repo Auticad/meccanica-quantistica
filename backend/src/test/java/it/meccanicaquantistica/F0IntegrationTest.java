@@ -97,10 +97,10 @@ class F0IntegrationTest {
     }
 
     @Test
-    void quarantaquattroScienziatiConDiritti() throws Exception {
+    void quarantacinqueScienziatiConDiritti() throws Exception {
         login();
         JsonNode l = JSON.readTree(get("/api/scientists").body());
-        assertThat(l.size()).isEqualTo(44);
+        assertThat(l.size()).isEqualTo(45);
         assertThat(l.get(0).get("name").asString()).isEqualTo("Joseph Fourier");
         for (JsonNode p : l) {
             boolean protetto = p.get("rightsProtected").asBoolean();
