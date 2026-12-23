@@ -1,0 +1,63 @@
+slug: stern
+year: 1922
+event: "Lo spin si divide in due"
+concepts: ["spin", "Stern-Gerlach", "magnetismo", "fasci atomici", "misura", "momento magnetico"]
+born: "17 febbraio 1888, Sorau (oggi Żory, Polonia)"
+death: "17 agosto 1969, Berkeley"
+places: "Breslavia, Francoforte, Amburgo, Pittsburgh, Berkeley"
+nobel: "Fisica 1943, ritirato nel 1944"
+sections:
+  - kind: VITA
+    title: "Fasci di atomi"
+    body: |-
+      Dottore in chimica fisica, raggiunge Einstein a Praga. Inventa un metodo semplice e potente: atomi che volano in fila nel vuoto. Nel 1933, di famiglia ebraica, lascia Amburgo per gli Stati Uniti.
+    sources: [nobel-stern, nobel-stern-bio]
+  - kind: CONTRIBUTO
+    title: "L’esperimento"
+    body: |-
+      Con Walther Gerlach manda atomi d’argento in un campo magnetico non uniforme. Classicamente si aprirebbero a ventaglio. Si formano invece **due macchie**.
+
+      La cartolina con il risultato, spedita a Bohr, è una delle immagini simbolo dei quanti. Oggi l’apparato è l’esempio perfetto di misura su un qubit.
+    lab: /notazione
+    sources: [stern-pw, nobel-stern]
+  - kind: CONTRIBUTO
+    title: "Il protone sorprende"
+    body: |-
+      Nel 1933 misura il magnetismo del protone: è quasi il triplo di quanto preveda la teoria di Dirac. È il primo indizio che il protone non sia elementare. Il Nobel cita questo, non le due macchie.
+    sources: [nobel-stern]
+  - kind: DISCUSSIONE
+    title: "Il risultato giusto spiegato male"
+    body: |-
+      Stern e Gerlach credevano di confermare il modello di Bohr. Lo spin non era ancora stato proposto e lo stato dell’argento era diverso da come si pensava. Due errori portavano per caso allo stesso numero di macchie. La spiegazione corretta arrivò solo alcuni anni dopo.
+    sources: [stern-pw]
+works:
+  - title: "La prova sperimentale della quantizzazione della direzione nel campo magnetico"
+    originalTitle: "Der experimentelle Nachweis der Richtungsquantelung im Magnetfeld"
+    dating: "1922, con Walther Gerlach"
+    summary: "Il resoconto delle due macchie."
+    sources: [stern-pw]
+relations:
+  - to: bohr
+    kind: DISCUTE
+    description: "Voleva mettere alla prova una conseguenza del suo modello."
+    sources: [stern-pw]
+  - to: pauli
+    kind: ISPIRA
+    description: "Le matrici di Pauli descrivono proprio questi due risultati."
+    sources: [nobel-stern]
+  - to: einstein
+    kind: COLLABORA
+    description: "Suo collaboratore a Praga e Zurigo."
+    sources: [nobel-stern-bio]
+exercises:
+  - title: "Tre magneti in fila"
+    question: |-
+      Atomi con spin «su» lungo $z$ passano in un magnete lungo $x$. Tieni quelli «a destra» e mandali in un altro magnete lungo $z$. Quanti escono «giù»?
+    answer: |-
+      Metà passa il secondo e, di questi, metà esce «giù»: un quarto del totale. Erano tutti «su». **Misurare $x$ ha cancellato l’informazione su $z$.**
+    lab: /notazione
+  - title: "Quanto si separano"
+    question: |-
+      Forza $\mu_B\cdot dB/dz$ con $\mu_B = 9{,}27\cdot10^{-24}$ J/T e gradiente 1000 T/m, massa dell’argento $1{,}79\cdot10^{-25}$ kg, magnete lungo 3,5 cm, velocità 550 m/s. Quanto si sposta ciascun fascio?
+    answer: |-
+      $a \simeq 5{,}2\cdot10^4$ m/s², tempo $6{,}4\cdot10^{-5}$ s: circa 0,1 mm. Le macchie distano due decimi di millimetro.

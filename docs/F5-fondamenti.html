@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F5: fondamenti, esperimenti e formulario</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+html, body { background: #fff; }
+body { margin: 0; color: #1c1c1c; font: 16px/1.62 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
+.page { max-width: 860px; margin: 0 auto; padding: 40px 28px 72px; }
+.cover { border-bottom: 3px solid #e6a817; padding-bottom: 20px; margin-bottom: 24px; }
+.kicker, .meta { font-size: 13px; color: #5f5f5f; margin: 0; }
+h1 { font-size: 36px; line-height: 1.15; margin: 10px 0; color: #e6a817; }
+.subtitle { font-size: 18px; margin: 0 0 8px; }
+h2 { font-size: 25px; line-height: 1.25; color: #e6a817; margin: 46px 0 14px; }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+li { margin: 4px 0; }
+a { color: #8a6200; }
+.summary, .toc { background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 20px; margin: 0 0 24px; }
+.summary p { margin: 0; }
+.toc ol { margin: 4px 0 0; padding-left: 22px; }
+.toc a { color: #1c1c1c; text-decoration: none; }
+code { font-family: "IBM Plex Mono", Consolas, monospace; font-size: .88em; background: #f0ede8; color: #8b4513; padding: 1px 5px; border-radius: 3px; }
+.label { display: inline-block; background: #f5edd8; color: #5c4a14; font: 12px "IBM Plex Mono", Consolas, monospace; padding: 3px 10px; border-left: 3px solid #e6a817; }
+pre { margin: 0 0 18px; background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 16px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; }
+pre code { background: none; color: #000; padding: 0; font-size: inherit; }
+pre .k { color: #b8860b; font-weight: 600; }
+pre .s { color: #2e7d32; }
+pre .v { color: #6a1b9a; font-style: italic; }
+pre .c { color: #6a6a6a; font-style: italic; }
+pre .f { color: #1565c0; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 14.5px; }
+thead th { background: #e6a817; color: #1c1c1c; text-align: left; padding: 8px 10px; }
+td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
+.warn { background: #fff8e1; border-left: 3px solid #e6a817; padding: 12px 16px; margin: 0 0 18px; }
+.ok { background: #e8f5e9; border-left: 3px solid #2e7d32; padding: 12px 16px; margin: 0 0 18px; }
+@media print {
+  @page { size: A4; margin: 14mm 0; }
+  body { font-size: 11pt; }
+  .page { max-width: none; padding: 0 12mm; }
+  pre { white-space: pre-wrap; }
+  pre, table, .warn, .ok, .summary, .toc { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="cover">
+<p class="kicker">Meccanica Quantistica</p>
+<h1>F5: fondamenti, esperimenti e formulario</h1>
+<p class="subtitle">Matematica, fisica, chimica e ciò che serve per capire meglio.</p>
+<p class="meta">23 dicembre 2026</p>
+</header>
+
+<div class="summary"><p><strong>In sintesi.</strong> Due nuove pagine. <strong>Fondamenti</strong> raccoglie 21 argomenti con esercizio svolto e tre laboratori. <strong>Approfondimenti</strong> contiene otto esperimenti storici, nove falsi miti, cinque interpretazioni, tre applicazioni e un formulario di 58 formule. Ogni formula ha unità e fonte, e un test controlla che le dimensioni tornino.</p></div>
+
+<nav class="toc"><strong>Indice</strong>
+<ol>
+<li><a href="#s1">Fondamenti</a></li>
+<li><a href="#s2">Approfondimenti</a></li>
+<li><a href="#s3">Come si controlla il formulario</a></li>
+<li><a href="#s4">Quanto è preciso</a></li>
+<li><a href="#s5">Limiti</a></li>
+<li><a href="#s6">Fonti</a></li>
+</ol></nav>
+
+<h2 id="s1">1. Fondamenti</h2>
+<table>
+<thead><tr><th>Scheda</th><th>Argomenti</th><th>Laboratorio</th></tr></thead>
+<tbody>
+<tr><td>Matematica</td><td>numeri complessi, derivate, integrali, vettori, operatori, Fourier, probabilità, equazioni differenziali</td><td>serie di Fourier</td></tr>
+<tr><td>Fisica</td><td>hamiltoniana, onde, potenziale elettrico, quanti, indeterminazione, spin, particelle identiche</td><td>spettro di corpo nero, Planck contro la previsione classica</td></tr>
+<tr><td>Chimica</td><td>orbitali, tavola periodica, legame, ibridazione, spettri, carica efficace</td><td>legame di H₂⁺ e tavola periodica con le configurazioni</td></tr>
+</tbody>
+</table>
+
+<h2 id="s2">2. Approfondimenti</h2>
+<table>
+<thead><tr><th>Scheda</th><th>Contenuto</th></tr></thead>
+<tbody>
+<tr><td>Esperimenti storici</td><td>Young, Michelson e Morley, effetto fotoelettrico, Rutherford, Stern e Gerlach, Compton, Davisson e Germer, Aspect. Cinque hanno un calcolatore con i numeri dell’epoca.</td></tr>
+<tr><td>Falsi miti</td><td>dall'entanglement che comunica al telo elastico della gravità</td></tr>
+<tr><td>Interpretazioni</td><td>Copenaghen, molti mondi, de Broglie-Bohm, collasso oggettivo, relazionale, con punti di forza e difficoltà</td></tr>
+<tr><td>Applicazioni</td><td>laser, risonanza magnetica, chip, ciascuna con un calcolatore</td></tr>
+<tr><td>Formulario</td><td>ricerca per nome o grandezza, filtro per area, collegamento al laboratorio</td></tr>
+</tbody>
+</table>
+
+<h2 id="s3">3. Come si controlla il formulario</h2>
+<p>Ogni formula è scritta due volte: in LaTeX per la lettura e come prodotto di simboli per il controllo. Il test ricava le dimensioni dalle unità dei simboli e confronta i due membri.</p>
+<pre>left:  'E psi'
+right: ['hbar^2 m^-1 psi x^-2', 'V psi']</pre>
+<p>Controlla anche che gli argomenti di esponenziali e radici siano numeri puri. <strong>Non può trovare</strong> un fattore numerico sbagliato, come un 2 al posto di un 4, né garantisce che la versione in LaTeX coincida con quella di controllo.</p>
+<p>Per aggiungere una formula: una voce in <code>content/formulary.ts</code>, una fonte in <code>content/sources.ts</code>, poi <code>npm test</code>.</p>
+
+<h2 id="s4">4. Quanto è preciso</h2>
+<table>
+<thead><tr><th>Prova</th><th>Risultato</th></tr></thead>
+<tbody>
+<tr><td>Legame di H₂⁺ con orbitali 1s</td><td>1,76 eV a 2,49 a₀, come in letteratura</td></tr>
+<tr><td>Con orbitali adattati</td><td>2,35 eV a 2,00 a₀; il valore esatto è 2,79 eV</td></tr>
+<tr><td>Corpo nero</td><td>legge di Stefan e di Wien ritrovate entro un centomillesimo</td></tr>
+<tr><td>118 elementi</td><td>elettroni pari a Z, venti eccezioni alla regola</td></tr>
+<tr><td>Davisson e Germer, 54 V</td><td>50,9° calcolati, 50° osservati</td></tr>
+<tr><td>Michelson e Morley</td><td>0,40 frange attese</td></tr>
+<tr><td>33 collegamenti interni</td><td>tutti raggiungibili</td></tr>
+</tbody>
+</table>
+<p>I test del motore sono ora 44: <code>npm test</code> nella cartella <code>frontend</code>.</p>
+
+<h2 id="s5">5. Limiti</h2>
+<ul>
+<li>Gli esercizi sono 21 e di livello introduttivo: ripassano ciò che serve qui, non sostituiscono un manuale.</li>
+<li>Energie di estrazione dei metalli e dati dell'ossido di silicio sono valori tipici, senza fonte puntuale.</li>
+<li>Le configurazioni oltre l'elemento 103 sono previsioni.</li>
+<li>Il legame chimico è calcolato solo per un elettrone. Per molecole più grandi servono metodi numerici che l'app non ha.</li>
+</ul>
+
+<h2 id="s6">6. Fonti</h2>
+<p>L'elenco completo è in <code>frontend/src/content/sources.ts</code> e compare sotto ogni voce. Le principali sono Feynman, NIST CODATA 2022, UC San Diego, Nobel Prize e Stanford Encyclopedia of Philosophy, tutte in inglese.</p>
+<div class="warn"><strong>Da controllare.</strong> Ho verificato che le fonti trattino l'argomento, non ogni formula riga per riga. Alcuni indirizzi, come l'articolo di Shor su arXiv e il capitolo 35 del volume II di Feynman, sono inseriti senza averli aperti. I testi sono scritti con l'aiuto dell'AI e non rivisti da uno specialista.</div>
+
+<h2>Prossimo passo</h2>
+<p>F6: scienziati. Cinque schede pilota da approvare, poi le altre 39 e la linea del tempo.</p>
+</div>
+</body>
+</html>

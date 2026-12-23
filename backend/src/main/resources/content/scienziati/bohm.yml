@@ -1,0 +1,67 @@
+slug: bohm
+year: 1952
+event: "I quanti con le traiettorie"
+concepts: ["variabili nascoste", "traiettorie", "onda pilota", "non località", "Aharonov-Bohm", "potenziale quantistico"]
+born: "20 dicembre 1917, Wilkes-Barre (Pennsylvania)"
+death: "27 ottobre 1992, Londra"
+places: "Berkeley, Princeton, San Paolo, Haifa, Londra"
+nobel: null
+sections:
+  - kind: VITA
+    title: "L’esilio"
+    body: |-
+      Allievo di Oppenheimer, insegna a Princeton. Nel 1949 rifiuta di testimoniare contro i colleghi davanti alla commissione sulle attività antiamericane. È processato e assolto, ma perde il posto. Lavora in Brasile, Israele e infine a Londra.
+    sources: [bohm-pt, bohm-aip]
+  - kind: CONTRIBUTO
+    title: "Una teoria con le posizioni"
+    body: |-
+      Nel 1952 mostra che si può descrivere la meccanica quantistica con particelle che hanno **sempre** una posizione, guidate dalla funzione d’onda:
+
+      $$v = \frac\hbar m\,\mathrm{Im}\frac{\nabla\psi}{\psi}$$
+
+      Le previsioni sono le stesse. Il caso riflette solo la nostra ignoranza delle posizioni iniziali.
+    lab: /approfondimenti/interpretazioni
+    sources: [sep-bohm]
+  - kind: CONTRIBUTO
+    title: "L’effetto Aharonov-Bohm"
+    body: |-
+      Nel 1959, con Yakir Aharonov, prevede che un campo magnetico chiuso in un tubo sposti le frange di elettroni che gli passano **accanto**, dove il campo è nullo. L’effetto è stato osservato.
+    sources: [bohm-pt, bohm-fi]
+  - kind: DISCUSSIONE
+    title: "Ignorata, poi ripresa"
+    body: |-
+      La teoria fu accolta con freddezza, anche da Einstein, che la trovò troppo facile. Bell invece ne fu colpito: faceva ciò che si riteneva impossibile.
+
+      Il prezzo è esplicito: la velocità di una particella dipende all’istante da tutte le altre, anche lontane. Accordarla con la relatività resta difficile.
+    sources: [sep-bohm, mt-bell]
+works:
+  - title: "Una proposta di interpretazione della teoria quantistica in termini di variabili nascoste"
+    originalTitle: "A Suggested Interpretation of the Quantum Theory in Terms of \"Hidden\" Variables"
+    dating: "1952, due parti"
+    summary: "La teoria completa, compreso il problema della misura."
+    sources: [sep-bohm]
+relations:
+  - to: de-broglie
+    kind: RIPRENDE
+    description: "Ritrova e completa la sua onda pilota."
+    sources: [sep-bohm]
+  - to: bell
+    kind: ISPIRA
+    description: "Il suo esempio porta Bell a cercare che cosa sia davvero impossibile."
+    sources: [mt-bell]
+  - to: einstein
+    kind: DISCUTE
+    description: "Le discussioni a Princeton lo spingono a cercare un’alternativa."
+    sources: [bohm-pt]
+exercises:
+  - title: "Una particella ferma"
+    question: |-
+      Quanto è veloce, secondo la formula, una particella in un livello di energia di una buca, dove $\psi$ è reale?
+    answer: |-
+      Zero: la parte immaginaria di $\nabla\psi/\psi$ è nulla. L’elettrone sta fermo e l’energia è tutta nel potenziale quantistico. Un risultato strano, che non contraddice alcuna misura.
+    lab: /schrodinger/livelli
+  - title: "Un campo che non si tocca"
+    question: |-
+      La fase acquisita è $e\Phi/\hbar$. Quale flusso sposta le frange di mezzo passo?
+    answer: |-
+      Serve fase $\pi$: $\Phi = \pi\hbar/e = h/2e \simeq 2{,}07\cdot10^{-15}$ Wb. È lo stesso valore del quanto di flusso nei superconduttori.

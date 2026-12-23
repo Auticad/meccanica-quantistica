@@ -1,0 +1,68 @@
+slug: bohr
+year: 1913
+event: "L’atomo a livelli"
+concepts: ["atomo", "livelli di energia", "spettri", "complementarità", "Copenaghen", "principio di corrispondenza", "idrogeno"]
+born: "7 ottobre 1885, Copenaghen"
+death: "18 novembre 1962, Copenaghen"
+places: "Copenaghen, Manchester"
+nobel: "Fisica 1922"
+sections:
+  - kind: VITA
+    title: "Il centro di Copenaghen"
+    body: |-
+      Figlio di un fisiologo, cresce in una casa dove si discute di scienza. Lavora con Rutherford a Manchester. Dal 1921 il suo istituto a Copenaghen diventa il luogo d’incontro di chi costruisce la nuova teoria. Nel 1943, di origine ebraica per parte di madre, fugge dalla Danimarca occupata.
+    sources: [nobel-bohr]
+  - kind: CONTRIBUTO
+    title: "L’atomo di idrogeno"
+    body: |-
+      Postula che l’elettrone possa stare solo in certe orbite, in cui non irradia. La luce esce quando salta da una all’altra:
+
+      $$E_n = -\frac{13{,}6\ \mathrm{eV}}{n^2}, \qquad h\nu = E_m-E_n$$
+
+      Le righe dell’idrogeno, note da decenni, sono finalmente spiegate.
+    lab: /schrodinger/idrogeno
+    sources: [nobel-bohr]
+  - kind: CONTRIBUTO
+    title: "Corrispondenza e complementarità"
+    body: |-
+      Per orbite molto grandi i risultati quantistici devono coincidere con quelli classici: è il principio di **corrispondenza**. Nel 1927 aggiunge la **complementarità**: onda e particella sono descrizioni che si escludono, legate a esperimenti diversi, ed entrambe necessarie.
+    sources: [sep-copenaghen]
+  - kind: DISCUSSIONE
+    title: "Un modello sbagliato e prezioso"
+    body: |-
+      Le orbite non esistono, e il modello fallisce già con l’elio. Serviva però a trovare la strada.
+
+      Il confronto con Einstein durò trent’anni. Bohr difese la completezza della teoria, ma la sua prosa è spesso oscura: gli studiosi discutono ancora che cosa intendesse, e ciò che si chiama «interpretazione di Copenaghen» mescola idee sue e di altri.
+    sources: [sep-copenaghen, sep-epr]
+works:
+  - title: "Sulla costituzione di atomi e molecole"
+    originalTitle: "On the Constitution of Atoms and Molecules"
+    dating: "1913, tre parti"
+    summary: "La «trilogia» con cui l’atomo diventa quantistico."
+    sources: [nobel-bohr]
+relations:
+  - to: rutherford
+    kind: RIPRENDE
+    description: "Parte dal suo atomo con il nucleo."
+    sources: [nobel-storia]
+  - to: einstein
+    kind: DISCUTE
+    description: "Il dibattito sulla completezza della teoria."
+    sources: [sep-epr]
+  - to: heisenberg
+    kind: COLLABORA
+    description: "A Copenaghen discutono per mesi il significato dell’indeterminazione."
+    sources: [nobel-heisenberg]
+exercises:
+  - title: "Quando torna la fisica classica"
+    question: |-
+      Calcola la frequenza emessa nel salto da $n=100$ a $99$ e confrontala con quella dell’orbita, $2R/hn^3$ con $R = 13{,}6$ eV.
+    answer: |-
+      $6{,}68\cdot10^9$ Hz contro $6{,}58\cdot10^9$: l’1,5% di differenza. Per $n$ grande coincidono: è la corrispondenza.
+    lab: /schrodinger/idrogeno
+  - title: "Dimensioni di un atomo eccitato"
+    question: |-
+      Nel modello il raggio è $n^2a_0$. Quanto è grande un atomo con $n=100$?
+    answer: |-
+      $10^4\cdot0{,}0529$ nm $\simeq 0{,}53$ µm, quasi come un piccolo batterio. Questi atomi «di Rydberg» esistono e si usano nei computer quantistici.
+    lab: /schrodinger/idrogeno

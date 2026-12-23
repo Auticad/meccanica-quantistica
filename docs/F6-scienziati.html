@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F6: scienziati, ricerca e linea del tempo</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+html, body { background: #fff; }
+body { margin: 0; color: #1c1c1c; font: 16px/1.62 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
+.page { max-width: 860px; margin: 0 auto; padding: 40px 28px 72px; }
+.cover { border-bottom: 3px solid #e6a817; padding-bottom: 20px; margin-bottom: 24px; }
+.kicker, .meta { font-size: 13px; color: #5f5f5f; margin: 0; }
+h1 { font-size: 36px; line-height: 1.15; margin: 10px 0; color: #e6a817; }
+.subtitle { font-size: 18px; margin: 0 0 8px; }
+h2 { font-size: 25px; line-height: 1.25; color: #e6a817; margin: 46px 0 14px; }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+li { margin: 4px 0; }
+a { color: #8a6200; }
+.summary, .toc { background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 20px; margin: 0 0 24px; }
+.summary p { margin: 0; }
+.toc ol { margin: 4px 0 0; padding-left: 22px; }
+.toc a { color: #1c1c1c; text-decoration: none; }
+code { font-family: "IBM Plex Mono", Consolas, monospace; font-size: .88em; background: #f0ede8; color: #8b4513; padding: 1px 5px; border-radius: 3px; }
+.label { display: inline-block; background: #f5edd8; color: #5c4a14; font: 12px "IBM Plex Mono", Consolas, monospace; padding: 3px 10px; border-left: 3px solid #e6a817; }
+pre { margin: 0 0 18px; background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 16px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; }
+pre code { background: none; color: #000; padding: 0; font-size: inherit; }
+pre .k { color: #b8860b; font-weight: 600; }
+pre .s { color: #2e7d32; }
+pre .v { color: #6a1b9a; font-style: italic; }
+pre .c { color: #6a6a6a; font-style: italic; }
+pre .f { color: #1565c0; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 14.5px; }
+thead th { background: #e6a817; color: #1c1c1c; text-align: left; padding: 8px 10px; }
+td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
+.warn { background: #fff8e1; border-left: 3px solid #e6a817; padding: 12px 16px; margin: 0 0 18px; }
+.ok { background: #e8f5e9; border-left: 3px solid #2e7d32; padding: 12px 16px; margin: 0 0 18px; }
+@media print {
+  @page { size: A4; margin: 14mm 0; }
+  body { font-size: 11pt; }
+  .page { max-width: none; padding: 0 12mm; }
+  pre { white-space: pre-wrap; }
+  pre, table, .warn, .ok, .summary, .toc { break-inside: avoid; }
+}
+p code, li code { overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<div class="page">
+<header class="cover">
+<p class="kicker">Meccanica Quantistica</p>
+<h1>F6: scienziati, ricerca e linea del tempo</h1>
+<p class="subtitle">44 schede, elenchi chiusi e un modo rapido per trovare chi cerchi.</p>
+<p class="meta">23 dicembre 2026</p>
+</header>
+
+<div class="summary"><p><strong>In sintesi.</strong> Le 44 schede sono complete. Le pagine con molti elementi si aprono chiuse. Gli scienziati si cercano per nome o per concetto e una linea del tempo li unisce agli esperimenti. La fase F6 è conclusa.</p></div>
+
+<nav class="toc"><strong>Indice</strong>
+<ol>
+<li><a href="#s1">Aggiornare l'app</a></li>
+<li><a href="#s2">Cercare uno scienziato</a></li>
+<li><a href="#s3">Elenchi chiusi</a></li>
+<li><a href="#s4">Linea del tempo</a></li>
+<li><a href="#s5">Modificare una scheda</a></li>
+<li><a href="#s6">Che cosa è stato provato</a></li>
+<li><a href="#s7">Limiti</a></li>
+</ol></nav>
+
+<h2 id="s1">1. Aggiornare l'app</h2>
+<p>Dalla cartella del progetto:</p>
+<pre>docker compose up -d --build</pre>
+<p>Al primo avvio la migrazione <code>V5</code> aggiunge tre colonne e l'app importa le schede. I dati esistenti restano.</p>
+
+<h2 id="s2">2. Cercare uno scienziato</h2>
+<table>
+<thead><tr><th>Scrivi</th><th>Trovi</th></tr></thead>
+<tbody>
+<tr><td>poincare</td><td>Poincaré: accenti e maiuscole non contano</td></tr>
+<tr><td>buco nero</td><td>Schwarzschild, Chandrasekhar, Penrose, Hawking</td></tr>
+<tr><td>entanglement</td><td>Schrödinger, Bell, Aspect, Zeilinger, Clauser</td></tr>
+</tbody>
+</table>
+<p>Valgono nome, contributo, momento chiave e concetti. Con più parole devono esserci tutte. Sotto ogni risultato compare il concetto trovato. Tornando da una scheda ritrovi la ricerca.</p>
+
+<h2 id="s3">3. Elenchi chiusi</h2>
+<table>
+<thead><tr><th>Pagina</th><th>Che cosa vedi all'inizio</th></tr></thead>
+<tbody>
+<tr><td>Laboratori</td><td>5 argomenti</td></tr>
+<tr><td>Scienziati</td><td>le aree, con il numero di schede</td></tr>
+<tr><td>Teoria e Fondamenti</td><td>i titoli degli argomenti</td></tr>
+<tr><td>Esperimenti, Falsi miti, Applicazioni</td><td>un titolo per voce</td></tr>
+<tr><td>Formulario</td><td>le aree; una ricerca mostra subito le formule</td></tr>
+</tbody>
+</table>
+<p>Aprendo una voce si chiude la precedente. In stampa esce tutto.</p>
+
+<h2 id="s4">4. Linea del tempo</h2>
+<p>È in Approfondimenti. Ogni area ha la sua fascia, gli esperimenti sono arancioni. Scegliendo un nome leggi anno ed evento, con il collegamento alla scheda. Il periodo 1900–1940 è più largo perché è il più affollato: <strong>le distanze non sono proporzionali agli anni</strong>. L'anno è quello del contributo principale, una scelta editoriale.</p>
+
+<h2 id="s5">5. Modificare una scheda</h2>
+<p>I file sono in <code>backend/src/main/resources/content/scienziati/</code>. In cima ci sono tre campi nuovi, obbligatori:</p>
+<pre>slug: bose
+year: 1924
+event: "Contare particelle indistinguibili"
+concepts: ["bosoni", "statistica", "fotoni"]</pre>
+<p>Aggiungi un concetto alla lista e la ricerca lo trova. Dopo una modifica ricostruisci i contenitori: l'app reimporta solo i file cambiati.</p>
+
+<h2 id="s6">6. Che cosa è stato provato</h2>
+<table>
+<thead><tr><th>Prova</th><th>Esito</th></tr></thead>
+<tbody>
+<tr><td>Test del backend</td><td>12 superati</td></tr>
+<tr><td>Test di calcolo e ricerca</td><td>46 superati</td></tr>
+<tr><td>Aggiornamento di un database fermo a V4</td><td>riuscito, 44 schede importate</td></tr>
+<tr><td>Avvio senza modifiche</td><td>nessuna scheda reimportata</td></tr>
+<tr><td>Le 6 parti delle 44 schede, a schermo largo e da telefono</td><td>nessun errore</td></tr>
+<tr><td>Risultati numerici degli esercizi</td><td>i calcoli non immediati rifatti in Python</td></tr>
+<tr><td>Costruzione dei contenitori Docker</td><td><strong>da provare sul PC</strong></td></tr>
+</tbody>
+</table>
+
+<h2 id="s7">7. Limiti</h2>
+<ul>
+<li><strong>Fonti.</strong> Vengono soprattutto da MacTutor, Nobel Prize e Stanford Encyclopedia. Molte pagine sono state lette tramite estratti di ricerca, non per intero. Alcuni dettagli biografici noti vanno oltre ciò che ho potuto ricontrollare nella fonte citata.</li>
+<li><strong>Articoli originali.</strong> Sono citati, non riletti.</li>
+<li><strong>Brani.</strong> Solo Einstein, Minkowski e Poincaré. Per altri autori liberi da diritti non ho trovato un testo originale verificabile, quindi non ho inserito citazioni a memoria.</li>
+<li><strong>Revisione.</strong> I testi sono scritti dall'AI e non rivisti da uno specialista.</li>
+</ul>
+
+<h2>Prossimo passo</h2>
+<p>F7: ricerca in tutta l'app, chat con citazioni, voce e limiti di spesa.</p>
+</div>
+</body>
+</html>

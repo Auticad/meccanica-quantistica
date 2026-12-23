@@ -1,0 +1,71 @@
+slug: pauli
+year: 1925
+event: "Il principio di esclusione"
+concepts: ["esclusione", "spin", "fermioni", "matrici di Pauli", "neutrino", "tavola periodica"]
+born: "25 aprile 1900, Vienna"
+death: "15 dicembre 1958, Zurigo"
+places: "Vienna, Monaco, Amburgo, Zurigo, Princeton"
+nobel: "Fisica 1945"
+sections:
+  - kind: VITA
+    title: "La coscienza della fisica"
+    body: |-
+      A ventun anni scrive una rassegna sulla relatività che stupisce Einstein. È temuto per le critiche taglienti: di un lavoro confuso si racconta che disse che non era nemmeno sbagliato. Dal 1928 insegna a Zurigo. Discusse a lungo con Carl Gustav Jung di sogni e simboli.
+    sources: [nobel-pauli, mt-sommerfeld]
+  - kind: CONTRIBUTO
+    title: "Il principio di esclusione"
+    body: |-
+      Due elettroni non possono avere tutti i numeri quantici uguali. Da qui la struttura a gusci degli atomi, la **tavola periodica** e la solidità della materia. Serviva un quarto numero quantico a due valori: era lo spin, non ancora scoperto.
+    lab: /fondamenti/chimica
+    sources: [nobel-pauli]
+  - kind: CONTRIBUTO
+    title: "Le matrici dello spin"
+    body: |-
+      Nel 1927 descrive lo spin con tre matrici:
+
+      $$\sigma_x = \begin{pmatrix}0&1\\1&0\end{pmatrix},\quad \sigma_y = \begin{pmatrix}0&-i\\i&0\end{pmatrix},\quad \sigma_z = \begin{pmatrix}1&0\\0&-1\end{pmatrix}$$
+
+      Oggi sono le porte X, Y e Z dei computer quantistici.
+    lab: /notazione
+    sources: [nobel-pauli]
+  - kind: CONTRIBUTO
+    title: "Una particella invisibile"
+    body: |-
+      Nel 1930, per salvare la conservazione dell’energia nel decadimento beta, ipotizza una particella neutra quasi impossibile da rivelare: il **neutrino**. Fu trovata nel 1956.
+    sources: [nobel-pauli]
+  - kind: DISCUSSIONE
+    title: "Quando la critica sbaglia"
+    body: |-
+      Scoraggiò il giovane Kronig dal pubblicare l’idea dello spin, che altri proposero mesi dopo. Nel 1957 scommetteva che la natura non distinguesse destra e sinistra, e l’esperimento di Wu gli diede torto. Il rigore serve, ma non sostituisce la prova.
+    sources: [nobel-pauli, nist-wu]
+works:
+  - title: "Sulla connessione tra il completamento dei gruppi di elettroni e la struttura degli spettri"
+    originalTitle: "Über den Zusammenhang des Abschlusses der Elektronengruppen im Atom…"
+    dating: "1925"
+    summary: "L’articolo del principio di esclusione."
+    sources: [nobel-pauli]
+relations:
+  - to: sommerfeld
+    kind: RIPRENDE
+    description: "Suo maestro a Monaco."
+    sources: [mt-sommerfeld]
+  - to: dirac
+    kind: ISPIRA
+    description: "Dirac cerca un’equazione da cui le sue matrici escano da sole."
+    sources: [nobel-pauli]
+  - to: fermi
+    kind: ISPIRA
+    description: "Fermi usa l’esclusione per la statistica e il neutrino per il decadimento beta."
+    sources: [nobel-fermi]
+exercises:
+  - title: "Scambiare due elettroni"
+    question: |-
+      Scrivi uno stato antisimmetrico di due elettroni negli stati $a$ e $b$. Che cosa succede se $a = b$?
+    answer: |-
+      $\tfrac{1}{\sqrt2}[a(1)b(2)-b(1)a(2)]$. Con $a=b$ è zero: lo stato non esiste. L’esclusione non è una forza, è una proprietà dello scambio.
+  - title: "L’algebra dello spin"
+    question: |-
+      Calcola $\sigma_x\sigma_y$ e confrontalo con $\sigma_y\sigma_x$.
+    answer: |-
+      $\sigma_x\sigma_y = i\sigma_z$, $\sigma_y\sigma_x = -i\sigma_z$. Non commutano: conoscere lo spin lungo $x$ rende incerto quello lungo $y$.
+    lab: /notazione

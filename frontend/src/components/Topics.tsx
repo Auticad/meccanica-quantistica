@@ -1,0 +1,23 @@
+import type { Topic } from '../content/foundations'
+import Fold from './Fold'
+import Text from './Text'
+
+/** Argomenti da aprire uno alla volta, ciascuno con un esercizio e la soluzione. In stampa sono tutti aperti. */
+export default function Topics({ topics }: { topics: Topic[] }) {
+  return (
+    <section className="card topics" aria-label="Argomenti">
+      {topics.map((t) => (
+        <Fold key={t.title} title={t.title} group="argomenti">
+          <div className="reading">
+            <Text>{t.text}</Text>
+            <div className="exercise">
+              <h3>Esercizio</h3>
+              <Text>{t.ask}</Text>
+              <details><summary className="link-like">Soluzione</summary><Text>{t.answer}</Text></details>
+            </div>
+          </div>
+        </Fold>
+      ))}
+    </section>
+  )
+}

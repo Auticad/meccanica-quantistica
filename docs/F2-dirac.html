@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F2: Dirac e notazione bra-ket · Meccanica Quantistica</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+html, body { background: #fff; }
+body { margin: 0; color: #1c1c1c; font: 16px/1.62 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
+.page { max-width: 860px; margin: 0 auto; padding: 40px 28px 72px; }
+.cover { border-bottom: 3px solid #e6a817; padding-bottom: 20px; margin-bottom: 24px; }
+.kicker, .meta { font-size: 13px; color: #5f5f5f; margin: 0; }
+h1 { font-size: 36px; line-height: 1.15; margin: 10px 0; color: #e6a817; }
+.subtitle { font-size: 18px; margin: 0 0 8px; }
+h2 { font-size: 25px; line-height: 1.25; color: #e6a817; margin: 46px 0 14px; }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+li { margin: 4px 0; }
+a { color: #8a6200; }
+.summary, .toc { background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 20px; margin: 0 0 24px; }
+.summary p { margin: 0; }
+.toc ol { margin: 4px 0 0; padding-left: 22px; }
+.toc a { color: #1c1c1c; text-decoration: none; }
+code { font-family: "IBM Plex Mono", Consolas, monospace; font-size: .88em; background: #f0ede8; color: #8b4513; padding: 1px 5px; border-radius: 3px; }
+.label { display: inline-block; background: #f5edd8; color: #5c4a14; font: 12px "IBM Plex Mono", Consolas, monospace; padding: 3px 10px; border-left: 3px solid #e6a817; }
+pre { margin: 0 0 18px; background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 16px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; }
+pre code { background: none; color: #000; padding: 0; font-size: inherit; }
+pre .k { color: #b8860b; font-weight: 600; }
+pre .s { color: #2e7d32; }
+pre .v { color: #6a1b9a; font-style: italic; }
+pre .c { color: #6a6a6a; font-style: italic; }
+pre .f { color: #1565c0; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 14.5px; }
+thead th { background: #e6a817; color: #1c1c1c; text-align: left; padding: 8px 10px; }
+td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
+.warn { background: #fff8e1; border-left: 3px solid #e6a817; padding: 12px 16px; margin: 0 0 18px; }
+.ok { background: #e8f5e9; border-left: 3px solid #2e7d32; padding: 12px 16px; margin: 0 0 18px; }
+@media print {
+  @page { size: A4; margin: 14mm 0; }
+  body { font-size: 11pt; }
+  .page { max-width: none; padding: 0 12mm; }
+  pre { white-space: pre-wrap; }
+  pre, table, .warn, .ok, .summary, .toc { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="cover">
+<p class="kicker">Meccanica Quantistica</p>
+<h1>F2: Dirac e notazione bra-ket</h1>
+<p class="subtitle">Quattro laboratori sull'elettrone relativistico e un calcolatore per bra, ket e operatori.</p>
+<p class="meta">23 dicembre 2026</p>
+</header>
+
+<div class="summary"><p><strong>In sintesi.</strong> L'app risolve l'equazione di Dirac per un pacchetto libero, per un gradino di potenziale e per l'atomo a un elettrone. I livelli coincidono con la formula esatta entro una parte su dieci milioni, dall'idrogeno agli elementi più pesanti. Il calcolatore bra-ket mostra ogni espressione come simbolo, matrice e punto sulla sfera di Bloch.</p></div>
+
+<nav class="toc"><strong>Indice</strong>
+<ol>
+<li><a href="#s1">I laboratori</a></li>
+<li><a href="#s2">Scrivere nel calcolatore bra-ket</a></li>
+<li><a href="#s3">Il motore</a></li>
+<li><a href="#s4">Quanto è preciso</a></li>
+<li><a href="#s5">Il segno nel paradosso di Klein</a></li>
+<li><a href="#s6">Limiti</a></li>
+<li><a href="#s7">Riferimenti</a></li>
+</ol></nav>
+
+<h2 id="s1">1. I laboratori</h2>
+<table>
+<thead><tr><th>Laboratorio</th><th>Che cosa provare</th></tr></thead>
+<tbody>
+<tr><td>Energie e antiparticelle</td><td>Porta la massa a zero: l'intervallo vietato si chiude e le due superfici diventano coni.</td></tr>
+<tr><td>Zitterbewegung</td><td>Avvia con "velocità iniziale c", poi ripeti con "solo energia positiva": il tremolio sparisce.</td></tr>
+<tr><td>Paradosso di Klein</td><td>Con p = 1 alza il gradino da 0 a 4 mc²: il passaggio si azzera e poi ricompare. Allarga la salita a 6: si spegne quasi del tutto.</td></tr>
+<tr><td>Struttura fine</td><td>Con n = 2 porta Z da 1 a 92: la separazione passa da 45 µeV a circa 4,6 keV.</td></tr>
+<tr><td>Notazione di Dirac</td><td>Prova l'esempio <code>|0&gt; + &lt;0|</code>: il calcolatore spiega perché non ha senso.</td></tr>
+</tbody>
+</table>
+
+<h2 id="s2">2. Scrivere nel calcolatore bra-ket</h2>
+<table>
+<thead><tr><th>Elemento</th><th>Come si scrive</th></tr></thead>
+<tbody>
+<tr><td>Stati</td><td><code>|0&gt; |1&gt; |+&gt; |-&gt; |i&gt; |-i&gt;</code>, più qubit insieme: <code>|01&gt;</code></td></tr>
+<tr><td>Bra</td><td><code>&lt;0|</code>; prodotto interno <code>&lt;+|0&gt;</code></td></tr>
+<tr><td>Operatori</td><td><code>I X Y Z H S T</code>, aggiunto <code>S†</code> oppure <code>S&#x27;</code></td></tr>
+<tr><td>Prodotto tensoriale</td><td><code>X⊗Z</code>; per i ket basta <code>|0&gt;|1&gt;</code></td></tr>
+<tr><td>Numeri</td><td><code>√2</code>, <code>i</code>, <code>pi</code>, <code>exp(i*pi/4)</code></td></tr>
+</tbody>
+</table>
+<p>Il limite è di tre qubit. Il testo non viene mai eseguito come codice.</p>
+
+<h2 id="s3">3. Il motore</h2>
+<table>
+<thead><tr><th>File</th><th>Metodo</th></tr></thead>
+<tbody>
+<tr><td><code>dirac.ts</code></td><td>Pacchetto a due componenti: passo libero esatto con trasformata di Fourier, potenziale a mezzi passi. Gradino: formula esatta e strati sottili.</td></tr>
+<tr><td><code>diracAtom.ts</code></td><td>Livelli atomici: il sistema radiale si riduce a un angolo, integrato dal nucleo verso fuori e dall'infinito verso dentro.</td></tr>
+<tr><td><code>braket.ts</code></td><td>Lettura dell'espressione, matrici complesse, controllo dei tipi, scrittura in LaTeX.</td></tr>
+</tbody>
+</table>
+<p>Unità dei primi tre laboratori: energie in mc² (0,511 MeV), lunghezze in ħ/mc (386 fm), tempi in ħ/mc² (1,29·10⁻²¹ s).</p>
+
+<h2 id="s4">4. Quanto è preciso</h2>
+<table>
+<thead><tr><th>Caso</th><th>Risultato</th></tr></thead>
+<tbody>
+<tr><td>Livelli di Dirac, n fino a 4, Z = 1, 20, 80, 100</td><td>errore relativo sotto 10⁻⁷</td></tr>
+<tr><td>Struttura fine di n = 2 nell'idrogeno</td><td>10,95 GHz, come la formula</td></tr>
+<tr><td>Posizione media del pacchetto libero</td><td>scarto sotto 10⁻⁶ ħ/mc dalla formula</td></tr>
+<tr><td>Gradino di Klein nel tempo, 4 casi</td><td>scarto sotto mezzo punto percentuale</td></tr>
+<tr><td>Notazione bra-ket</td><td>26 identità note e 14 espressioni sbagliate</td></tr>
+</tbody>
+</table>
+<p>In tutto i test del motore sono 25: <code>npm test</code> nella cartella <code>frontend</code>.</p>
+
+<h2 id="s5">5. Il segno nel paradosso di Klein</h2>
+<p>Molti testi riportano una riflessione maggiore del 100%. Dipende da una scelta: oltre il gradino si prende un'onda con quantità di moto positiva. In quella zona, però, quantità di moto e velocità hanno segni opposti, quindi quell'onda <em>arriva</em> da destra.</p>
+<p>La simulazione non fa scelte di segno. Evolve il pacchetto, misura quanto passa e trova R + T = 1, in accordo con la formula che usa la velocità corretta.</p>
+<div class="warn"><strong>Limite fisico.</strong> Un campo così intenso crea coppie elettrone-positrone. L'equazione a una particella dà il coefficiente di passaggio, ma la descrizione completa richiede la teoria dei campi.</div>
+
+<h2 id="s6">6. Limiti</h2>
+<ul>
+<li>I laboratori sul moto sono in una dimensione: due componenti al posto di quattro, quindi senza spin. Lo spin entra nella struttura fine.</li>
+<li>Il nucleo è puntiforme e fermo. Mancano effetto Lamb e struttura iperfina.</li>
+<li>Un gradino perfettamente netto non si può rappresentare su una griglia: la salita minima è 0,4 ħ/mc. Accanto trovi il valore esatto per il gradino netto.</li>
+</ul>
+
+<h2 id="s7">7. Riferimenti</h2>
+<ul>
+<li>P. A. M. Dirac, <em>The Quantum Theory of the Electron</em>, Proc. R. Soc. A 117, 610 (1928).</li>
+<li>O. Klein, Z. Phys. 53, 157 (1929); F. Sauter, Z. Phys. 69, 742 (1931).</li>
+<li>W. E. Lamb, R. C. Retherford, Phys. Rev. 72, 241 (1947).</li>
+<li>R. Gerritsma e altri, <em>Quantum simulation of the Dirac equation</em>, Nature 463, 68 (2010).</li>
+<li>Costanti: CODATA, pubblicate dal NIST.</li>
+</ul>
+<div class="warn"><strong>Testi da rileggere.</strong> Le spiegazioni sono scritte con l'aiuto dell'AI e non riviste da uno specialista. I riferimenti sono citati a memoria: controllali prima di riportarli altrove.</div>
+
+<h2>Prossimo passo</h2>
+<p>F3: entanglement in 3D, stati di Bell, test CHSH e computer quantistico con QFT e Shor. Il calcolatore bra-ket legge già gli stati a due qubit.</p>
+</div>
+</body>
+</html>

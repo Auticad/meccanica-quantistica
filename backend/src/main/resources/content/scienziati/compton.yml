@@ -1,0 +1,61 @@
+slug: compton
+year: 1923
+event: "I fotoni urtano come biglie"
+concepts: ["fotone", "raggi X", "effetto Compton", "impulso", "dualismo", "urto"]
+born: "10 settembre 1892, Wooster (Ohio)"
+death: "15 marzo 1962, Berkeley"
+places: "Wooster, Princeton, St. Louis, Chicago"
+nobel: "Fisica 1927, con Charles Wilson"
+sections:
+  - kind: VITA
+    title: "Dai raggi X ai raggi cosmici"
+    body: |-
+      Figlio di un pastore e professore di filosofia. Dopo la scoperta che porta il suo nome organizza spedizioni in tutto il mondo per misurare i raggi cosmici. Durante la guerra dirige a Chicago il laboratorio in cui Fermi costruisce la prima pila atomica.
+    sources: [nobel-compton]
+  - kind: CONTRIBUTO
+    title: "L’effetto Compton"
+    body: |-
+      I raggi X diffusi dalla materia escono con lunghezza d’onda maggiore. Per un’onda è inspiegabile. Compton tratta la luce come una particella con energia $h\nu$ e impulso $h/\lambda$:
+
+      $$\lambda'-\lambda = \frac{h}{mc}(1-\cos\theta)$$
+
+      I dati seguono la formula. È una delle prove più dirette dell’esistenza dei **fotoni**.
+    lab: /approfondimenti/esperimenti
+    sources: [nobel-compton-fatti]
+  - kind: DISCUSSIONE
+    title: "Un’ultima resistenza"
+    body: |-
+      L’esperimento non convinse subito tutti. Bohr, pur di evitare i fotoni, propose nel 1924 che energia e impulso si conservassero solo in media. Gli esperimenti successivi lo smentirono: si conservano in ogni singolo urto.
+    sources: [planck-storia, mt-quanti]
+works:
+  - title: "Una teoria quantistica della diffusione dei raggi X da parte di elementi leggeri"
+    originalTitle: "A Quantum Theory of the Scattering of X-rays by Light Elements"
+    dating: "1923"
+    summary: "Teoria e misure insieme."
+    sources: [nobel-compton-fatti]
+relations:
+  - to: einstein
+    kind: RIPRENDE
+    description: "Dà ai quanti di luce anche un impulso misurato."
+    sources: [nobel-compton-fatti]
+  - to: fermi
+    kind: COLLABORA
+    description: "Dirige il laboratorio di Chicago della prima reazione a catena."
+    sources: [nobel-compton]
+  - to: bohr
+    kind: DISCUTE
+    description: "Bohr cercò una spiegazione senza fotoni, poi smentita."
+    sources: [planck-storia]
+exercises:
+  - title: "Rimbalzo all’indietro"
+    question: |-
+      Un fotone da 511 keV rimbalza a 180° su un elettrone fermo. Con quale energia torna?
+    answer: |-
+      $E' = \dfrac{E}{1+\frac{E}{mc^2}(1-\cos\theta)} = 511/3 \simeq 170$ keV. Gli altri 341 vanno all’elettrone.
+    lab: /approfondimenti/esperimenti
+  - title: "Perché non lo vediamo"
+    question: |-
+      Quanto cambia al massimo la lunghezza d’onda della luce verde, 550 nm?
+    answer: |-
+      Al massimo $2h/mc \simeq 4{,}85$ pm, meno di una parte su centomila. Con raggi X da 71 pm la stessa variazione è quasi il 7%.
+    lab: /approfondimenti/esperimenti

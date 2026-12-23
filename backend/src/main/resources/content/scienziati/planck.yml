@@ -1,0 +1,65 @@
+slug: planck
+year: 1900
+event: "L’energia si scambia a pacchetti"
+concepts: ["quanto", "costante di Planck", "corpo nero", "radiazione", "energia", "spettro"]
+born: "23 aprile 1858, Kiel"
+death: "4 ottobre 1947, Gottinga"
+places: "Kiel, Monaco, Berlino, Gottinga"
+nobel: "Fisica 1918, ritirato nel 1919"
+sections:
+  - kind: VITA
+    title: "Un rivoluzionario riluttante"
+    body: |-
+      A Monaco un professore gli sconsiglia la fisica, perché ormai c’è poco da scoprire. Dal 1889 insegna a Berlino. Quattro dei suoi cinque figli muoiono prima di lui: Karl in guerra nel 1916, le gemelle Margarete ed Emma di parto, Erwin ucciso nel 1945 perché sospettato di legami con l’attentato a Hitler. Durante il nazismo resta in Germania e cerca di tenere la politica lontana dalla scienza.
+    sources: [nobel-planck, mt-planck]
+  - kind: CONTRIBUTO
+    title: "Il quanto d’azione"
+    body: |-
+      Il 14 dicembre 1900 presenta una formula che riproduce lo spettro di un corpo caldo. Per ricavarla deve supporre che l’energia si scambi solo a pacchetti:
+
+      $$E = h\nu$$
+
+      La costante $h$ è minuscola, per questo non ce ne accorgiamo. Quel giorno è considerato la nascita della fisica quantistica.
+    lab: /fondamenti/fisica
+    sources: [nobel-planck, planck-1900]
+  - kind: CONTRIBUTO
+    title: "Unità senza uomini"
+    body: |-
+      Combinando $h$, $c$ e $G$ costruisce lunghezza, tempo e massa che non dipendono da alcuna scelta umana. Oggi indicano la scala a cui servirebbe una gravità quantistica.
+    sources: [planck-1900]
+  - kind: DISCUSSIONE
+    title: "Un atto di disperazione"
+    body: |-
+      Planck non pensava che la luce fosse fatta di particelle. Quantizzava gli scambi con la materia e vedeva l’ipotesi come un artificio di calcolo. Fu Einstein, nel 1905, a prenderla alla lettera. Per anni Planck cercò di riportare $h$ dentro la fisica classica, senza riuscirci.
+    sources: [mt-planck, planck-storia]
+works:
+  - title: "Sulla teoria della legge di distribuzione dell’energia nello spettro normale"
+    originalTitle: "Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum"
+    dating: "14 dicembre 1900"
+    summary: "La relazione con cui la costante h entra in fisica."
+    sources: [planck-1900]
+relations:
+  - to: boltzmann
+    kind: RIPRENDE
+    description: "Usa il suo conteggio degli stati, che prima aveva criticato."
+    sources: [planck-storia]
+  - to: einstein
+    kind: ISPIRA
+    description: "Dai quanti di scambio ai quanti di luce."
+    sources: [mt-quanti]
+  - to: bohr
+    kind: ISPIRA
+    description: "Bohr mette la costante h dentro l’atomo."
+    sources: [nobel-storia]
+exercises:
+  - title: "Oscillatori congelati"
+    question: |-
+      L’energia media di un oscillatore è $h\nu/(e^{h\nu/kT}-1)$. Per luce a 500 nm e $T = 5772$ K confrontala con il valore classico $kT$.
+    answer: |-
+      $x = h\nu/kT \simeq 4{,}99$. Il rapporto è $x/(e^x-1) \simeq 0{,}034$: solo il 3,4% del valore classico. Le frequenze alte non hanno energia sufficiente per un quanto. **Così sparisce la catastrofe ultravioletta.**
+    lab: /fondamenti/fisica
+  - title: "La scala di Planck"
+    question: |-
+      Calcola $l_P = \sqrt{\hbar G/c^3}$ e il tempo che la luce impiega a percorrerla.
+    answer: |-
+      $l_P \simeq 1{,}6\cdot10^{-35}$ m, $t_P \simeq 5{,}4\cdot10^{-44}$ s. Un protone è circa $10^{20}$ volte più grande.

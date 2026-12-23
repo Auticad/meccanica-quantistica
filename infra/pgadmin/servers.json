@@ -1,0 +1,14 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "Meccanica Quantistica",
+      "Group": "Servers",
+      "Host": "postgres",
+      "Port": 5432,
+      "MaintenanceDB": "meccanicaquantistica",
+      "Username": "meccanicaquantistica",
+      "SSLMode": "prefer",
+      "Comment": "La password e' nel file secrets/db_password"
+    }
+  }
+}

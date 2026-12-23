@@ -1,0 +1,73 @@
+slug: noether
+year: 1918
+event: "A ogni simmetria una legge di conservazione"
+concepts: ["simmetria", "conservazione", "energia", "impulso", "momento angolare", "algebra", "invarianza"]
+born: "23 marzo 1882, Erlangen"
+death: "14 aprile 1935, Bryn Mawr (Pennsylvania)"
+places: "Erlangen, Gottinga, Bryn Mawr"
+nobel: null
+sections:
+  - kind: VITA
+    title: "Senza stipendio"
+    body: |-
+      Studia a Erlangen quando le donne possono solo assistere alle lezioni. Lavora anni senza paga. Hilbert e Klein la chiamano a Gottinga nel 1915, ma la facoltà si oppone: per anni i suoi corsi sono annunciati a nome di Hilbert.
+    sources: [mt-noether]
+  - kind: VITA
+    title: "L’esilio"
+    body: |-
+      Nel 1933, perché ebrea, perde il diritto di insegnare. Si trasferisce al Bryn Mawr College, negli Stati Uniti, e muore due anni dopo in seguito a un’operazione.
+    sources: [mt-noether]
+  - kind: CONTRIBUTO
+    title: "Simmetrie e leggi"
+    body: |-
+      Il teorema dice che **a ogni simmetria continua corrisponde una grandezza conservata**.
+
+      - Le leggi non cambiano nel tempo: si conserva l’energia.
+      - Non cambiano da un luogo all’altro: si conserva l’impulso.
+      - Non dipendono dall’orientazione: si conserva il momento angolare.
+
+      In meccanica quantistica la stessa idea si scrive $[\hat H,\hat G] = 0$, dove $\hat G$ genera la simmetria.
+    lab: /fondamenti/fisica
+    sources: [mt-noether]
+  - kind: CONTRIBUTO
+    title: "L’algebra moderna"
+    body: |-
+      Tra i matematici è famosa soprattutto per altro: ha insegnato a studiare anelli e ideali attraverso le loro proprietà generali, senza lunghi calcoli. Molte strutture portano il suo nome.
+    sources: [mt-noether]
+  - kind: DISCUSSIONE
+    title: "Un teorema capito tardi"
+    body: |-
+      Per decenni i manuali di fisica lo citarono poco o senza il suo nome. Oggi guida la ricerca delle particelle: si parte da una simmetria e si scrive la teoria.
+
+      **Attenzione al verso.** Vale per simmetrie continue. Lo specchio, che è discreto, non dà una conservazione di questo tipo, e in effetti la parità può essere violata.
+    sources: [mt-noether]
+works:
+  - title: "Problemi variazionali invarianti"
+    originalTitle: "Invariante Variationsprobleme"
+    dating: "1918"
+    summary: "Contiene due teoremi. Il secondo chiarisce il ruolo dell’energia nella relatività generale."
+    sources: [mt-noether]
+relations:
+  - to: hilbert
+    kind: COLLABORA
+    description: "Risponde a un suo dubbio sulla conservazione dell’energia nella relatività generale."
+    sources: [mt-noether]
+  - to: einstein
+    kind: RIPRENDE
+    description: "Einstein lodò con Hilbert la profondità del suo modo di pensare matematico."
+    sources: [mt-noether]
+  - to: wu
+    kind: ISPIRA
+    description: "Le simmetrie diventano ipotesi da verificare: l’esperimento di Wu ne trova una violata."
+    sources: [nist-wu]
+exercises:
+  - title: "Che cosa si conserva"
+    question: |-
+      Un elettrone si muove in un campo che dipende da $x$ ma non da $y$, né dal tempo. Quali grandezze si conservano?
+    answer: |-
+      Il tempo non compare: si conserva l’energia. $y$ non compare: si conserva $p_y$. $p_x$ invece cambia, perché il campo distingue i punti lungo $x$.
+  - title: "La pattinatrice"
+    question: |-
+      Una pattinatrice raccoglie le braccia e dimezza il momento d’inerzia. Che cosa accade a velocità e energia di rotazione?
+    answer: |-
+      $L = I\omega$ si conserva, quindi $\omega$ raddoppia. $E = L^2/2I$ raddoppia anch’essa: l’energia in più viene dal lavoro dei muscoli.

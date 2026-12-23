@@ -1,0 +1,84 @@
+slug: bell
+year: 1964
+event: "Una disuguaglianza per le variabili nascoste"
+concepts: ["disuguaglianza di Bell", "entanglement", "località", "variabili nascoste", "CHSH", "correlazioni"]
+born: "28 luglio 1928, Belfast"
+death: "1 ottobre 1990, Ginevra"
+places: "Belfast, Harwell, Birmingham, Ginevra"
+nobel: null
+sections:
+  - kind: VITA
+    title: Da tecnico a teorico
+    body: |
+      Nasce a Belfast in una famiglia con pochi mezzi. Entra al dipartimento di fisica della Queen's University come tecnico e nel 1945 come studente. Si laurea con il massimo dei voti in fisica sperimentale nel 1948 e in fisica matematica nel 1949.
+
+      Lavora agli acceleratori in Inghilterra, dove conosce la fisica Mary Ross, che sposa nel 1954. Dal 1960 sono entrambi al CERN di Ginevra.
+    sources: [mt-bell]
+  - kind: VITA
+    title: Un mestiere e una passione
+    body: |
+      Al CERN il suo lavoro ufficiale sono le particelle. Con Roman Jackiw scopre nel 1969 l'**anomalia** che porta anche i loro nomi e quello di Adler, un risultato centrale della teoria dei campi.
+
+      Sui fondamenti dei quanti lavora in parallelo, quando per molti colleghi non era un tema serio. Muore all'improvviso nel 1990, trentadue anni prima del Nobel ad Aspect, Clauser e Zeilinger per gli esperimenti nati dal suo teorema.
+    sources: [mt-bell, bertlmann]
+  - kind: CONTRIBUTO
+    title: Il teorema
+    body: |
+      Einstein sospettava che le particelle portassero con sé istruzioni non viste. Si credeva che la differenza fosse solo filosofica. Nel 1964 Bell dimostra che **si può misurare**: se ogni risultato dipende solo da ciò che è locale, le correlazioni non possono superare un certo limite.
+
+      Nella forma di Clauser, Horne, Shimony e Holt, del 1969:
+
+      $$|S| \leq 2$$
+
+      La meccanica quantistica prevede fino a $2\sqrt2 \simeq 2{,}83$.
+    lab: /entanglement/bell
+    sources: [sep-bell]
+  - kind: CONTRIBUTO
+    title: Un errore in von Neumann
+    body: |
+      Dagli anni Trenta si citava una dimostrazione di von Neumann secondo cui le variabili nascoste erano impossibili. Ma nel 1952 Bohm ne aveva costruito un esempio. Bell trova l'ipotesi ingiustificata: von Neumann chiedeva alle variabili nascoste una regola che vale solo per le medie.
+
+      L'articolo fu scritto **prima** di quello del 1964, ma uscì nel 1966 per un disguido editoriale.
+    sources: [mt-bell, sep-bell]
+  - kind: DISCUSSIONE
+    title: Che cosa esclude davvero
+    body: |
+      Il teorema non dice che le variabili nascoste sono impossibili. Dice che, se esistono, non possono essere **locali**. La teoria di Bohm, che Bell ammirava, è esplicitamente non locale e resta in piedi.
+
+      Restano ipotesi aggiuntive: che le misure abbiano un solo esito e che la scelta degli strumenti sia libera. Chi rinuncia a una di queste arriva altrove, per esempio ai molti mondi.
+
+      E l'entanglement non trasmette messaggi: la violazione si vede solo confrontando i dati.
+    lab: /approfondimenti/interpretazioni
+    sources: [sep-bell, mt-bell]
+  - kind: DISCUSSIONE
+    title: Dalla carta al laboratorio
+    body: |
+      Freedman e Clauser fanno la prima prova nel 1972. Nel 1982 Aspect cambia gli strumenti durante il volo dei fotoni. Nel 2015 tre gruppi chiudono insieme le scappatoie principali. In tutti questi casi il limite di Bell è violato.
+    lab: /approfondimenti/esperimenti
+    sources: [sep-bell]
+works:
+  - title: Sul paradosso di Einstein, Podolsky e Rosen
+    originalTitle: On the Einstein Podolsky Rosen Paradox
+    dating: "1964, rivista Physics"
+    summary: Il teorema, in poche pagine, su una rivista che chiuse poco dopo.
+    sources: [sep-bell]
+  - title: Dicibile e indicibile in meccanica quantistica
+    originalTitle: Speakable and Unspeakable in Quantum Mechanics
+    dating: "1987, Cambridge University Press"
+    summary: La raccolta dei suoi scritti sui fondamenti. Molti sono accessibili anche a chi non è uno specialista.
+    sources: [mt-bell]
+relations:
+  - {to: einstein, kind: RIPRENDE, description: "Parte dall'argomento EPR e ne trae una conseguenza che Einstein non aveva visto.", sources: [sep-bell]}
+  - {to: bohm, kind: RIPRENDE, description: "L'articolo di Bohm del 1952 gli mostra possibile ciò che si riteneva impossibile.", sources: [mt-bell]}
+  - {to: von-neumann, kind: DISCUTE, description: "Mostra che la sua dimostrazione contro le variabili nascoste poggia su un'ipotesi non necessaria.", sources: [mt-bell]}
+  - {to: clauser, kind: ISPIRA, description: "Clauser trasforma il teorema in un esperimento fattibile e lo esegue con Freedman nel 1972.", sources: [bertlmann, sep-bell]}
+  - {to: aspect, kind: ISPIRA, description: "Gli esperimenti del 1982 affrontano l'obiezione che gli strumenti potessero comunicare.", sources: [sep-bell]}
+exercises:
+  - title: Il valore massimo
+    question: "Per due spin nello stato di singoletto $E(a,b) = -\\cos(a-b)$. Calcola $S = E(a,b)-E(a,b')+E(a',b)+E(a',b')$ con $a=0°$, $a'=90°$, $b=45°$, $b'=135°$."
+    answer: "$E(a,b) = -\\tfrac{\\sqrt2}2$, $E(a,b') = +\\tfrac{\\sqrt2}2$, $E(a',b) = -\\tfrac{\\sqrt2}2$, $E(a',b') = -\\tfrac{\\sqrt2}2$. Quindi $S = -2\\sqrt2 \\simeq -2{,}83$, oltre il limite di 2 in valore assoluto."
+    lab: /entanglement/bell
+  - title: Contare le istruzioni
+    question: "Ogni coppia porta istruzioni nascoste per tre angoli: 0°, 45° e 90°. Mostra che $P(0{,}90) \\leq P(0{,}45)+P(45{,}90)$, dove $P$ è la probabilità che le istruzioni per i due angoli siano diverse. Che cosa dice la teoria quantistica, con $P = \\sin^2(\\theta/2)$?"
+    answer: "Se le istruzioni per 0° e 90° differiscono, quella per 45° deve differire da almeno una delle due: da qui la disuguaglianza. La teoria quantistica dà $0{,}5$ a sinistra e $0{,}146+0{,}146 = 0{,}293$ a destra. **Nessun elenco di istruzioni può riuscirci.**"
+    lab: /entanglement/correlazioni

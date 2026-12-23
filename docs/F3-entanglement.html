@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F3: entanglement e computer quantistico · Meccanica Quantistica</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+html, body { background: #fff; }
+body { margin: 0; color: #1c1c1c; font: 16px/1.62 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
+.page { max-width: 860px; margin: 0 auto; padding: 40px 28px 72px; }
+.cover { border-bottom: 3px solid #e6a817; padding-bottom: 20px; margin-bottom: 24px; }
+.kicker, .meta { font-size: 13px; color: #5f5f5f; margin: 0; }
+h1 { font-size: 36px; line-height: 1.15; margin: 10px 0; color: #e6a817; }
+.subtitle { font-size: 18px; margin: 0 0 8px; }
+h2 { font-size: 25px; line-height: 1.25; color: #e6a817; margin: 46px 0 14px; }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+li { margin: 4px 0; }
+a { color: #8a6200; }
+.summary, .toc { background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 20px; margin: 0 0 24px; }
+.summary p { margin: 0; }
+.toc ol { margin: 4px 0 0; padding-left: 22px; }
+.toc a { color: #1c1c1c; text-decoration: none; }
+code { font-family: "IBM Plex Mono", Consolas, monospace; font-size: .88em; background: #f0ede8; color: #8b4513; padding: 1px 5px; border-radius: 3px; }
+.label { display: inline-block; background: #f5edd8; color: #5c4a14; font: 12px "IBM Plex Mono", Consolas, monospace; padding: 3px 10px; border-left: 3px solid #e6a817; }
+pre { margin: 0 0 18px; background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 16px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; }
+pre code { background: none; color: #000; padding: 0; font-size: inherit; }
+pre .k { color: #b8860b; font-weight: 600; }
+pre .s { color: #2e7d32; }
+pre .v { color: #6a1b9a; font-style: italic; }
+pre .c { color: #6a6a6a; font-style: italic; }
+pre .f { color: #1565c0; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 14.5px; }
+thead th { background: #e6a817; color: #1c1c1c; text-align: left; padding: 8px 10px; }
+td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
+.warn { background: #fff8e1; border-left: 3px solid #e6a817; padding: 12px 16px; margin: 0 0 18px; }
+.ok { background: #e8f5e9; border-left: 3px solid #2e7d32; padding: 12px 16px; margin: 0 0 18px; }
+@media print {
+  @page { size: A4; margin: 14mm 0; }
+  body { font-size: 11pt; }
+  .page { max-width: none; padding: 0 12mm; }
+  pre { white-space: pre-wrap; }
+  pre, table, .warn, .ok, .summary, .toc { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="cover">
+<p class="kicker">Meccanica Quantistica</p>
+<h1>F3: entanglement e computer quantistico</h1>
+<p class="subtitle">Correlazioni in 3D, test di Bell, circuiti e algoritmo di Shor.</p>
+<p class="meta">23 dicembre 2026</p>
+</header>
+
+<div class="summary"><p><strong>In sintesi.</strong> L'app mostra l'entanglement in 3D, lo mette alla prova con il test CHSH e lo usa in circuiti fino a 4 qubit. Il valore quantistico raggiunge 2√2 e non lo supera mai; il modello a istruzioni nascoste si ferma a 2. L'algoritmo di Shor fattorizza numeri fino a 35, un passaggio alla volta.</p></div>
+
+<nav class="toc"><strong>Indice</strong>
+<ol>
+<li><a href="#s1">I laboratori</a></li>
+<li><a href="#s2">Leggere il grafico dell'entanglement</a></li>
+<li><a href="#s3">Il motore</a></li>
+<li><a href="#s4">Quanto è preciso</a></li>
+<li><a href="#s5">Due errori trovati nelle prove</a></li>
+<li><a href="#s6">Limiti</a></li>
+<li><a href="#s7">Riferimenti</a></li>
+</ol></nav>
+
+<h2 id="s1">1. I laboratori</h2>
+<table>
+<thead><tr><th>Laboratorio</th><th>Che cosa provare</th></tr></thead>
+<tbody>
+<tr><td>Correlazioni in 3D</td><td>Gira la direzione di Alice: lo stato di Bob la segue, ma l'ultima riga della tabella, la media, non cambia mai.</td></tr>
+<tr><td>Test di Bell</td><td>Avvia con le coppie entangled, poi con le istruzioni nascoste: le prime superano 2, le seconde no.</td></tr>
+<tr><td>Circuiti</td><td>Scegli il teletrasporto e avanza una porta alla volta: la freccia di q0 riappare su q2.</td></tr>
+<tr><td>Algoritmo di Shor</td><td>Con N = 15 e base 7 premi Misura. Poi prova con N = 21 e base 4: il periodo è dispari e l'algoritmo non può riuscire.</td></tr>
+</tbody>
+</table>
+
+<h2 id="s2">2. Leggere il grafico dell'entanglement</h2>
+<p>Due frecce non bastano: in uno stato di Bell hanno lunghezza zero. L'informazione sta in ciò che succede a Bob <em>dopo</em> la misura di Alice. La superficie azzurra raccoglie tutti gli stati possibili di Bob.</p>
+<table>
+<thead><tr><th>Superficie</th><th>Significato</th></tr></thead>
+<tbody>
+<tr><td>Sfera intera</td><td>stato puro entangled</td></tr>
+<tr><td>Un punto</td><td>stato puro separabile: Alice non dice nulla su Bob</td></tr>
+<tr><td>Ellissoide più piccolo</td><td>c'è rumore; l'entanglement può esserci oppure no, lo dice la concorrenza</td></tr>
+</tbody>
+</table>
+
+<h2 id="s3">3. Il motore</h2>
+<table>
+<thead><tr><th>File</th><th>Metodo</th></tr></thead>
+<tbody>
+<tr><td><code>entangle.ts</code></td><td>Vettori ridotti, matrice di correlazione, concorrenza, CHSH e simulazione coppia per coppia.</td></tr>
+<tr><td><code>circuit.ts</code></td><td>Simulatore esatto: 2ⁿ ampiezze complesse, porte su uno e due qubit.</td></tr>
+<tr><td><code>shor.ts</code></td><td>Distribuzione esatta della misura, frazioni continue, fattori.</td></tr>
+</tbody>
+</table>
+
+<h2 id="s4">4. Quanto è preciso</h2>
+<table>
+<thead><tr><th>Prova</th><th>Risultato</th></tr></thead>
+<tbody>
+<tr><td>CHSH con gli angoli migliori</td><td>2√2</td></tr>
+<tr><td>CHSH con 200.000 scelte di angoli a caso</td><td>mai oltre 2√2; il modello nascosto mai oltre 2</td></tr>
+<tr><td>Nessun segnale verso Bob, 200 casi</td><td>media invariata entro 10⁻¹²</td></tr>
+<tr><td>Matrice di correlazione dei quattro stati di Bell</td><td>uguale al calcolo con le matrici</td></tr>
+<tr><td>QFT da 1 a 4 qubit, ogni ingresso</td><td>uguale alla trasformata discreta</td></tr>
+<tr><td>Shor su 15, 21, 33, 35, con tutte le basi ammesse</td><td>ogni fattore trovato è corretto</td></tr>
+</tbody>
+</table>
+<p>In tutto i test del motore sono 33: <code>npm test</code> nella cartella <code>frontend</code>. Durano circa un minuto.</p>
+
+<h2 id="s5">5. Due errori trovati nelle prove</h2>
+<p><strong>Picchi mancanti nel grafico di Shor.</strong> Con N = 35 e base 2 se ne vedevano 4 su 12. I calcoli erano giusti, ma il grafico saltava alcuni punti per alleggerire il disegno. Ora le serie con picchi isolati si disegnano per intero.</p>
+<p><strong>Una misura inutile contata come riuscita.</strong> Con k = 0 l'app provava comunque i primi multipli e trovava il periodo per tentativi, non grazie alla misura. Ora quel caso conta come fallito, come nell'algoritmo reale.</p>
+
+<h2 id="s6">6. Limiti</h2>
+<ul>
+<li>È una simulazione su un computer ordinario: non c'è alcun vantaggio quantistico. Ogni qubit in più raddoppia la memoria necessaria.</li>
+<li>Nel test di Bell gli esiti sono estratti dalle probabilità della teoria. L'app mostra che cosa prevede ciascun modello, non è una prova sperimentale.</li>
+<li>Il modello a istruzioni nascoste è uno dei tanti possibili. Che <em>nessun</em> modello locale superi 2 lo garantisce la dimostrazione nella scheda Derivazione.</li>
+<li>Le porte sono ideali, senza errori né rumore.</li>
+</ul>
+
+<h2 id="s7">7. Riferimenti</h2>
+<ul>
+<li>A. Einstein, B. Podolsky, N. Rosen, Phys. Rev. 47, 777 (1935).</li>
+<li>J. S. Bell, Physics 1, 195 (1964).</li>
+<li>J. Clauser, M. Horne, A. Shimony, R. Holt, Phys. Rev. Lett. 23, 880 (1969).</li>
+<li>A. Aspect, J. Dalibard, G. Roger, Phys. Rev. Lett. 49, 1804 (1982).</li>
+<li>P. Shor, SIAM J. Comput. 26, 1484 (1997).</li>
+<li>M. Nielsen, I. Chuang, <em>Quantum Computation and Quantum Information</em>, Cambridge University Press.</li>
+</ul>
+<div class="warn"><strong>Testi da rileggere.</strong> Le spiegazioni sono scritte con l'aiuto dell'AI e non riviste da uno specialista. I riferimenti e la stima sulle chiavi RSA sono citati a memoria: controllali prima di riportarli altrove.</div>
+
+<h2>Prossimo passo</h2>
+<p>F4: relatività ristretta e generale. Trasformazioni di Lorentz, diagrammi di Minkowski, orbite intorno a un buco nero, perielio di Mercurio e luce deflessa dal Sole.</p>
+</div>
+</body>
+</html>

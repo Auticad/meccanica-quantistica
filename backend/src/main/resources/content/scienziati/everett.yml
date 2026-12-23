@@ -1,0 +1,62 @@
+slug: everett
+year: 1957
+event: "Una funzione d’onda per tutto l’universo"
+concepts: ["molti mondi", "misura", "collasso", "funzione d’onda universale", "interpretazione", "decoerenza"]
+born: "11 novembre 1930, Washington"
+death: "19 luglio 1982, McLean (Virginia)"
+places: "Washington, Princeton"
+nobel: null
+sections:
+  - kind: VITA
+    title: "Una tesi e basta"
+    body: |-
+      Scrive la tesi a Princeton con John Wheeler, che la fa accorciare molto per non irritare Bohr. L’accoglienza è fredda. Lascia la fisica già nel 1956 per lavorare al Pentagono su strategie nucleari, poi fonda aziende di calcolo. Muore a 51 anni.
+    sources: [everett-aip, everett-aps]
+  - kind: CONTRIBUTO
+    title: "Niente collasso"
+    body: |-
+      Se la teoria vale per gli atomi, perché non per gli strumenti e gli osservatori? Everett toglie il collasso e lascia solo l’equazione di Schrödinger. Dopo una misura:
+
+      $$(a|0\rangle+b|1\rangle)\,|\text{pronto}\rangle \;\to\; a|0\rangle|\text{vede }0\rangle+b|1\rangle|\text{vede }1\rangle$$
+
+      Ogni osservatore vede un solo risultato, **relativo al proprio stato**.
+    lab: /approfondimenti/interpretazioni
+    sources: [sep-mondi, everett-aps]
+  - kind: DISCUSSIONE
+    title: "Il problema delle probabilità"
+    body: |-
+      Se tutto accade, che cosa vuol dire che un esito è più probabile? È l’obiezione più seria. Le risposte proposte, basate sulla simmetria o sulla teoria delle decisioni, non convincono tutti.
+
+      **Lui non parlò di molti mondi.** L’espressione è di Bryce DeWitt, che negli anni Settanta rese popolare l’idea. La decoerenza spiega perché i rami non si influenzano più, ma non dimostra che siano tutti reali.
+    sources: [sep-mondi]
+works:
+  - title: "Formulazione della meccanica quantistica in termini di stati relativi"
+    originalTitle: "\"Relative State\" Formulation of Quantum Mechanics"
+    dating: "1957"
+    summary: "La versione breve della tesi. Quella lunga uscì solo nel 1973."
+    sources: [everett-aps]
+relations:
+  - to: schrodinger
+    kind: RIPRENDE
+    description: "Prende la sua equazione alla lettera, sempre."
+    sources: [sep-mondi]
+  - to: bohr
+    kind: DISCUTE
+    description: "Rifiuta l’idea che gli strumenti vadano descritti in modo classico."
+    sources: [everett-aps]
+  - to: von-neumann
+    kind: DISCUTE
+    description: "Elimina il secondo dei suoi due processi, il salto della misura."
+    sources: [sep-mondi]
+exercises:
+  - title: "Contare i rami"
+    question: |-
+      Uno spin dà «su» con probabilità 0,8. Lo misuri due volte, su due copie. Quanti rami ci sono? Qual è il peso di «su, su»?
+    answer: |-
+      Quattro rami. Il peso è $0{,}64$, non $\tfrac14$. **Contare i rami non basta**: serve una ragione per dare loro i pesi di Born.
+  - title: "Stati relativi"
+    question: |-
+      Nella coppia $\tfrac{1}{\sqrt2}(|00\rangle+|11\rangle)$, quale stato ha il secondo qubit relativamente al primo in $|+\rangle$?
+    answer: |-
+      Proiettando il primo su $|+\rangle$ resta $\tfrac12(|0\rangle+|1\rangle)$, cioè $|+\rangle$. Lo stato di una parte ha senso solo rispetto all’altra.
+    lab: /entanglement/correlazioni

@@ -1,0 +1,70 @@
+slug: hamilton
+year: 1834
+event: "La dinamica scritta con l’energia"
+concepts: ["hamiltoniana", "energia", "azione", "meccanica classica", "quaternioni", "spin", "ottica"]
+born: "4 agosto 1805, Dublino"
+death: "2 settembre 1865, Dublino"
+places: "Dublino"
+nobel: null
+sections:
+  - kind: VITA
+    title: "Un professore ventunenne"
+    body: |-
+      Impara molte lingue da bambino e a ventuno anni, ancora studente, è nominato professore di astronomia al Trinity College di Dublino. Resta all’osservatorio di Dunsink tutta la vita, più matematico che astronomo.
+    sources: [mt-hamilton]
+  - kind: CONTRIBUTO
+    title: "La dinamica in due righe"
+    body: |-
+      Riscrive la meccanica di Newton con una sola funzione, l’energia $H(x,p)$:
+
+      $$\dot x = \frac{\partial H}{\partial p}, \qquad \dot p = -\frac{\partial H}{\partial x}$$
+
+      Un secolo dopo, quella funzione diventa l’operatore $\hat H$ che governa l’evoluzione di ogni sistema quantistico.
+    lab: /fondamenti/fisica
+    sources: [mt-hamilton]
+  - kind: CONTRIBUTO
+    title: "Raggi e onde"
+    body: |-
+      Prima della dinamica aveva studiato l’ottica, e notò che le due teorie hanno la stessa forma matematica. L’ottica dei raggi è il limite di quella ondulatoria.
+
+      Schrödinger si chiese: e se anche la meccanica dei corpi fosse il limite di una meccanica ondulatoria? L’analogia di Hamilton è nelle prime pagine dei suoi articoli del 1926.
+    sources: [mt-hamilton]
+  - kind: CONTRIBUTO
+    title: "I quaternioni"
+    body: |-
+      Il 16 ottobre 1843, passeggiando lungo un canale, trova una terna di unità immaginarie con $ij = k$ ma $ji = -k$. È la prima algebra in cui **l’ordine dei fattori conta**. Le matrici di Pauli per lo spin seguono le stesse regole.
+    lab: /notazione
+    sources: [mt-hamilton]
+  - kind: DISCUSSIONE
+    title: "Una fama a due velocità"
+    body: |-
+      Dedicò gli ultimi vent’anni ai quaternioni, convinto che avrebbero rivoluzionato la fisica. I contemporanei preferirono i vettori. Oggi servono per ruotare satelliti, robot e scene 3D. La sua eredità più grande resta però la funzione che considerava acquisita.
+    sources: [mt-hamilton]
+works:
+  - title: "Su un metodo generale in dinamica"
+    originalTitle: "On a General Method in Dynamics"
+    dating: "1834–1835"
+    summary: "I due saggi che introducono la formulazione hamiltoniana."
+    sources: [mt-hamilton]
+relations:
+  - to: schrodinger
+    kind: ISPIRA
+    description: "L’analogia tra ottica e meccanica guida la ricerca dell’equazione d’onda."
+    sources: [straumann]
+  - to: pauli
+    kind: ISPIRA
+    description: "Le matrici dello spin obbediscono all’algebra dei quaternioni."
+    sources: [mt-hamilton]
+exercises:
+  - title: "Un oscillatore"
+    question: |-
+      Con $H = \tfrac{p^2}{2m}+\tfrac12m\omega^2x^2$ scrivi le equazioni di Hamilton e mostra che $H$ non cambia nel tempo.
+    answer: |-
+      $\dot x = p/m$, $\dot p = -m\omega^2x$. Allora $\dot H = \tfrac{p\dot p}{m}+m\omega^2x\dot x = -\omega^2xp+\omega^2xp = 0$: l’energia si conserva.
+    lab: /fondamenti/fisica
+  - title: "Quaternioni e spin"
+    question: |-
+      Poni $i = -\mathrm i\sigma_x$, $j = -\mathrm i\sigma_y$, $k = -\mathrm i\sigma_z$, dove $\mathrm i$ è l’unità immaginaria. Verifica che $ij = k$, sapendo che $\sigma_x\sigma_y = \mathrm i\sigma_z$.
+    answer: |-
+      $ij = (-\mathrm i)^2\sigma_x\sigma_y = -\mathrm i\sigma_z = k$. Scambiando i fattori $\sigma_y\sigma_x = -\mathrm i\sigma_z$, quindi $ji = -k$.
+    lab: /notazione

@@ -1,0 +1,69 @@
+slug: von-neumann
+year: 1932
+event: "La meccanica quantistica diventa rigorosa"
+concepts: ["operatori", "misura", "collasso", "matrice densità", "entropia", "variabili nascoste", "computer"]
+born: "28 dicembre 1903, Budapest"
+death: "8 febbraio 1957, Washington"
+places: "Budapest, Berlino, Gottinga, Princeton"
+nobel: null
+sections:
+  - kind: VITA
+    title: "Da Budapest a Princeton"
+    body: |-
+      Bambino prodigio in una famiglia di banchieri, studia insieme chimica e matematica. Lavora con Hilbert a Gottinga e dal 1930 a Princeton. Durante la guerra partecipa al progetto della bomba atomica; poi contribuisce all’architettura dei primi computer.
+    sources: [mt-vonneumann]
+  - kind: CONTRIBUTO
+    title: "Un fondamento per i quanti"
+    body: |-
+      Mostra che onde e matrici sono due rappresentazioni dello stesso oggetto: vettori di uno spazio di Hilbert e operatori hermitiani su di esso. Gli stati, le grandezze e le probabilità hanno finalmente definizioni precise.
+    lab: /notazione
+    sources: [mt-vonneumann]
+  - kind: CONTRIBUTO
+    title: "La matrice densità"
+    body: |-
+      Per descrivere uno stato noto solo in parte introduce
+
+      $$\rho = \sum_ip_i\,|\psi_i\rangle\langle\psi_i|, \qquad S = -\mathrm{Tr}\,\rho\ln\rho$$
+
+      L’entropia $S$ è zero per uno stato puro. Applicata a metà di una coppia, misura quanto è **entangled**.
+    lab: /entanglement/correlazioni
+    sources: [mt-vonneumann]
+  - kind: DISCUSSIONE
+    title: "La misura e una dimostrazione sbagliata"
+    body: |-
+      Distingue due processi: l’evoluzione regolare e il salto della misura. Dove finisca l’uno e inizi l’altro resta una domanda aperta.
+
+      Nel libro c’è anche una prova che le variabili nascoste sono impossibili. Fu citata per trent’anni, benché Grete Hermann ne avesse visto il punto debole già nel 1935. Bell lo rese noto a tutti nel 1966.
+    sources: [mt-vonneumann, sep-bell]
+works:
+  - title: "Fondamenti matematici della meccanica quantistica"
+    originalTitle: "Mathematische Grundlagen der Quantenmechanik"
+    dating: "1932"
+    summary: "La formulazione rigorosa, ancora oggi alla base dei corsi avanzati."
+    sources: [mt-vonneumann]
+relations:
+  - to: hilbert
+    kind: RIPRENDE
+    description: "Usa gli spazi di Hilbert come palcoscenico della teoria."
+    sources: [mt-vonneumann]
+  - to: dirac
+    kind: DISCUTE
+    description: "Trovava comode ma non rigorose le funzioni usate da Dirac, e propose un’altra strada."
+    sources: [mt-vonneumann]
+  - to: shor
+    kind: ISPIRA
+    description: "Il qubit, come unità di informazione, si definisce attraverso la sua entropia."
+    sources: [sep-informazione]
+exercises:
+  - title: "Quanto è incerto"
+    question: |-
+      Uno stato è $|0\rangle$ con probabilità 0,8 e $|1\rangle$ con 0,2. Calcola l’entropia in bit e la purezza $\mathrm{Tr}\,\rho^2$.
+    answer: |-
+      $S = -0{,}8\log_20{,}8-0{,}2\log_20{,}2 \simeq 0{,}72$ bit. $\mathrm{Tr}\,\rho^2 = 0{,}64+0{,}04 = 0{,}68$. Uno stato puro darebbe 0 e 1.
+    lab: /entanglement/correlazioni
+  - title: "Metà di una coppia"
+    question: |-
+      Qual è la matrice densità di un solo qubit di $\tfrac{1}{\sqrt2}(|00\rangle+|11\rangle)$? E la sua entropia?
+    answer: |-
+      $\rho = \tfrac12|0\rangle\langle0|+\tfrac12|1\rangle\langle1|$, cioè metà dell’identità. L’entropia è 1 bit, il massimo. **Il tutto è noto perfettamente, la parte per niente.**
+    lab: /entanglement/correlazioni

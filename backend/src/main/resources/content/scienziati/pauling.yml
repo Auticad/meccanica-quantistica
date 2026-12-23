@@ -1,0 +1,64 @@
+slug: pauling
+year: 1931
+event: "Il legame chimico spiegato dai quanti"
+concepts: ["legame chimico", "ibridazione", "elettronegatività", "molecole", "proteine", "orbitali"]
+born: "28 febbraio 1901, Portland (Oregon)"
+death: "19 agosto 1994, Big Sur (California)"
+places: "Portland, Pasadena, Stanford"
+nobel: "Chimica 1954; Pace 1962"
+sections:
+  - kind: VITA
+    title: "Un chimico in Europa"
+    body: |-
+      Nel 1926 va in Europa a imparare la nuova meccanica da Sommerfeld, Bohr e Schrödinger e la porta nella chimica. Insegna al Caltech per quasi quarant’anni.
+    sources: [nobel-pauling, nobel-pauling-bio]
+  - kind: VITA
+    title: "La pace"
+    body: |-
+      Si batte contro i test nucleari nell’atmosfera; per questo gli Stati Uniti gli negano a lungo il passaporto. Il Nobel per la pace è datato 1962. È l’unica persona ad avere ricevuto due premi interi, non condivisi.
+    sources: [nobel-pauling-pace]
+  - kind: CONTRIBUTO
+    title: "La natura del legame"
+    body: |-
+      Mostra come gli orbitali si combinino in **ibridi** che puntano nella direzione dei legami. Spiega così il tetraedro del carbonio. Introduce l’elettronegatività, una scala di quanto ciascun atomo attira gli elettroni.
+    lab: /fondamenti/chimica
+    sources: [nobel-pauling, nobel-chimica-storia]
+  - kind: CONTRIBUTO
+    title: "Le molecole della vita"
+    body: |-
+      Nel 1951 descrive con Corey e Branson l’alfa elica, la struttura portante di molte proteine. Due anni prima aveva mostrato che l’anemia falciforme nasce da una molecola alterata: è l’inizio della medicina molecolare.
+    sources: [nobel-pauling]
+  - kind: DISCUSSIONE
+    title: "Grandi intuizioni e grandi errori"
+    body: |-
+      Nel 1953 propose un DNA a tre filamenti, sbagliato; poche settimane dopo Watson e Crick trovarono la doppia elica. Dagli anni Settanta sostenne che dosi altissime di vitamina C curassero raffreddore e tumori: gli studi clinici non lo hanno confermato.
+
+      Il suo metodo, il legame di valenza, è stato in gran parte superato nei calcoli dagli orbitali molecolari, ma resta il linguaggio quotidiano dei chimici.
+    sources: [nobel-chimica-storia, nobel-pauling]
+works:
+  - title: "La natura del legame chimico"
+    originalTitle: "The Nature of the Chemical Bond"
+    dating: "1939"
+    summary: "Uno dei libri più influenti nella storia della chimica."
+    sources: [nobel-chimica-storia]
+relations:
+  - to: schrodinger
+    kind: RIPRENDE
+    description: "Applica la sua equazione alle molecole."
+    sources: [nobel-pauling-bio]
+  - to: kohn
+    kind: DISCUTE
+    description: "Due strade diverse per calcolare le molecole."
+    sources: [nobel-chimica-storia]
+exercises:
+  - title: "Misurare l’attrazione"
+    question: |-
+      La differenza di elettronegatività è $\sqrt{D_{AB}-\tfrac12(D_{AA}+D_{BB})}$, con le energie di legame in eV. Calcolala per HF: $D_{HF} = 5{,}91$, $D_{HH} = 4{,}52$, $D_{FF} = 1{,}64$.
+    answer: |-
+      $\sqrt{5{,}91-3{,}08} \simeq 1{,}7$. Nella scala attuale la differenza è $4{,}0-2{,}2 = 1{,}8$: il legame è molto polare.
+    lab: /fondamenti/chimica
+  - title: "Un passo dell’elica"
+    question: |-
+      Nell’alfa elica ogni amminoacido avanza di 0,15 nm e servono 3,6 amminoacidi per un giro. Quanto è lungo il passo? E un’elica di 100 amminoacidi?
+    answer: |-
+      0,54 nm il passo, 15 nm l’elica intera. La stessa catena distesa sarebbe lunga più del doppio.

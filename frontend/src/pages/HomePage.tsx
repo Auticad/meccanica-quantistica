@@ -1,0 +1,65 @@
+import { IconChevronRight } from '@tabler/icons-react'
+import { Link } from 'react-router-dom'
+import Fold from '../components/Fold'
+import { Tex } from '../components/Text'
+
+const r = String.raw
+const GROUPS = [
+  { title: 'Onde e Schrödinger', note: 'Livelli, tunnel, doppia fenditura, idrogeno', items: [
+    { to: '/onde', name: 'Equazione delle onde', tex: r`\partial_t^2 u = c^2\,\partial_x^2 u`, about: 'Una corda classica e un pacchetto quantistico a confronto.' },
+    { to: '/schrodinger/livelli', name: 'Livelli di energia', tex: r`\hat H\psi = E\psi`, about: 'Buche, oscillatore, doppia buca e un potenziale scritto da te.' },
+    { to: '/schrodinger/tunnel', name: 'Effetto tunnel', tex: r`i\hbar\,\partial_t\Psi = \hat H\Psi`, about: 'Un pacchetto contro una barriera, con la probabilità di passare.' },
+    { to: '/schrodinger/fenditure', name: 'Doppia fenditura', tex: r`|\psi_1+\psi_2|^2`, about: 'L’interferenza in 3D e le frange sullo schermo.' },
+    { to: '/schrodinger/idrogeno', name: 'Atomo di idrogeno', tex: r`\psi_{nlm} = R_{nl}Y_{lm}`, about: 'Gli orbitali in 3D e la distanza dal nucleo.' },
+  ] },
+  { title: 'Dirac', note: 'Energie relativistiche, struttura fine, notazione', items: [
+    { to: '/dirac/energie', name: 'Energie e antiparticelle', tex: r`E = \pm\sqrt{p^2c^2+m^2c^4}`, about: 'Le due superfici di energia dell’equazione di Dirac, in 3D.' },
+    { to: '/dirac/zitterbewegung', name: 'Zitterbewegung', tex: r`\dot{\hat x} = c\,\sigma_x`, about: 'Un pacchetto relativistico che avanza tremando.' },
+    { to: '/dirac/klein', name: 'Paradosso di Klein', tex: r`V_0 > E + mc^2`, about: 'Un gradino altissimo che torna a lasciar passare l’elettrone.' },
+    { to: '/dirac/struttura-fine', name: 'Struttura fine', tex: r`E_{nj}`, about: 'I livelli dell’idrogeno secondo Dirac, dall’idrogeno all’uranio.' },
+    { to: '/notazione', name: 'Notazione di Dirac', tex: r`\langle\varphi|\hat A|\psi\rangle`, about: 'Un calcolatore per bra, ket e operatori, con la sfera di Bloch.' },
+  ] },
+  { title: 'Entanglement e computer', note: 'Bell, circuiti, algoritmo di Shor', items: [
+    { to: '/entanglement/correlazioni', name: 'Entanglement in 3D', tex: r`|\Phi^+\rangle = \tfrac{|00\rangle+|11\rangle}{\sqrt2}`, about: 'Alice misura e lo stato di Bob cambia, ma nessun segnale passa.' },
+    { to: '/entanglement/bell', name: 'Test di Bell', tex: r`|S| \leq 2`, about: 'Coppie entangled contro istruzioni nascoste, una misura alla volta.' },
+    { to: '/computer/circuiti', name: 'Circuiti quantistici', tex: r`\mathrm{CX}\,(H\otimes I)|00\rangle`, about: 'Bell, GHZ, teletrasporto, Grover, QFT e i tuoi circuiti fino a 4 qubit.' },
+    { to: '/computer/shor', name: 'Algoritmo di Shor', tex: r`a^r \equiv 1 \pmod N`, about: 'Dal periodo ai fattori, per numeri fino a 35.' },
+  ] },
+  { title: 'Relatività', note: 'Spazio-tempo, orologi, buco nero in 3D', items: [
+    { to: '/relativita/spaziotempo', name: 'Spazio-tempo', tex: r`s^2 = c^2t^2 - x^2`, about: 'Chi si muove può vedere due eventi in ordine opposto.' },
+    { to: '/relativita/orologi', name: 'Orologi', tex: r`\tau = t/\gamma`, about: 'Gemelli, muoni e i 38 microsecondi al giorno del GPS.' },
+    { to: '/relativita/orbite', name: 'Buco nero in 3D', tex: r`\ddot r = -\tfrac{1}{r^2}+\tfrac{L^2}{r^3}-\tfrac{3L^2}{r^4}`, about: 'Orbite a rosetta, caduta e luce che gira attorno al buco nero.' },
+    { to: '/relativita/verifiche', name: 'Verifiche classiche', tex: r`\Delta\varphi = \tfrac{6\pi GM}{c^2a(1-e^2)}`, about: 'Il perielio di Mercurio e la luce che sfiora il Sole.' },
+  ] },
+  { title: 'Per capire meglio', note: 'Fondamenti, esperimenti, formulario, linea del tempo', items: [
+    { to: '/fondamenti/matematica', name: 'Matematica', tex: r`\sum_k b_k\sin kx`, about: 'Otto argomenti con esercizi svolti e le serie di Fourier.' },
+    { to: '/fondamenti/fisica', name: 'Fisica', tex: r`E = h\nu`, about: 'Sette argomenti e lo spettro che fece nascere i quanti.' },
+    { to: '/fondamenti/chimica', name: 'Chimica', tex: r`\psi_A \pm \psi_B`, about: 'Il legame più semplice, la tavola periodica e sei argomenti.' },
+    { to: '/approfondimenti/tempo', name: 'Linea del tempo', tex: '', about: 'Due secoli di idee ed esperimenti, dal 1801 al 1997.' },
+    { to: '/approfondimenti/esperimenti', name: 'Esperimenti storici', tex: '', about: 'Otto esperimenti da Young ad Aspect, con i numeri da provare.' },
+    { to: '/approfondimenti/miti', name: 'Falsi miti', tex: '', about: 'Nove frasi che si sentono spesso, e perché non reggono.' },
+    { to: '/approfondimenti/interpretazioni', name: 'Interpretazioni', tex: '', about: 'Cinque modi di leggere la teoria, a confronto.' },
+    { to: '/approfondimenti/applicazioni', name: 'Applicazioni', tex: '', about: 'Laser, risonanza magnetica e chip.' },
+    { to: '/approfondimenti/formulario', name: 'Formulario', tex: '', about: 'Tutte le formule, con unità, fonte e laboratorio.' },
+  ] },
+]
+
+export default function HomePage() {
+  return (
+    <>
+      <h1 className="page-title">Laboratori</h1>
+      <p className="text-secondary mb-3">Apri un argomento, scegli un laboratorio e cambia i valori.</p>
+      <div className="card">
+        {GROUPS.map((g) => (
+          <Fold key={g.title} title={g.title} note={g.note} group="home">
+            <ul className="rows labs">
+              {g.items.map((s) => (
+                <li key={s.to}><Link to={s.to}><strong>{s.name}</strong><span className="row-thesis">{s.about}</span><span className="row-tex">{s.tex && <Tex>{s.tex}</Tex>}</span><IconChevronRight size={18} aria-hidden="true" /></Link></li>
+              ))}
+            </ul>
+          </Fold>
+        ))}
+      </div>
+    </>
+  )
+}

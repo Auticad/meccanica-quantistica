@@ -1,0 +1,68 @@
+slug: feynman
+year: 1948
+event: "Somma sui cammini e diagrammi"
+concepts: ["integrale sui cammini", "diagrammi di Feynman", "elettrodinamica quantistica", "campi", "computer quantistico", "interferenza"]
+born: "11 maggio 1918, New York"
+death: "15 febbraio 1988, Los Angeles"
+places: "New York, Princeton, Los Alamos, Ithaca, Pasadena"
+nobel: "Fisica 1965, con Sin-Itiro Tomonaga e Julian Schwinger"
+sections:
+  - kind: VITA
+    title: "Curiosità e bonghi"
+    body: |-
+      A Los Alamos dirige un gruppo di calcolo ed è noto per aprire le casseforti dei colleghi. Insegna a Cornell e al Caltech, dove tiene le lezioni raccolte in un manuale ancora letto. Nel 1986 mostra in diretta, con un bicchiere d’acqua ghiacciata, perché è esploso lo Space Shuttle Challenger.
+    sources: [nobel-feynman, flp]
+  - kind: CONTRIBUTO
+    title: "Tutti i cammini"
+    body: |-
+      Per andare da A a B una particella non segue una traiettoria. Si sommano le ampiezze di **tutti** i percorsi:
+
+      $$K = \sum_{\text{cammini}}e^{iS/\hbar}$$
+
+      Per i corpi grandi i percorsi strani si cancellano e resta quello classico. È una terza forma della meccanica quantistica, equivalente a onde e matrici. Lo spunto era in un articolo di Dirac del 1933.
+    lab: /schrodinger/fenditure
+    sources: [nobel-feynman]
+  - kind: CONTRIBUTO
+    title: "I diagrammi"
+    body: |-
+      Trasforma calcoli di pagine in piccoli disegni: linee per le particelle, vertici per gli scambi. Con questi l’elettrodinamica quantistica prevede il magnetismo dell’elettrone con una precisione straordinaria.
+    sources: [nobel-feynman]
+  - kind: DISCUSSIONE
+    title: "Che cosa non sono"
+    body: |-
+      I diagrammi non sono fotografie di ciò che accade: sono termini di una somma. Le «particelle virtuali» sono parte del calcolo.
+
+      La teoria richiede di sottrarre quantità infinite. Feynman stesso definì il procedimento un gioco di prestigio, pur avendo contribuito a inventarlo.
+    sources: [nobel-feynman]
+works:
+  - title: "Approccio spazio-temporale alla meccanica quantistica non relativistica"
+    originalTitle: "Space-Time Approach to Non-Relativistic Quantum Mechanics"
+    dating: "1948"
+    summary: "La somma sui cammini."
+    sources: [nobel-feynman]
+  - title: "La fisica di Feynman"
+    originalTitle: "The Feynman Lectures on Physics"
+    dating: "1963–1965"
+    summary: "Le lezioni del Caltech, consultabili gratuitamente in rete. Il terzo volume è dedicato ai quanti."
+    sources: [flp]
+relations:
+  - to: dirac
+    kind: RIPRENDE
+    description: "Sviluppa un’idea del suo articolo del 1933 sulla lagrangiana."
+    sources: [mt-dirac]
+  - to: shor
+    kind: ISPIRA
+    description: "Negli anni Ottanta propone di simulare la natura con macchine quantistiche."
+    sources: [sep-computer]
+exercises:
+  - title: "Perché una palla va dritta"
+    question: |-
+      Una biglia di 1 g percorre 1 m in 1 s. Quanto vale la fase $S/\hbar$, con $S = \tfrac12mv^2t$?
+    answer: |-
+      $5\cdot10^{-4}/1{,}05\cdot10^{-34} \simeq 5\cdot10^{30}$ radianti. Basta una deviazione minima per cambiarla di molti giri: i percorsi diversi da quello classico si annullano.
+  - title: "Il magnetismo dell’elettrone"
+    question: |-
+      Dirac prevede $g = 2$. Il primo diagramma aggiunge una frazione $\alpha/2\pi$. Quanto vale $g$?
+    answer: |-
+      $2(1+0{,}001161) \simeq 2{,}00232$. Il valore misurato è 2,002319…: già il primo passo dà sei cifre corrette.
+    lab: /dirac/struttura-fine

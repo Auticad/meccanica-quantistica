@@ -1,0 +1,67 @@
+slug: de-broglie
+year: 1924
+event: "A ogni particella un’onda"
+concepts: ["onda di materia", "lunghezza d’onda", "dualismo", "onda pilota", "elettroni", "interferenza"]
+born: "15 agosto 1892, Dieppe"
+death: "19 marzo 1987, Louveciennes"
+places: "Dieppe, Parigi"
+nobel: "Fisica 1929"
+sections:
+  - kind: VITA
+    title: "Il principe dalla storia alla fisica"
+    body: |-
+      Di famiglia nobile, si laurea prima in storia. Passa alla fisica anche grazie al fratello Maurice, che studia i raggi X in un laboratorio privato. Durante la guerra lavora alle trasmissioni radio sulla Torre Eiffel.
+    sources: [nobel-debroglie]
+  - kind: CONTRIBUTO
+    title: "Onde di materia"
+    body: |-
+      Einstein aveva mostrato che la luce, un’onda, si comporta anche da particella. De Broglie propone il contrario: ogni particella ha un’onda, con
+
+      $$\lambda = \frac{h}{p}$$
+
+      Le orbite di Bohr diventano comprensibili: sono quelle in cui l’onda si chiude su sé stessa. Nel 1927 gli esperimenti con gli elettroni confermano.
+    lab: /schrodinger/fenditure
+    sources: [nobel-debroglie, mt-quanti]
+  - kind: CONTRIBUTO
+    title: "L’onda pilota"
+    body: |-
+      Nel 1927 presenta una teoria in cui la particella ha sempre una posizione ed è guidata dalla sua onda. Criticato, la abbandona. Venticinque anni dopo Bohm la riscopre e la completa.
+    sources: [sep-bohm]
+  - kind: DISCUSSIONE
+    title: "Una tesi letta da Einstein"
+    body: |-
+      Einstein ne ebbe una copia prima della pubblicazione e la citò nei suoi lavori sui gas. Fu così che l’idea arrivò a Schrödinger, che ne cercò l’equazione.
+
+      **Onda di che cosa?** De Broglie la immaginava reale. La lettura che prevalse fu un’altra: un’onda di probabilità. Negli anni Cinquanta tornò alla sua prima idea.
+    sources: [planck-storia, mt-schrodinger]
+works:
+  - title: "Ricerche sulla teoria dei quanti"
+    originalTitle: "Recherches sur la théorie des Quanta"
+    dating: "tesi, 1924"
+    summary: "Una delle tesi di dottorato più influenti della storia."
+    sources: [nobel-debroglie]
+relations:
+  - to: einstein
+    kind: RIPRENDE
+    description: "Estende alla materia il doppio volto della luce."
+    sources: [mt-quanti]
+  - to: schrodinger
+    kind: ISPIRA
+    description: "Schrödinger cerca l’equazione che quell’onda deve seguire."
+    sources: [mt-schrodinger]
+  - to: bohm
+    kind: ISPIRA
+    description: "La teoria dell’onda pilota torna nel 1952."
+    sources: [sep-bohm]
+exercises:
+  - title: "L’orbita che si chiude"
+    question: |-
+      Chiedi che la circonferenza contenga un numero intero di lunghezze d’onda. Quale regola di Bohr ritrovi?
+    answer: |-
+      $2\pi r = n\lambda = nh/p$, quindi $rp = n\hbar$: il momento angolare è un multiplo di $\hbar$. È il postulato di Bohr, ora con una ragione.
+    lab: /schrodinger/idrogeno
+  - title: "Vedere con i neutroni"
+    question: |-
+      Quanto vale $\lambda$ per un neutrone termico, con energia 0,025 eV?
+    answer: |-
+      $\lambda = h/\sqrt{2mE} \simeq 0{,}18$ nm, come la distanza tra gli atomi in un cristallo. Per questo i neutroni si usano per studiare la struttura dei materiali.

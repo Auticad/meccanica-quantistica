@@ -1,0 +1,63 @@
+slug: riemann
+year: 1854
+event: "La geometria degli spazi curvi"
+concepts: ["geometria", "curvatura", "spazio", "metrica", "relatività generale", "tensori"]
+born: "17 settembre 1826, Breselenz (Hannover)"
+death: "20 luglio 1866, Selasca (Lago Maggiore)"
+places: "Gottinga, Berlino, Selasca"
+nobel: null
+sections:
+  - kind: VITA
+    title: "Timido e geniale"
+    body: |-
+      Figlio di un pastore luterano, studia a Gottinga e Berlino e nel 1859 eredita la cattedra che era stata di Gauss. Malato di tubercolosi, cerca climi più miti in Italia e muore a 39 anni sul Lago Maggiore.
+    sources: [mt-riemann]
+  - kind: CONTRIBUTO
+    title: "Misurare dall’interno"
+    body: |-
+      Per abilitarsi all’insegnamento Gauss gli fa trattare i fondamenti della geometria. Riemann mostra che uno spazio può essere curvo **senza essere immerso in un altro**. Basta una regola per le piccole distanze:
+
+      $$ds^2 = \sum_{ij}g_{ij}\,dx_i\,dx_j$$
+
+      Da $g_{ij}$ si ricava tutto: rette, angoli e curvatura.
+    lab: /relativita/orbite
+    sources: [mt-riemann]
+  - kind: CONTRIBUTO
+    title: "Una domanda alla fisica"
+    body: |-
+      Conclude che la geometria dello spazio reale non si decide a tavolino: va misurata, e forse dipende dalle forze che vi agiscono. Sessant’anni dopo la relatività generale gli dà ragione.
+    lab: /relativita/verifiche
+    sources: [mt-riemann]
+  - kind: DISCUSSIONE
+    title: "Che cosa mancava"
+    body: |-
+      Riemann pensava allo spazio, non al tempo. È Minkowski a unirli, con un segno diverso nella metrica, ed Einstein a legare la curvatura alla materia. Anticipare un’idea non significa averla già tutta.
+
+      La sua ipotesi più famosa, sugli zeri della funzione zeta, è ancora senza dimostrazione.
+    sources: [mt-riemann]
+works:
+  - title: "Sulle ipotesi che stanno a fondamento della geometria"
+    originalTitle: "Über die Hypothesen, welche der Geometrie zu Grunde liegen"
+    dating: "lezione del 1854, stampata nel 1868"
+    summary: "Poche formule e molte idee: la nascita della geometria moderna."
+    sources: [mt-riemann]
+relations:
+  - to: einstein
+    kind: ISPIRA
+    description: "La relatività generale è scritta nel linguaggio di Riemann."
+    sources: [mt-riemann]
+  - to: minkowski
+    kind: ISPIRA
+    description: "La metrica dello spazio-tempo è una variante di quella di Riemann."
+    sources: [mt-minkowski]
+exercises:
+  - title: "Tre angoli retti"
+    question: |-
+      Sulla Terra parti dal Polo Nord, scendi all’Equatore, percorri un quarto di giro e risali. Quanto sommano gli angoli? Quale parte della superficie hai racchiuso?
+    answer: |-
+      Tre angoli retti, 270°. L’eccesso sui 180° è $\pi/2$ e l’area è $R^2\cdot\pi/2$, cioè un ottavo della sfera. **L’eccesso misura la curvatura dall’interno.**
+  - title: "Un cerchio troppo corto"
+    question: |-
+      Su una sfera di raggio 6371 km traccia un cerchio di raggio 1000 km misurato sulla superficie. Quanto è lungo?
+    answer: |-
+      $C = 2\pi R\sin(r/R) \simeq 6257$ km, contro i 6283 della geometria piana: 26 km in meno. Con un metro abbastanza preciso si scopre la curvatura senza guardare dall’alto.

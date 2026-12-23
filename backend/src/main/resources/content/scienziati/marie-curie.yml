@@ -1,0 +1,63 @@
+slug: marie-curie
+year: 1898
+event: "Polonio e radio"
+concepts: ["radioattività", "radio", "polonio", "decadimento", "atomo", "elementi"]
+born: "7 novembre 1867, Varsavia"
+death: "4 luglio 1934, Sallanches (Francia)"
+places: "Varsavia, Parigi"
+nobel: "Fisica 1903, con Pierre Curie e Henri Becquerel; Chimica 1911"
+sections:
+  - kind: VITA
+    title: "Da Varsavia alla Sorbona"
+    body: |-
+      In Polonia, sotto l’impero russo, le donne non possono iscriversi all’università. Lavora come istitutrice e a ventiquattro anni parte per Parigi. Nel 1895 sposa Pierre Curie. Alla morte di lui, nel 1906, ne prende la cattedra: è la prima donna a insegnare alla Sorbona.
+    sources: [nobel-curie, nobel-curie-storia]
+  - kind: VITA
+    title: "Due Nobel e una guerra"
+    body: |-
+      È l’unica persona premiata in due scienze diverse. Durante la prima guerra mondiale organizza unità radiologiche mobili per gli ospedali da campo. Muore di anemia aplastica, probabilmente causata dalle radiazioni.
+    sources: [nobel-curie-storia, nobel-curie-qa]
+  - kind: CONTRIBUTO
+    title: "Una proprietà dell’atomo"
+    body: |-
+      Misura con precisione l’intensità dei raggi dell’uranio e trova che dipende solo dalla quantità dell’elemento, non da come è combinato né dalla temperatura. Conclude che nasce **dentro l’atomo** e la chiama radioattività. L’atomo, dunque, non è indivisibile né immutabile.
+    sources: [nobel-curie, nobel-curie-storia]
+  - kind: CONTRIBUTO
+    title: "Due elementi nuovi"
+    body: |-
+      Un minerale è più attivo dell’uranio che contiene: deve esserci altro. Nel 1898, con Pierre, annuncia polonio e radio. Per isolare una frazione di grammo di radio lavora tonnellate di materiale.
+    lab: /fondamenti/chimica
+    sources: [nobel-curie-chimica, nobel-curie-storia]
+  - kind: DISCUSSIONE
+    title: "Il prezzo e il caso"
+    body: |-
+      I pericoli delle radiazioni furono capiti lentamente e i Curie maneggiavano campioni senza protezione. I suoi quaderni sono ancora radioattivi.
+
+      La radioattività portò anche una domanda scomoda: perché un atomo decade ora e quello accanto tra mille anni? Non c’è alcuna causa nascosta conosciuta. **È il primo fenomeno in cui il caso appare irriducibile.**
+    sources: [nobel-curie-storia]
+works:
+  - title: "Ricerche sulle sostanze radioattive"
+    originalTitle: "Recherches sur les substances radioactives"
+    dating: "tesi, 1903"
+    summary: "La sua tesi di dottorato, tradotta subito in più lingue."
+    sources: [nobel-curie]
+relations:
+  - to: rutherford
+    kind: ISPIRA
+    description: "Rutherford chiarisce che la radioattività trasforma un elemento in un altro."
+    sources: [nobel-rutherford]
+  - to: mendeleev
+    kind: RIPRENDE
+    description: "Colloca due nuovi elementi nella tavola periodica."
+    sources: [nobel-curie-chimica]
+exercises:
+  - title: "Un grammo di radio"
+    question: |-
+      Il radio-226 ha tempo di dimezzamento 1600 anni. Quanti nuclei decadono al secondo in un grammo?
+    answer: |-
+      $N = 6{,}02\cdot10^{23}/226 \simeq 2{,}66\cdot10^{21}$ e $\lambda = \ln2/T \simeq 1{,}37\cdot10^{-11}$ s⁻¹. L’attività è circa $3{,}7\cdot10^{10}$ al secondo: è la definizione originale del **curie**.
+  - title: "Quanto ne resta"
+    question: |-
+      Quale frazione del radio isolato nel 1898 è rimasta 128 anni dopo?
+    answer: |-
+      $2^{-128/1600} \simeq 0{,}946$. Oltre il 94%: per questo i suoi quaderni si consultano ancora con precauzione.

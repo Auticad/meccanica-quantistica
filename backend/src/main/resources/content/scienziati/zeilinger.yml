@@ -1,0 +1,69 @@
+slug: zeilinger
+year: 1997
+event: "Il teletrasporto quantistico"
+concepts: ["teletrasporto", "entanglement", "GHZ", "informazione quantistica", "crittografia", "fotoni"]
+born: "20 maggio 1945, Ried im Innkreis (Austria)"
+death: "In vita"
+places: "Vienna, Innsbruck"
+nobel: "Fisica 2022, con Alain Aspect e John Clauser"
+sections:
+  - kind: VITA
+    title: "Vienna e i quanti"
+    body: |-
+      Comincia con i neutroni e passa ai fotoni. A Innsbruck e a Vienna costruisce uno dei gruppi più importanti nella fisica dell’entanglement. Tra i suoi collaboratori c’è Jian-Wei Pan, che ha poi guidato il satellite quantistico cinese.
+    sources: [nobel-2022, nobel-2022-media]
+  - kind: CONTRIBUTO
+    title: "Il teletrasporto"
+    body: |-
+      Nel 1997 trasferisce lo stato di un fotone a un altro, lontano, usando una coppia entangled e **due bit** inviati per via ordinaria. Non viaggia materia e l’originale si perde. L’anno dopo rende entangled due fotoni che non si sono mai incontrati.
+    lab: /computer/circuiti
+    sources: [nobel-2022-divulgativo]
+  - kind: CONTRIBUTO
+    title: "Tre particelle insieme"
+    body: |-
+      Con Greenberger e Horne studia lo stato
+
+      $$\frac{|000\rangle+|111\rangle}{\sqrt2}$$
+
+      Qui la contraddizione con le istruzioni nascoste non è statistica: basta, in linea di principio, **una sola misura**.
+    lab: /computer/circuiti
+    sources: [laureati-2022]
+  - kind: DISCUSSIONE
+    title: "Che cosa non è il teletrasporto"
+    body: |-
+      Non è quello dei film: si trasferisce uno stato, non un oggetto, e servono i due bit, che viaggiano al massimo alla velocità della luce. Farlo con un corpo umano è fuori da ogni prospettiva realistica.
+
+      Zeilinger propende per una lettura in cui la realtà si riduce all’informazione. È una posizione filosofica, non un risultato dei suoi esperimenti.
+    sources: [nobel-2022-divulgativo, sep-bell]
+works:
+  - title: "Teletrasporto quantistico sperimentale"
+    originalTitle: "Experimental quantum teleportation"
+    dating: "1997, Nature, con Dik Bouwmeester e altri"
+    summary: "La prima realizzazione con fotoni."
+    sources: [laureati-2022]
+relations:
+  - to: bell
+    kind: RIPRENDE
+    description: "Ne verifica la disuguaglianza con osservatori a 400 metri e scelte casuali."
+    sources: [sep-bell]
+  - to: shor
+    kind: COLLABORA
+    description: "Il suo campo e quello di Shor formano insieme l’informazione quantistica."
+    sources: [nobel-2022]
+  - to: de-broglie
+    kind: RIPRENDE
+    description: "Nel 1999 osserva l’interferenza di molecole di 60 atomi di carbonio."
+    sources: [c60]
+exercises:
+  - title: "L’onda di una molecola"
+    question: |-
+      Le molecole di C₆₀ pesano $1{,}2\cdot10^{-24}$ kg e volano a 220 m/s. Quanto vale la loro lunghezza d’onda?
+    answer: |-
+      $h/mv \simeq 2{,}5$ pm, quattrocento volte meno della molecola stessa. Le frange si vedono ugualmente, con un reticolo finissimo.
+    lab: /schrodinger/fenditure
+  - title: "Il messaggio necessario"
+    question: |-
+      Nel teletrasporto Alice ottiene uno di quattro risultati. Che cosa vede Bob prima di riceverlo?
+    answer: |-
+      Una miscela dei quattro casi con peso $\tfrac14$, cioè lo stato completamente casuale. Senza i due bit non ha alcuna informazione: niente viaggia più veloce della luce.
+    lab: /computer/circuiti

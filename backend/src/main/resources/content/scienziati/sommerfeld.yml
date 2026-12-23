@@ -1,0 +1,70 @@
+slug: sommerfeld
+year: 1916
+event: "La struttura fine e la costante α"
+concepts: ["struttura fine", "costante di struttura fine", "idrogeno", "spettri", "metalli", "elettroni"]
+born: "5 dicembre 1868, Königsberg"
+death: "26 aprile 1951, Monaco"
+places: "Königsberg, Gottinga, Aquisgrana, Monaco"
+nobel: null
+sections:
+  - kind: VITA
+    title: "Il maestro di tutti"
+    body: |-
+      Dal 1906 insegna a Monaco. Tra i suoi allievi ci sono Heisenberg, Pauli, Debye e Bethe, tutti premi Nobel. Lui fu candidato decine di volte senza ottenerlo mai. Muore a 82 anni, investito da un’auto mentre passeggia con i nipoti.
+    sources: [mt-sommerfeld]
+  - kind: CONTRIBUTO
+    title: "La struttura fine"
+    body: |-
+      Le righe dell’idrogeno, viste bene, sono doppie. Sommerfeld aggiunge al modello di Bohr orbite ellittiche e relatività. Compare un numero puro:
+
+      $$\alpha = \frac{e^2}{4\pi\varepsilon_0\hbar c} \simeq \frac1{137}$$
+
+      Misura l’intensità della forza elettromagnetica. **Nessuna teoria sa spiegare perché valga proprio così.**
+    lab: /dirac/struttura-fine
+    sources: [mt-sommerfeld]
+  - kind: CONTRIBUTO
+    title: "Gli elettroni nei metalli"
+    body: |-
+      Nel 1927 applica la statistica di Fermi agli elettroni di un metallo. Risolve un vecchio enigma: perché conducono la corrente ma quasi non assorbono calore.
+    sources: [mt-sommerfeld]
+  - kind: DISCUSSIONE
+    title: "Il risultato giusto per il motivo sbagliato"
+    body: |-
+      La sua formula per i livelli coincide con quella ricavata da Dirac nel 1928. Eppure usa orbite che non esistono e ignora lo spin. Due errori si compensano, per via di una simmetria nascosta del problema. Un accordo perfetto con i dati, da solo, non dimostra che la teoria sia vera.
+    sources: [mt-sommerfeld]
+works:
+  - title: "Struttura atomica e righe spettrali"
+    originalTitle: "Atombau und Spektrallinien"
+    dating: "1919, molte edizioni"
+    summary: "Il manuale su cui si forma una generazione."
+    sources: [mt-sommerfeld]
+relations:
+  - to: bohr
+    kind: RIPRENDE
+    description: "Estende il suo modello a orbite ellittiche e relativistiche."
+    sources: [mt-sommerfeld]
+  - to: heisenberg
+    kind: ISPIRA
+    description: "Suo allievo a Monaco."
+    sources: [mt-sommerfeld]
+  - to: pauli
+    kind: ISPIRA
+    description: "Suo allievo, a ventuno anni autore di una celebre rassegna sulla relatività."
+    sources: [mt-sommerfeld]
+  - to: dirac
+    kind: ISPIRA
+    description: "L’equazione di Dirac ritrova la sua formula."
+    sources: [mt-sommerfeld]
+exercises:
+  - title: "Quanto corre l’elettrone"
+    question: |-
+      Nel primo livello $v/c = Z\alpha$. Quanto vale per l’idrogeno e per l’oro? E il fattore $\gamma$ dell’oro?
+    answer: |-
+      Idrogeno: 0,0073. Oro ($Z = 79$): 0,58, con $\gamma \simeq 1{,}22$. La relatività contrae gli orbitali interni: è uno dei motivi del **colore dell’oro**.
+    lab: /dirac/struttura-fine
+  - title: "Una riga doppia"
+    question: |-
+      La separazione tra i due livelli con $n=2$ dell’idrogeno è $\alpha^2R/16$, con $R = 13{,}6$ eV. Calcolala in eV e in frequenza.
+    answer: |-
+      $4{,}53\cdot10^{-5}$ eV, cioè 10,95 GHz: microonde. È lo stesso valore che trovi nel laboratorio.
+    lab: /dirac/struttura-fine

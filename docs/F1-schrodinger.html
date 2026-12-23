@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F1: onde e Schrödinger · Meccanica Quantistica</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+html, body { background: #fff; }
+body { margin: 0; color: #1c1c1c; font: 16px/1.62 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
+.page { max-width: 860px; margin: 0 auto; padding: 40px 28px 72px; }
+.cover { border-bottom: 3px solid #e6a817; padding-bottom: 20px; margin-bottom: 24px; }
+.kicker, .meta { font-size: 13px; color: #5f5f5f; margin: 0; }
+h1 { font-size: 36px; line-height: 1.15; margin: 10px 0; color: #e6a817; }
+.subtitle { font-size: 18px; margin: 0 0 8px; }
+h2 { font-size: 25px; line-height: 1.25; color: #e6a817; margin: 46px 0 14px; }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+li { margin: 4px 0; }
+a { color: #8a6200; }
+.summary, .toc { background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 20px; margin: 0 0 24px; }
+.summary p { margin: 0; }
+.toc ol { margin: 4px 0 0; padding-left: 22px; }
+.toc a { color: #1c1c1c; text-decoration: none; }
+code { font-family: "IBM Plex Mono", Consolas, monospace; font-size: .88em; background: #f0ede8; color: #8b4513; padding: 1px 5px; border-radius: 3px; }
+.label { display: inline-block; background: #f5edd8; color: #5c4a14; font: 12px "IBM Plex Mono", Consolas, monospace; padding: 3px 10px; border-left: 3px solid #e6a817; }
+pre { margin: 0 0 18px; background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 16px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; }
+pre code { background: none; color: #000; padding: 0; font-size: inherit; }
+pre .k { color: #b8860b; font-weight: 600; }
+pre .s { color: #2e7d32; }
+pre .v { color: #6a1b9a; font-style: italic; }
+pre .c { color: #6a6a6a; font-style: italic; }
+pre .f { color: #1565c0; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 14.5px; }
+thead th { background: #e6a817; color: #1c1c1c; text-align: left; padding: 8px 10px; }
+td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
+.warn { background: #fff8e1; border-left: 3px solid #e6a817; padding: 12px 16px; margin: 0 0 18px; }
+.ok { background: #e8f5e9; border-left: 3px solid #2e7d32; padding: 12px 16px; margin: 0 0 18px; }
+@media print {
+  @page { size: A4; margin: 14mm 0; }
+  body { font-size: 11pt; }
+  .page { max-width: none; padding: 0 12mm; }
+  pre { white-space: pre-wrap; }
+  pre, table, .warn, .ok, .summary, .toc { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="cover">
+<p class="kicker">Meccanica Quantistica</p>
+<h1>F1: onde e Schrödinger</h1>
+<p class="subtitle">Un motore di calcolo verificato e cinque laboratori.</p>
+<p class="meta">23 dicembre 2026</p>
+</header>
+
+<div class="summary"><p><strong>In sintesi.</strong> L'app risolve l'equazione delle onde e quella di Schrödinger direttamente nel browser. Sui casi con soluzione esatta l'errore massimo misurato è 0,063%, sotto l'obiettivo dello 0,1%.</p></div>
+
+<nav class="toc"><strong>Indice</strong>
+<ol>
+<li><a href="#s1">I laboratori</a></li>
+<li><a href="#s2">Il motore</a></li>
+<li><a href="#s3">Quanto è preciso</a></li>
+<li><a href="#s4">Due errori trovati nelle prove</a></li>
+<li><a href="#s5">Limiti</a></li>
+<li><a href="#s6">Riferimenti</a></li>
+</ol></nav>
+
+<h2 id="s1">1. I laboratori</h2>
+<table>
+<thead><tr><th>Laboratorio</th><th>Che cosa provare</th></tr></thead>
+<tbody>
+<tr><td>Equazione delle onde</td><td>Avvia: l'impulso sulla corda si divide senza deformarsi, il pacchetto quantistico si allarga.</td></tr>
+<tr><td>Livelli di energia</td><td>Dimezza la larghezza di una buca infinita: le energie diventano quattro volte più grandi.</td></tr>
+<tr><td>Effetto tunnel</td><td>Con una barriera da 1,5 eV raddoppia lo spessore e guarda crollare il passaggio.</td></tr>
+<tr><td>Doppia fenditura</td><td>Chiudi una fenditura: dove prima non arrivava quasi nulla, ora arriva qualcosa.</td></tr>
+<tr><td>Atomo di idrogeno</td><td>Scegli 3d con m = 0, poi taglia a metà la nuvola.</td></tr>
+</tbody>
+</table>
+<p>Ogni grafico si legge passandoci sopra il puntatore e si esporta in PNG. I dati escono in CSV con punto e virgola e virgola decimale: Excel in italiano li apre senza conversioni.</p>
+
+<h2 id="s2">2. Il motore</h2>
+<p>Sta in <code>frontend/src/engine/</code> e non dipende dall'interfaccia.</p><table>
+<thead><tr><th>File</th><th>Metodo</th></tr></thead>
+<tbody>
+<tr><td><code>stationary.ts</code></td><td>Livelli: differenze finite, matrice tridiagonale, bisezione e iterazione inversa.</td></tr>
+<tr><td><code>packet.ts</code></td><td>Evoluzione nel tempo: split-operator con trasformata di Fourier.</td></tr>
+<tr><td><code>obstacles.ts</code>, <code>potentials.ts</code></td><td>Ostacoli, matrici di trasferimento e formule esatte.</td></tr>
+<tr><td><code>slits.ts</code></td><td>Split-operator in due dimensioni, 256 × 256 punti, bordi assorbenti.</td></tr>
+<tr><td><code>hydrogen.ts</code></td><td>Orbitali e nuvola di punti estratta da |ψ|².</td></tr>
+<tr><td><code>wave.ts</code></td><td>Corda: schema esatto sui punti della griglia.</td></tr>
+<tr><td><code>expression.ts</code></td><td>Legge la formula scritta da te. Non esegue codice: accetta solo numeri, x, operatori e funzioni note.</td></tr>
+</tbody>
+</table>
+
+<h2 id="s3">3. Quanto è preciso</h2>
+<table>
+<thead><tr><th>Caso</th><th>Errore massimo misurato</th></tr></thead>
+<tbody>
+<tr><td>Buca infinita, 10 livelli</td><td>0,0014%</td></tr>
+<tr><td>Oscillatore, 10 livelli</td><td>0,0043%</td></tr>
+<tr><td>Buca finita, 920 combinazioni dei cursori</td><td>0,063%</td></tr>
+<tr><td>Idrogeno, n da 1 a 3</td><td>0,025%</td></tr>
+<tr><td>Tre potenziali senza formula, contro SciPy</td><td>0,0016%</td></tr>
+</tbody>
+</table>
+<p>Per l'effetto tunnel i test confrontano due strade indipendenti: la simulazione nel tempo e la media della formula sullo spettro del pacchetto. Su cinque casi differiscono meno di mezzo punto percentuale.</p>
+<span class="label">PowerShell</span>
+<pre><code><span class="k">cd</span> C:\dev\meccanica-quantistica\frontend
+<span class="k">npm</span> ci
+<span class="k">npm</span> test</code></pre>
+
+<h2 id="s4">4. Due errori trovati nelle prove</h2>
+<p><strong>Il valore atteso era 0% invece del 34%.</strong> Una tolleranza troppo larga sui bordi faceva iniziare la barriera prima del punto di partenza. La simulazione era corretta, la formula no. Il confronto tra le due ha rivelato il problema, e ora un test lo copre.</p>
+<p><strong>Increspature sul pacchetto.</strong> Erano un artefatto: con quel passo di tempo la griglia ammetteva numeri d'onda che lo schema amplifica in modo falso. Ora il passo della griglia li esclude, e il calcolo è anche più veloce.</p>
+
+<h2 id="s5">5. Limiti</h2>
+<ul>
+<li>Un elettrone solo, senza spin e senza relatività.</li>
+<li>Con un potenziale scritto da te i bordi agiscono come pareti. Se uno stato li raggiunge, l'app lo segnala.</li>
+<li>Nella doppia fenditura lo schermo è a 12 nm: la formula λD/d dei libri vale solo a grande distanza.</li>
+<li>Se il pacchetto resta a lungo tra due barriere, alla fine della simulazione non è ancora uscito del tutto. L'app lo segnala.</li>
+</ul>
+
+<h2 id="s6">6. Riferimenti</h2>
+<ul>
+<li>D. J. Griffiths, D. F. Schroeter, <em>Introduction to Quantum Mechanics</em>, Cambridge University Press.</li>
+<li>R. Feynman, <em>The Feynman Lectures on Physics</em>, vol. III.</li>
+<li>Costanti: CODATA, pubblicate dal NIST.</li>
+</ul>
+<div class="warn"><strong>Testi da rileggere.</strong> Le spiegazioni sono scritte con l'aiuto dell'AI. I numeri sono verificati dai test, le parole no: se qualcosa non ti torna, segnalalo.</div>
+
+<h2>Prossimo passo</h2>
+<p>F2: equazione di Dirac, con antiparticelle, paradosso di Klein e struttura fine, e la notazione bra-ket.</p>
+</div>
+</body>
+</html>

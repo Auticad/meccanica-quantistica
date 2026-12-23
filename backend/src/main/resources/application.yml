@@ -1,0 +1,48 @@
+spring:
+  application:
+    name: meccanica-quantistica
+  config:
+    # Segreti di Docker: ogni file in /run/secrets/ diventa una proprieta' (nome file = nome proprieta').
+    import: "optional:configtree:/run/secrets/"
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/meccanicaquantistica}
+    username: ${DB_USER:postgres}
+    password: ${DB_PASSWORD:postgres}
+
+server:
+  port: ${SERVER_PORT:8080}
+  servlet:
+    session:
+      timeout: 8h
+      cookie:
+        http-only: true
+        same-site: lax
+        secure: ${COOKIE_SECURE:false}
+  shutdown: graceful
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      probes:
+        enabled: true
+
+app:
+  ai:
+    # Chi rispondera' in chat (fase F7): anthropic fino all'8 gennaio 2027, poi openai.
+    # Gli embedding sono sempre OpenAI: Anthropic non offre un modello di embedding.
+    chat-provider: ${CHAT_PROVIDER:anthropic}
+    anthropic-api-key: ${ANTHROPIC_API_KEY:}
+    openai-api-key: ${OPENAI_API_KEY:}
+  limits:
+    weekly-max-eur: ${WEEKLY_MAX_EUR:3}
+    daily-max-requests: ${DAILY_MAX_REQUESTS:20}
+  bootstrap:
+    admin-username: admin
+    admin-password: ${APP_ADMIN_PASSWORD:}
+  security:
+    login-max-attempts: 5
+    login-window-minutes: 10

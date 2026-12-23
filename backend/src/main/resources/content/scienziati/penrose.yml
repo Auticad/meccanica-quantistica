@@ -1,0 +1,59 @@
+slug: penrose
+year: 1965
+event: "I buchi neri sono inevitabili"
+concepts: ["singolarità", "buco nero", "orizzonte", "topologia", "collasso", "geometria", "gravità"]
+born: "8 agosto 1931, Colchester"
+death: "In vita"
+places: "Londra, Cambridge, Oxford"
+nobel: "Fisica 2020, con Reinhard Genzel e Andrea Ghez"
+sections:
+  - kind: VITA
+    title: "Una famiglia di scienziati"
+    body: |-
+      Figlio di un genetista e di una dottoressa, studia matematica pura e passa alla fisica anche grazie alle lezioni di Dirac e Bondi. Con il padre disegna figure impossibili che ispirano Escher. Dal 1973 insegna a Oxford.
+    sources: [mt-penrose]
+  - kind: CONTRIBUTO
+    title: "Il teorema di singolarità"
+    body: |-
+      Si pensava che il collasso infinito fosse un artificio della simmetria perfetta. Nel 1965 Penrose dimostra il contrario usando la topologia, senza risolvere le equazioni: quando si forma una **superficie intrappolata**, da cui anche la luce può andare solo verso l’interno, la singolarità è inevitabile.
+    lab: /relativita/orbite
+    sources: [mt-penrose]
+  - kind: CONTRIBUTO
+    title: "Piastrelle senza ripetizione"
+    body: |-
+      Trova due forme che ricoprono il piano senza mai ripetersi. Anni dopo si scoprono materiali reali con lo stesso ordine, i quasicristalli.
+    sources: [mt-penrose]
+  - kind: DISCUSSIONE
+    title: "Dove si ferma il teorema"
+    body: |-
+      «Singolarità» significa che la teoria smette di funzionare, non che esista un punto di densità infinita. Per sapere che cosa accade davvero serve una gravità quantistica, che non c’è.
+
+      Penrose ha sostenuto anche idee molto discusse: un collasso della funzione d’onda causato dalla gravità, verificabile in linea di principio, e un legame tra coscienza ed effetti quantistici, che la maggior parte degli specialisti respinge.
+    sources: [mt-penrose]
+works:
+  - title: "Collasso gravitazionale e singolarità dello spazio-tempo"
+    originalTitle: "Gravitational Collapse and Space-Time Singularities"
+    dating: "1965, Physical Review Letters"
+    summary: "Tre pagine che riaprono lo studio dei buchi neri."
+    sources: [mt-penrose]
+relations:
+  - to: schwarzschild
+    kind: RIPRENDE
+    description: "Generalizza ciò che accade nella sua soluzione."
+    sources: [mt-penrose]
+  - to: hawking
+    kind: COLLABORA
+    description: "Insieme estendono il teorema all’origine dell’universo."
+    sources: [mt-hawking]
+exercises:
+  - title: "Nessuna via d’uscita"
+    question: |-
+      In coordinate adatte un raggio «uscente» segue $\tfrac{dr}{dv} = \tfrac12(1-\tfrac{2}{r})$, con $GM = c = 1$. Quanto vale a $r = 4$, $r = 2$ e $r = 1{,}5$?
+    answer: |-
+      $+\tfrac14$, $0$ e $-\tfrac16$. Fuori la luce si allontana, sull’orizzonte resta ferma, dentro cade anche se puntata verso l’esterno.
+    lab: /relativita/orbite
+  - title: "L’energia di un buco nero rotante"
+    question: |-
+      La massa che non si può estrarre da un buco nero in rotazione massima è $M/\sqrt2$. Quanta energia è disponibile, in percentuale?
+    answer: |-
+      $1-1/\sqrt2 \simeq 29\%$ di $Mc^2$. La fusione nucleare ne libera meno dell’1%. Il meccanismo per ricavarla porta il nome di Penrose.

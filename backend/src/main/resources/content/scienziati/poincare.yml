@@ -1,0 +1,76 @@
+slug: poincare
+year: 1905
+event: "Il gruppo di Lorentz"
+concepts: ["principio di relatività", "simultaneità", "gruppo di Lorentz", "caos", "tre corpi", "topologia", "relatività ristretta"]
+born: "29 aprile 1854, Nancy"
+death: "17 luglio 1912, Parigi"
+places: "Nancy, Parigi"
+nobel: null
+sections:
+  - kind: VITA
+    title: "L’ultimo universalista"
+    body: |-
+      Ingegnere minerario di formazione, insegna a Parigi e lavora in quasi ogni ramo della matematica, oltre che in astronomia e fisica. È anche un grande scrittore di filosofia della scienza.
+    sources: [mt-poincare]
+  - kind: CONTRIBUTO
+    title: "La relatività prima di Einstein"
+    body: |-
+      Nel 1898 osserva che la simultaneità a distanza è una convenzione e spiega come sincronizzare gli orologi con segnali luminosi. Parla di **principio di relatività** prima del 1905. In quell’anno corregge le formule di Lorentz, dà loro il nome e mostra che formano un gruppo.
+    lab: /relativita/spaziotempo
+    sources: [poincare-relativita, mt-poincare]
+  - kind: CONTRIBUTO
+    title: "Il caos"
+    body: |-
+      Studiando tre corpi che si attraggono scopre che piccolissime differenze iniziali portano a orbite del tutto diverse. Una legge esatta non garantisce una previsione esatta. È la nascita della teoria del caos.
+    sources: [mt-poincare]
+  - kind: DISCUSSIONE
+    title: "Perché si dice «di Einstein»?"
+    body: |-
+      Poincaré aveva quasi tutti gli ingredienti, compreso lo spazio a quattro dimensioni. Conservò però l’etere e distinse un tempo «vero» da quelli apparenti. Einstein eliminò la distinzione e ricavò tutto da due principi.
+
+      I due si citarono pochissimo. Attribuire l’intera teoria all’uno o all’altro semplifica troppo: MacTutor parla di Poincaré, Einstein e Lorentz come di tre scopritori.
+    sources: [poincare-relativita, mt-einstein]
+works:
+  - title: "La misura del tempo"
+    originalTitle: "La mesure du temps"
+    dating: "1898, poi in La Valeur de la Science"
+    summary: "Un’analisi filosofica di che cosa significhi «nello stesso momento»."
+    sources: [poincare-relativita, poincare-testo]
+  - title: "Sulla dinamica dell’elettrone"
+    originalTitle: "Sur la dynamique de l’électron"
+    dating: "1905–1906"
+    summary: "Il gruppo di Lorentz e una prima ipotesi di gravitazione relativistica."
+    sources: [poincare-relativita]
+excerpts:
+  - locus: "La mesure du temps, 1898"
+    lang: francese
+    original: "Nous n’avons pas l’intuition directe de la simultanéité, pas plus que celle de l’égalité de deux durées."
+    translation: "Non abbiamo l’intuizione diretta della simultaneità, né quella dell’uguaglianza di due durate."
+    translator: Traduzione del progetto
+    source: poincare-relativita
+relations:
+  - to: lorentz
+    kind: DISCUTE
+    description: "Ne corregge e completa le trasformazioni."
+    sources: [poincare-relativita]
+  - to: einstein
+    kind: DISCUTE
+    description: "Risultati simili nello stesso anno, con un’idea diversa del tempo."
+    sources: [poincare-relativita]
+  - to: minkowski
+    kind: ISPIRA
+    description: "La quarta dimensione compare già nel suo lavoro del 1906."
+    sources: [poincare-relativita]
+exercises:
+  - title: "Un gruppo"
+    question: |-
+      Due trasformazioni di Lorentz di seguito ne danno un’altra. Qual è la velocità risultante per $0{,}5c$ e $0{,}5c$? E qual è l’elemento inverso?
+    answer: |-
+      $\tfrac{0{,}5+0{,}5}{1+0{,}25} = 0{,}8c$. L’inversa si ottiene con $-v$. Chiusura, inversa e identità: è un gruppo.
+    lab: /relativita/spaziotempo
+  - title: "Orologi sincronizzati"
+    question: |-
+      Due orologi distano un secondo luce e sono sincronizzati con segnali luminosi mentre viaggiano a 30 km/s. Di quanto risultano sfasati per chi è fermo?
+    answer: |-
+      Di $vL/c^2 = \beta\cdot1$ s $= 10^{-4}$ s, un decimo di millisecondo. Il «tempo locale» di Lorentz è proprio questo sfasamento.
+    lab: /relativita/spaziotempo

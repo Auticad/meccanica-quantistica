@@ -1,0 +1,66 @@
+slug: hawking
+year: 1974
+event: "I buchi neri emettono radiazione"
+concepts: ["buco nero", "radiazione di Hawking", "entropia", "informazione", "singolarità", "cosmologia"]
+born: "8 gennaio 1942, Oxford"
+death: "14 marzo 2018, Cambridge"
+places: "Oxford, Cambridge"
+nobel: null
+sections:
+  - kind: VITA
+    title: "Una diagnosi e cinquant’anni di lavoro"
+    body: |-
+      Poco dopo i vent’anni gli viene diagnosticata una malattia dei motoneuroni, con pochi anni di vita previsti. Ne vive altri cinquantacinque. Dal 1979 tiene a Cambridge la cattedra che era stata di Newton e di Dirac. I suoi libri portano la cosmologia a milioni di lettori.
+    sources: [mt-hawking]
+  - kind: CONTRIBUTO
+    title: "I buchi neri non sono neri"
+    body: |-
+      Applica la teoria quantistica dei campi vicino all’orizzonte e trova che il buco nero emette come un corpo caldo:
+
+      $$T = \frac{\hbar c^3}{8\pi GMk}$$
+
+      In una sola formula ci sono quanti, relatività, gravità e termodinamica. Emettendo, il buco nero perde massa e alla fine evapora.
+    sources: [mt-hawking]
+  - kind: CONTRIBUTO
+    title: "L’entropia è una superficie"
+    body: |-
+      L’entropia di un buco nero è proporzionale all’**area** dell’orizzonte, non al volume. L’idea era di Bekenstein e Hawking all’inizio la contestava: il suo stesso calcolo gli diede torto.
+    sources: [mt-hawking]
+  - kind: DISCUSSIONE
+    title: "L’informazione si perde?"
+    body: |-
+      Se la radiazione è puramente termica, ciò che cade sparisce per sempre, e questo contraddice la meccanica quantistica. Hawking lo sostenne per trent’anni, poi nel 2004 cambiò idea. Il problema è ancora aperto.
+
+      **Mai osservata.** Per i buchi neri noti la radiazione è troppo debole. È forse il motivo per cui non ebbe il Nobel.
+    sources: [mt-hawking]
+works:
+  - title: "Esplosioni di buchi neri?"
+    originalTitle: "Black hole explosions?"
+    dating: "1974, Nature"
+    summary: "L’annuncio della radiazione, con il punto interrogativo nel titolo."
+    sources: [mt-hawking]
+  - title: "Dal big bang ai buchi neri"
+    originalTitle: "A Brief History of Time"
+    dating: "1988"
+    summary: "Uno dei libri di divulgazione più venduti di sempre."
+    sources: [mt-hawking]
+relations:
+  - to: penrose
+    kind: COLLABORA
+    description: "Con lui dimostra i teoremi sulle singolarità."
+    sources: [mt-hawking]
+  - to: planck
+    kind: RIPRENDE
+    description: "Lo spettro emesso è quello di corpo nero."
+    sources: [mt-hawking]
+exercises:
+  - title: "Quanto è freddo"
+    question: |-
+      Calcola $T$ per un buco nero di massa solare e confrontala con la radiazione cosmica, 2,7 K.
+    answer: |-
+      Circa $6\cdot10^{-8}$ K. È molto più freddo dello spazio che lo circonda: oggi assorbe più di quanto emetta, quindi cresce.
+  - title: "Un buco nero che finisce ora"
+    question: |-
+      Il tempo di evaporazione è $t = 5120\,\pi G^2M^3/\hbar c^4$. Quale massa iniziale sarebbe evaporata in 13,8 miliardi di anni?
+    answer: |-
+      $M = (\hbar c^4t/5120\pi G^2)^{1/3} \simeq 1{,}7\cdot10^{11}$ kg, come una montagna, in uno spazio più piccolo di un protone. Si cercano le tracce di questi oggetti, finora senza successo.

@@ -1,0 +1,65 @@
+slug: shor
+year: 1994
+event: "Fattorizzare con un computer quantistico"
+concepts: ["algoritmo", "fattorizzazione", "crittografia", "computer quantistico", "correzione degli errori", "QFT"]
+born: "14 agosto 1959, New York"
+death: "In vita"
+places: "New York, Berkeley, Murray Hill, Cambridge (Massachusetts)"
+nobel: null
+sections:
+  - kind: VITA
+    title: "Dai laboratori Bell al MIT"
+    body: |-
+      Matematico, si laurea al Caltech e ottiene il dottorato al MIT nel 1985. Ai laboratori Bell segue un seminario sulla crittografia quantistica e comincia a pensarci. Dal 2003 insegna al MIT.
+    sources: [mt-shor, shor-mit]
+  - kind: CONTRIBUTO
+    title: "L’algoritmo"
+    body: |-
+      Nel 1994 mostra che un computer quantistico può scomporre numeri enormi in fattori in tempi ragionevoli. Trasforma il problema nella ricerca di un **periodo** e lo trova con la trasformata di Fourier quantistica.
+
+      La crittografia che protegge siti e pagamenti si basa sulla difficoltà di quel problema. L’annuncio trasforma una curiosità in un campo di ricerca mondiale.
+    lab: /computer/shor
+    sources: [mt-shor, shor-mit]
+  - kind: CONTRIBUTO
+    title: "Correggere senza guardare"
+    body: |-
+      Un qubit non si può copiare e misurarlo lo distrugge. Sembrava impossibile proteggerlo dagli errori. Nel 1995 Shor distribuisce un qubit su nove e misura solo **se** è avvenuto un errore, non il contenuto. Senza questa idea i computer quantistici non avrebbero futuro.
+    sources: [shor-mit, shor-premio]
+  - kind: DISCUSSIONE
+    title: "Quanto manca"
+    body: |-
+      I computer attuali hanno troppi errori per attaccare chiavi reali: servirebbero moltissimi qubit fisici per ognuno affidabile. Nel frattempo gli standard crittografici stanno cambiando.
+
+      L’algoritmo è più veloce dei metodi classici **conosciuti**. Che non ne esista uno classico altrettanto rapido nessuno l’ha dimostrato.
+    sources: [shor-mit, mt-shor]
+works:
+  - title: "Algoritmi in tempo polinomiale per la fattorizzazione e i logaritmi discreti su un computer quantistico"
+    originalTitle: "Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer"
+    dating: "1994, versione estesa 1997"
+    summary: "L’articolo che ha dato uno scopo ai computer quantistici."
+    sources: [shor-articolo]
+relations:
+  - to: fourier
+    kind: RIPRENDE
+    description: "Il cuore dell’algoritmo è una trasformata di Fourier."
+    sources: [shor-articolo]
+  - to: feynman
+    kind: RIPRENDE
+    description: "Trova un compito concreto per le macchine immaginate da Feynman."
+    sources: [sep-computer]
+  - to: zeilinger
+    kind: DISCUTE
+    description: "Teletrasporto e correzione degli errori sono i due pilastri delle reti quantistiche."
+    sources: [nobel-2022]
+exercises:
+  - title: "Fattorizzare 15"
+    question: |-
+      Trova il periodo delle potenze di 2 modulo 15 e ricavane i fattori.
+    answer: |-
+      2, 4, 8, 1: il periodo è 4. $2^2 = 4$, quindi $\gcd(3,15) = 3$ e $\gcd(5,15) = 5$.
+    lab: /computer/shor
+  - title: "Ripetere aiuta"
+    question: |-
+      Codifichi un bit in tre copie e decidi a maggioranza. Ogni copia sbaglia con probabilità 1%. Quanto spesso sbaglia il risultato?
+    answer: |-
+      $3p^2-2p^3 \simeq 0{,}0298\%$, trentatré volte meno. I codici quantistici fanno lo stesso senza copiare: usano l’entanglement.

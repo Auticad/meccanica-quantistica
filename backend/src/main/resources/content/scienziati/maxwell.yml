@@ -1,0 +1,72 @@
+slug: maxwell
+year: 1865
+event: "La luce è un’onda elettromagnetica"
+concepts: ["elettromagnetismo", "luce", "onde", "campo", "velocità della luce", "statistica dei gas", "equazioni di Maxwell"]
+born: "13 giugno 1831, Edimburgo"
+death: "5 novembre 1879, Cambridge"
+places: "Edimburgo, Aberdeen, Londra, Cambridge"
+nobel: null
+sections:
+  - kind: VITA
+    title: "Una vita breve"
+    body: |-
+      Pubblica il primo lavoro a quattordici anni. Insegna ad Aberdeen e a Londra, dimostra che gli anelli di Saturno sono fatti di piccoli corpi, e dal 1871 fonda e dirige il laboratorio Cavendish di Cambridge. Muore a 48 anni.
+    sources: [mt-maxwell]
+  - kind: CONTRIBUTO
+    title: "Le equazioni del campo"
+    body: |-
+      Riunisce elettricità e magnetismo in un solo sistema di equazioni. Nel vuoto ne segue un’onda che viaggia alla velocità
+
+      $$c = \frac{1}{\sqrt{\varepsilon_0\mu_0}}$$
+
+      Il valore ricavato da misure elettriche coincide con quello della luce. Conclusione: **la luce è un’onda elettromagnetica**.
+    lab: /onde
+    sources: [mt-maxwell]
+  - kind: CONTRIBUTO
+    title: "La statistica entra in fisica"
+    body: |-
+      In un gas le molecole hanno velocità diverse. Maxwell ne calcola la distribuzione senza seguirle una per una. È la prima legge fisica scritta in termini di probabilità, sessant’anni prima dei quanti.
+    sources: [mt-maxwell]
+  - kind: DISCUSSIONE
+    title: "Due crepe nella teoria"
+    body: |-
+      Le equazioni contengono una velocità, $c$, ma non dicono rispetto a che cosa. Maxwell pensava a un etere. L’esperimento di Michelson e Morley non lo trovò, e la risposta fu la relatività.
+
+      La seconda crepa è la radiazione di un corpo caldo: la teoria classica prevede energia infinita. Da lì nasce la costante di Planck.
+    sources: [mt-maxwell]
+works:
+  - title: "Una teoria dinamica del campo elettromagnetico"
+    originalTitle: "A Dynamical Theory of the Electromagnetic Field"
+    dating: "1865"
+    summary: "L’articolo che presenta il sistema completo delle equazioni e l’identità tra luce e onde elettromagnetiche."
+    sources: [mt-maxwell]
+  - title: "Trattato di elettricità e magnetismo"
+    originalTitle: "A Treatise on Electricity and Magnetism"
+    dating: "1873"
+    summary: "L’esposizione sistematica. La forma compatta a quattro equazioni è successiva, dovuta soprattutto a Heaviside."
+    sources: [mt-maxwell]
+relations:
+  - to: einstein
+    kind: ISPIRA
+    description: "La relatività ristretta nasce per mettere d’accordo la meccanica con le sue equazioni."
+    sources: [mt-maxwell]
+  - to: boltzmann
+    kind: ISPIRA
+    description: "Boltzmann generalizza la sua distribuzione delle velocità."
+    sources: [mt-boltzmann]
+  - to: lorentz
+    kind: ISPIRA
+    description: "Lorentz applica le equazioni alle cariche dentro la materia."
+    sources: [mt-lorentz]
+exercises:
+  - title: "La velocità della luce"
+    question: |-
+      Calcola $c$ da $\varepsilon_0 = 8{,}854\cdot10^{-12}$ e $\mu_0 = 1{,}2566\cdot10^{-6}$ in unità SI.
+    answer: |-
+      $\varepsilon_0\mu_0 \simeq 1{,}1126\cdot10^{-17}$ s²/m². La radice inversa è $2{,}998\cdot10^8$ m/s.
+    lab: /onde
+  - title: "La luce spinge"
+    question: |-
+      Fuori dall’atmosfera il Sole fornisce 1361 W/m². Quale pressione esercita su una superficie nera? E su uno specchio?
+    answer: |-
+      $P = I/c \simeq 4{,}5\cdot10^{-6}$ Pa, il doppio su uno specchio. È pochissimo, ma basta a spingere una vela solare.

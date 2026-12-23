@@ -1,0 +1,63 @@
+slug: rutherford
+year: 1911
+event: "Il nucleo atomico"
+concepts: ["nucleo", "atomo", "radioattività", "particelle alfa", "diffusione", "decadimento"]
+born: "30 agosto 1871, Nelson (Nuova Zelanda)"
+death: "19 ottobre 1937, Cambridge"
+places: "Nelson, Cambridge, Montréal, Manchester"
+nobel: "Chimica 1908"
+sections:
+  - kind: VITA
+    title: "Dal Pacifico a Cambridge"
+    body: |-
+      Quarto di dodici figli di una famiglia emigrata in Nuova Zelanda, arriva a Cambridge con una borsa di studio. Insegna a Montréal e a Manchester, poi dirige il laboratorio Cavendish. Molti suoi allievi vincono il Nobel.
+    sources: [nobel-rutherford-bio]
+  - kind: CONTRIBUTO
+    title: "Gli elementi si trasformano"
+    body: |-
+      Distingue raggi alfa e beta e, con Soddy, mostra che la radioattività cambia un elemento in un altro con un ritmo caratteristico:
+
+      $$N(t) = N_0\,2^{-t/T}$$
+
+      Il premio fu per la chimica. Lui, fisico convinto, scherzò sulla propria trasmutazione.
+    sources: [nobel-rutherford]
+  - kind: CONTRIBUTO
+    title: "Il nucleo"
+    body: |-
+      Nel 1909 Geiger e Marsden vedono particelle alfa rimbalzare su una lamina d’oro. Rutherford calcola che cosa succede se la carica positiva è concentrata in un punto e nel 1911 annuncia il **nucleo**. La sua formula per la diffusione prevede quante particelle arrivano a ogni angolo.
+    lab: /approfondimenti/esperimenti
+    sources: [rutherford-aps, rutherford-calcolo]
+  - kind: DISCUSSIONE
+    title: "Un atomo che non dovrebbe esistere"
+    body: |-
+      Secondo l’elettromagnetismo classico un elettrone in orbita irradia e cade nel nucleo in un istante. Il modello era giusto e insieme impossibile. La soluzione richiese i quanti di Bohr.
+
+      La formula di Rutherford, ricavata con la fisica classica, coincide per una fortunata coincidenza con quella quantistica.
+    sources: [nobel-chimica-storia]
+works:
+  - title: "La diffusione delle particelle alfa e beta da parte della materia e la struttura dell’atomo"
+    originalTitle: "The Scattering of α and β Particles by Matter and the Structure of the Atom"
+    dating: "1911"
+    summary: "L’articolo del nucleo."
+    sources: [rutherford-calcolo]
+relations:
+  - to: bohr
+    kind: ISPIRA
+    description: "Bohr lavora con lui a Manchester e rende stabile il suo atomo."
+    sources: [nobel-storia]
+  - to: marie-curie
+    kind: RIPRENDE
+    description: "Spiega che cosa accade nelle sostanze da lei studiate."
+    sources: [nobel-rutherford]
+exercises:
+  - title: "Quante a ogni angolo"
+    question: |-
+      Il numero di particelle deviate a un angolo $\theta$ va come $1/\sin^4(\theta/2)$. Quante volte sono più numerose a 60° che a 120°?
+    answer: |-
+      $\left(\sin60°/\sin30°\right)^4 = (\sqrt3)^4 = 9$. Contare a più angoli permise di verificare che la forza è quella di Coulomb.
+    lab: /approfondimenti/esperimenti
+  - title: "Uno stadio"
+    question: |-
+      Il nucleo d’oro ha raggio 7 fm, l’atomo circa 144 pm. Se l’atomo fosse uno stadio di raggio 100 m, quanto sarebbe grande il nucleo?
+    answer: |-
+      $100\cdot7\cdot10^{-15}/1{,}44\cdot10^{-10} \simeq 5$ mm: un pisello al centro del campo, con quasi tutta la massa.

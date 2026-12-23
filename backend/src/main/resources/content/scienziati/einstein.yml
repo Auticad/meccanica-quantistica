@@ -1,0 +1,96 @@
+slug: einstein
+year: 1905
+event: "Relatività ristretta e quanti di luce"
+concepts: ["relatività ristretta", "relatività generale", "fotone", "effetto fotoelettrico", "EPR", "gravità", "spazio-tempo", "laser"]
+born: "14 marzo 1879, Ulma"
+death: "18 aprile 1955, Princeton (New Jersey)"
+places: "Monaco, Zurigo, Berna, Praga, Berlino, Princeton"
+nobel: "Fisica 1921, ritirato nel 1922"
+sections:
+  - kind: VITA
+    title: Dall’ufficio brevetti a Berlino
+    body: |
+      Nel 1895 non supera l'esame di ammissione al Politecnico di Zurigo; vi entra l'anno dopo e si diploma nel 1900. Senza un posto all'università, dal 1902 al 1909 lavora all'ufficio brevetti di Berna.
+
+      Lì, nel 1905, scrive in pochi mesi i lavori sui quanti di luce, sulla relatività ristretta e sulla meccanica statistica. Poi vengono Zurigo, Praga e, dal 1914, Berlino.
+    sources: [mt-einstein]
+  - kind: VITA
+    title: Fama ed esilio
+    body: |
+      Nel 1919 due spedizioni inglesi osservano la luce deviata dal Sole durante un'eclissi, e Einstein diventa celebre in tutto il mondo. La motivazione del Nobel cita però la legge dell'effetto fotoelettrico, non la relatività.
+
+      Lascia la Germania nel dicembre 1932, poche settimane prima dell'arrivo al potere dei nazisti, e non vi torna più. Lavora a Princeton fino alla morte.
+    sources: [mt-einstein, nobel-einstein, eclissi]
+  - kind: CONTRIBUTO
+    title: Relatività ristretta
+    body: |
+      Due principi: leggi uguali per tutti gli osservatori in moto uniforme, luce con la stessa velocità per tutti. Da qui segue che **la simultaneità è relativa** e che l'etere non serve.
+
+      Pochi mesi dopo ricava la conseguenza più famosa: la massa è una forma di energia, $E = mc^2$.
+    lab: /relativita/spaziotempo
+    sources: [einstein-1905, mt-einstein]
+  - kind: CONTRIBUTO
+    title: Relatività generale
+    body: |
+      Nel 1915 completa la teoria della gravitazione: la massa curva lo spazio-tempo e i corpi seguono le vie più dritte.
+
+      $$G_{\mu\nu} = \frac{8\pi G}{c^4}\,T_{\mu\nu}$$
+
+      Ritrova senza aggiustamenti l'anomalia di Mercurio, circa 43″ per secolo, e prevede 1,75″ per la luce al bordo del Sole.
+    lab: /relativita/verifiche
+    sources: [mt-einstein, eclissi]
+  - kind: CONTRIBUTO
+    title: I quanti di luce
+    body: |
+      Nel 1905 propone che la luce sia fatta di quanti di energia $h\nu$. Spiega così perché l'energia degli elettroni strappati a un metallo dipende dal colore e non dall'intensità:
+
+      $$E_{max} = h\nu - W$$
+
+      Nel 1917 introduce l'emissione stimolata, il principio del laser. **Uno dei più noti critici della meccanica quantistica è anche uno dei suoi fondatori.**
+    lab: /approfondimenti/esperimenti
+    sources: [mt-einstein, nobel-einstein, nist-laser]
+  - kind: DISCUSSIONE
+    title: La teoria è completa?
+    body: |
+      Nel 1935, con Podolsky e Rosen, presenta un argomento. Due sistemi lontani sono perfettamente correlati. Se misurare il primo non può cambiare il secondo, allora il secondo aveva già valori definiti, che la funzione d'onda non contiene. Quindi la descrizione è **incompleta**. Il testo fu scritto da Podolsky, e Einstein non ne fu contento: diede poi versioni più chiare.
+
+      **Che cosa ne resta.** Nel 1964 Bell mostrò che l'ipotesi si può verificare. Gli esperimenti hanno dato torto alle teorie locali che Einstein avrebbe preferito. La sua domanda, però, ha aperto il campo dell'informazione quantistica.
+    lab: /entanglement/bell
+    sources: [sep-epr, sep-bell]
+works:
+  - title: Sull’elettrodinamica dei corpi in movimento
+    originalTitle: Zur Elektrodynamik bewegter Körper
+    dating: "1905, Annalen der Physik 17, pagine 891–921"
+    summary: L'articolo della relatività ristretta. Parte da un'asimmetria nella teoria del magnete e del conduttore e arriva a una nuova idea di tempo.
+    sources: [einstein-1905]
+  - title: La descrizione quantistica della realtà può essere considerata completa?
+    originalTitle: Can Quantum-Mechanical Description of Physical Reality Be Considered Complete?
+    dating: "1935, Physical Review, con Boris Podolsky e Nathan Rosen"
+    summary: L'argomento EPR. Usa due particelle correlate per sostenere che la funzione d'onda non dice tutto.
+    sources: [sep-epr]
+excerpts:
+  - locus: "Zur Elektrodynamik bewegter Körper, introduzione, pagina 892"
+    lang: tedesco
+    original: "[…] daß sich das Licht im leeren Raume stets mit einer bestimmten, vom Bewegungszustande des emittierenden Körpers unabhängigen Geschwindigkeit V fortpflanze."
+    translation: "[…] che la luce si propaghi nello spazio vuoto sempre con una velocità determinata V, indipendente dallo stato di moto del corpo che la emette."
+    translator: Traduzione del progetto
+    source: einstein-1905
+  - locus: "Zur Elektrodynamik bewegter Körper, introduzione, pagina 892"
+    lang: tedesco
+    original: "Die Einführung eines „Lichtäthers“ wird sich insofern als überflüssig erweisen […]"
+    translation: "L'introduzione di un «etere luminoso» si rivelerà in questo senso superflua […]"
+    translator: Traduzione del progetto
+    source: einstein-1905
+relations:
+  - {to: planck, kind: RIPRENDE, description: "Prende sul serio l'ipotesi dei quanti più di quanto facesse Planck stesso: non solo gli scambi, la luce è fatta a pacchetti.", sources: [mt-einstein]}
+  - {to: bohr, kind: DISCUTE, description: "Bohr risponde all'articolo EPR nello stesso anno e sulla stessa rivista. La sua risposta divenne quella standard, anche se resta difficile da interpretare.", sources: [sep-epr]}
+  - {to: schrodinger, kind: DISCUTE, description: "Condividono i dubbi sull'interpretazione corrente. Dal loro carteggio nasce il gatto.", sources: [sep-epr]}
+  - {to: bell, kind: ISPIRA, description: "Il teorema di Bell traduce la domanda di EPR in una disuguaglianza misurabile.", sources: [sep-bell]}
+exercises:
+  - title: Quanto pesa la luce del Sole
+    question: "Il Sole emette $3{,}83\\cdot10^{26}$ W. Quanta massa perde al secondo? E in dieci miliardi di anni, in proporzione ai suoi $1{,}99\\cdot10^{30}$ kg?"
+    answer: "$\\Delta m = E/c^2 \\simeq 4{,}26\\cdot10^9$ kg ogni secondo, oltre quattro milioni di tonnellate. In dieci miliardi di anni sono circa $1{,}3\\cdot10^{27}$ kg: lo 0,07% della massa."
+  - title: Due eventi nello stesso istante
+    question: "A e B distano 3 anni luce e B avviene 1 anno dopo A. A quale velocità deve muoversi un osservatore perché siano simultanei? E se distassero 1 anno luce?"
+    answer: "$t' = \\gamma(t-\\beta x) = 0$ dà $\\beta = t/x = \\tfrac13$. Con distanza 1 servirebbe $\\beta = 1$, che nessun osservatore può raggiungere: i due eventi sono uniti da un raggio di luce."
+    lab: /relativita/spaziotempo

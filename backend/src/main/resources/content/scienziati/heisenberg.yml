@@ -1,0 +1,75 @@
+slug: heisenberg
+year: 1925
+event: "La meccanica delle matrici"
+concepts: ["indeterminazione", "matrici", "commutatore", "osservabili", "Copenaghen", "meccanica delle matrici"]
+born: "5 dicembre 1901, Würzburg"
+death: "1 febbraio 1976, Monaco"
+places: "Monaco, Gottinga, Copenaghen, Lipsia, Berlino"
+nobel: "Fisica 1932, ritirato nel 1933"
+sections:
+  - kind: VITA
+    title: "L’isola senza polline"
+    body: |-
+      Allievo di Sommerfeld, Born e Bohr. Nel giugno 1925 si rifugia sull’isola di Helgoland per una forte allergia, e lì trova la chiave della nuova teoria. Ha ventitré anni. A ventisei è professore a Lipsia.
+    sources: [nobel-heisenberg]
+  - kind: CONTRIBUTO
+    title: "Solo ciò che si osserva"
+    body: |-
+      Rinuncia alle orbite, che nessuno ha mai visto, e lavora con tabelle di frequenze e intensità delle righe. Le tabelle si moltiplicano in modo strano: l’ordine conta. Born riconosce le matrici. La regola centrale diventa
+
+      $$\hat x\hat p-\hat p\hat x = i\hbar$$
+    lab: /notazione
+    sources: [nobel-heisenberg]
+  - kind: CONTRIBUTO
+    title: "L’indeterminazione"
+    body: |-
+      Nel 1927 mostra che posizione e impulso non possono essere entrambi precisi:
+
+      $$\Delta x\,\Delta p \geq \frac\hbar2$$
+
+      Questa forma esatta è di Kennard, dello stesso anno.
+    lab: /fondamenti/fisica
+    sources: [nobel-heisenberg]
+  - kind: DISCUSSIONE
+    title: "Microscopio e guerra"
+    body: |-
+      Spiegò l’indeterminazione con un microscopio che disturba l’elettrone. L’immagine è fuorviante: il limite è nello **stato**, non nel disturbo. Bohr glielo contestò subito.
+
+      Durante la seconda guerra mondiale guidò la ricerca nucleare tedesca. Se non arrivò alla bomba per scelta, per errori o per mancanza di mezzi è una questione che divide gli storici. La visita a Bohr del 1941 ruppe la loro amicizia.
+    sources: [sep-copenaghen, nobel-heisenberg]
+works:
+  - title: "Sulla reinterpretazione quantistica di relazioni cinematiche e meccaniche"
+    originalTitle: "Über quantentheoretische Umdeutung kinematischer und mechanischer Beziehungen"
+    dating: "1925"
+    summary: "La nascita della meccanica quantistica in forma completa."
+    sources: [nobel-heisenberg]
+  - title: "Sul contenuto intuitivo della cinematica e della meccanica quantistiche"
+    originalTitle: "Über den anschaulichen Inhalt der quantentheoretischen Kinematik und Mechanik"
+    dating: "1927"
+    summary: "L’articolo dell’indeterminazione."
+    sources: [nobel-heisenberg]
+relations:
+  - to: born
+    kind: COLLABORA
+    description: "Con Born e Jordan costruisce la teoria delle matrici."
+    sources: [nobel-born]
+  - to: schrodinger
+    kind: DISCUTE
+    description: "Due formulazioni rivali, poi riconosciute equivalenti."
+    sources: [straumann]
+  - to: bohr
+    kind: DISCUTE
+    description: "Mesi di discussioni sul significato della teoria."
+    sources: [sep-copenaghen]
+exercises:
+  - title: "Perché gli atomi non collassano"
+    question: |-
+      Stima l’energia dell’idrogeno come $E(r) = \tfrac{\hbar^2}{2mr^2}-\tfrac{ke^2}{r}$, con impulso $\hbar/r$. Dove sta il minimo?
+    answer: |-
+      $dE/dr = 0$ dà $r = \hbar^2/mke^2 = a_0$ e $E = -13{,}6$ eV. Avvicinarsi al nucleo costa energia cinetica: **l’indeterminazione tiene in piedi la materia**. Il risultato esatto è in parte fortuna, la scala no.
+    lab: /schrodinger/idrogeno
+  - title: "Una riga mai del tutto netta"
+    question: |-
+      Lo stato eccitato del sodio dura in media 16 ns. Quanto è larga almeno la sua riga gialla, in frequenza?
+    answer: |-
+      $\Delta\nu = 1/2\pi\tau \simeq 9{,}9$ MHz, su una frequenza di $5\cdot10^{14}$ Hz. Uno stato che dura poco non ha un’energia perfettamente definita.

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F4: relatività ristretta e generale</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+html, body { background: #fff; }
+body { margin: 0; color: #1c1c1c; font: 16px/1.62 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
+.page { max-width: 860px; margin: 0 auto; padding: 40px 28px 72px; }
+.cover { border-bottom: 3px solid #e6a817; padding-bottom: 20px; margin-bottom: 24px; }
+.kicker, .meta { font-size: 13px; color: #5f5f5f; margin: 0; }
+h1 { font-size: 36px; line-height: 1.15; margin: 10px 0; color: #e6a817; }
+.subtitle { font-size: 18px; margin: 0 0 8px; }
+h2 { font-size: 25px; line-height: 1.25; color: #e6a817; margin: 46px 0 14px; }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+li { margin: 4px 0; }
+a { color: #8a6200; }
+.summary, .toc { background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 20px; margin: 0 0 24px; }
+.summary p { margin: 0; }
+.toc ol { margin: 4px 0 0; padding-left: 22px; }
+.toc a { color: #1c1c1c; text-decoration: none; }
+code { font-family: "IBM Plex Mono", Consolas, monospace; font-size: .88em; background: #f0ede8; color: #8b4513; padding: 1px 5px; border-radius: 3px; }
+.label { display: inline-block; background: #f5edd8; color: #5c4a14; font: 12px "IBM Plex Mono", Consolas, monospace; padding: 3px 10px; border-left: 3px solid #e6a817; }
+pre { margin: 0 0 18px; background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 16px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; }
+pre code { background: none; color: #000; padding: 0; font-size: inherit; }
+pre .k { color: #b8860b; font-weight: 600; }
+pre .s { color: #2e7d32; }
+pre .v { color: #6a1b9a; font-style: italic; }
+pre .c { color: #6a6a6a; font-style: italic; }
+pre .f { color: #1565c0; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 14.5px; }
+thead th { background: #e6a817; color: #1c1c1c; text-align: left; padding: 8px 10px; }
+td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
+.warn { background: #fff8e1; border-left: 3px solid #e6a817; padding: 12px 16px; margin: 0 0 18px; }
+.ok { background: #e8f5e9; border-left: 3px solid #2e7d32; padding: 12px 16px; margin: 0 0 18px; }
+@media print {
+  @page { size: A4; margin: 14mm 0; }
+  body { font-size: 11pt; }
+  .page { max-width: none; padding: 0 12mm; }
+  pre { white-space: pre-wrap; }
+  pre, table, .warn, .ok, .summary, .toc { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="cover">
+<p class="kicker">Meccanica Quantistica</p>
+<h1>F4: relatività ristretta e generale</h1>
+<p class="subtitle">Spazio-tempo, orologi, orbite attorno a un buco nero e verifiche classiche.</p>
+<p class="meta">23 dicembre 2026</p>
+</header>
+
+<div class="summary"><p><strong>In sintesi.</strong> Il motore ritrova i due numeri che chiudono la fase: <strong>42,98″</strong> per secolo per Mercurio e <strong>1,751″</strong> per la luce al bordo del Sole. Li ottiene da integrali esatti, non dalle formule approssimate di Einstein, che servono solo da confronto.</p></div>
+
+<nav class="toc"><strong>Indice</strong>
+<ol>
+<li><a href="#s1">I laboratori</a></li>
+<li><a href="#s2">Il motore</a></li>
+<li><a href="#s3">Quanto è preciso</a></li>
+<li><a href="#s4">Difetti trovati guardando le pagine</a></li>
+<li><a href="#s5">Limiti</a></li>
+<li><a href="#s6">Fonti</a></li>
+</ol></nav>
+
+<h2 id="s1">1. I laboratori</h2>
+<table>
+<thead><tr><th>Laboratorio</th><th>Che cosa provare</th></tr></thead>
+<tbody>
+<tr><td>Spazio-tempo</td><td>Con B a 3 anni luce e 1,5 anni porta la velocità oltre 0,5 c: per il secondo osservatore B avviene prima di A. Poi sposta B nella zona gialla: l'ordine non cambia più.</td></tr>
+<tr><td>Orologi</td><td>Nei satelliti scegli GPS e poi la stazione spaziale: in basso vince la velocità, in alto la gravità. Il pareggio è a circa 3170 km.</td></tr>
+<tr><td>Buco nero in 3D</td><td>Prova «Quasi catturata», poi un raggio di luce con «Un giro intero». Riduci la mira sotto 5,196 e la luce cade.</td></tr>
+<tr><td>Verifiche classiche</td><td>Avvicina il tuo pianeta al Sole e guarda crescere l'avanzamento del perielio.</td></tr>
+</tbody>
+</table>
+
+<h2 id="s2">2. Il motore</h2>
+<p>Tutto sta in <code>relativity.ts</code>. Le distanze sono in unità di GM/c²: 1,48 km per il Sole, con l'orizzonte a 2.</p>
+<pre>r'' = -1/r² + L²/r³ - 3L²/r⁴</pre>
+<p>I primi due termini sono Newton. L'ultimo è la relatività generale. L'equazione è integrata con Runge-Kutta del quarto ordine.</p>
+<table>
+<thead><tr><th>Quantità</th><th>Metodo</th></tr></thead>
+<tbody>
+<tr><td>Avanzamento del perielio</td><td>integrale tra i due estremi dell'orbita, calcolando solo l'eccesso oltre un giro</td></tr>
+<tr><td>Deviazione della luce</td><td>integrale esatto dalla distanza minima</td></tr>
+<tr><td>Orologi dei satelliti</td><td>metrica di Schwarzschild, con la rotazione della Terra per l’orologio a terra</td></tr>
+</tbody>
+</table>
+
+<h2 id="s3">3. Quanto è preciso</h2>
+<table>
+<thead><tr><th>Prova</th><th>Risultato</th></tr></thead>
+<tbody>
+<tr><td>Mercurio</td><td>42,98″ per secolo</td></tr>
+<tr><td>Stella S2</td><td>737″, cioè 12,3′ per orbita; osservati circa 12′</td></tr>
+<tr><td>Luce al bordo del Sole</td><td>1,751″</td></tr>
+<tr><td>Orologi GPS</td><td>+45,7 µs per la gravità, −7,1 per la velocità, +38,5 in totale</td></tr>
+<tr><td>Intervallo, 200 casi a caso</td><td>invariante</td></tr>
+<tr><td>Energia lungo le orbite</td><td>conservata entro un milionesimo</td></tr>
+<tr><td>Avanzamento letto dalla traiettoria e dall'integrale</td><td>uguali entro 0,01%</td></tr>
+<tr><td>Ultima orbita circolare stabile</td><td>resta a r = 6</td></tr>
+<tr><td>Cattura della luce</td><td>cade a 0,999 volte la soglia 3√3</td></tr>
+</tbody>
+</table>
+
+<h2 id="s4">4. Difetti trovati guardando le pagine</h2>
+<p><strong>Linee finte ai bordi dei grafici.</strong> Quando una curva usciva dal riquadro, il grafico la faceva scorrere lungo il bordo e sembrava una linea piatta. Ora viene tagliata, anche nei laboratori delle fasi precedenti.</p>
+<p><strong>Curva di Newton assente.</strong> Un arrotondamento la faceva scartare al primo punto. Ora si vede tratteggiata accanto a quella relativistica.</p>
+
+<h2 id="s5">5. Limiti</h2>
+<ul>
+<li>Buchi neri che non ruotano e corpi di prova senza massa propria. Niente onde gravitazionali.</li>
+<li>L'app calcola il moto in uno spazio-tempo noto, non risolve le equazioni di Einstein in generale.</li>
+<li>La superficie curva mostra solo la geometria dello spazio. Non è una buca in cui i corpi scivolano: lo dice anche la scheda di teoria.</li>
+<li>Nel GPS l'orbita è circolare; il sistema reale corregge anche eccentricità ed effetto Sagnac.</li>
+</ul>
+
+<h2 id="s6">6. Fonti</h2>
+<ul>
+<li>Mercurio: <a href="https://link.aps.org/accepted/10.1103/PhysRevLett.120.191101">Will, 2018</a>. Bilancio 574 e 531: <a href="https://courses.lumenlearning.com/suny-ncc-astronomy/chapter/tests-of-general-relativity/">OpenStax Astronomy</a>.</li>
+<li>Stella S2: <a href="https://arxiv.org/abs/2004.07187v1">collaborazione GRAVITY, 2020</a>.</li>
+<li>Eclissi del 1919: <a href="https://arxiv.org/pdf/1503.00920">arXiv 1503.00920</a>.</li>
+<li>GPS: <a href="https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps">Pogge, Ohio State University</a>.</li>
+<li>Teoria: <a href="https://arxiv.org/abs/gr-qc/9712019">Carroll, Lecture Notes on General Relativity</a>.</li>
+</ul>
+<div class="warn"><strong>Testi da rileggere.</strong> Le spiegazioni sono scritte con l'aiuto dell'AI e non riviste da uno specialista.</div>
+
+<h2>Prossimo passo</h2>
+<p>F5: fondamenti, esperimenti storici e formulario. È già inclusa in questa consegna.</p>
+</div>
+</body>
+</html>

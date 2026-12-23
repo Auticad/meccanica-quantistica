@@ -1,0 +1,68 @@
+slug: fourier
+year: 1807
+event: "Memoria sul calore: ogni funzione come somma di onde"
+concepts: ["serie di Fourier", "trasformata di Fourier", "onde", "calore", "spettro", "frequenze", "indeterminazione"]
+born: "21 marzo 1768, Auxerre"
+death: "16 maggio 1830, Parigi"
+places: "Auxerre, Parigi, Il Cairo, Grenoble"
+nobel: null
+sections:
+  - kind: VITA
+    title: "Matematico e prefetto"
+    body: |-
+      Figlio di un sarto, studia dai benedettini e rinuncia a farsi monaco. Durante la Rivoluzione rischia la vita. Nel 1798 segue Napoleone in Egitto; al ritorno diventa prefetto dell’Isère, a Grenoble.
+
+      È lì, tra strade e paludi da bonificare, che scrive la sua opera sul calore, pronta nel 1807.
+    sources: [mt-fourier]
+  - kind: CONTRIBUTO
+    title: "L’equazione del calore"
+    body: |-
+      Descrive come si diffonde la temperatura:
+
+      $$\frac{\partial T}{\partial t} = D\,\frac{\partial^2T}{\partial x^2}$$
+
+      **Una parentela sorprendente.** Con un tempo immaginario diventa l’equazione di Schrödinger di una particella libera. Il calore si smorza, l’onda quantistica oscilla.
+    lab: /fondamenti/matematica
+    sources: [mt-fourier]
+  - kind: CONTRIBUTO
+    title: "Somme di onde"
+    body: |-
+      Per risolverla scompone la temperatura iniziale in seni e coseni. Ogni componente evolve per conto suo, poi si sommano di nuovo.
+
+      La meccanica quantistica fa lo stesso con gli stati di energia definita. E il legame tra larghezza di un impulso e numero di frequenze diventa il principio di indeterminazione.
+    lab: /fondamenti/matematica
+    sources: [mt-fourier]
+  - kind: DISCUSSIONE
+    title: "Aveva ragione, ma non lo dimostrò"
+    body: |-
+      Lagrange e Laplace contestarono la memoria del 1807: come può una somma di curve lisce dare uno spigolo? Fourier non aveva una prova completa. Le condizioni precise arrivarono dopo, a partire da Dirichlet nel 1829.
+
+      Il dubbio era fondato e l’idea era giusta: capita spesso che un metodo funzioni prima di essere giustificato.
+    sources: [mt-fourier]
+works:
+  - title: "Teoria analitica del calore"
+    originalTitle: "Théorie analytique de la chaleur"
+    dating: "1822"
+    summary: "Il libro che raccoglie quindici anni di lavoro e diffonde le serie che portano il suo nome."
+    sources: [mt-fourier]
+relations:
+  - to: schrodinger
+    kind: ISPIRA
+    description: "Autofunzioni e sviluppi in serie sono gli strumenti con cui Schrödinger risolve la sua equazione."
+    sources: [mt-fourier]
+  - to: heisenberg
+    kind: ISPIRA
+    description: "Posizione e impulso sono legati da una trasformata di Fourier: da qui il limite di indeterminazione."
+    sources: [mt-fourier]
+exercises:
+  - title: "Quanto dura il calore"
+    question: |-
+      Una sbarra di rame lunga 10 cm ha gli estremi tenuti a temperatura fissa. In quanto tempo la componente più lenta si riduce di un fattore $e$? Per il rame $D = 1{,}17\cdot10^{-4}$ m²/s.
+    answer: |-
+      La componente $\sin(\pi x/L)$ decade come $e^{-D\pi^2t/L^2}$. Quindi $t = L^2/\pi^2D \simeq 8{,}7$ s. La seconda componente si smorza quattro volte più in fretta: gli spigoli spariscono per primi.
+  - title: "L’onda quadra"
+    question: |-
+      L’onda quadra contiene solo armoniche dispari, con ampiezza $4/\pi k$. Quale quota dell’energia sta nella prima?
+    answer: |-
+      L’energia dell’armonica $k$ è $\tfrac12(4/\pi k)^2$, quella totale è 1. Per $k=1$ si ha $8/\pi^2 \simeq 81\%$. Con la terza e la quinta si arriva al 93,3%.
+    lab: /fondamenti/matematica

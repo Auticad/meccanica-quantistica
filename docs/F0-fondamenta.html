@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F0: fondamenta e avvio · Meccanica Quantistica</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+html, body { background: #fff; }
+body { margin: 0; color: #1c1c1c; font: 16px/1.62 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
+.page { max-width: 860px; margin: 0 auto; padding: 40px 28px 72px; }
+.cover { border-bottom: 3px solid #e6a817; padding-bottom: 20px; margin-bottom: 24px; }
+.kicker, .meta { font-size: 13px; color: #5f5f5f; margin: 0; }
+h1 { font-size: 36px; line-height: 1.15; margin: 10px 0; color: #e6a817; }
+.subtitle { font-size: 18px; margin: 0 0 8px; }
+h2 { font-size: 25px; line-height: 1.25; color: #e6a817; margin: 46px 0 14px; }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+li { margin: 4px 0; }
+a { color: #8a6200; }
+.summary, .toc { background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 20px; margin: 0 0 24px; }
+.summary p { margin: 0; }
+.toc ol { margin: 4px 0 0; padding-left: 22px; }
+.toc a { color: #1c1c1c; text-decoration: none; }
+code { font-family: "IBM Plex Mono", Consolas, monospace; font-size: .88em; background: #f0ede8; color: #8b4513; padding: 1px 5px; border-radius: 3px; }
+.label { display: inline-block; background: #f5edd8; color: #5c4a14; font: 12px "IBM Plex Mono", Consolas, monospace; padding: 3px 10px; border-left: 3px solid #e6a817; }
+pre { margin: 0 0 18px; background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 16px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; }
+pre code { background: none; color: #000; padding: 0; font-size: inherit; }
+pre .k { color: #b8860b; font-weight: 600; }
+pre .s { color: #2e7d32; }
+pre .v { color: #6a1b9a; font-style: italic; }
+pre .c { color: #6a6a6a; font-style: italic; }
+pre .f { color: #1565c0; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 14.5px; }
+thead th { background: #e6a817; color: #1c1c1c; text-align: left; padding: 8px 10px; }
+td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
+.warn { background: #fff8e1; border-left: 3px solid #e6a817; padding: 12px 16px; margin: 0 0 18px; }
+.ok { background: #e8f5e9; border-left: 3px solid #2e7d32; padding: 12px 16px; margin: 0 0 18px; }
+@media print {
+  @page { size: A4; margin: 14mm 0; }
+  body { font-size: 11pt; }
+  .page { max-width: none; padding: 0 12mm; }
+  pre { white-space: pre-wrap; }
+  pre, table, .warn, .ok, .summary, .toc { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="cover">
+<p class="kicker">Meccanica Quantistica</p>
+<h1>F0: fondamenta e avvio</h1>
+<p class="subtitle">Database, accesso, formule e tutto in Docker.</p>
+<p class="meta">23 dicembre 2026</p>
+</header>
+
+<div class="summary"><p><strong>In sintesi.</strong> Con un doppio clic parte un'app in tre contenitori, raggiungibile solo dal tuo PC. La struttura è quella di Best Philosophers, ridotta a ciò che serve adesso. Non parte nessuna chiamata a pagamento.</p></div>
+
+<nav class="toc"><strong>Indice</strong>
+<ol>
+<li><a href="#s1">Avviare l'app</a></li>
+<li><a href="#s2">Come è fatta</a></li>
+<li><a href="#s3">Database</a></li>
+<li><a href="#s4">Formule</a></li>
+<li><a href="#s5">Che cosa è stato provato</a></li>
+<li><a href="#s6">Se qualcosa non va</a></li>
+</ol></nav>
+
+<h2 id="s1">1. Avviare l'app</h2>
+<ol>
+<li>Apri Docker Desktop e attendi che sia pronto.</li>
+<li>Fai doppio clic su <code>Meccanica-Quantistica.bat</code>. La prima volta servono alcuni minuti.</li>
+<li>Si apre <code>http://localhost:8096</code>. L'utente è <code>admin</code>, la password è nel file <code>secrets\admin_password</code>.</li>
+<li>L'ingranaggio in alto a destra mostra lo stato di database e chiavi.</li>
+</ol>
+<span class="label">PowerShell</span>
+<pre><code><span class="k">cd</span> C:\dev\meccanica-quantistica
+.\scripts\init-secrets.ps1
+<span class="k">docker</span> compose up <span class="f">-d --build</span>   <span class="c"># accende</span>
+<span class="k">docker</span> compose stop            <span class="c"># spegne, i dati restano</span></code></pre>
+<div class="warn"><strong>Attenzione.</strong> <code>docker compose down -v</code> cancella anche il database.</div>
+<p>Può restare accesa insieme a Best Philosophers: porte, contenitori e database sono separati.</p>
+
+<h2 id="s2">2. Come è fatta</h2>
+<pre><code>browser → frontend (nginx, porta 8096) → backend (Spring Boot) → postgres (pgvector)</code></pre>
+<table>
+<thead><tr><th>Parte</th><th>Compito</th></tr></thead>
+<tbody>
+<tr><td><code>frontend</code></td><td>Pagine React e motore di calcolo. La porta è aperta solo su <code>127.0.0.1</code>.</td></tr>
+<tr><td><code>backend</code></td><td>Accesso, stato, elenco degli scienziati. Non esegue calcoli di fisica.</td></tr>
+<tr><td><code>postgres</code></td><td>PostgreSQL 17 con pgvector, dati nel volume <code>pgdata</code>.</td></tr>
+<tr><td><code>pgadmin</code></td><td>Facoltativo: <code>docker compose --profile strumenti up -d</code>, poi <code>http://localhost:5056</code>.</td></tr>
+</tbody>
+</table>
+
+<h2 id="s3">3. Database</h2>
+<table>
+<thead><tr><th>File</th><th>Contenuto</th></tr></thead>
+<tbody>
+<tr><td><code>V1__fondamenta.sql</code></td><td>Estensione <code>vector</code> e utenti.</td></tr>
+<tr><td><code>V2__scienziati_scelti.sql</code></td><td>6 aree e 39 scienziati.</td></tr>
+</tbody>
+</table>
+<p>I diritti sulle opere non sono scritti a mano: la funzione <code>rights_protected</code> li calcola dall'anno di morte. Un autore passa da protetto a libero da solo, il 1° gennaio giusto. Oggi 16 sono liberi e 23 protetti.</p>
+<span class="label">SQL</span>
+<pre><code><span class="k">SELECT</span> name, died <span class="k">FROM</span> scientist
+<span class="k">WHERE NOT</span> rights_protected(died) <span class="k">ORDER BY</span> died;</code></pre>
+<p><strong>Aggiornamento.</strong> Con F3 l'elenco è salito a 44: <code>V3__altri_scienziati.sql</code> aggiunge Riemann, Poincaré, Stern, Compton e Clauser. Oggi 18 autori sono liberi e 26 protetti.</p>
+
+<h2 id="s4">4. Formule</h2>
+<p>Le formule sono scritte in LaTeX e disegnate da KaTeX, incluso nell'app: funzionano senza rete. I testi stanno in <code>frontend/src/theory.ts</code>.</p>
+<pre><code>nel testo: <span class="s">$E = \hbar\omega$</span>
+centrata:  <span class="s">$$i\hbar\,\partial_t\Psi = \hat H\Psi$$</span>   <span class="c"># da sola sulla riga</span></code></pre>
+
+<h2 id="s5">5. Che cosa è stato provato</h2>
+<table>
+<thead><tr><th>Prova</th><th>Esito</th></tr></thead>
+<tbody>
+<tr><td>8 test su HTTP reale con PostgreSQL 16 e pgvector 0.8.1</td><td>superati</td></tr>
+<tr><td>Errore di accesso, accesso e tutte le pagine in un browser</td><td>funzionano, anche a 390 pixel di larghezza</td></tr>
+<tr><td>Stampa di un laboratorio in A4</td><td>leggibile, con entrambi i livelli della teoria</td></tr>
+<tr><td>Configurazione di Docker Compose</td><td>valida</td></tr>
+<tr><td>Costruzione dei contenitori e PostgreSQL 17</td><td><strong>da provare sul PC</strong></td></tr>
+<tr><td>Lanciatore <code>.bat</code></td><td><strong>da provare sul PC</strong></td></tr>
+</tbody>
+</table>
+
+<h2 id="s6">6. Se qualcosa non va</h2>
+<table>
+<thead><tr><th>Sintomo</th><th>Rimedio</th></tr></thead>
+<tbody>
+<tr><td>La porta 8096 è occupata</td><td>Scrivi <code>FRONTEND_PORT=8097</code> in <code>.env</code> e apri quell'indirizzo a mano.</td></tr>
+<tr><td>La password non funziona</td><td>Vale quella del primo avvio: cambiare il file dopo non cambia l'utente già creato.</td></tr>
+<tr><td>Una scena 3D resta vuota</td><td>Controlla che nel browser sia attiva l'accelerazione hardware (WebGL).</td></tr>
+<tr><td>Altro errore</td><td>Leggi <code>docker compose logs backend --tail 50</code>.</td></tr>
+</tbody>
+</table>
+
+<h2>Prossimo passo</h2>
+<p>F1 costruisce il motore di calcolo e i primi cinque laboratori.</p>
+</div>
+</body>
+</html>

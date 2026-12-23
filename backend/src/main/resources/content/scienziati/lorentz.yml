@@ -1,0 +1,63 @@
+slug: lorentz
+year: 1904
+event: "Le trasformazioni di spazio e tempo"
+concepts: ["trasformazioni di Lorentz", "contrazione", "etere", "elettrone", "effetto Zeeman", "relatività ristretta"]
+born: "18 luglio 1853, Arnhem"
+death: "4 febbraio 1928, Haarlem"
+places: "Leida, Haarlem"
+nobel: "Fisica 1902, con Pieter Zeeman"
+sections:
+  - kind: VITA
+    title: "Il decano dei fisici"
+    body: |-
+      Professore a Leida a ventiquattro anni, vi resta fino al 1912. Stimato da tutti e padrone di più lingue, presiede i primi congressi Solvay, dove nasce il dibattito sui quanti.
+    sources: [mt-lorentz]
+  - kind: CONTRIBUTO
+    title: "Le cariche nella materia"
+    body: |-
+      Immagina che gli atomi contengano piccole cariche in moto, prima che l’elettrone sia scoperto. La teoria spiega perché un campo magnetico divide le righe degli spettri, come osserva Zeeman nel 1896. I due dividono il Nobel del 1902.
+    sources: [mt-lorentz, nobel-storia]
+  - kind: CONTRIBUTO
+    title: "Le trasformazioni"
+    body: |-
+      Per spiegare perché l’etere non si rivela, propone che i corpi si accorcino nel verso del moto e che ogni osservatore usi un «tempo locale». Nel 1904 arriva alle formule
+
+      $$x' = \gamma(x-vt), \qquad t' = \gamma\left(t-\frac{vx}{c^2}\right)$$
+    lab: /relativita/spaziotempo
+    sources: [mt-lorentz]
+  - kind: DISCUSSIONE
+    title: "Le formule senza la teoria"
+    body: |-
+      Le equazioni sono quelle di Einstein, ma il significato è diverso. Per Lorentz il tempo locale era un artificio di calcolo e l’etere esisteva davvero. Einstein capì che tutti i tempi locali sono **tempi** a pieno titolo. Lorentz riconobbe il merito del collega con grande generosità.
+    sources: [mt-lorentz, mt-einstein]
+works:
+  - title: "Fenomeni elettromagnetici in un sistema in moto con velocità minore di quella della luce"
+    originalTitle: "Electromagnetic phenomena in a system moving with any velocity smaller than that of light"
+    dating: "1904"
+    summary: "Contiene le trasformazioni, che Poincaré corresse e battezzò l’anno dopo."
+    sources: [mt-lorentz]
+relations:
+  - to: maxwell
+    kind: RIPRENDE
+    description: "Estende le sue equazioni alle cariche in movimento."
+    sources: [mt-lorentz]
+  - to: poincare
+    kind: DISCUTE
+    description: "Poincaré ne critica le ipotesi, le corregge e ne mostra la struttura di gruppo."
+    sources: [poincare-relativita]
+  - to: einstein
+    kind: ISPIRA
+    description: "Le stesse trasformazioni, ricavate da due soli principi."
+    sources: [mt-einstein]
+exercises:
+  - title: "Un’astronave accorciata"
+    question: |-
+      Un’astronave lunga 100 m passa a $0{,}6c$. Quanto la misuriamo lunga? L’equipaggio se ne accorge?
+    answer: |-
+      $\gamma = 1{,}25$, quindi $100/1{,}25 = 80$ m. L’equipaggio misura sempre 100 m, e vede accorciati noi.
+    lab: /relativita/spaziotempo
+  - title: "L’effetto Zeeman"
+    question: |-
+      In un campo di 1 T una riga a 500 nm si divide in tre. Le laterali distano $\Delta\lambda = 46{,}7\,\lambda^2B$ dalla centrale, in unità SI. Quanto vale?
+    answer: |-
+      $46{,}7\cdot(5\cdot10^{-7})^2 \simeq 1{,}17\cdot10^{-11}$ m, circa 12 picometri: una parte su quarantamila. Serve un ottimo spettroscopio.

@@ -1,0 +1,65 @@
+slug: chandrasekhar
+year: 1931
+event: "Le stelle hanno un limite di massa"
+concepts: ["nana bianca", "stelle", "massa limite", "collasso", "principio di Pauli", "buco nero"]
+born: "19 ottobre 1910, Lahore"
+death: "21 agosto 1995, Chicago"
+places: "Madras, Cambridge, Chicago"
+nobel: "Fisica 1983, con William Fowler"
+sections:
+  - kind: VITA
+    title: "Un calcolo in nave"
+    body: |-
+      A diciannove anni parte dall’India per studiare a Cambridge. Durante il viaggio applica la relatività agli elettroni di una stella morta e trova un risultato inatteso. Dal 1937 lavora a Chicago per quasi sessant’anni, cambiando campo ogni decennio e scrivendo un libro definitivo per ciascuno.
+    sources: [mt-chandra, mt-buchi-neri]
+  - kind: CONTRIBUTO
+    title: "Il limite delle nane bianche"
+    body: |-
+      Una stella spenta si regge perché il principio di Pauli impedisce agli elettroni di stare tutti nello stesso stato. Se la massa cresce, gli elettroni diventano relativistici e la pressione non basta più:
+
+      $$M_{max} \simeq 1{,}4\,M_\odot$$
+
+      **Meccanica quantistica e relatività decidono insieme la sorte delle stelle.** Sopra il limite la contrazione prosegue verso una stella di neutroni o un buco nero.
+    sources: [mt-chandra, mt-buchi-neri]
+  - kind: DISCUSSIONE
+    title: "Contro Eddington"
+    body: |-
+      Nel gennaio 1935 presenta il risultato a Londra. Arthur Eddington, l’astronomo più autorevole del tempo, lo attacca in pubblico: la natura, sostiene, non può comportarsi in modo così assurdo. Altri fisici davano ragione a Chandrasekhar in privato, ma pochi lo dissero apertamente.
+
+      Aveva ragione lui. L’argomento di Eddington era il prestigio, non un calcolo.
+    sources: [mt-buchi-neri]
+works:
+  - title: "La massa massima delle nane bianche ideali"
+    originalTitle: "The Maximum Mass of Ideal White Dwarfs"
+    dating: "1931"
+    summary: "Due pagine con il valore limite."
+    sources: [mt-chandra]
+  - title: "La teoria matematica dei buchi neri"
+    originalTitle: "The Mathematical Theory of Black Holes"
+    dating: "1983"
+    summary: "Il trattato della maturità."
+    sources: [mt-chandra]
+relations:
+  - to: pauli
+    kind: RIPRENDE
+    description: "Applica il principio di esclusione a un corpo grande come la Terra."
+    sources: [mt-chandra]
+  - to: fermi
+    kind: RIPRENDE
+    description: "Usa la statistica dei fermioni. I due furono poi colleghi a Chicago."
+    sources: [mt-chandra]
+  - to: penrose
+    kind: ISPIRA
+    description: "Il collasso senza fine diventa oggetto di un teorema."
+    sources: [mt-buchi-neri]
+exercises:
+  - title: "Un limite fatto di costanti"
+    question: |-
+      La scala del limite è $(\hbar c/G)^{3/2}/m_p^2$. Quanto vale in masse solari?
+    answer: |-
+      $(\hbar c/G)^{1/2} = 2{,}18\cdot10^{-8}$ kg è la massa di Planck. Il cubo diviso $m_p^2$ dà $3{,}7\cdot10^{30}$ kg, circa 1,85 masse solari. Il fattore numerico esatto porta a 1,4: **la taglia delle stelle è scritta nelle costanti fondamentali**.
+  - title: "Un cucchiaino di stella"
+    question: |-
+      Una nana bianca ha la massa del Sole e il raggio della Terra. Quanto pesa un cucchiaino, 5 ml?
+    answer: |-
+      La densità è $1{,}99\cdot10^{30}/1{,}08\cdot10^{21} \simeq 1{,}8\cdot10^9$ kg/m³. Un cucchiaino pesa circa 9 tonnellate.

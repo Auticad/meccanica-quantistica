@@ -1,0 +1,68 @@
+slug: hilbert
+year: 1906
+event: "Gli spazi a infinite dimensioni"
+concepts: ["spazio di Hilbert", "vettori", "operatori", "stati", "autovalori", "assiomi"]
+born: "23 gennaio 1862, presso Königsberg"
+death: "14 febbraio 1943, Gottinga"
+places: "Königsberg, Gottinga"
+nobel: null
+sections:
+  - kind: VITA
+    title: "Il cuore di Gottinga"
+    body: |-
+      Dal 1895 insegna a Gottinga, che con lui diventa la capitale mondiale della matematica. Vi porta l’amico Minkowski e lotta perché Emmy Noether possa insegnare. Dal 1933 le leggi razziali svuotano l’istituto dei suoi colleghi. Muore nel 1943, quasi isolato.
+    sources: [mt-hilbert]
+  - kind: CONTRIBUTO
+    title: "Vettori con infinite componenti"
+    body: |-
+      Studiando le equazioni integrali usa successioni infinite di numeri come fossero vettori, con lunghezze e angoli:
+
+      $$\langle f,g\rangle = \int f^*(x)\,g(x)\,dx$$
+
+      Sono gli **spazi di Hilbert**. Una funzione d’onda è un vettore di uno di questi spazi e una misura ne sceglie una direzione.
+    lab: /notazione
+    sources: [mt-hilbert]
+  - kind: CONTRIBUTO
+    title: "Lo spettro"
+    body: |-
+      Chiama «spettro» l’insieme degli autovalori di un operatore. Vent’anni dopo si scopre che gli spettri degli atomi sono proprio questo. Hilbert stesso considerò la coincidenza quasi una premonizione.
+    lab: /schrodinger/livelli
+    sources: [mt-hilbert]
+  - kind: DISCUSSIONE
+    title: "Dimostrare tutto?"
+    body: |-
+      Nel 1900 propone 23 problemi che orientano la matematica del secolo. Sperava di provare che la matematica è completa e priva di contraddizioni. Nel 1931 Gödel mostrò che non è possibile dall’interno.
+
+      Nel 1915 lavorò alle equazioni della gravitazione negli stessi giorni di Einstein. La questione della priorità è stata molto discussa; Hilbert non rivendicò mai la teoria.
+    sources: [mt-hilbert]
+works:
+  - title: "Fondamenti di una teoria generale delle equazioni integrali"
+    originalTitle: "Grundzüge einer allgemeinen Theorie der linearen Integralgleichungen"
+    dating: "1904–1910, raccolto nel 1912"
+    summary: "Gli articoli da cui nascono lo spazio e la teoria spettrale."
+    sources: [mt-hilbert]
+relations:
+  - to: minkowski
+    kind: COLLABORA
+    description: "Amici dagli anni di studio, lavorano insieme a Gottinga fino alla morte di Minkowski."
+    sources: [mt-hilbert]
+  - to: noether
+    kind: COLLABORA
+    description: "La chiama a Gottinga nel 1915, mentre si occupa di relatività generale."
+    sources: [mt-noether]
+  - to: von-neumann
+    kind: ISPIRA
+    description: "Von Neumann, suo assistente, costruisce su quegli spazi la meccanica quantistica rigorosa."
+    sources: [mt-vonneumann]
+exercises:
+  - title: "Funzioni perpendicolari"
+    question: |-
+      Mostra che $\sin x$ e $\sin2x$ sono ortogonali tra $0$ e $\pi$.
+    answer: |-
+      $\sin x\sin2x = \tfrac12(\cos x-\cos3x)$. L’integrale tra $0$ e $\pi$ è $\tfrac12[\sin x-\tfrac13\sin3x]_0^\pi = 0$. Sono due stati di una buca infinita, perfettamente distinguibili.
+    lab: /schrodinger/livelli
+  - title: "Chi può essere uno stato"
+    question: |-
+      Per quali valori di $a$ la funzione $x^{-a}$ è normalizzabile tra 0 e 1?
+    answer: |-
+      Serve che $\int_0^1x^{-2a}dx$ sia finito: accade solo se $2a<1$, cioè $a<\tfrac12$. Una funzione può andare all’infinito in un punto ed essere comunque uno stato, se ci va abbastanza piano.

@@ -1,0 +1,61 @@
+slug: mendeleev
+year: 1869
+event: "La tavola periodica"
+concepts: ["tavola periodica", "elementi", "legge periodica", "previsione", "peso atomico", "chimica"]
+born: "8 febbraio 1834, Tobol’sk (Siberia)"
+death: "2 febbraio 1907, San Pietroburgo"
+places: "Tobol’sk, San Pietroburgo"
+nobel: null
+sections:
+  - kind: VITA
+    title: "Dalla Siberia a San Pietroburgo"
+    body: |-
+      Il più giovane di una famiglia numerosissima. La madre, rimasta vedova, lo accompagna per migliaia di chilometri perché possa studiare. Insegna a San Pietroburgo e si occupa anche di petrolio, agricoltura e unità di misura.
+    sources: [mendeleev-commun, mendeleev-sciam]
+  - kind: CONTRIBUTO
+    title: "La legge periodica"
+    body: |-
+      Preparando un manuale, nel 1869 ordina i 63 elementi noti per peso atomico e vede che le proprietà si ripetono. Quando l’ordine non torna si fida delle proprietà e sostiene che siano sbagliati i pesi.
+    lab: /fondamenti/chimica
+    sources: [mendeleev-commun]
+  - kind: CONTRIBUTO
+    title: "I posti vuoti"
+    body: |-
+      Lascia caselle vuote e descrive gli elementi mancanti: eka-alluminio, eka-boro, eka-silicio. In pochi anni si scoprono gallio, scandio e germanio, con proprietà vicinissime a quelle previste. **Una classificazione che prevede è già una teoria.**
+    lab: /fondamenti/chimica
+    sources: [mendeleev-previsioni, mendeleev-sciam]
+  - kind: DISCUSSIONE
+    title: "Senza sapere perché"
+    body: |-
+      Altri avevano proposto tavole simili, e Lothar Meyer ci arrivò quasi insieme. La differenza furono le previsioni.
+
+      Mendeleev non sapeva spiegare la periodicità e non credeva agli elettroni. La ragione venne con il numero atomico, nel 1913, e con il principio di Pauli, nel 1925. Sbagliò anche alcune previsioni: di solito non vengono ricordate.
+    sources: [mendeleev-commun, mendeleev-previsioni]
+works:
+  - title: "Relazione tra le proprietà e i pesi atomici degli elementi"
+    originalTitle: "Соотношение свойств с атомным весом элементов"
+    dating: "1869"
+    summary: "La prima tavola, con le righe al posto delle colonne attuali."
+    sources: [mendeleev-commun]
+relations:
+  - to: pauli
+    kind: ISPIRA
+    description: "Il principio di esclusione spiega la forma della tavola."
+    sources: [nobel-pauli]
+  - to: marie-curie
+    kind: ISPIRA
+    description: "Polonio e radio trovano posto nelle sue caselle."
+    sources: [nobel-curie-chimica]
+exercises:
+  - title: "Prevedere un elemento"
+    question: |-
+      Il silicio pesa 28, lo stagno 119. Stima il peso dell’elemento tra i due nella stessa colonna.
+    answer: |-
+      La media è circa 73. Il germanio, scoperto nel 1886, pesa 72,6. Mendeleev aveva previsto 72.
+    lab: /fondamenti/chimica
+  - title: "Una coppia fuori posto"
+    question: |-
+      L’argon pesa 39,95 e il potassio 39,10. Perché l’argon viene prima?
+    answer: |-
+      L’ordine giusto è il numero di protoni: 18 e 19. Il peso dipende anche dai neutroni, e l’argon ne ha in media di più.
+    lab: /fondamenti/chimica

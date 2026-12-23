@@ -1,0 +1,68 @@
+slug: fermi
+year: 1933
+event: "La teoria del decadimento beta"
+concepts: ["fermioni", "statistica", "decadimento beta", "neutroni", "forza debole", "nucleo", "reazione a catena"]
+born: "29 settembre 1901, Roma"
+death: "28 novembre 1954, Chicago"
+places: "Roma, Pisa, New York, Chicago"
+nobel: "Fisica 1938"
+sections:
+  - kind: VITA
+    title: "Via Panisperna"
+    body: |-
+      A venticinque anni ha a Roma la prima cattedra italiana di fisica teorica. Raccoglie un gruppo di giovani che cambia la fisica nucleare. È uno dei pochi grandi sia nella teoria sia negli esperimenti.
+    sources: [nobel-fermi-bio]
+  - kind: VITA
+    title: "Da Stoccolma a Chicago"
+    body: |-
+      Nel dicembre 1938 ritira il Nobel e non torna in Italia: le leggi razziali colpiscono la moglie Laura. Il 2 dicembre 1942, a Chicago, avvia la prima reazione nucleare a catena controllata. Partecipa al progetto della bomba atomica; nel 1949 si oppone allo sviluppo di quella all’idrogeno.
+    sources: [nobel-fermi-bio]
+  - kind: CONTRIBUTO
+    title: "La statistica dei fermioni"
+    body: |-
+      Nel 1926 applica il principio di Pauli a un gas. La probabilità che uno stato sia occupato è
+
+      $$f(E) = \frac{1}{e^{(E-\mu)/kT}+1}$$
+
+      Spiega metalli, semiconduttori e nane bianche.
+    lab: /approfondimenti/applicazioni
+    sources: [nobel-fermi-bio]
+  - kind: CONTRIBUTO
+    title: "Il decadimento beta"
+    body: |-
+      Nel 1933 descrive come un neutrone diventi protone creando un elettrone e un neutrino. È la prima teoria della **forza debole** e la prima in cui particelle di materia nascono e muoiono.
+    sources: [nobel-fermi-bio]
+  - kind: DISCUSSIONE
+    title: "Un Nobel in parte sbagliato"
+    body: |-
+      Il premio cita nuovi elementi oltre l’uranio. In realtà, senza saperlo, il gruppo di Roma aveva spezzato il nucleo: la fissione fu riconosciuta da Hahn, Strassmann, Meitner e Frisch poche settimane dopo la cerimonia. La chimica Ida Noddack aveva suggerito l’ipotesi nel 1934, ignorata. La scoperta dei neutroni lenti, citata nella stessa motivazione, resta intatta.
+    sources: [nobel-fermi]
+works:
+  - title: "Tentativo di una teoria dei raggi β"
+    dating: "1933–1934"
+    summary: "Secondo i racconti dell’epoca la rivista Nature lo rifiutò perché troppo lontano dalla realtà. Uscì in italiano e in tedesco."
+    sources: [nobel-fermi-bio]
+relations:
+  - to: pauli
+    kind: RIPRENDE
+    description: "Usa il suo principio e il suo neutrino."
+    sources: [nobel-fermi]
+  - to: majorana
+    kind: COLLABORA
+    description: "Lo considerava uno dei più grandi talenti del secolo."
+    sources: [majorana-opere]
+  - to: wu
+    kind: ISPIRA
+    description: "Wu verifica la sua teoria con misure di precisione."
+    sources: [wu-pt]
+exercises:
+  - title: "Il mare di elettroni"
+    question: |-
+      L’energia di Fermi è $E_F = \tfrac{\hbar^2}{2m}(3\pi^2n)^{2/3}$. Calcolala per il rame, $n = 8{,}5\cdot10^{28}$ m⁻³. A quale temperatura corrisponde?
+    answer: |-
+      Circa 7,0 eV, cioè 82.000 K. Anche allo zero assoluto gli elettroni corrono veloci: sotto non c’è più posto.
+  - title: "Un chilo di uranio"
+    question: |-
+      Ogni fissione libera circa 200 MeV. Quanta energia da 1 kg di uranio-235?
+    answer: |-
+      $N = 2{,}56\cdot10^{24}$ nuclei, quindi $8{,}2\cdot10^{13}$ J: come circa 20.000 tonnellate di tritolo, o 2700 tonnellate di carbone.

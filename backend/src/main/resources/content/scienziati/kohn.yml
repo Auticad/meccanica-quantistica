@@ -1,0 +1,61 @@
+slug: kohn
+year: 1964
+event: "Basta la densità degli elettroni"
+concepts: ["densità", "funzionale", "DFT", "molecole", "solidi", "simulazione", "chimica computazionale"]
+born: "9 marzo 1923, Vienna"
+death: "19 aprile 2016, Santa Barbara"
+places: "Vienna, Toronto, Pittsburgh, San Diego, Santa Barbara"
+nobel: "Chimica 1998, con John Pople"
+sections:
+  - kind: VITA
+    title: "Salvato da un treno"
+    body: |-
+      Ebreo viennese, a sedici anni parte per l’Inghilterra con uno dei treni che portano in salvo i bambini. I genitori muoiono ad Auschwitz. Internato come cittadino nemico e trasferito in Canada, studia lì, poi negli Stati Uniti. Fisico, riceve il Nobel per la chimica.
+    sources: [nobel-kohn-bio]
+  - kind: CONTRIBUTO
+    title: "La densità al posto dell’onda"
+    body: |-
+      La funzione d’onda di $N$ elettroni dipende da $3N$ coordinate: impossibile da scrivere per molecole grandi. Con Hohenberg dimostra nel 1964 che **basta la densità** $n(\mathbf r)$, che ne ha tre, per determinare lo stato di energia minima.
+    lab: /fondamenti/chimica
+    sources: [nobel-kohn-avanzato, nobel-kohn]
+  - kind: CONTRIBUTO
+    title: "Un metodo che si può usare"
+    body: |-
+      Nel 1965, con Lu Sham, trasforma il teorema in equazioni simili a quella di Schrödinger per elettroni indipendenti. Oggi quasi ogni simulazione di materiali, farmaci e batterie parte da lì.
+    sources: [nobel-kohn-avanzato]
+  - kind: DISCUSSIONE
+    title: "Il pezzo mancante"
+    body: |-
+      Il teorema garantisce che il funzionale esatto esiste, ma non dice quale sia. Si usano approssimazioni, ottime per molti solidi e meno per forze deboli, magneti ed energie di eccitazione. Scegliere quella adatta è ancora in parte un mestiere.
+    sources: [nobel-kohn-avanzato, nobel-chimica-storia]
+works:
+  - title: "Gas di elettroni disomogeneo"
+    originalTitle: "Inhomogeneous Electron Gas"
+    dating: "1964, con Pierre Hohenberg"
+    summary: "Il teorema."
+    sources: [nobel-kohn-avanzato]
+  - title: "Equazioni autoconsistenti con effetti di scambio e correlazione"
+    originalTitle: "Self-Consistent Equations Including Exchange and Correlation Effects"
+    dating: "1965, con Lu Sham"
+    summary: "Il metodo pratico, tra gli articoli di fisica più citati."
+    sources: [nobel-kohn-avanzato]
+relations:
+  - to: schrodinger
+    kind: RIPRENDE
+    description: "Aggira la difficoltà di risolvere la sua equazione per molti elettroni."
+    sources: [nobel-kohn-avanzato]
+  - to: fermi
+    kind: RIPRENDE
+    description: "Sviluppa un’idea già presente nel modello di Thomas e Fermi."
+    sources: [nobel-kohn-avanzato]
+exercises:
+  - title: "Scrivere una funzione d’onda"
+    question: |-
+      Dai 10 valori a ogni coordinata. Quanti numeri servono per la funzione d’onda dei 16 elettroni della molecola di ossigeno? E per la densità?
+    answer: |-
+      $10^{48}$ contro $10^3$. Nessun disco potrebbe contenere la prima: gli atomi della Terra sono circa $10^{50}$.
+  - title: "L’energia di scambio"
+    question: |-
+      In un gas uniforme l’energia di scambio per elettrone è $-0{,}458/r_s$ hartree. Quanto vale in eV per $r_s = 2$? (1 hartree = 27,2 eV)
+    answer: |-
+      $-0{,}229$ hartree, circa $-6{,}2$ eV. È un effetto puramente quantistico, confrontabile con le energie di legame: trascurarlo rovinerebbe ogni calcolo.

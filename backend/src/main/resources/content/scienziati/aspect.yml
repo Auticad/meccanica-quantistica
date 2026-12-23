@@ -1,0 +1,63 @@
+slug: aspect
+year: 1982
+event: "La prova con i polarizzatori che cambiano"
+concepts: ["entanglement", "Bell", "fotoni", "esperimento", "località", "correlazioni"]
+born: "15 giugno 1947, Agen"
+death: "In vita"
+places: "Agen, Orsay, Palaiseau"
+nobel: "Fisica 2022, con John Clauser e Anton Zeilinger"
+sections:
+  - kind: VITA
+    title: "Tre anni in Camerun"
+    body: |-
+      Durante il servizio civile in Camerun studia per conto suo la meccanica quantistica e legge l’articolo di Bell. Tornato in Francia va a trovarlo. Bell gli chiede prima di tutto se abbia un posto fisso: il tema poteva rovinare una carriera.
+    sources: [nobel-aspect, nobel-2022, aspect-intervista]
+  - kind: CONTRIBUTO
+    title: "Cambiare idea in volo"
+    body: |-
+      Il primo test, di Clauser, aveva strumenti fissi. In teoria i rivelatori avrebbero potuto accordarsi. Aspect costruisce una sorgente molto più intensa e commuta la direzione di misura **mentre i fotoni sono in viaggio**. La disuguaglianza è violata comunque.
+    lab: /entanglement/bell
+    sources: [nobel-2022, sep-bell]
+  - kind: CONTRIBUTO
+    title: "Un fotone alla volta"
+    body: |-
+      Nel 1986, con Grangier e Roger, mostra che un singolo fotone non si divide su uno specchio semitrasparente, eppure interferisce con sé stesso. È la dimostrazione più pulita del dualismo.
+    lab: /schrodinger/fenditure
+    sources: [nobel-2022]
+  - kind: DISCUSSIONE
+    title: "Quanto era a caso?"
+    body: |-
+      La commutazione era periodica, non davvero casuale. Il gruppo di Zeilinger rimediò nel 1998, e nel 2015 si chiusero insieme le scappatoie principali. Aspect stesso ha sempre indicato con chiarezza i limiti del proprio esperimento.
+    sources: [sep-bell, laureati-2022]
+works:
+  - title: "Prova sperimentale delle disuguaglianze di Bell con analizzatori variabili nel tempo"
+    originalTitle: "Experimental Test of Bell’s Inequalities Using Time-Varying Analyzers"
+    dating: "1982, con Jean Dalibard e Gérard Roger"
+    summary: "Il terzo e più famoso esperimento della serie."
+    sources: [sep-bell]
+relations:
+  - to: bell
+    kind: RIPRENDE
+    description: "Va a Ginevra a chiedergli consiglio prima di cominciare."
+    sources: [aspect-intervista]
+  - to: clauser
+    kind: RIPRENDE
+    description: "Perfeziona il suo esperimento del 1972."
+    sources: [nobel-2022]
+  - to: zeilinger
+    kind: ISPIRA
+    description: "Il gruppo di Zeilinger rende casuale la scelta delle misure."
+    sources: [sep-bell]
+exercises:
+  - title: "Più veloce della luce?"
+    question: |-
+      I due polarizzatori distavano 12 m e cambiavano ogni 10 ns circa. Quanto impiega la luce ad andare dall’uno all’altro?
+    answer: |-
+      40 ns. Nessun segnale fa in tempo ad avvertire l’altro lato della scelta appena fatta.
+    lab: /entanglement/bell
+  - title: "Gli angoli dei fotoni"
+    question: |-
+      Per i fotoni $E = \cos2(a-b)$. Con angoli successivi distanti 22,5° tre termini valgono $\cos45°$ e il quarto $\cos135°$. Quanto fa $S$?
+    answer: |-
+      $3\cdot\tfrac{\sqrt2}2-(-\tfrac{\sqrt2}2) = 2\sqrt2 \simeq 2{,}83$. Per i fotoni gli angoli sono la metà di quelli degli spin.
+    lab: /entanglement/bell

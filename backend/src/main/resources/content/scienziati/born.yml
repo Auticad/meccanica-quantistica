@@ -1,0 +1,69 @@
+slug: born
+year: 1926
+event: "La funzione d’onda è una probabilità"
+concepts: ["probabilità", "regola di Born", "funzione d’onda", "statistica", "matrici", "diffusione"]
+born: "11 dicembre 1882, Breslavia"
+death: "5 gennaio 1970, Gottinga"
+places: "Breslavia, Gottinga, Cambridge, Edimburgo"
+nobel: "Fisica 1954, con Walther Bothe"
+sections:
+  - kind: VITA
+    title: "Gottinga, l’esilio, Edimburgo"
+    body: |-
+      Fa di Gottinga uno dei centri della nuova fisica. Heisenberg e Pauli sono suoi assistenti. Nel 1933 le leggi razziali lo costringono a lasciare la Germania; insegna a Edimburgo dal 1936. Il Nobel arriva ventotto anni dopo la scoperta.
+    sources: [nobel-born]
+  - kind: CONTRIBUTO
+    title: "La regola di Born"
+    body: |-
+      Studiando gli urti tra particelle si chiede che cosa significhi un’onda che si allarga in ogni direzione, quando il rivelatore trova sempre una particella intera. Risponde:
+
+      $$P(x) = |\psi(x)|^2$$
+
+      L’onda dice **dove è probabile** trovarla. Nella prima stesura aveva scritto $\psi$; il quadrato è in una nota aggiunta in bozza.
+    lab: /schrodinger/tunnel
+    sources: [nobel-born, nobel-storia]
+  - kind: CONTRIBUTO
+    title: "Le matrici"
+    body: |-
+      Riconosce nelle tabelle di Heisenberg le matrici studiate da giovane. Con Jordan scrive la relazione tra posizione e impulso, che fece incidere sulla propria tomba.
+    lab: /notazione
+    sources: [nobel-born]
+  - kind: DISCUSSIONE
+    title: "Un caso senza causa"
+    body: |-
+      Se la teoria dà solo probabilità, il mondo è casuale? Einstein non lo accettò e scrisse proprio a Born, amico di una vita, la famosa frase su Dio che non gioca a dadi. Born rispondeva che il determinismo classico era un’illusione, perché nessuna misura è infinitamente precisa.
+
+      Perché valga proprio il quadrato, e non un’altra regola, è ancora oggetto di studio.
+    sources: [nobel-born, sep-questioni]
+works:
+  - title: "Sulla meccanica quantistica dei processi d’urto"
+    originalTitle: "Zur Quantenmechanik der Stoßvorgänge"
+    dating: "1926"
+    summary: "Poche pagine e una nota a piè di pagina che cambia la fisica."
+    sources: [nobel-born]
+relations:
+  - to: heisenberg
+    kind: COLLABORA
+    description: "Insieme, con Jordan, fondano la meccanica delle matrici."
+    sources: [nobel-born]
+  - to: schrodinger
+    kind: DISCUTE
+    description: "Dà alla sua onda un significato che Schrödinger non accettò."
+    sources: [nobel-storia]
+  - to: einstein
+    kind: DISCUTE
+    description: "Decenni di lettere su caso e realtà."
+    sources: [sep-questioni]
+exercises:
+  - title: "Dov’è l’elettrone"
+    question: |-
+      Nel livello più basso dell’idrogeno la probabilità di stare entro un raggio $r$ è $1-e^{-2x}(1+2x+2x^2)$, con $x = r/a_0$. Quanto vale entro $a_0$ e oltre $2a_0$?
+    answer: |-
+      Entro $a_0$: $1-5e^{-2} \simeq 0{,}32$. Oltre $2a_0$: $13e^{-4} \simeq 0{,}24$. L’«orbita di Bohr» è solo la distanza più probabile.
+    lab: /schrodinger/idrogeno
+  - title: "Sommare prima o dopo"
+    question: |-
+      Due percorsi hanno ampiezze $0{,}6$ e $0{,}6e^{i\phi}$, non normalizzate. Quanto valgono massimo e minimo dell’intensità? E se si sa quale percorso è stato seguito?
+    answer: |-
+      $|0{,}6+0{,}6e^{i\phi}|^2$ va da 0 a 1,44. Se il percorso è noto si sommano i quadrati: 0,72 ovunque, senza frange.
+    lab: /schrodinger/fenditure

@@ -1,0 +1,64 @@
+slug: schwarzschild
+year: 1916
+event: "Il primo spazio-tempo di un buco nero"
+concepts: ["buco nero", "orizzonte", "metrica", "gravità", "relatività generale", "stelle"]
+born: "9 ottobre 1873, Francoforte sul Meno"
+death: "11 maggio 1916, Potsdam"
+places: "Francoforte, Gottinga, Potsdam"
+nobel: null
+sections:
+  - kind: VITA
+    title: "L’astronomo al fronte"
+    body: |-
+      A sedici anni pubblica due lavori sulle orbite delle stelle doppie. Dirige l’osservatorio di Potsdam. Allo scoppio della guerra si arruola volontario, a più di quarant’anni.
+
+      Al fronte orientale contrae una malattia della pelle allora incurabile. Muore nel maggio 1916.
+    sources: [mt-schwarzschild]
+  - kind: CONTRIBUTO
+    title: "La prima soluzione esatta"
+    body: |-
+      Nel novembre 1915 Einstein pubblica le sue equazioni e usa soluzioni approssimate. Poche settimane dopo, tra i calcoli per l’artiglieria, Schwarzschild ne trova una esatta per lo spazio attorno a una massa sferica:
+
+      $$ds^2 = \left(1-\frac{r_s}{r}\right)c^2dt^2-\frac{dr^2}{1-r_s/r}-r^2d\Omega^2, \qquad r_s = \frac{2GM}{c^2}$$
+
+      Tutti i laboratori di relatività generale di questa app partono da qui.
+    lab: /relativita/orbite
+    sources: [mt-schwarzschild]
+  - kind: DISCUSSIONE
+    title: "Un raggio misterioso"
+    body: |-
+      A $r = r_s$ la formula sembra impazzire. Per decenni si pensò a un difetto o a una regione irraggiungibile. Solo verso il 1960 fu chiaro che lì non accade nulla di singolare per chi cade: è un **orizzonte**, da cui non si torna.
+
+      Schwarzschild non pensava ai buchi neri. Una soluzione può contenere più di quanto il suo autore ci veda.
+    sources: [mt-schwarzschild, mt-buchi-neri]
+works:
+  - title: "Sul campo gravitazionale di un punto materiale secondo la teoria di Einstein"
+    originalTitle: "Über das Gravitationsfeld eines Massenpunktes nach der Einsteinschen Theorie"
+    dating: "1916"
+    summary: "Poche pagine inviate dal fronte e presentate da Einstein all’Accademia di Berlino."
+    sources: [mt-schwarzschild]
+relations:
+  - to: einstein
+    kind: RIPRENDE
+    description: "Risolve le sue equazioni poche settimane dopo la pubblicazione."
+    sources: [mt-schwarzschild]
+  - to: chandrasekhar
+    kind: ISPIRA
+    description: "Chandrasekhar mostra che esistono stelle destinate a contrarsi senza fermarsi."
+    sources: [mt-buchi-neri]
+  - to: penrose
+    kind: ISPIRA
+    description: "Penrose prova che il collasso non è un caso particolare della simmetria sferica."
+    sources: [mt-penrose]
+exercises:
+  - title: "Quanto dovresti comprimere"
+    question: |-
+      Calcola $r_s$ per il Sole e per la Terra.
+    answer: |-
+      Sole: circa 2,95 km. Terra: circa 8,9 mm. Un corpo diventa un buco nero solo se tutta la massa sta dentro quel raggio.
+    lab: /relativita/orbite
+  - title: "Densi, ma non sempre"
+    question: |-
+      La densità media dentro l’orizzonte dipende da $1/M^2$. Per una massa solare vale circa $1{,}8\cdot10^{19}$ kg/m³. E per Sagittarius A*, 4,3 milioni di masse solari?
+    answer: |-
+      Si divide per $(4{,}3\cdot10^6)^2$: circa $10^6$ kg/m³, mille volte l’acqua. Per i buchi neri più grandi conosciuti la densità media scende sotto quella dell’aria.

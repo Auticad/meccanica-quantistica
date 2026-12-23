@@ -1,0 +1,66 @@
+slug: boltzmann
+year: 1877
+event: "L’entropia conta gli stati microscopici"
+concepts: ["entropia", "probabilità", "atomi", "termodinamica", "statistica", "temperatura", "costante di Boltzmann"]
+born: "20 febbraio 1844, Vienna"
+death: "5 settembre 1906, Duino"
+places: "Vienna, Graz, Monaco, Lipsia, Duino"
+nobel: null
+sections:
+  - kind: VITA
+    title: "Sempre in viaggio"
+    body: |-
+      Insegna a Graz, Vienna, Monaco e Lipsia, cambiando spesso sede. Scherzava dicendo di essere nato la notte tra il martedì grasso e le ceneri. È un maestro ammirato: tra i suoi allievi c’è Lise Meitner.
+    sources: [mt-boltzmann]
+  - kind: CONTRIBUTO
+    title: "Entropia e probabilità"
+    body: |-
+      Un gas ha un numero enorme di configurazioni microscopiche che dall’esterno sembrano uguali. L’entropia le conta:
+
+      $$S = k\ln W$$
+
+      Il disordine cresce perché gli stati disordinati sono **di gran lunga più numerosi**, non perché una legge lo imponga caso per caso.
+    sources: [mt-boltzmann]
+  - kind: CONTRIBUTO
+    title: "La distribuzione delle energie"
+    body: |-
+      A temperatura $T$ la probabilità di uno stato di energia $E$ è proporzionale a $e^{-E/kT}$. Vale per l’aria in quota, per le reazioni chimiche e per i livelli degli atomi in un laser.
+    lab: /approfondimenti/applicazioni
+    sources: [mt-boltzmann]
+  - kind: DISCUSSIONE
+    title: "Gli atomi esistono?"
+    body: |-
+      Per scienziati influenti come Mach e Ostwald gli atomi erano solo un comodo artificio. Boltzmann difese per decenni la loro realtà. Le prove decisive, dallo studio di Einstein del 1905 agli esperimenti di Perrin, arrivarono negli anni attorno alla sua morte.
+
+      Un’altra obiezione resta istruttiva: se le leggi delle molecole sono reversibili, da dove viene la freccia del tempo? La risposta chiama in causa le condizioni iniziali dell’universo.
+    sources: [mt-boltzmann]
+works:
+  - title: "Sulla relazione tra il secondo principio e il calcolo delle probabilità"
+    originalTitle: "Über die Beziehung zwischen dem zweiten Hauptsatze…"
+    dating: "1877"
+    summary: "Collega l’entropia al numero di configurazioni. La formula nella forma compatta è dovuta a Planck."
+    sources: [mt-boltzmann]
+relations:
+  - to: maxwell
+    kind: RIPRENDE
+    description: "Estende la distribuzione delle velocità di Maxwell a ogni forma di energia."
+    sources: [mt-boltzmann]
+  - to: planck
+    kind: ISPIRA
+    description: "Per ricavare la sua legge Planck usa, controvoglia, il metodo di conteggio di Boltzmann."
+    sources: [nobel-storia]
+  - to: schrodinger
+    kind: ISPIRA
+    description: "Schrödinger si forma a Vienna con Hasenöhrl, suo successore."
+    sources: [nobel-schrodinger]
+exercises:
+  - title: "Il gas che raddoppia"
+    question: |-
+      Una mole di gas ideale raddoppia di volume senza scambiare calore né lavoro. Di quanto aumenta l’entropia?
+    answer: |-
+      Ogni molecola ha il doppio dei posti disponibili: $W$ si moltiplica per $2^{N}$. Quindi $\Delta S = Nk\ln2 = R\ln2 \simeq 5{,}76$ J/K.
+  - title: "L’aria in montagna"
+    question: |-
+      A quale quota la pressione si riduce di un fattore $e$? Prendi $T = 288$ K e massa molare 29 g.
+    answer: |-
+      $e^{-mgh/kT}$ dà $h = RT/Mg \simeq 8{,}4$ km, poco meno dell’Everest. L’atmosfera reale si raffredda salendo, quindi è una stima.

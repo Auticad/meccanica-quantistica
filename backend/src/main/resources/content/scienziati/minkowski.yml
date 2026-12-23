@@ -1,0 +1,76 @@
+slug: minkowski
+year: 1908
+event: "Spazio e tempo diventano uno"
+concepts: ["spazio-tempo", "quattro dimensioni", "intervallo", "diagramma", "cono di luce", "geometria"]
+born: "22 giugno 1864, Aleksotas (oggi Kaunas)"
+death: "12 gennaio 1909, Gottinga"
+places: "Königsberg, Zurigo, Gottinga"
+nobel: null
+sections:
+  - kind: VITA
+    title: "Il professore di Einstein"
+    body: |-
+      Cresce a Königsberg, dove conosce Hilbert. A Zurigo ha tra gli studenti Einstein, che ricorda come poco assiduo. Dal 1902 insegna a Gottinga. Muore a 44 anni per un’appendicite, pochi mesi dopo la conferenza che lo rende famoso.
+    sources: [mt-minkowski]
+  - kind: CONTRIBUTO
+    title: "Lo spazio-tempo"
+    body: |-
+      Osserva che le trasformazioni di Lorentz lasciano invariata la quantità
+
+      $$s^2 = c^2t^2-x^2-y^2-z^2$$
+
+      È una distanza, con un segno diverso per il tempo. La relatività ristretta diventa **geometria**: cambiare osservatore è come ruotare gli assi.
+    lab: /relativita/spaziotempo
+    sources: [minkowski-testo, mt-minkowski]
+  - kind: CONTRIBUTO
+    title: "Diagrammi e cono di luce"
+    body: |-
+      Rappresenta gli eventi come punti e la storia di un corpo come una linea. La luce traccia un cono che separa ciò che possiamo influenzare da ciò che ci è precluso. Sono i disegni che usiamo ancora oggi.
+    lab: /relativita/spaziotempo
+    sources: [minkowski-testo]
+  - kind: DISCUSSIONE
+    title: "Erudizione superflua?"
+    body: |-
+      Einstein, all’inizio, trovò quella veste matematica un’inutile complicazione. Pochi anni dopo dovette ammettere che senza lo spazio-tempo la relatività generale non sarebbe nata.
+
+      Minkowski ne era fin troppo sicuro: parlava di spazio e tempo come ombre. Se lo spazio-tempo sia la realtà o la sua descrizione migliore è una domanda che la teoria non risolve.
+    sources: [mt-minkowski]
+works:
+  - title: "Spazio e tempo"
+    originalTitle: "Raum und Zeit"
+    dating: "conferenza di Colonia, 21 settembre 1908"
+    summary: "Una conferenza per scienziati di ogni disciplina, tuttora leggibile."
+    sources: [minkowski-testo]
+excerpts:
+  - locus: "Raum und Zeit, apertura della conferenza"
+    lang: tedesco
+    original: "Von Stund' an sollen Raum für sich und Zeit für sich völlig zu Schatten herabsinken und nur noch eine Art Union der beiden soll Selbständigkeit bewahren."
+    translation: "Da questo momento lo spazio per sé e il tempo per sé sono destinati a svanire in pure ombre, e solo una sorta di unione dei due conserverà un’esistenza autonoma."
+    translator: Traduzione del progetto
+    source: minkowski-testo
+relations:
+  - to: einstein
+    kind: RIPRENDE
+    description: "Dà forma geometrica alla teoria del suo ex studente."
+    sources: [mt-minkowski]
+  - to: hilbert
+    kind: COLLABORA
+    description: "Amici e colleghi a Gottinga."
+    sources: [mt-hilbert]
+  - to: riemann
+    kind: RIPRENDE
+    description: "Adatta al tempo l’idea di metrica."
+    sources: [mt-riemann]
+exercises:
+  - title: "L’orologio in viaggio"
+    question: |-
+      Un’astronave percorre 3 anni luce in 5 anni terrestri. Quanto tempo segna il suo orologio?
+    answer: |-
+      $\tau = \sqrt{5^2-3^2} = 4$ anni. La strada dritta tra due eventi è quella con il tempo più **lungo**: il contrario della geometria ordinaria.
+    lab: /relativita/spaziotempo
+  - title: "Sommare rotazioni"
+    question: |-
+      La rapidità $\eta = \operatorname{artanh}\beta$ si somma come un angolo. Componi due volte $\beta = 0{,}5$.
+    answer: |-
+      $\eta = 0{,}549$, il doppio è $1{,}099$ e $\tanh1{,}099 = 0{,}8$. Mezza velocità della luce più mezza fa otto decimi, non uno.
+    lab: /relativita/spaziotempo

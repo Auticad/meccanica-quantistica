@@ -1,0 +1,62 @@
+slug: bose
+year: 1924
+event: "Contare particelle indistinguibili"
+concepts: ["bosoni", "statistica", "fotoni", "condensato", "particelle identiche", "laser"]
+born: "1 gennaio 1894, Calcutta"
+death: "4 febbraio 1974, Calcutta"
+places: "Calcutta, Dacca, Parigi, Berlino"
+nobel: null
+sections:
+  - kind: VITA
+    title: "Una lettera a Einstein"
+    body: |-
+      Insegna a Dacca. Un suo articolo è rifiutato da una rivista inglese. Nel 1924 lo manda a Einstein, che ne capisce il valore, lo traduce di persona in tedesco e lo fa pubblicare. Bose ottiene così due anni di studio in Europa.
+    sources: [mt-bose]
+  - kind: CONTRIBUTO
+    title: "Un modo nuovo di contare"
+    body: |-
+      Ricava la legge di Planck trattando la luce come un gas di particelle, senza elettromagnetismo. Il segreto è nel conteggio: scambiare due fotoni **non dà una situazione nuova**. Le particelle che seguono questa regola si chiamano bosoni.
+    lab: /fondamenti/fisica
+    sources: [mt-bose]
+  - kind: CONTRIBUTO
+    title: "Il condensato"
+    body: |-
+      Einstein estende il conteggio agli atomi e prevede che, a temperature bassissime, moltissimi cadano nello stesso stato. Il condensato di Bose-Einstein fu realizzato nel 1995, settantuno anni dopo.
+    sources: [mt-bose]
+  - kind: DISCUSSIONE
+    title: "Una rivoluzione inconsapevole"
+    body: |-
+      Bose non si accorse subito di avere cambiato la statistica: credeva di usare quella di Boltzmann. Fu Einstein a sottolinearlo. Quanto della teoria spetti all’uno e all’altro si discute ancora.
+
+      Non ebbe il Nobel, mentre più premi sono andati a lavori su bosoni e condensati.
+    sources: [mt-bose]
+works:
+  - title: "La legge di Planck e l’ipotesi dei quanti di luce"
+    originalTitle: "Plancks Gesetz und Lichtquantenhypothese"
+    dating: "1924, tradotto da Einstein"
+    summary: "Quattro pagine all’origine della statistica quantistica."
+    sources: [mt-bose]
+relations:
+  - to: einstein
+    kind: COLLABORA
+    description: "Traduce, pubblica ed estende il suo lavoro."
+    sources: [mt-bose]
+  - to: planck
+    kind: RIPRENDE
+    description: "Dà alla sua legge la prima derivazione del tutto quantistica."
+    sources: [mt-bose]
+  - to: fermi
+    kind: DISCUTE
+    description: "Le particelle della natura seguono la statistica dell’uno o dell’altro."
+    sources: [mt-bose]
+exercises:
+  - title: "Due monete quantistiche"
+    question: |-
+      Due particelle, due stati. Quante configurazioni ci sono per particelle classiche, bosoni e fermioni? Qual è la probabilità di trovarle insieme, se tutte sono ugualmente probabili?
+    answer: |-
+      Classiche: 4, insieme nel 50% dei casi. Bosoni: 3, nel 67%. Fermioni: 1, mai. **I bosoni tendono a stare insieme** anche senza alcuna forza.
+  - title: "A che temperatura"
+    question: |-
+      $T_c = \tfrac{2\pi\hbar^2}{mk}\left(\tfrac{n}{2{,}612}\right)^{2/3}$. Calcolala per il rubidio-87 con $n = 10^{20}$ atomi per m³.
+    answer: |-
+      Circa $4\cdot10^{-7}$ K, 400 miliardesimi di grado sopra lo zero assoluto. Per arrivarci servono laser e trappole magnetiche.

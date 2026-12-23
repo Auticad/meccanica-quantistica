@@ -1,0 +1,87 @@
+slug: dirac
+year: 1928
+event: "L’equazione dell’elettrone"
+concepts: ["equazione di Dirac", "antimateria", "spin", "bra-ket", "notazione", "positrone", "elettrodinamica quantistica", "relatività"]
+born: "8 agosto 1902, Bristol"
+death: "20 ottobre 1984, Tallahassee (Florida)"
+places: "Bristol, Cambridge, Tallahassee"
+nobel: "Fisica 1933, con Erwin Schrödinger"
+sections:
+  - kind: VITA
+    title: Da ingegnere a fisico
+    body: |
+      Figlio di un insegnante di francese di origine svizzera, si laurea in ingegneria a Bristol nel 1921 e in matematica nel 1923. La borsa per Cambridge non bastava per viverci: ci arriva solo due anni dopo. Il suo relatore è Ralph Fowler.
+
+      Nell'estate del 1925 legge le bozze di un articolo di Heisenberg. Pochi mesi dopo ne ha già una propria versione. Nel 1926 consegna la tesi, intitolata semplicemente *Quantum mechanics*.
+    sources: [mt-dirac, aps-dirac]
+  - kind: VITA
+    title: Cambridge e la Florida
+    body: |
+      Dal 1932 occupa la cattedra lucasiana, che era stata di Newton, e la tiene per 37 anni. Nel 1937 sposa Margit, sorella del fisico Eugene Wigner. Dopo la pensione si trasferisce in Florida.
+
+      I colleghi lo descrivono come molto riservato: spesso rispondeva solo «sì», «no» o «non so». Se gli chiedevano di spiegare meglio, ripeteva la stessa frase, che per lui era già la più economica possibile.
+    sources: [mt-dirac, aps-dirac]
+  - kind: CONTRIBUTO
+    title: L’equazione dell’elettrone
+    body: |
+      L'equazione di Schrödinger non rispetta la relatività. Dirac ne cerca una del **primo ordine** nel tempo e nello spazio, il cui quadrato dia $E^2 = p^2c^2+m^2c^4$:
+
+      $$i\hbar\frac{\partial\Psi}{\partial t} = \left(c\,\boldsymbol\alpha\cdot\hat{\mathbf p}+\beta mc^2\right)\Psi$$
+
+      Con numeri ordinari è impossibile. Funziona se $\alpha$ e $\beta$ sono matrici, e $\Psi$ ha quattro componenti. A quel punto lo **spin compare da solo**, senza averlo chiesto.
+
+      L'articolo arriva alla Royal Society il 2 gennaio 1928.
+    lab: /dirac/energie
+    sources: [dirac-1928, aps-dirac]
+  - kind: CONTRIBUTO
+    title: L’antimateria
+    body: |
+      L'equazione ha anche soluzioni con energia negativa. Invece di scartarle, Dirac conclude che corrispondono a una particella nuova, uguale all'elettrone ma di carica opposta. Nel 1932 Carl Anderson trova il **positrone** nei raggi cosmici.
+
+      Oggi la tomografia a emissione di positroni, la PET, usa quell'antimateria negli ospedali.
+    lab: /dirac/struttura-fine
+    sources: [aps-dirac, durand-dirac]
+  - kind: CONTRIBUTO
+    title: Un linguaggio per tutti
+    body: |
+      Nel 1939 propone di spezzare la parentesi $\langle\varphi|\psi\rangle$ in due metà, il **bra** e il **ket**. Il simbolo dice ciò che conta, lo stato, senza scegliere una base.
+
+      Nel 1927 applica i quanti anche al campo elettromagnetico: è l'inizio dell'elettrodinamica quantistica.
+    lab: /notazione
+    sources: [nlab-dirac, gottfried]
+  - kind: DISCUSSIONE
+    title: La bellezza come guida
+    body: |
+      Dirac si fidava dell'eleganza matematica. Con l'equazione dell'elettrone ebbe ragione, ma il criterio non è infallibile: rifiutò per tutta la vita la **rinormalizzazione**, che trovava brutta. Quella tecnica permette però all'elettrodinamica quantistica previsioni tra le più precise della fisica.
+
+      **Una lezione.** La bellezza può suggerire un'ipotesi. A decidere è l'esperimento.
+    sources: [aps-dirac]
+works:
+  - title: La teoria quantistica dell’elettrone
+    originalTitle: The Quantum Theory of the Electron
+    dating: "1928, Proceedings of the Royal Society A 117, pagine 610–624"
+    summary: Quindici pagine che uniscono relatività ristretta e meccanica quantistica e spiegano lo spin.
+    sources: [dirac-1928]
+  - title: I principi della meccanica quantistica
+    originalTitle: The Principles of Quantum Mechanics
+    dating: "1930, più edizioni"
+    summary: Il manuale che ha insegnato la teoria a generazioni di fisici. Mette gli stati al centro e tratta onde e matrici come due loro rappresentazioni.
+    sources: [mt-dirac, nlab-dirac]
+  - title: Una nuova notazione per la meccanica quantistica
+    originalTitle: A new notation for quantum mechanics
+    dating: "1939"
+    summary: Poche pagine che introducono bra e ket. Apre osservando che una buona notazione aiuta lo sviluppo di una teoria.
+    sources: [nlab-dirac]
+relations:
+  - {to: heisenberg, kind: RIPRENDE, description: "Le bozze del suo articolo del 1925 sono la scintilla da cui parte il lavoro di Dirac.", sources: [mt-dirac]}
+  - {to: schrodinger, kind: RIPRENDE, description: "Cerca la versione relativistica della sua equazione. I due dividono il Nobel del 1933.", sources: [aps-dirac, mt-dirac]}
+  - {to: majorana, kind: ISPIRA, description: "Majorana parte dalla sua equazione e la riscrive in una forma reale, che ammette particelle uguali alla propria antiparticella.", sources: [majorana-opere]}
+exercises:
+  - title: Perché servono le matrici
+    question: "In una dimensione scrivi $H = c\\,\\sigma_x p + mc^2\\sigma_z$. Mostra che $H^2 = p^2c^2+m^2c^4$. Quale proprietà delle matrici è decisiva?"
+    answer: "$H^2 = c^2p^2\\sigma_x^2 + m^2c^4\\sigma_z^2 + mc^3p\\,(\\sigma_x\\sigma_z+\\sigma_z\\sigma_x)$. I quadrati valgono 1. Il termine misto sparisce perché $\\sigma_x\\sigma_z = -\\sigma_z\\sigma_x$. Due numeri diversi da zero non possono anticommutare: servono matrici."
+    lab: /dirac/energie
+  - title: Creare una coppia
+    question: "Quanta energia deve avere almeno un fotone per creare un elettrone e un positrone? A quale lunghezza d'onda corrisponde?"
+    answer: "Almeno $2mc^2 \\simeq 1{,}022$ MeV, cioè $\\lambda \\simeq 1{,}21$ pm: un raggio gamma. In pratica ne serve un po' di più e occorre un nucleo vicino, perché un fotone solo nel vuoto non può conservare insieme energia e impulso."
+    lab: /dirac/energie

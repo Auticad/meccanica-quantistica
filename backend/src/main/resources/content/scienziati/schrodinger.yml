@@ -1,0 +1,91 @@
+slug: schrodinger
+year: 1926
+event: "L’equazione d’onda"
+concepts: ["equazione di Schrödinger", "funzione d’onda", "livelli di energia", "entanglement", "gatto", "meccanica ondulatoria"]
+born: "12 agosto 1887, Vienna"
+death: "4 gennaio 1961, Vienna"
+places: "Vienna, Zurigo, Berlino, Oxford, Graz, Dublino"
+nobel: "Fisica 1933, con Paul Dirac"
+sections:
+  - kind: VITA
+    title: Da Vienna a Berlino
+    body: |
+      Studia a Vienna dal 1906 al 1910. Lì diventa padrone dei **problemi agli autovalori**, la matematica delle corde e delle membrane che vibrano: gli servirà sedici anni dopo. Nella prima guerra mondiale è ufficiale di artiglieria.
+
+      Dal 1921 insegna a Zurigo, dove ha per colleghi Peter Debye e Hermann Weyl. È il suo periodo più fecondo. Nel 1927 succede a Max Planck a Berlino.
+    sources: [nobel-schrodinger, mt-schrodinger]
+  - kind: VITA
+    title: Esilio e ritorno
+    body: |
+      Nel 1933, con Hitler al potere, lascia la Germania e va a Oxford. Nel 1936 accetta una cattedra a Graz. Dopo l'annessione dell'Austria scrive al senato dell'università una lettera in cui dice di aver giudicato male la strada presa dal suo paese; poi se ne pente, e viene comunque licenziato nell'agosto 1938 per «inaffidabilità politica» e fugge.
+
+      Dal 1939 dirige la scuola di fisica teorica dell'Institute for Advanced Studies di Dublino. A metà degli anni Cinquanta torna a Vienna, dove muore.
+    sources: [mt-schrodinger, nobel-schrodinger]
+  - kind: CONTRIBUTO
+    title: L’equazione d’onda
+    body: |
+      Alla fine del 1925 legge la tesi di de Broglie, che associa un'onda a ogni particella. Si chiede quale equazione segua quell'onda e la trova in poche settimane. Nella prima metà del 1926 pubblica sei lavori.
+
+      $$i\hbar\frac{\partial\Psi}{\partial t} = -\frac{\hbar^2}{2m}\nabla^2\Psi + V\Psi$$
+
+      **La novità.** I livelli dell'idrogeno non vanno più imposti, come nel modello di Bohr. Escono da soli, come le note di una corda: solo certe onde restano finite ovunque.
+    lab: /schrodinger/livelli
+    sources: [mt-schrodinger, straumann, nobel-schrodinger]
+  - kind: CONTRIBUTO
+    title: Due teorie che erano una
+    body: |
+      Nel 1925 Heisenberg, Born e Jordan avevano già una teoria fatta di matrici. Sembrava diversissima. Nello stesso 1926 Schrödinger mostra che le due **danno gli stessi risultati**.
+
+      Il legame si vede scegliendo una base di funzioni $\varphi_n$: l'operatore $\hat A$ diventa la matrice
+
+      $$A_{mn} = \int\varphi_m^*\,\hat A\,\varphi_n\,dx$$
+    lab: /notazione
+    sources: [straumann, mt-schrodinger]
+  - kind: CONTRIBUTO
+    title: La parola entanglement
+    body: |
+      Nel 1935, discutendo per lettera con Einstein, dà un nome alle correlazioni che restano tra due sistemi dopo che hanno interagito: **entanglement**. Vede subito che non sono un dettaglio, ma ciò che separa la meccanica quantistica da quella classica.
+    lab: /entanglement/correlazioni
+    sources: [sep-epr]
+  - kind: DISCUSSIONE
+    title: Un’onda di che cosa?
+    body: |
+      Schrödinger sperava che $\Psi$ descrivesse un'onda reale, per esempio di carica elettrica. L'interpretazione che si impose fu quella di Born: $|\Psi|^2$ è una probabilità. Non ne fu mai convinto e tornò più volte a proporre una teoria di sole onde.
+
+      Il **gatto** nasce da qui. Non voleva dire che un gatto può essere vivo e morto: voleva mostrare quanto sia assurdo prendere la teoria alla lettera per gli oggetti grandi.
+    sources: [nobel-schrodinger, sep-epr, gatto]
+  - kind: DISCUSSIONE
+    title: L’uomo e l’opera
+    body: |
+      Nel 2022 il Trinity College di Dublino ha tolto il suo nome da un'aula, dopo la pubblicazione di resoconti di abusi sessuali su ragazze molto giovani. L'equazione resta valida, perché non dipende da chi l'ha scritta. Il giudizio sulla persona è un'altra questione, e tacerlo darebbe un ritratto falso.
+    sources: [trinity]
+works:
+  - title: Quantizzazione come problema agli autovalori
+    originalTitle: Quantisierung als Eigenwertproblem
+    dating: "1926, Annalen der Physik, quattro parti"
+    summary: Il testo di nascita della meccanica ondulatoria. La prima parte ricava i livelli dell'idrogeno, l'ultima contiene l'equazione che dipende dal tempo.
+    sources: [bibliografia-schrodinger, straumann]
+  - title: La situazione attuale nella meccanica quantistica
+    originalTitle: Die gegenwärtige Situation in der Quantenmechanik
+    dating: "1935, Die Naturwissenschaften, tre parti"
+    summary: L'articolo del gatto e una lunga analisi delle correlazioni tra sistemi separati.
+    sources: [gatto, mt-schrodinger]
+  - title: Che cos’è la vita?
+    originalTitle: What is Life?
+    dating: "1944"
+    summary: Lezioni tenute a Dublino nel 1943. Si chiede come la fisica possa spiegare l'ereditarietà, prima che si conosca la struttura del DNA.
+    sources: [mt-schrodinger, nobel-schrodinger]
+relations:
+  - {to: de-broglie, kind: RIPRENDE, description: "La tesi di de Broglie è il punto di partenza: Schrödinger cerca l'equazione che quelle onde devono seguire.", sources: [mt-schrodinger, straumann]}
+  - {to: einstein, kind: DISCUTE, description: "Il carteggio del 1935 sull'articolo EPR porta all'esempio del gatto e alla parola entanglement.", sources: [sep-epr]}
+  - {to: heisenberg, kind: DISCUTE, description: "Onde contro matrici: due formulazioni rivali che nel 1926 si rivelano equivalenti.", sources: [straumann]}
+  - {to: planck, kind: RIPRENDE, description: "Gli succede nella cattedra di Berlino nel 1927.", sources: [nobel-schrodinger]}
+exercises:
+  - title: Un elettrone in una scatola
+    question: "Un elettrone è chiuso in una buca infinita larga $1$ nm. Trova il primo livello e la lunghezza d'onda emessa nel salto dal secondo al primo."
+    answer: "$E_1 = h^2/8mL^2 \\simeq 0{,}376$ eV. Poiché $E_n = n^2E_1$, il salto vale $3E_1 \\simeq 1{,}128$ eV, cioè $\\lambda = 1239{,}8/1{,}128 \\simeq 1099$ nm: infrarosso."
+    lab: /schrodinger/livelli
+  - title: Quando uno stato si muove
+    question: "Prendi la stessa buca e uno stato che è metà primo e metà secondo livello. Ogni quanto tempo la distribuzione di probabilità torna uguale?"
+    answer: "Ogni livello, da solo, ha $|\\Psi|^2$ fisso. Nella somma compare un termine che oscilla con frequenza $(E_2-E_1)/h$. Il periodo è $T = h/(E_2-E_1) \\simeq 3{,}67$ femtosecondi. **Si muove solo ciò che non ha un'energia definita.**"
+    lab: /schrodinger/livelli

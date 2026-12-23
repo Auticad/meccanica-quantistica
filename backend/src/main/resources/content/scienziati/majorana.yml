@@ -1,0 +1,88 @@
+slug: majorana
+year: 1937
+event: "Particelle uguali alla propria antiparticella"
+concepts: ["neutrino", "antiparticella", "equazione di Dirac", "nucleo", "forze di scambio", "spin"]
+born: "5 agosto 1906, Catania"
+death: "Data incerta: scomparso nel marzo 1938"
+places: "Catania, Roma, Lipsia, Napoli"
+nobel: null
+sections:
+  - kind: VITA
+    title: Via Panisperna
+    body: |
+      Nasce a Catania in una famiglia di scienziati e professionisti: lo zio Quirino è fisico sperimentale. All'inizio del 1928 lascia ingegneria per fisica ed entra nel gruppo di Enrico Fermi a Roma. Si laurea il 6 luglio 1929.
+
+      Emilio Segrè racconta che, per controllare un calcolo numerico di Fermi, trasformò l'equazione in un'altra già nota e ottenne lo stesso risultato per una strada propria.
+    sources: [majorana-opere, majorana-voce, recami]
+  - kind: VITA
+    title: Lipsia, il silenzio, Napoli
+    body: |
+      Nel 1933 passa circa sei mesi a Lipsia con Heisenberg, che lo convince a pubblicare la sua teoria dei nuclei. Tornato a Roma, frequenta sempre meno l'istituto e lavora in casa per anni.
+
+      Nel 1937 il ministro lo nomina professore a Napoli, fuori concorso. Comincia le lezioni il 13 gennaio 1938.
+    sources: [majorana-opere, recami]
+  - kind: VITA
+    title: La scomparsa
+    body: |
+      Alla fine di marzo del 1938, durante un viaggio in nave tra Palermo e Napoli, di lui si perdono le tracce. Aveva 31 anni.
+
+      Nel 2015 la Procura di Roma ha archiviato un'indagine riaperta anni prima, ritenendo che fosse vivo in Venezuela tra il 1955 e il 1959. La conclusione si basa su una testimonianza e sul confronto di una fotografia: resta un'**ipotesi della Procura**, e che cosa sia accaduto dopo non si sa. Per questo qui la data di morte è indicata come incerta.
+    sources: [majorana-voce, avvenire-majorana, fatto-majorana]
+  - kind: CONTRIBUTO
+    title: Particelle uguali alla propria antiparticella
+    body: |
+      Nel 1937 trova una forma dell'equazione di Dirac in cui tutti i coefficienti sono reali. Allora anche il campo può essere reale:
+
+      $$\psi = \psi^c$$
+
+      Un campo reale descrive una particella che **coincide con la propria antiparticella**. Può valere solo per particelle neutre, e Majorana suggerisce il neutrino. L'idea diventa nota solo vent'anni dopo.
+    lab: /dirac/energie
+    sources: [majorana-opere]
+  - kind: CONTRIBUTO
+    title: La forza che tiene insieme i nuclei
+    body: |
+      Nel 1933 descrive la forza tra protone e neutrone come uno scambio delle loro posizioni, senza toccare lo spin. Spiega così perché i nuclei non collassano e perché la particella alfa, con due protoni e due neutroni, è tanto stabile. Si parla ancora di **forze di Majorana**.
+    sources: [majorana-opere, majorana-eredita]
+  - kind: CONTRIBUTO
+    title: Equazioni per ogni spin
+    body: |
+      Nel 1932, quando si studiava solo l'elettrone, scrive un'equazione relativistica per particelle con spin qualunque. Evita le energie negative, al prezzo di infinite componenti. L'articolo passa quasi inosservato e viene riscoperto molto più tardi.
+    sources: [majorana-opere]
+  - kind: DISCUSSIONE
+    title: Il neutrino è di Majorana?
+    body: |
+      **Non si sa.** Se lo fosse, alcuni nuclei potrebbero emettere due elettroni senza alcun neutrino. Molti esperimenti cercano questo decadimento, tra cui quelli del Gran Sasso. Finora nessuna osservazione è stata confermata.
+
+      Nei solidi si cercano invece stati collettivi con proprietà simili, utili forse per computer quantistici più stabili. Anche lì gli annunci sono stati più volte rivisti: conviene cautela.
+    sources: [majorana-eredita, majorana-opere]
+  - kind: DISCUSSIONE
+    title: Poco pubblicato, molto pensato
+    body: |
+      Ha lasciato una decina di articoli e molti quaderni, dove si trovano risultati ottenuti da altri anni dopo. È facile farne una leggenda. I lavori bastano da soli: tre idee su nove articoli sono ancora oggetto di ricerca.
+    sources: [majorana-opere, recami]
+works:
+  - title: Teoria relativistica di particelle con momento intrinseco arbitrario
+    dating: "1932, Il Nuovo Cimento 9, pagine 335–344"
+    summary: L'equazione per particelle di spin qualunque.
+    sources: [majorana-opere]
+  - title: Sulla teoria dei nuclei
+    originalTitle: Über die Kerntheorie
+    dating: "1933, Zeitschrift für Physik 82, pagine 137–145"
+    summary: Le forze di scambio tra protoni e neutroni. Uscì anche in italiano su La Ricerca Scientifica.
+    sources: [majorana-opere]
+  - title: Teoria simmetrica dell’elettrone e del positrone
+    dating: "1937, Il Nuovo Cimento 14, pagine 171–184"
+    summary: L'ultimo articolo e il più citato. Contiene il neutrino di Majorana.
+    sources: [majorana-opere, recami]
+relations:
+  - {to: fermi, kind: COLLABORA, description: "Lavora nel suo gruppo a Roma. Fermi lo considerava uno dei più grandi fisici del suo tempo.", sources: [majorana-opere, recami]}
+  - {to: dirac, kind: RIPRENDE, description: "Riscrive la sua equazione in forma reale e toglie la necessità di un'antiparticella distinta.", sources: [majorana-opere]}
+  - {to: heisenberg, kind: COLLABORA, description: "Lo accoglie a Lipsia nel 1933 e fa conoscere la sua teoria dei nuclei.", sources: [majorana-opere]}
+exercises:
+  - title: Perché non l’elettrone
+    question: "Cambiando la fase di un campo carico, $\\psi\\to e^{i\\alpha}\\psi$, la fisica non cambia: da qui segue la conservazione della carica. Perché un campo di Majorana non può avere carica elettrica?"
+    answer: "Un campo che soddisfa $\\psi = \\psi^c$ deve restare uguale al proprio coniugato. Ma $\\psi\\to e^{i\\alpha}\\psi$ comporta $\\psi^c\\to e^{-i\\alpha}\\psi^c$: l'uguaglianza regge solo per $\\alpha = 0$ o $\\pi$. Manca la simmetria continua, quindi manca la carica conservata. L'elettrone è carico: non può essere di Majorana."
+    lab: /dirac/energie
+  - title: Aspettare un evento raro
+    question: "Supponi che il decadimento senza neutrini del germanio-76 abbia tempo di dimezzamento $10^{26}$ anni. Quanti decadimenti all'anno in una tonnellata? La massa molare è 75,9 g."
+    answer: "Gli atomi sono $N \\simeq 7{,}9\\cdot10^{27}$. I decadimenti attesi sono $N\\ln2/T \\simeq 55$ all'anno, uno ogni settimana circa. Per questo servono grandi masse, laboratori sotterranei e materiali purissimi. Il valore di $T$ è un'ipotesi per il calcolo, non una misura."

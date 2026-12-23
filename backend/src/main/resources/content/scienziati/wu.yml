@@ -1,0 +1,59 @@
+slug: wu
+year: 1957
+event: "La natura distingue destra e sinistra"
+concepts: ["parità", "simmetria", "decadimento beta", "cobalto", "forza debole", "specchio"]
+born: "31 maggio 1912, Liuhe (presso Shanghai)"
+death: "16 febbraio 1997, New York"
+places: "Liuhe, Nanchino, Berkeley, New York"
+nobel: null
+sections:
+  - kind: VITA
+    title: "Da Liuhe alla Columbia"
+    body: |-
+      Studia nella scuola per ragazze fondata dal padre. Nel 1936 parte per gli Stati Uniti e non rivedrà più i genitori. Lavora al progetto Manhattan e poi alla Columbia, dove diventa la massima esperta di decadimento beta. È la prima donna a presiedere l’American Physical Society.
+    sources: [wu-nps, wu-pt]
+  - kind: CONTRIBUTO
+    title: "Lo specchio rotto"
+    body: |-
+      Nel 1956 Lee e Yang notano che nessuno ha mai verificato se la forza debole sia uguale allo specchio. Wu propone il modo: nuclei di **cobalto-60** allineati da un campo magnetico, a un centesimo di grado dallo zero assoluto.
+
+      Se la natura fosse simmetrica, gli elettroni uscirebbero in egual numero dai due lati. Ne escono molti di più dal lato opposto allo spin. La parità è violata.
+    sources: [nist-wu, wu-pt]
+  - kind: CONTRIBUTO
+    title: "La teoria di Fermi alla prova"
+    body: |-
+      Prima di allora le misure sul decadimento beta non concordavano con la teoria di Fermi. Wu mostra che i campioni erano troppo spessi: con strati sottilissimi l’accordo è perfetto.
+    sources: [wu-pt]
+  - kind: DISCUSSIONE
+    title: "Un Nobel mancato"
+    body: |-
+      Il Nobel del 1957 andò a Lee e Yang, non a lei. È uno degli esempi più citati di merito non riconosciuto. Nel 1978 ricevette il primo premio Wolf per la fisica.
+
+      L’esperimento fu un lavoro di gruppo con Ambler, Hayward, Hoppes e Hudson del National Bureau of Standards, spesso dimenticati a loro volta.
+    sources: [wu-nps, wu-pt]
+works:
+  - title: "Prova sperimentale della conservazione della parità nel decadimento beta"
+    originalTitle: "Experimental Test of Parity Conservation in Beta Decay"
+    dating: "1957, Physical Review"
+    summary: "Una pagina e mezza che cancella una legge ritenuta ovvia."
+    sources: [nist-wu]
+relations:
+  - to: fermi
+    kind: RIPRENDE
+    description: "Conferma la sua teoria del decadimento beta."
+    sources: [wu-pt]
+  - to: pauli
+    kind: DISCUTE
+    description: "Pauli non credeva che la parità potesse essere violata."
+    sources: [nist-wu]
+exercises:
+  - title: "Avanti e indietro"
+    question: |-
+      Gli elettroni escono con intensità $1-\tfrac vc\cos\theta$ rispetto allo spin del nucleo, se l’allineamento è perfetto. Con $v = 0{,}6c$, quanti ne escono all’indietro per ognuno in avanti?
+    answer: |-
+      $(1+0{,}6)/(1-0{,}6) = 4$. Allo specchio lo spin si inverte rispetto alla direzione e il rapporto diventerebbe $\tfrac14$: **quell’immagine riflessa non esiste in natura**.
+  - title: "Chi si inverte"
+    question: |-
+      Allo specchio l’impulso di un corpo che gli va incontro si inverte. E il verso di rotazione di una trottola con l’asse perpendicolare allo specchio?
+    answer: |-
+      Non cambia: ogni punto continua a girare nello stesso senso. Lo spin quindi resta uguale mentre l’impulso si ribalta: per questo il loro prodotto rivela la parità.
