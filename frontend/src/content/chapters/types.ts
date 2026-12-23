@@ -2,8 +2,8 @@ import type { PhotoKey } from './photos.ts'
 
 /** Un capitolo è solo testo e riferimenti: lo leggono la pagina e l'indice di ricerca. */
 export interface Exercise { level: 'Base' | 'Intermedio' | 'Avanzato'; ask: string; answer: string }
-export type FigureKey = 'Ultraviolet' | 'Photoelectric' | 'Compton' | 'Scale' | 'Processes' | 'LineShape' | 'Levels' | 'OutputPower' | 'CavityScheme' | 'GaussianScheme' | 'CpaScheme' | 'TypesMap' | 'Harmonic' | 'Eye'
-export type LabKey = 'amplificatore' | 'bilancio' | 'cavita' | 'fascio' | 'coerenza' | 'impulsi' | 'armonica' | 'esposizione'
+export type FigureKey = 'Ultraviolet' | 'Photoelectric' | 'Compton' | 'Scale' | 'Processes' | 'LineShape' | 'Levels' | 'OutputPower' | 'CavityScheme' | 'GaussianScheme' | 'CpaScheme' | 'TypesMap' | 'Harmonic' | 'Eye' | 'SingleSlit' | 'PhaseSpace' | 'AtomSize' | 'SternGerlach' | 'NeutronTurns' | 'Zeeman' | 'EnergyParts' | 'MoDiagram'
+export type LabKey = 'amplificatore' | 'bilancio' | 'cavita' | 'fascio' | 'coerenza' | 'impulsi' | 'armonica' | 'esposizione' | 'incertezza' | 'magneti' | 'risonanza' | 'huckel' | 'polare'
 export type Block =
   | string
   | { figure: FigureKey; caption: string }

@@ -1,11 +1,12 @@
 import { lazy, type ComponentType } from 'react'
 import type { FigureKey, LabKey } from '../content/chapters/types'
 import { Compton, Photoelectric, Scale, Ultraviolet } from './Figures'
+import { AtomSize, EnergyParts, MoDiagram, NeutronTurns, PhaseSpace, SingleSlit, SternGerlach, Zeeman } from './FoundationFigures'
 import { CavityScheme, CpaScheme, Eye, GaussianScheme, Harmonic, Levels, LineShape, OutputPower, Processes, TypesMap } from './LaserFigures'
 
-export const FIGURES: Record<FigureKey, ComponentType> = { Ultraviolet, Photoelectric, Compton, Scale, Processes, LineShape, Levels, OutputPower, CavityScheme, GaussianScheme, CpaScheme, TypesMap, Harmonic, Eye }
+export const FIGURES: Record<FigureKey, ComponentType> = { Ultraviolet, Photoelectric, Compton, Scale, Processes, LineShape, Levels, OutputPower, CavityScheme, GaussianScheme, CpaScheme, TypesMap, Harmonic, Eye, SingleSlit, PhaseSpace, AtomSize, SternGerlach, NeutronTurns, Zeeman, EnergyParts, MoDiagram }
 
-const labs = () => import('../pages/LaserLabs')
+const labs = () => import('../pages/LaserLabs'), basics = () => import('../pages/FoundationLabs')
 export const LABS: Record<LabKey, ComponentType> = {
   amplificatore: lazy(() => labs().then((m) => ({ default: m.AmplifierLab }))),
   bilancio: lazy(() => labs().then((m) => ({ default: m.RateLab }))),
@@ -15,4 +16,9 @@ export const LABS: Record<LabKey, ComponentType> = {
   impulsi: lazy(() => labs().then((m) => ({ default: m.PulseLab }))),
   armonica: lazy(() => labs().then((m) => ({ default: m.HarmonicBox }))),
   esposizione: lazy(() => labs().then((m) => ({ default: m.ExposureBox }))),
+  incertezza: lazy(() => basics().then((m) => ({ default: m.UncertaintyLab }))),
+  magneti: lazy(() => basics().then((m) => ({ default: m.MagnetsLab }))),
+  risonanza: lazy(() => basics().then((m) => ({ default: m.ResonanceLab }))),
+  huckel: lazy(() => basics().then((m) => ({ default: m.HuckelLab }))),
+  polare: lazy(() => basics().then((m) => ({ default: m.PolarLab }))),
 }

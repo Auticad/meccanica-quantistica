@@ -9,7 +9,7 @@ import { saveCsv, savePng } from '../export'
 import { num } from '../format'
 
 const RED = '#d6336c'
-const Out = ({ list }: { list: [string, string][] }) => <dl className="readouts">{list.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+export const Out = ({ list }: { list: [string, string][] }) => <dl className="readouts">{list.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
 /** Numero con prefisso: 1,3 cm, 199 m, 0,2 µs. */
 export function si(value: number, unit: string, digits = 3): string {
   if (!Number.isFinite(value)) return '–'

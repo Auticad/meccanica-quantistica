@@ -44,7 +44,7 @@ const GROUPS = [
     { to: '/fondamenti/matematica', name: 'Matematica', tex: r`\sum_k b_k\sin kx`, about: 'Otto argomenti con esercizi svolti e le serie di Fourier.' },
     { to: '/fondamenti/fisica', name: 'Fisica', tex: r`E = h\nu`, about: 'Sette argomenti e lo spettro che fece nascere i quanti.' },
     { to: '/fondamenti/chimica', name: 'Chimica', tex: r`\psi_A \pm \psi_B`, about: 'Il legame più semplice, la tavola periodica e sei argomenti.' },
-    { to: '/approfondimenti/quiz', name: 'Quiz', tex: '', about: 'Centoventi domande con spiegazione, fonte e ripasso degli errori.' },
+    { to: '/approfondimenti/quiz', name: 'Quiz', tex: '', about: 'Centotrentadue domande con spiegazione, fonte e ripasso degli errori.' },
     { to: '/approfondimenti/mappa', name: 'Mappa 3D', tex: '', about: 'Chi ha ispirato chi, e quali laboratori riguardano ciascuno.' },
     { to: '/approfondimenti/tempo', name: 'Linea del tempo', tex: '', about: 'Due secoli di idee ed esperimenti, dal 1801 al 1997.' },
     { to: '/approfondimenti/esperimenti', name: 'Esperimenti storici', tex: '', about: 'Otto esperimenti da Young ad Aspect, con i numeri da provare.' },

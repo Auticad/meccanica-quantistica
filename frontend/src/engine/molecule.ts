@@ -32,3 +32,11 @@ export function axisDensity(x: number, R: number, sign: 1 | -1, z = 1): number {
   const s = (d: number) => Math.sqrt(z ** 3 / Math.PI) * Math.exp(-z * Math.abs(d))
   return (s(x - R / 2) + sign * s(x + R / 2)) ** 2 / (2 * (1 + sign * S))
 }
+
+/** Le due parti dell'energia rispetto ad atomo e protone lontani, in hartree: cinetica e potenziale (repulsione compresa). */
+export function energyParts(R: number, z: number): { kinetic: number; potential: number } {
+  const w = z * R
+  const S = Math.exp(-w) * (1 + w + (w * w) / 3), K = Math.exp(-w) * (1 + w)
+  const kinetic = (z * z * (0.5 + K - S / 2)) / (1 + S) - 0.5
+  return { kinetic, potential: bondEnergy(R, 1, z) - kinetic }
+}

@@ -11,5 +11,8 @@ export const PHOTOS = {
   ligo: { file: 'LIGO Hanford aerial 05.jpg', author: 'LIGO Laboratory', license: 'pubblico dominio', alt: 'Due bracci rettilinei ad angolo retto in una pianura desertica', size: [960, 640] },
   stella: { file: 'Laser Towards Milky Ways Centre.jpg', author: 'ESO/Yuri Beletsky', license: 'CC BY 4.0', licenseUrl: by('by/4.0'), alt: 'Un raggio giallo parte da un telescopio verso il centro della Via Lattea', size: [960, 871] },
   luna: { file: 'ALSEP AS14-67-9386.jpg', author: 'NASA', license: 'pubblico dominio', alt: 'Un pannello con cento piccoli riflettori sul suolo lunare', size: [960, 960] },
+  targa: { file: 'SternGerlach2.jpg', author: 'Peng', license: 'CC BY-SA 3.0', licenseUrl: by('by-sa/3.0'), alt: 'Targa di metallo con i ritratti di Stern e Gerlach e lo schema dell’apparato', size: [489, 380] },
+  cervello: { file: 'MRI brain sagittal section.jpg', author: 'everyone’s idle', license: 'CC BY-SA 2.0', licenseUrl: by('by-sa/2.0'), alt: 'Sezione verticale di una testa umana in toni di grigio: si distinguono corteccia, cervelletto e midollo', size: [645, 702] },
+  ossigeno: { file: 'Paramagnetism of liquid oxygen.jpeg', author: 'Pieter Kuiper', license: 'pubblico dominio', alt: 'Un filo di liquido deviato vicino a due magneti', size: [461, 325] },
 } as const satisfies Record<string, Photo>
 export type PhotoKey = keyof typeof PHOTOS

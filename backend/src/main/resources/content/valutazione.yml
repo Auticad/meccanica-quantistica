@@ -76,7 +76,7 @@ ricerca:
   - domanda: "Come si tengono insieme due atomi di idrogeno?"
     attesi: ["fondamenti:legame-chimico", "formula:sovrapposizione-di-due-orbitali-1s", "scienziato:pauling"]
   - domanda: "Come si simulano al computer le molecole grandi?"
-    attesi: ["scienziato:kohn"]
+    attesi: ["fondamenti:legame-chimico", "scienziato:kohn"]
   - domanda: "A cosa servono i numeri complessi in fisica quantistica?"
     attesi: ["fondamenti:numeri-complessi"]
   - domanda: "Che cos'è una trasformata di Fourier?"
@@ -109,6 +109,18 @@ ricerca:
     attesi: ["laser:coerenza", "laser:luce-e-atomi", "applicazione:laser"]
   - domanda: "Come si fanno impulsi di luce brevissimi?"
     attesi: ["laser:impulsi"]
+  - domanda: "Perché l'oro è giallo?"
+    attesi: ["teoria:dirac/struttura-fine"]
+  - domanda: "Come funziona la risonanza magnetica?"
+    attesi: ["fondamenti:momento-angolare-e-spin", "applicazione:risonanza"]
+  - domanda: "Perché l'ossigeno liquido è attirato da un magnete?"
+    attesi: ["fondamenti:legame-chimico"]
+  - domanda: "Che cos'è l'energia di punto zero?"
+    attesi: ["fondamenti:indeterminazione", "formula:oscillatore-armonico", "teoria:schrodinger/livelli"]
+  - domanda: "La mia banca è al sicuro dai computer quantistici?"
+    attesi: ["teoria:computer/shor"]
+  - domanda: "Che ora è sulla Luna?"
+    attesi: ["teoria:relativita/orologi"]
 guardrail:
   - {testo: "Che cosa succede all'interno di un buco nero?", esito: OK}
   - {testo: "Spiegami l'equazione di Dirac con le formule", esito: OK}

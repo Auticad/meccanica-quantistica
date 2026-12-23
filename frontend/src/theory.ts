@@ -2,6 +2,7 @@
 const r = String.raw
 
 import { TUNNEL_TODAY } from './theoryToday.ts'
+import { BELL_INTRO, CIRCUITS_INTRO, ENERGY_INTRO, ENTANGLEMENT_INTRO, FINE_INTRO, HYDROGEN_INTRO, KLEIN_INTRO, LEVELS_INTRO, NOTATION_INTRO, SHOR_INTRO, SLITS_INTRO, WAVES_INTRO, ZITTER_INTRO } from './theoryIntro.ts'
 
 export interface Fact { name: string; text: string }
 /** Usi attuali e curiosità, con le fonti. */
@@ -14,7 +15,8 @@ Pizzica una corda tesa: ogni tratto viene tirato dai tratti vicini. Più la cord
 
 L'impulso si divide in due metà che corrono in versi opposti senza cambiare forma. Agli estremi, che sono fissi, tornano indietro capovolte.
 
-L'equazione di Schrödinger sembra simile, ma ha una differenza decisiva: contiene la derivata **prima** nel tempo e un numero complesso. Per questo un pacchetto quantistico libero si allarga, mentre l'impulso sulla corda resta uguale.`,
+L'equazione di Schrödinger sembra simile, ma ha una differenza decisiva: contiene la derivata **prima** nel tempo e un numero complesso. Per questo un pacchetto quantistico libero si allarga, mentre l'impulso sulla corda resta uguale.` + WAVES_INTRO.more,
+  today: WAVES_INTRO.today,
   derivation: r`
 Per una corda con tensione $T$ e densità lineare $\mu$, la forza verticale su un tratto $dx$ è $T\,[u_x(x+dx)-u_x(x)] = T\,u_{xx}\,dx$. Con la legge di Newton, per spostamenti piccoli:
 
@@ -47,7 +49,8 @@ Tre fatti da verificare con i cursori:
 - **Il livello più basso non è mai sul fondo.** Una particella ferma in un punto preciso violerebbe il principio di indeterminazione.
 - **Se le pareti hanno altezza finita, l'onda sporge oltre il bordo.** È l'origine dell'effetto tunnel.
 
-La curva $|\psi|^2$ indica dove è probabile trovare la particella, non una particella spalmata nello spazio.`,
+La curva $|\psi|^2$ indica dove è probabile trovare la particella, non una particella spalmata nello spazio.` + LEVELS_INTRO.more,
+  today: LEVELS_INTRO.today,
   derivation: r`
 Si parte dall'equazione dipendente dal tempo, in una dimensione:
 
@@ -127,7 +130,8 @@ Un elettrone alla volta attraversa una parete con due aperture. Sullo schermo, d
 
 Ogni apertura diventa la sorgente di una nuova onda. Dove le due onde arrivano in fase si rinforzano; dove arrivano opposte si cancellano.
 
-Chiudi una fenditura: le frange principali spariscono. Aprire una seconda strada può quindi **diminuire** gli arrivi in un punto. Con probabilità ordinarie sarebbe impossibile: qui si sommano le ampiezze, non le probabilità.`,
+Chiudi una fenditura: le frange principali spariscono. Aprire una seconda strada può quindi **diminuire** gli arrivi in un punto. Con probabilità ordinarie sarebbe impossibile: qui si sommano le ampiezze, non le probabilità.` + SLITS_INTRO.more,
+  today: SLITS_INTRO.today,
   derivation: r`
 Dietro la parete l'ampiezza è la somma dei contributi delle due aperture:
 
@@ -154,7 +158,8 @@ Ogni punto della nuvola è un possibile esito di una misura di posizione. Dove i
 - $l$ fissa la forma: 0 è s, 1 è p, 2 è d, 3 è f.
 - $m$ fissa l'orientamento.
 
-I due colori indicano il **segno** di $\psi$, non la carica elettrica. Il segno conta quando due atomi si avvicinano: decide se gli orbitali si rinforzano, formando un legame, oppure si cancellano.`,
+I due colori indicano il **segno** di $\psi$, non la carica elettrica. Il segno conta quando due atomi si avvicinano: decide se gli orbitali si rinforzano, formando un legame, oppure si cancellano.` + HYDROGEN_INTRO.more,
+  today: HYDROGEN_INTRO.today,
   derivation: r`
 Con $\mu = \tfrac{m_e m_p}{m_e+m_p}$ e potenziale coulombiano:
 
@@ -187,7 +192,8 @@ L'equazione che trovò ammette **due superfici** di energia: una sopra e una sot
 
 La superficie inferiore sembrava un difetto. Era una previsione: descrive l'antiparticella. Il **positrone** fu osservato da Anderson nel 1932.
 
-Porta la massa a zero: l'intervallo si chiude e le superfici diventano due coni. È la forma delle energie nel grafene, dove gli elettroni si comportano come se non avessero massa.`,
+Porta la massa a zero: l'intervallo si chiude e le superfici diventano due coni. È la forma delle energie nel grafene, dove gli elettroni si comportano come se non avessero massa.` + ENERGY_INTRO.more,
+  today: ENERGY_INTRO.today,
   derivation: r`
 Si cerca una hamiltoniana lineare nella quantità di moto, il cui quadrato dia l'energia relativistica:
 
@@ -218,7 +224,8 @@ Prepara un pacchetto in modo che abbia velocità media $c$. Un elettrone ha mass
 
 Il tremolio nasce dall'interferenza tra la parte di energia positiva e quella di energia negativa. Scegli "solo energia positiva": sparisce.
 
-È rapidissimo e minuscolo: per l'elettrone la pulsazione è circa $1{,}6\cdot10^{21}$ radianti al secondo e l'ampiezza non supera circa 193 femtometri. Nell'elettrone libero non è mai stato osservato direttamente. Nel 2010 è stato riprodotto con uno ione intrappolato, governato da un'equazione con la stessa forma.`,
+È rapidissimo e minuscolo: per l'elettrone la pulsazione è circa $1{,}6\cdot10^{21}$ radianti al secondo e l'ampiezza non supera circa 193 femtometri. Nell'elettrone libero non è mai stato osservato direttamente. Nel 2010 è stato riprodotto con uno ione intrappolato, governato da un'equazione con la stessa forma.` + ZITTER_INTRO.more,
+  today: ZITTER_INTRO.today,
   derivation: r`
 Nel quadro di Heisenberg, per $\hat H = c\hat p\,\sigma_x + mc^2\sigma_z$:
 
@@ -249,7 +256,8 @@ Manda un elettrone contro un gradino più alto della sua energia. Per Schröding
 
 Attenzione a come lo si racconta. Il passaggio è forte solo se il gradino sale in uno spazio paragonabile a $\hbar/mc$, circa 386 femtometri. Allarga il gradino e il passaggio si spegne. Con campi così intensi, inoltre, il vuoto produce coppie elettrone-positrone, e la teoria a una sola particella non basta più.
 
-Nel grafene un effetto analogo si osserva davvero, perché lì gli elettroni seguono un'equazione simile con massa nulla.`,
+Nel grafene un effetto analogo si osserva davvero, perché lì gli elettroni seguono un'equazione simile con massa nulla.` + KLEIN_INTRO.more,
+  today: KLEIN_INTRO.today,
   derivation: r`
 In unità $\hbar = c = m = 1$, a sinistra $E^2 = p^2 + 1$ e a destra $(E-V_0)^2 = q^2 + 1$. Quindi $q$ è reale, e l'onda si propaga, in due casi:
 
@@ -280,7 +288,8 @@ L'equazione di Dirac la spiega senza aggiunte. L'energia dipende anche da $j$, i
 
 Nell'idrogeno la separazione è minuscola: per $n = 2$ sono 45 milionesimi di elettronvolt. Cresce però come $Z^4$. Sposta il cursore verso gli elementi pesanti: nell'uranio, con un solo elettrone, arriva a migliaia di elettronvolt.
 
-Dirac prevede che 2s ½ e 2p ½ abbiano la **stessa** energia. Nel 1947 Lamb e Retherford misurarono una piccola differenza, circa 1058 MHz. Da lì è nata l'elettrodinamica quantistica moderna.`,
+Dirac prevede che 2s ½ e 2p ½ abbiano la **stessa** energia. Nel 1947 Lamb e Retherford misurarono una piccola differenza, circa 1058 MHz. Da lì è nata l'elettrodinamica quantistica moderna.` + FINE_INTRO.more,
+  today: FINE_INTRO.today,
   derivation: r`
 In un potenziale centrale $V = -Z\alpha\hbar c/r$ si separano le due parti radiali $G(r)$ e $F(r)$. Con $\kappa = -(l+1)$ se $j = l+\tfrac12$ e $\kappa = l$ se $j = l-\tfrac12$:
 
@@ -314,7 +323,8 @@ A ogni ket corrisponde un **bra**, $\langle\psi|$. Accostandoli si chiude una pa
 
 Il vantaggio è che la forma dell'espressione dice già che cosa si ottiene. Prova nel calcolatore a scrivere qualcosa di sbagliato, come |0> + <0|: ti spiega perché non ha senso.
 
-**La sfera di Bloch.** Ogni stato di un qubit è un punto della sfera. Stati opposti sulla sfera sono ortogonali, cioè perfettamente distinguibili.`,
+**La sfera di Bloch.** Ogni stato di un qubit è un punto della sfera. Stati opposti sulla sfera sono ortogonali, cioè perfettamente distinguibili.` + NOTATION_INTRO.more,
+  today: NOTATION_INTRO.today,
   derivation: r`
 **Dai simboli alle matrici.** Scelta una base ortonormale $\{|n\rangle\}$, un ket diventa una colonna e un bra una riga coniugata:
 
@@ -355,7 +365,8 @@ La superficie azzurra raccoglie tutti gli stati in cui Bob può trovarsi, al var
 - **Abbassa il grado a zero:** si riduce a un punto.
 - **Aggiungi rumore:** si restringe. Sotto una certa soglia l'entanglement scompare, anche se resta una correlazione.
 
-**Non si può usare per comunicare.** Bob non sa quale esito ha ottenuto Alice. In media il suo stato è sempre lo stesso, qualunque direzione lei scelga: lo leggi nell'ultima riga dei valori.`,
+**Non si può usare per comunicare.** Bob non sa quale esito ha ottenuto Alice. In media il suo stato è sempre lo stesso, qualunque direzione lei scelga: lo leggi nell'ultima riga dei valori.` + ENTANGLEMENT_INTRO.more,
+  today: ENTANGLEMENT_INTRO.today,
   derivation: r`
 Uno stato puro di due qubit è separabile se si scrive $|\alpha\rangle\otimes|\beta\rangle$, altrimenti è entangled. I quattro **stati di Bell** hanno entanglement massimo:
 
@@ -395,7 +406,8 @@ Nel 1964 John Bell trovò che questa idea si può **mettere alla prova**. Alice 
 
 Avvia l'esperimento con le due sorgenti. Con poche coppie il valore oscilla, poi si assesta: la sorgente quantistica supera 2, l'altra no.
 
-Gli esperimenti danno ragione alla meccanica quantistica: Freedman e Clauser nel 1972, Aspect nel 1982, e dal 2015 prove che chiudono insieme le principali scappatoie. Clauser, Aspect e Zeilinger hanno ricevuto il Nobel nel 2022.`,
+Gli esperimenti danno ragione alla meccanica quantistica: Freedman e Clauser nel 1972, Aspect nel 1982, e dal 2015 prove che chiudono insieme le principali scappatoie. Clauser, Aspect e Zeilinger hanno ricevuto il Nobel nel 2022.` + BELL_INTRO.more,
+  today: BELL_INTRO.today,
   derivation: r`
 Ogni coppia ha una variabile nascosta $\lambda$ e gli esiti sono $A(a,\lambda) = \pm1$ e $B(b,\lambda) = \pm1$. **Località:** $A$ non dipende da $b$, $B$ non dipende da $a$. Per ogni $\lambda$:
 
@@ -433,7 +445,8 @@ Le porte sono di due tipi:
 - **su un qubit:** ruotano la freccia sulla sfera;
 - **su due qubit:** possono creare entanglement, e allora le frecce si accorciano.
 
-Segui la ricerca di Grover un passo alla volta: fino a metà circuito le probabilità sono tutte uguali. Cambia solo un segno, invisibile a una misura. Poi quel segno diventa certezza.`,
+Segui la ricerca di Grover un passo alla volta: fino a metà circuito le probabilità sono tutte uguali. Cambia solo un segno, invisibile a una misura. Poi quel segno diventa certezza.` + CIRCUITS_INTRO.more,
+  today: CIRCUITS_INTRO.today,
   derivation: r`
 Lo stato di $n$ qubit ha $2^n$ ampiezze complesse. Una porta è un operatore unitario, quindi reversibile. Le più comuni:
 
@@ -466,7 +479,8 @@ La trasformata di Fourier quantistica fa emergere il periodo come una serie di *
 
 A volte non funziona: il periodo può essere dispari o la misura poco utile. Si ripete, e bastano pochi tentativi.
 
-**Quanto è vicino il pericolo?** Le dimostrazioni fatte finora riguardano numeri piccolissimi. Per una chiave RSA da 2048 bit una stima del 2025 parla di meno di un milione di qubit fisici, molti più di quelli disponibili. Gli standard di crittografia resistente sono già pubblicati, perché i dati copiati oggi si potrebbero decifrare domani.`,
+**Quanto è vicino il pericolo?** Le dimostrazioni fatte finora riguardano numeri piccolissimi. Per una chiave RSA da 2048 bit le stime scendono di anno in anno: meno di un milione di qubit fisici nel 2025, decine di migliaia in alcuni progetti del 2026. Sono comunque macchine che oggi non esistono. Gli standard di crittografia resistente sono già pubblicati, perché i dati copiati oggi si potrebbero decifrare domani.` + SHOR_INTRO.more,
+  today: SHOR_INTRO.today,
   derivation: r`
 Si vuole un fattore di $N$, dispari e non potenza di un primo.
 

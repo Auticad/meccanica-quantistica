@@ -1,4 +1,5 @@
 import type { Theory } from './theory'
+import { CLOCKS_INTRO, MINKOWSKI_INTRO, ORBITS_INTRO, TESTS_INTRO } from './theoryIntro.ts'
 
 const r = String.raw
 
@@ -12,7 +13,8 @@ Nel diagramma il tempo sale e lo spazio va di lato. La luce corre sulle diagonal
 
 **Prova.** Lascia B fuori dalla zona gialla e aumenta la velocità: a un certo punto B avviene *prima* di A. Non è un paradosso, perché nessun segnale può collegare i due eventi. Porta B dentro la zona gialla: ora l'ordine è lo stesso per tutti. **Causa ed effetto sono al sicuro.**
 
-**Che cosa resta uguale per tutti.** L'intervallo, una specie di distanza che tiene insieme spazio e tempo. La relatività, nonostante il nome, è costruita su ciò che non è relativo.`,
+**Che cosa resta uguale per tutti.** L'intervallo, una specie di distanza che tiene insieme spazio e tempo. La relatività, nonostante il nome, è costruita su ciò che non è relativo.` + MINKOWSKI_INTRO.more,
+  today: MINKOWSKI_INTRO.today,
   derivation: r`
 Per un osservatore che si muove con velocità $v = \beta c$ lungo $x$:
 
@@ -51,7 +53,8 @@ Un orologio in movimento batte più lentamente di uno fermo. Non è un difetto d
 
 **Satelliti.** Qui si aggiunge la gravità: **più sei in alto, più il tempo corre**. Per un satellite GPS la velocità toglie circa 7 microsecondi al giorno e la gravità ne aggiunge circa 45. Restano 38 microsecondi, che senza correzione diventerebbero un errore di chilometri ogni giorno.
 
-La relatività generale, quindi, lavora ogni volta che apri una mappa.`,
+La relatività generale, quindi, lavora ogni volta che apri una mappa.` + CLOCKS_INTRO.more,
+  today: CLOCKS_INTRO.today,
   derivation: r`
 Il tempo segnato da un orologio è la lunghezza del suo percorso nello spazio-tempo:
 
@@ -88,7 +91,8 @@ Quasi tutto si vede dalle differenze con la linea grigia di Newton.
 - **Il limite.** Sotto una certa distanza le orbite stabili non esistono più. Per un buco nero che non ruota è tre volte il raggio dell'orizzonte.
 - **La luce.** Non ha massa, ma piega comunque. Se mira troppo vicino può fare uno o più giri prima di scappare, oppure non scappare più.
 
-**Attenzione all'imbuto.** La superficie mostra la geometria dello spazio, cioè quanto le distanze vere superano quelle disegnate su un foglio. **Non è una buca in cui si scivola.** Le orbite dipendono soprattutto da come cambia il tempo, che qui non si vede.`,
+**Attenzione all'imbuto.** La superficie mostra la geometria dello spazio, cioè quanto le distanze vere superano quelle disegnate su un foglio. **Non è una buca in cui si scivola.** Le orbite dipendono soprattutto da come cambia il tempo, che qui non si vede.` + ORBITS_INTRO.more,
+  today: ORBITS_INTRO.today,
   derivation: r`
 Fuori da una massa sferica vale la metrica di Schwarzschild. Con $G=c=M=1$:
 
@@ -131,7 +135,8 @@ Una teoria nuova deve spiegare ciò che la vecchia non spiegava, e poi rischiare
 
 **Oggi.** La stella S2 gira in 16 anni attorno al buco nero al centro della galassia. Nel 2020 è stata misurata la sua rosetta: circa 12 primi d'arco per orbita, come previsto.
 
-Un secondo d'arco è la larghezza di una moneta da un euro vista da quasi cinque chilometri.`,
+Un secondo d'arco è la larghezza di una moneta da un euro vista da quasi cinque chilometri.` + TESTS_INTRO.more,
+  today: TESTS_INTRO.today,
   derivation: r`
 **Perielio.** Con $u = 1/r$ l'equazione dell'orbita è
 

@@ -121,7 +121,7 @@ Tre passi in ventiquattro anni.
 La lunghezza d'onda di un oggetto quotidiano è così piccola che nessun esperimento la vede.`,
     ask: r`Calcola $\lambda$ per un elettrone da 100 eV e per una palla da tennis di 58 g a 50 m/s.`,
     answer: r`Elettrone: $\lambda = h/\sqrt{2mE} \simeq 0{,}123$ nm, come la distanza tra gli atomi. Palla: $\lambda \simeq 2{,}3\cdot10^{-34}$ m, circa $10^{19}$ volte più piccola di un protone.` },
-  { title: 'Indeterminazione', text: r`
+  { title: 'Indeterminazione', chapter: 'indeterminazione', text: r`
 $$\Delta x\,\Delta p \geq \frac\hbar2$$
 
 **Non riguarda la qualità degli strumenti.** Dice che non esiste uno stato con posizione e impulso entrambi netti. È la proprietà di Fourier vista tra i fondamenti di matematica.
@@ -129,7 +129,7 @@ $$\Delta x\,\Delta p \geq \frac\hbar2$$
 Conseguenza concreta: confinare costa energia. Più stretta è la scatola, più alto è il livello più basso. È anche il motivo per cui gli atomi hanno una dimensione.`,
     ask: r`Stima l'energia cinetica minima di un elettrone confinato in $\Delta x = 0{,}05$ nm. E in un nucleo, $\Delta x = 2$ fm?`,
     answer: r`$\Delta p = \hbar/2\Delta x$ e $E = \Delta p^2/2m \simeq 3{,}8$ eV per dimensione: la scala degli atomi. Nel nucleo $\Delta p\,c \simeq 49$ MeV, molto più dell'energia degli elettroni emessi nei decadimenti: gli elettroni non stanno nel nucleo.` },
-  { title: 'Momento angolare e spin', text: r`
+  { title: 'Momento angolare e spin', chapter: 'spin', text: r`
 Il momento angolare orbitale ha solo valori discreti: $L^2 = \hbar^2l(l+1)$ e $L_z = m\hbar$, con $m$ da $-l$ a $l$.
 
 Lo **spin** è un momento angolare che la particella ha da ferma. Per l'elettrone vale $\tfrac12$ e dà sempre due risultati, $\pm\hbar/2$. **Non è una rotazione su sé stessa:** una pallina delle dimensioni compatibili con gli esperimenti dovrebbe girare molto più veloce della luce.
@@ -172,7 +172,7 @@ La forma della tavola segue da qui: blocchi larghi 2, 6, 10 e 14.
 **La prima regola è approssimata.** Venti elementi la violano, come cromo e rame, perché i livelli $s$ e $d$ sono vicini. Nella tavola qui sotto li trovi segnati.`,
     ask: r`Il ferro ha $Z=26$. Quanti elettroni spaiati? Quali elettroni perde per diventare Fe²⁺?`,
     answer: r`$[\mathrm{Ar}]\,3d^6\,4s^2$: sei elettroni in cinque orbitali $d$, quindi 4 spaiati. Perde i due $4s$, che stanno più all'esterno: $\mathrm{Fe}^{2+}$ è $[\mathrm{Ar}]\,3d^6$.` },
-  { title: 'Legame chimico', text: r`
+  { title: 'Legame chimico', chapter: 'legame', text: r`
 Quando due atomi si avvicinano le loro onde si sovrappongono. Sommate danno un orbitale **legante**, sottratte uno **antilegante**.
 
 Il laboratorio lo calcola per il caso più semplice, un elettrone e due protoni. Nel legante la carica si accumula tra i nuclei e l'energia scende. Nell'antilegante c'è un nodo e l'energia sale.

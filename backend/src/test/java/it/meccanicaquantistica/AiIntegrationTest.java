@@ -379,7 +379,7 @@ class AiIntegrationTest {
     @Test
     void ogniDomandaDelQuizHaSpiegazioneEFonte() throws Exception {
         JsonNode q = json("GET", "/api/quiz", null);
-        assertThat(q.size()).isEqualTo(120);
+        assertThat(q.size()).isEqualTo(132);
         for (JsonNode x : q) {
             String id = x.get("id").asString();
             assertThat(x.get("options").size()).as(id).isEqualTo(4);

@@ -1,12 +1,17 @@
+import { INDETERMINAZIONE } from './indeterminazione.ts'
 import { LASER_A } from './laserA.ts'
 import { LASER_B } from './laserB.ts'
+import { LEGAME } from './legame.ts'
 import { QUANTI } from './quanti.ts'
+import { SPIN } from './spin.ts'
 import type { Block, ChapterData } from './types.ts'
 export type { ChapterData } from './types.ts'
 
 export const LASER = [...LASER_A, ...LASER_B]
 /** Capitoli dei Fondamenti: scheda della pagina e argomento breve da cui si aprono. */
-export const FOUNDATION_CHAPTERS: Record<string, { page: string; chapter: ChapterData }> = { quanti: { page: 'fisica', chapter: QUANTI } }
+export const FOUNDATION_CHAPTERS: Record<string, { page: string; chapter: ChapterData }> = {
+  quanti: { page: 'fisica', chapter: QUANTI }, indeterminazione: { page: 'fisica', chapter: INDETERMINAZIONE }, spin: { page: 'fisica', chapter: SPIN }, legame: { page: 'chimica', chapter: LEGAME },
+}
 
 /** Un blocco come testo semplice, per ricerca e chat. */
 export function blockText(b: Block): string {

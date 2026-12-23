@@ -4,7 +4,17 @@
   "kind": "TEORIA",
   "node": "teoria:onde",
   "heading": "Equazione delle onde: intuizione",
-  "body": "Pizzica una corda tesa: ogni tratto viene tirato dai tratti vicini. Più la corda è **curva** in un punto, più forte è la spinta che la raddrizza. L'equazione delle onde dice solo questo: l'accelerazione è proporzionale alla curvatura.\n\nL'impulso si divide in due metà che corrono in versi opposti senza cambiare forma. Agli estremi, che sono fissi, tornano indietro capovolte.\n\nL'equazione di Schrödinger sembra simile, ma ha una differenza decisiva: contiene la derivata **prima** nel tempo e un numero complesso. Per questo un pacchetto quantistico libero si allarga, mentre l'impulso sulla corda resta uguale.",
+  "body": "Pizzica una corda tesa: ogni tratto viene tirato dai tratti vicini. Più la corda è **curva** in un punto, più forte è la spinta che la raddrizza. L'equazione delle onde dice solo questo: l'accelerazione è proporzionale alla curvatura.\n\nL'impulso si divide in due metà che corrono in versi opposti senza cambiare forma. Agli estremi, che sono fissi, tornano indietro capovolte.\n\nL'equazione di Schrödinger sembra simile, ma ha una differenza decisiva: contiene la derivata **prima** nel tempo e un numero complesso. Per questo un pacchetto quantistico libero si allarga, mentre l'impulso sulla corda resta uguale.\n\n### Quanto conta la tensione\n\nLa velocità dipende da due sole cose: quanto la corda è tesa e quanto pesa ogni metro. Quadruplicare la tensione **raddoppia** la velocità e alza il suono di un'ottava. Sulla corda più grave di una chitarra le onde corrono a circa 107 metri al secondo: è la nota a deciderlo, perché 82 oscillazioni al secondo devono stare in 65 centimetri.\n\n### Che cosa provare\n\n- **Impulso:** guarda i due bordi. L'onda torna capovolta perché l'estremo è bloccato.\n- **Sposta il punto di partenza:** cambia quali modi si accendono. Per questo una corda pizzicata vicino al ponte ha un suono più metallico.\n- **Un modo solo:** la forma non viaggia, pulsa sul posto. È un'onda stazionaria, l'antenata dei livelli di energia.\n\n### L'equivoco più comune\n\nL'onda si sposta, la corda no. Ogni punto sale e scende: a viaggiare sono l'energia e la forma.",
+  "sources": [],
+  "link": "/onde",
+  "lab": "/onde"
+ },
+ {
+  "key": "teoria/onde/oggi/1",
+  "kind": "TEORIA",
+  "node": "teoria:onde",
+  "heading": "Equazione delle onde: usi attuali e curiosità",
+  "body": "**Ecografia.** Onde sonore di alcuni megahertz rimbalzano dove cambia il tessuto. Il tempo di ritorno dà la profondità, come l'eco dell'impulso sulla corda.\n\n**Cuffie che cancellano il rumore.** Un microfono ascolta il rumore e l'altoparlante emette l'onda opposta. Le due si annullano: è la sovrapposizione al lavoro.\n\n**Terremoti ascoltati con la fibra.** Un impulso laser percorre una fibra ottica e una piccola parte torna indietro da ogni punto. Se il terreno vibra la fibra si allunga di pochissimo e il segnale cambia. Un cavo per telecomunicazioni diventa così una fila di migliaia di sensori sismici.\n\n**Strumenti musicali.** Il timbro è la ricetta dei modi: stessa nota, dosi diverse di armoniche.\n\n**Una lite di matematici.** D'Alembert scrisse questa equazione nel 1747. Con Eulero e Daniel Bernoulli discusse per anni su quali forme iniziali fossero ammesse. La risposta arrivò con [Fourier](/scienziati/fourier).\n\n**La stessa equazione ovunque.** Suono, luce nel vuoto e onde gravitazionali deboli la seguono tutte. Cambia solo che cosa oscilla.",
   "sources": [],
   "link": "/onde",
   "lab": "/onde"
@@ -23,8 +33,28 @@
   "key": "teoria/schrodinger/livelli/intuizione/1",
   "kind": "TEORIA",
   "node": "teoria:schrodinger/livelli",
-  "heading": "Livelli di energia: intuizione",
-  "body": "Una particella confinata si comporta come una corda tra due estremi: si adattano solo certe onde. Ogni onda permessa ha la sua energia, quindi l'energia è a **gradini**.\n\nTre fatti da verificare con i cursori:\n\n- **Più stringi la buca, più i livelli salgono.** Confinare costa energia.\n- **Il livello più basso non è mai sul fondo.** Una particella ferma in un punto preciso violerebbe il principio di indeterminazione.\n- **Se le pareti hanno altezza finita, l'onda sporge oltre il bordo.** È l'origine dell'effetto tunnel.\n\nLa curva $|\\psi|^2$ indica dove è probabile trovare la particella, non una particella spalmata nello spazio.",
+  "heading": "Livelli di energia: intuizione (1 di 2)",
+  "body": "Una particella confinata si comporta come una corda tra due estremi: si adattano solo certe onde. Ogni onda permessa ha la sua energia, quindi l'energia è a **gradini**.\n\nTre fatti da verificare con i cursori:\n\n- **Più stringi la buca, più i livelli salgono.** Confinare costa energia.\n- **Il livello più basso non è mai sul fondo.** Una particella ferma in un punto preciso violerebbe il principio di indeterminazione.\n- **Se le pareti hanno altezza finita, l'onda sporge oltre il bordo.** È l'origine dell'effetto tunnel.\n\nLa curva $|\\psi|^2$ indica dove è probabile trovare la particella, non una particella spalmata nello spazio.\n\n### Quanto conta la larghezza\n\nL'energia va come $1/L^2$. Per un elettrone in una buca infinita larga 1 nm il primo livello è a 0,38 eV; a 2 nm scende a 0,09. Un granello di polvere chiuso in un millimetro ha gli stessi gradini, ma così fitti che nessuno strumento li distingue: per questo il mondo grande sembra continuo.\n\n### Che cosa provare\n\n- **Oscillatore:** i livelli sono equidistanti. È il caso più importante della fisica, perché vicino a un minimo quasi ogni potenziale gli somiglia.\n- **Doppia buca:** i livelli si presentano a coppie vicinissime. L'elettrone sta in entrambe le buche, e la distanza tra i due livelli dice quanto in fretta passerebbe dall'una all'altra.\n- **Formula libera:** scrivi un potenziale tuo.\n\n### L'equivoco più comune",
+  "sources": [],
+  "link": "/schrodinger/livelli",
+  "lab": "/schrodinger/livelli"
+ },
+ {
+  "key": "teoria/schrodinger/livelli/intuizione/2",
+  "kind": "TEORIA",
+  "node": "teoria:schrodinger/livelli",
+  "heading": "Livelli di energia: intuizione (2 di 2)",
+  "body": "L'elettrone non «salta» da un gradino all'altro attraversando le energie intermedie. Mentre assorbe luce si trova in una sovrapposizione dei due stati, che passa con continuità dal primo al secondo.",
+  "sources": [],
+  "link": "/schrodinger/livelli",
+  "lab": "/schrodinger/livelli"
+ },
+ {
+  "key": "teoria/schrodinger/livelli/oggi/1",
+  "kind": "TEORIA",
+  "node": "teoria:schrodinger/livelli",
+  "heading": "Livelli di energia: usi attuali e curiosità",
+  "body": "**Schermi a punti quantici.** Cristalli di pochi nanometri sono buche per elettroni: i più piccoli brillano di blu, i più grandi di rosso, **a parità di materiale**. Sono nei televisori e guidano i chirurghi a riconoscere tessuti malati.\n\n**LED e diodi laser.** Strati di pochi nanometri intrappolano gli elettroni e fissano il colore della luce. Lo spessore è una manopola: vedi i [tipi di laser](/laser/tipi).\n\n**Orologi atomici.** Due livelli di un atomo sono identici in ogni laboratorio dell'universo: sono il metronomo ideale.\n\n**Analisi chimica.** Ogni molecola ha i suoi gradini, quindi assorbe colori precisi. Così si riconoscono sostanze a distanza, anche nell'atmosfera di altri pianeti.\n\n**Un Nobel per la grandezza.** Il Nobel per la chimica 2023 è andato a Bawendi, Brus ed Ekimov per i punti quantici: particelle le cui proprietà dipendono dalla dimensione, oltre che dalla composizione.\n\n**Vetrate colorate.** Ekimov cominciò studiando vetri colorati. Con la stessa sostanza, il cloruro di rame, il colore cambiava secondo la grandezza dei cristalli.",
   "sources": [],
   "link": "/schrodinger/livelli",
   "lab": "/schrodinger/livelli"
@@ -94,7 +124,17 @@
   "kind": "TEORIA",
   "node": "teoria:schrodinger/fenditure",
   "heading": "Doppia fenditura: intuizione",
-  "body": "Un elettrone alla volta attraversa una parete con due aperture. Sullo schermo, dopo molti arrivi, compaiono **frange**: zone dove arrivano in tanti e zone dove non arriva quasi nessuno.\n\nOgni apertura diventa la sorgente di una nuova onda. Dove le due onde arrivano in fase si rinforzano; dove arrivano opposte si cancellano.\n\nChiudi una fenditura: le frange principali spariscono. Aprire una seconda strada può quindi **diminuire** gli arrivi in un punto. Con probabilità ordinarie sarebbe impossibile: qui si sommano le ampiezze, non le probabilità.",
+  "body": "Un elettrone alla volta attraversa una parete con due aperture. Sullo schermo, dopo molti arrivi, compaiono **frange**: zone dove arrivano in tanti e zone dove non arriva quasi nessuno.\n\nOgni apertura diventa la sorgente di una nuova onda. Dove le due onde arrivano in fase si rinforzano; dove arrivano opposte si cancellano.\n\nChiudi una fenditura: le frange principali spariscono. Aprire una seconda strada può quindi **diminuire** gli arrivi in un punto. Con probabilità ordinarie sarebbe impossibile: qui si sommano le ampiezze, non le probabilità.\n\n### Perché non si vede con le palline\n\nLe frange si allontanano quando la lunghezza d'onda cresce. Un elettrone da 1 eV ha $\\lambda = 1{,}2$ nm, abbastanza per fenditure di pochi nanometri. Una pallina ha una lunghezza d'onda molto più piccola di un nucleo: le frange esisterebbero, ma fitte oltre ogni misura.\n\n### Che cosa provare\n\n- **Avvicina le fenditure:** le frange si allargano. Più piccola è la causa, più grande è la figura.\n- **Aumenta l'energia:** la lunghezza d'onda cala e le frange si stringono.\n- **Chiudi una fenditura:** in alcuni punti gli arrivi **aumentano**.\n\n### L'equivoco più comune\n\nNon serve un osservatore cosciente per far sparire le frange. Basta che qualcosa, anche un atomo di passaggio, conservi traccia della strada.",
+  "sources": [],
+  "link": "/schrodinger/fenditure",
+  "lab": "/schrodinger/fenditure"
+ },
+ {
+  "key": "teoria/schrodinger/fenditure/oggi/1",
+  "kind": "TEORIA",
+  "node": "teoria:schrodinger/fenditure",
+  "heading": "Doppia fenditura: usi attuali e curiosità",
+  "body": "**Cercare che cosa c’è sotto terra.** Un interferometro divide in due l'onda di atomi in caduta e misura la gravità. Nel 2022 uno strumento di Birmingham ha individuato così un tunnel largo due metri sotto una strada.\n\n**Struttura dei cristalli.** Un cristallo è una fenditura ripetuta miliardi di volte. Le figure di raggi X, elettroni e neutroni rivelano la posizione degli atomi, dalle leghe alle proteine.\n\n**Olografia elettronica.** Far interferire due metà di un fascio di elettroni rende visibili i campi magnetici dentro un materiale.\n\n**Navigazione senza satelliti.** La stessa interferenza tra atomi misura accelerazioni e rotazioni: è allo studio per navi e aerei quando il GPS non arriva.\n\n**Il più bello.** Nel 2002 la rivista Physics World chiese ai lettori quale fosse l'esperimento più bello della fisica. Vinse la doppia fenditura con elettroni singoli.\n\n**Sempre più grande.** Nel gennaio 2026 un gruppo di Vienna ha pubblicato l'interferenza di aggregati di oltre 7000 atomi di sodio, larghi circa 8 nanometri.",
   "sources": [],
   "link": "/schrodinger/fenditure",
   "lab": "/schrodinger/fenditure"
@@ -114,7 +154,17 @@
   "kind": "TEORIA",
   "node": "teoria:schrodinger/idrogeno",
   "heading": "Atomo di idrogeno: intuizione",
-  "body": "L'elettrone non gira intorno al nucleo come un pianeta. Si trova in uno stato la cui forma dice dove è probabile trovarlo: un **orbitale**.\n\nOgni punto della nuvola è un possibile esito di una misura di posizione. Dove i punti sono fitti, l'elettrone si trova spesso.\n\n- $n$ fissa l'energia e la dimensione.\n- $l$ fissa la forma: 0 è s, 1 è p, 2 è d, 3 è f.\n- $m$ fissa l'orientamento.\n\nI due colori indicano il **segno** di $\\psi$, non la carica elettrica. Il segno conta quando due atomi si avvicinano: decide se gli orbitali si rinforzano, formando un legame, oppure si cancellano.",
+  "body": "L'elettrone non gira intorno al nucleo come un pianeta. Si trova in uno stato la cui forma dice dove è probabile trovarlo: un **orbitale**.\n\nOgni punto della nuvola è un possibile esito di una misura di posizione. Dove i punti sono fitti, l'elettrone si trova spesso.\n\n- $n$ fissa l'energia e la dimensione.\n- $l$ fissa la forma: 0 è s, 1 è p, 2 è d, 3 è f.\n- $m$ fissa l'orientamento.\n\nI due colori indicano il **segno** di $\\psi$, non la carica elettrica. Il segno conta quando due atomi si avvicinano: decide se gli orbitali si rinforzano, formando un legame, oppure si cancellano.\n\n### Quanto è grande\n\nSe il protone fosse una biglia di un centimetro di raggio, l'elettrone si troverebbe in media a quasi un chilometro. La dimensione cresce con $n^2$: con $n=5$ l'atomo è venticinque volte più largo.\n\n### Che cosa provare\n\n- **Taglia a metà** un 3s: dentro ci sono superfici dove l'elettrone non si trova mai. Il loro numero totale è sempre $n-1$.\n- **Stesso $n$, forma diversa:** l'energia non cambia. È una particolarità dell'attrazione $1/r$, e sparisce negli atomi con più elettroni.\n- **Confronta $l=0$ e $l=1$:** solo gli orbitali s hanno densità sul nucleo. Per questo sentono di più i suoi effetti.\n\n### L'equivoco più comune\n\nNon è un sistema solare in miniatura. In uno stato stazionario **nulla gira nel tempo**: la nuvola è ferma, e per questo l'atomo non irradia e non crolla.",
+  "sources": [],
+  "link": "/schrodinger/idrogeno",
+  "lab": "/schrodinger/idrogeno"
+ },
+ {
+  "key": "teoria/schrodinger/idrogeno/oggi/1",
+  "kind": "TEORIA",
+  "node": "teoria:schrodinger/idrogeno",
+  "heading": "Atomo di idrogeno: usi attuali e curiosità",
+  "body": "**Mappe delle galassie.** L'idrogeno freddo emette onde radio lunghe 21 cm quando si ribalta lo [spin](/fondamenti/fisica/spin). Con quella riga si misurano forma e rotazione delle galassie.\n\n**Risonanza magnetica.** I nuclei di idrogeno dell'acqua fanno da piccole bussole: l'immagine medica è una mappa di dove si trovano e di come si comportano.\n\n**Costanti della fisica.** Le righe dell'idrogeno si misurano con una precisione tale da ricavarne la costante di Rydberg e perfino il raggio del protone.\n\n**Chimica al calcolatore.** Gli orbitali dell'idrogeno sono i mattoni con cui si costruiscono quelli di molecole e materiali.\n\n**Vedere i nodi.** Nel 2013 un gruppo ad Amsterdam ha proiettato su un rivelatore gli elettroni strappati ad atomi di idrogeno in un campo elettrico. Gli anelli scuri dell'immagine corrispondono ai nodi della funzione d'onda.\n\n**L’anti-idrogeno.** Al CERN si è misurata la stessa transizione, 1s–2s, in atomi fatti di antiprotone e positrone. Coincide con quella dell'idrogeno entro due parti su mille miliardi.",
   "sources": [],
   "link": "/schrodinger/idrogeno",
   "lab": "/schrodinger/idrogeno"
@@ -133,8 +183,28 @@
   "key": "teoria/dirac/energie/intuizione/1",
   "kind": "TEORIA",
   "node": "teoria:dirac/energie",
-  "heading": "Energie e antiparticelle: intuizione",
-  "body": "Schrödinger parte dall'energia cinetica $p^2/2m$, che vale solo per velocità piccole. La relatività ne chiede un'altra: $E^2 = (pc)^2 + (mc^2)^2$. Dirac cercò nel 1928 un'equazione che la rispettasse e restasse del primo ordine nel tempo.\n\nL'equazione che trovò ammette **due superfici** di energia: una sopra e una sotto. Tra le due c'è un intervallo vietato largo $2mc^2$, cioè 1,022 MeV per l'elettrone.\n\nLa superficie inferiore sembrava un difetto. Era una previsione: descrive l'antiparticella. Il **positrone** fu osservato da Anderson nel 1932.\n\nPorta la massa a zero: l'intervallo si chiude e le superfici diventano due coni. È la forma delle energie nel grafene, dove gli elettroni si comportano come se non avessero massa.",
+  "heading": "Energie e antiparticelle: intuizione (1 di 2)",
+  "body": "Schrödinger parte dall'energia cinetica $p^2/2m$, che vale solo per velocità piccole. La relatività ne chiede un'altra: $E^2 = (pc)^2 + (mc^2)^2$. Dirac cercò nel 1928 un'equazione che la rispettasse e restasse del primo ordine nel tempo.\n\nL'equazione che trovò ammette **due superfici** di energia: una sopra e una sotto. Tra le due c'è un intervallo vietato largo $2mc^2$, cioè 1,022 MeV per l'elettrone.\n\nLa superficie inferiore sembrava un difetto. Era una previsione: descrive l'antiparticella. Il **positrone** fu osservato da Anderson nel 1932.\n\nPorta la massa a zero: l'intervallo si chiude e le superfici diventano due coni. È la forma delle energie nel grafene, dove gli elettroni si comportano come se non avessero massa.\n\n### Quanta energia c'è nella massa\n\nCreare una coppia elettrone-positrone costa 1,022 MeV, mezzo milione di volte un legame chimico. All'inverso, un grammo di materia che incontra un grammo di antimateria libera $1{,}8\\cdot10^{14}$ joule, quanto oltre quarantamila tonnellate di tritolo.\n\n### Che cosa provare\n\n- **Quantità di moto piccola:** la superficie è una parabola, quella di Schrödinger. La relatività si vede solo salendo.\n- **Aumenta $p$:** la velocità si avvicina a $c$ ma non la raggiunge, l'energia invece cresce senza limite.\n- **Massa zero:** la velocità è $c$ per qualunque energia.\n\n### L'equivoco più comune",
+  "sources": [],
+  "link": "/dirac/energie",
+  "lab": "/dirac/energie"
+ },
+ {
+  "key": "teoria/dirac/energie/intuizione/2",
+  "kind": "TEORIA",
+  "node": "teoria:dirac/energie",
+  "heading": "Energie e antiparticelle: intuizione (2 di 2)",
+  "body": "L'antimateria non ha massa negativa né cade verso l'alto. Ha stessa massa e carica opposta. La superficie inferiore è un modo di fare i conti: la particella che si osserva ha energia positiva.",
+  "sources": [],
+  "link": "/dirac/energie",
+  "lab": "/dirac/energie"
+ },
+ {
+  "key": "teoria/dirac/energie/oggi/1",
+  "kind": "TEORIA",
+  "node": "teoria:dirac/energie",
+  "heading": "Energie e antiparticelle: usi attuali e curiosità",
+  "body": "**PET.** Un farmaco con fluoro 18 emette positroni nel corpo. Ciascuno incontra un elettrone e i due diventano due fotoni da 511 keV in direzioni opposte: la massa di Dirac, letta da un rivelatore. Si vede quali tessuti consumano più zucchero.\n\n**Grafene.** Lì gli elettroni seguono la versione senza massa dell'equazione, con una velocità trecento volte minore di $c$. È una palestra per la fisica relativistica su un tavolo.\n\n**Studio dei materiali.** Un positrone si ferma volentieri nei vuoti lasciati da atomi mancanti. Misurando quanto sopravvive si contano i difetti di un metallo.\n\n**L’antimateria cade.** Nel 2023 l'esperimento ALPHA-g del CERN ha lasciato liberi atomi di anti-idrogeno: cadono verso il basso, come la materia comune.\n\n**Positroni a colazione.** Il potassio contiene una traccia di un isotopo radioattivo che, molto raramente, emette positroni. Una banana ne produce circa uno ogni una o due ore.\n\n**Prima la formula, poi la particella.** Dirac propose l'antielettrone nel 1931. Anderson lo vide l'anno dopo, senza cercarlo, nei raggi cosmici.",
   "sources": [],
   "link": "/dirac/energie",
   "lab": "/dirac/energie"
@@ -164,7 +234,17 @@
   "kind": "TEORIA",
   "node": "teoria:dirac/zitterbewegung",
   "heading": "Zitterbewegung: intuizione",
-  "body": "Prepara un pacchetto in modo che abbia velocità media $c$. Un elettrone ha massa e non può mantenerla: la posizione media avanza **tremando**. Schrödinger chiamò questo effetto Zitterbewegung.\n\nIl tremolio nasce dall'interferenza tra la parte di energia positiva e quella di energia negativa. Scegli \"solo energia positiva\": sparisce.\n\nÈ rapidissimo e minuscolo: per l'elettrone la pulsazione è circa $1{,}6\\cdot10^{21}$ radianti al secondo e l'ampiezza non supera circa 193 femtometri. Nell'elettrone libero non è mai stato osservato direttamente. Nel 2010 è stato riprodotto con uno ione intrappolato, governato da un'equazione con la stessa forma.",
+  "body": "Prepara un pacchetto in modo che abbia velocità media $c$. Un elettrone ha massa e non può mantenerla: la posizione media avanza **tremando**. Schrödinger chiamò questo effetto Zitterbewegung.\n\nIl tremolio nasce dall'interferenza tra la parte di energia positiva e quella di energia negativa. Scegli \"solo energia positiva\": sparisce.\n\nÈ rapidissimo e minuscolo: per l'elettrone la pulsazione è circa $1{,}6\\cdot10^{21}$ radianti al secondo e l'ampiezza non supera circa 193 femtometri. Nell'elettrone libero non è mai stato osservato direttamente. Nel 2010 è stato riprodotto con uno ione intrappolato, governato da un'equazione con la stessa forma.\n\n### Quanto è piccolo\n\nIl tremolio ha la scala della lunghezza di Compton dell'elettrone: centinaia di volte meno di un atomo, decine di volte più di un nucleo. In un secondo le oscillazioni sarebbero circa $2{,}5\\cdot10^{20}$.\n\n### Che cosa provare\n\n- **Pacchetto stretto:** servono impulsi alti, quindi entrano molte energie negative e il tremolio è più ampio.\n- **Pacchetto largo:** dura più a lungo, perché le componenti restano in accordo.\n- **Solo energia positiva:** sparisce del tutto. È la prova che nasce dall'interferenza, non da un movimento nascosto.\n\n### L'equivoco più comune\n\nSpesso viene presentato come «l'elettrone che vibra alla velocità della luce». La posizione usata qui, però, non è la sola possibile: in una teoria completa, con creazione di coppie, un elettrone libero non trema.",
+  "sources": [],
+  "link": "/dirac/zitterbewegung",
+  "lab": "/dirac/zitterbewegung"
+ },
+ {
+  "key": "teoria/dirac/zitterbewegung/oggi/1",
+  "kind": "TEORIA",
+  "node": "teoria:dirac/zitterbewegung",
+  "heading": "Zitterbewegung: usi attuali e curiosità",
+  "body": "**Simulatori quantistici.** Uno ione di calcio guidato dal laser può obbedire a un'equazione uguale a quella di Dirac, con massa e velocità della luce a scelta. Si studia così in laboratorio ciò che nell'elettrone è inaccessibile.\n\n**Elettronica dello spin.** In alcuni semiconduttori la velocità dell'elettrone dipende dallo spin, con una matematica simile. È uno dei modi studiati per comandare lo spin con un campo elettrico.\n\n**Cristalli per la luce.** Anche nei cristalli fotonici, vicino ai punti in cui due bande si toccano, sono stati cercati e osservati effetti analoghi.\n\n**Un nome da Schrödinger.** La parola tedesca significa «moto tremolante». Schrödinger la introdusse nel 1930, analizzando l'equazione di un collega.\n\n**La prima simulazione.** Nel 2010 il gruppo di Innsbruck ha seguito il tremolio di uno ione e ha regolato la massa simulata: sparisce sia quando è nulla sia quando è molto grande.",
   "sources": [],
   "link": "/dirac/zitterbewegung",
   "lab": "/dirac/zitterbewegung"
@@ -183,8 +263,28 @@
   "key": "teoria/dirac/klein/intuizione/1",
   "kind": "TEORIA",
   "node": "teoria:dirac/klein",
-  "heading": "Paradosso di Klein: intuizione",
-  "body": "Manda un elettrone contro un gradino più alto della sua energia. Per Schrödinger viene riflesso. Per Dirac la risposta dipende dall'altezza:\n\n- **gradino basso:** passa, rallentando;\n- **gradino medio:** viene riflesso del tutto;\n- **gradino altissimo,** oltre $E + mc^2$: **torna a passare.**\n\nÈ il paradosso di Klein, del 1929. Un gradino così alto solleva gli stati di energia negativa fino all'energia dell'elettrone, che trova così una strada.\n\nAttenzione a come lo si racconta. Il passaggio è forte solo se il gradino sale in uno spazio paragonabile a $\\hbar/mc$, circa 386 femtometri. Allarga il gradino e il passaggio si spegne. Con campi così intensi, inoltre, il vuoto produce coppie elettrone-positrone, e la teoria a una sola particella non basta più.\n\nNel grafene un effetto analogo si osserva davvero, perché lì gli elettroni seguono un'equazione simile con massa nulla.",
+  "heading": "Paradosso di Klein: intuizione (1 di 2)",
+  "body": "Manda un elettrone contro un gradino più alto della sua energia. Per Schrödinger viene riflesso. Per Dirac la risposta dipende dall'altezza:\n\n- **gradino basso:** passa, rallentando;\n- **gradino medio:** viene riflesso del tutto;\n- **gradino altissimo,** oltre $E + mc^2$: **torna a passare.**\n\nÈ il paradosso di Klein, del 1929. Un gradino così alto solleva gli stati di energia negativa fino all'energia dell'elettrone, che trova così una strada.\n\nAttenzione a come lo si racconta. Il passaggio è forte solo se il gradino sale in uno spazio paragonabile a $\\hbar/mc$, circa 386 femtometri. Allarga il gradino e il passaggio si spegne. Con campi così intensi, inoltre, il vuoto produce coppie elettrone-positrone, e la teoria a una sola particella non basta più.\n\nNel grafene un effetto analogo si osserva davvero, perché lì gli elettroni seguono un'equazione simile con massa nulla.\n\n### Quanto deve essere ripido\n\nIl campo necessario per un elettrone è di circa $1{,}3\\cdot10^{18}$ volt al metro: miliardi di volte più di quello che fa scoccare un fulmine. Per questo il paradosso è rimasto a lungo un esercizio sulla carta.\n\n### Che cosa provare\n\n- **Porta $V_0$ da 0 a 7** lasciando il resto fermo: passa, si ferma, torna a passare.\n- **Allarga la salita:** il passaggio di Klein si spegne in fretta, quello ordinario quasi non cambia.\n- **Confronta con il [tunnel](/schrodinger/tunnel):** là una barriera più alta lascia sempre passare meno. Qui è il contrario.\n\n### L'equivoco più comune",
+  "sources": [],
+  "link": "/dirac/klein",
+  "lab": "/dirac/klein"
+ },
+ {
+  "key": "teoria/dirac/klein/intuizione/2",
+  "kind": "TEORIA",
+  "node": "teoria:dirac/klein",
+  "heading": "Paradosso di Klein: intuizione (2 di 2)",
+  "body": "La particella non «sfonda» il gradino e non esce più di quanto sia entrato. Dall'altra parte viaggia uno stato che, visto da lontano, equivale a un'antiparticella che va in senso opposto.",
+  "sources": [],
+  "link": "/dirac/klein",
+  "lab": "/dirac/klein"
+ },
+ {
+  "key": "teoria/dirac/klein/oggi/1",
+  "kind": "TEORIA",
+  "node": "teoria:dirac/klein",
+  "heading": "Paradosso di Klein: usi attuali e curiosità",
+  "body": "**Transistor in grafene.** Nel grafene gli elettroni che arrivano di fronte attraversano qualunque barriera. È ottimo per la conduzione e pessimo per gli interruttori: un transistor così non si spegne bene.\n\n**Ottica per elettroni.** Lo stesso effetto permette lenti e guide per elettroni, che nel grafene si rifrangono come raggi di luce.\n\n**Laser ultraintensi.** I [laser](/laser/impulsi) più potenti si avvicinano ai campi in cui il vuoto dovrebbe produrre coppie: è la stessa soglia che rende possibile il passaggio di Klein.\n\n**Dalla teoria al grafene.** Nel 2006 Katsnelson, Novoselov e Geim proposero il grafene come banco di prova. Nel 2009 le frange di conduzione in una giunzione di grafene ne mostrarono la firma.\n\n**Anche con il suono.** Nel 2020 è stato osservato in un cristallo per onde sonore: la trasmissione resta completa, comunque sia larga e alta la barriera.",
   "sources": [],
   "link": "/dirac/klein",
   "lab": "/dirac/klein"
@@ -213,8 +313,28 @@
   "key": "teoria/dirac/struttura-fine/intuizione/1",
   "kind": "TEORIA",
   "node": "teoria:dirac/struttura-fine",
-  "heading": "Struttura fine: intuizione",
-  "body": "Per Schrödinger l'energia dell'idrogeno dipende solo da $n$. Uno spettroscopio preciso mostra che alcune righe sono **doppie**: è la struttura fine.\n\nL'equazione di Dirac la spiega senza aggiunte. L'energia dipende anche da $j$, il momento angolare totale: orbitale più spin.\n\nNell'idrogeno la separazione è minuscola: per $n = 2$ sono 45 milionesimi di elettronvolt. Cresce però come $Z^4$. Sposta il cursore verso gli elementi pesanti: nell'uranio, con un solo elettrone, arriva a migliaia di elettronvolt.\n\nDirac prevede che 2s ½ e 2p ½ abbiano la **stessa** energia. Nel 1947 Lamb e Retherford misurarono una piccola differenza, circa 1058 MHz. Da lì è nata l'elettrodinamica quantistica moderna.",
+  "heading": "Struttura fine: intuizione (1 di 2)",
+  "body": "Per Schrödinger l'energia dell'idrogeno dipende solo da $n$. Uno spettroscopio preciso mostra che alcune righe sono **doppie**: è la struttura fine.\n\nL'equazione di Dirac la spiega senza aggiunte. L'energia dipende anche da $j$, il momento angolare totale: orbitale più spin.\n\nNell'idrogeno la separazione è minuscola: per $n = 2$ sono 45 milionesimi di elettronvolt. Cresce però come $Z^4$. Sposta il cursore verso gli elementi pesanti: nell'uranio, con un solo elettrone, arriva a migliaia di elettronvolt.\n\nDirac prevede che 2s ½ e 2p ½ abbiano la **stessa** energia. Nel 1947 Lamb e Retherford misurarono una piccola differenza, circa 1058 MHz. Da lì è nata l'elettrodinamica quantistica moderna.\n\n### Quanto è veloce l'elettrone\n\nNell'idrogeno si muove a circa l'1% della velocità della luce, e le correzioni sono di qualche parte su centomila. Nell'oro l'elettrone più interno supera la metà di $c$: la relatività non è più una correzione, decide le proprietà dell'elemento.\n\n### Che cosa provare\n\n- **Z da 1 a 92 con n fisso:** la separazione esplode, perché cresce come $Z^4$.\n- **n da 2 a 4:** diminuisce, circa come $1/n^3$.\n- **Guarda le coppie con lo stesso $j$:** restano sovrapposte. È la previsione di Dirac, smentita per poco dall'effetto Lamb.\n\n### L'equivoco più comune",
+  "sources": [],
+  "link": "/dirac/struttura-fine",
+  "lab": "/dirac/struttura-fine"
+ },
+ {
+  "key": "teoria/dirac/struttura-fine/intuizione/2",
+  "kind": "TEORIA",
+  "node": "teoria:dirac/struttura-fine",
+  "heading": "Struttura fine: intuizione (2 di 2)",
+  "body": "Non è «lo spin che si allinea» soltanto. Contano insieme l'aumento della massa con la velocità, l'interazione tra spin e orbita e un effetto che agisce solo sugli stati s. L'equazione di Dirac li contiene tutti e tre.",
+  "sources": [],
+  "link": "/dirac/struttura-fine",
+  "lab": "/dirac/struttura-fine"
+ },
+ {
+  "key": "teoria/dirac/struttura-fine/oggi/1",
+  "kind": "TEORIA",
+  "node": "teoria:dirac/struttura-fine",
+  "heading": "Struttura fine: usi attuali e curiosità",
+  "body": "**Il colore dell’oro.** La relatività abbassa l'orbitale 6s e alza i 5d. Il salto cade nel blu: l'oro lo assorbe e riflette il giallo. Senza, sarebbe argenteo.\n\n**La batteria dell’auto.** Secondo un calcolo del 2011 circa l'80% della tensione di una batteria al piombo viene da effetti relativistici negli elettroni del piombo.\n\n**Lampade al sodio.** La loro luce gialla è una riga doppia, 589,0 e 589,6 nm: struttura fine visibile a occhio con uno spettroscopio da scuola.\n\n**Il mercurio liquido.** Gli elettroni esterni, più legati per effetto della relatività, si condividono poco. Gli atomi si attirano debolmente e il metallo fonde a −39 °C.\n\n**Il numero misterioso.** La separazione è regolata da $\\alpha\\simeq1/137$, un numero senza unità di misura. Nessuna teoria sa ricavarlo.\n\n**Un muone messo alla prova.** Il magnetismo del muone ha la stessa origine, e verifica la teoria oltre Dirac. Nel giugno 2025 il Fermilab ha pubblicato il risultato finale, con una precisione di 127 parti su un miliardo.",
   "sources": [],
   "link": "/dirac/struttura-fine",
   "lab": "/dirac/struttura-fine"
@@ -243,8 +363,28 @@
   "key": "teoria/notazione/intuizione/1",
   "kind": "TEORIA",
   "node": "teoria:notazione",
-  "heading": "Notazione di Dirac: intuizione",
-  "body": "Uno stato quantistico è una freccia in uno spazio astratto. Dirac la scrisse $|\\psi\\rangle$ e la chiamò **ket**. Dentro il simbolo va qualsiasi etichetta utile: $|0\\rangle$, $|{\\uparrow}\\rangle$, $|2p\\rangle$.\n\nA ogni ket corrisponde un **bra**, $\\langle\\psi|$. Accostandoli si chiude una parentesi, in inglese *bracket*:\n\n- $\\langle\\varphi|\\psi\\rangle$ è un **numero**: quanto i due stati si somigliano. Il suo modulo quadro è la probabilità di trovare $\\varphi$ quando il sistema è in $\\psi$.\n- $|\\psi\\rangle\\langle\\varphi|$ è un **operatore**: aspetta un ket a destra e ne produce un altro.\n\nIl vantaggio è che la forma dell'espressione dice già che cosa si ottiene. Prova nel calcolatore a scrivere qualcosa di sbagliato, come |0> + <0|: ti spiega perché non ha senso.\n\n**La sfera di Bloch.** Ogni stato di un qubit è un punto della sfera. Stati opposti sulla sfera sono ortogonali, cioè perfettamente distinguibili.",
+  "heading": "Notazione di Dirac: intuizione (1 di 2)",
+  "body": "Uno stato quantistico è una freccia in uno spazio astratto. Dirac la scrisse $|\\psi\\rangle$ e la chiamò **ket**. Dentro il simbolo va qualsiasi etichetta utile: $|0\\rangle$, $|{\\uparrow}\\rangle$, $|2p\\rangle$.\n\nA ogni ket corrisponde un **bra**, $\\langle\\psi|$. Accostandoli si chiude una parentesi, in inglese *bracket*:\n\n- $\\langle\\varphi|\\psi\\rangle$ è un **numero**: quanto i due stati si somigliano. Il suo modulo quadro è la probabilità di trovare $\\varphi$ quando il sistema è in $\\psi$.\n- $|\\psi\\rangle\\langle\\varphi|$ è un **operatore**: aspetta un ket a destra e ne produce un altro.\n\nIl vantaggio è che la forma dell'espressione dice già che cosa si ottiene. Prova nel calcolatore a scrivere qualcosa di sbagliato, come |0> + <0|: ti spiega perché non ha senso.\n\n**La sfera di Bloch.** Ogni stato di un qubit è un punto della sfera. Stati opposti sulla sfera sono ortogonali, cioè perfettamente distinguibili.\n\n### Perché conviene\n\nUna funzione d'onda per 50 qubit avrebbe $2^{50}$ ampiezze: scriverle tutte occuperebbe circa 18 milioni di gigabyte. Con i ket una riga basta, perché la notazione dice **quale** stato è senza elencarne i numeri.\n\n### Che cosa provare\n\n- **<0|+>** dà un numero, **|0><+|** una matrice: gli stessi simboli in ordine diverso.\n- **X|0>**: gli operatori agiscono da sinistra, e una catena si legge da destra.\n- **Uno stato a due qubit:** se non si scrive come prodotto, è [entangled](/entanglement/correlazioni).\n\n### L'equivoco più comune",
+  "sources": [],
+  "link": "/notazione",
+  "lab": "/notazione"
+ },
+ {
+  "key": "teoria/notazione/intuizione/2",
+  "kind": "TEORIA",
+  "node": "teoria:notazione",
+  "heading": "Notazione di Dirac: intuizione (2 di 2)",
+  "body": "Quello che sta dentro il ket è solo un'etichetta. $|2\\rangle$ non è il doppio di $|1\\rangle$, e $|0\\rangle$ **non è il vettore nullo**: è uno stato come gli altri, di lunghezza 1.",
+  "sources": [],
+  "link": "/notazione",
+  "lab": "/notazione"
+ },
+ {
+  "key": "teoria/notazione/oggi/1",
+  "kind": "TEORIA",
+  "node": "teoria:notazione",
+  "heading": "Notazione di Dirac: usi attuali e curiosità",
+  "body": "**Programmare computer quantistici.** Linguaggi come OpenQASM descrivono operazioni che, sulla carta, si scrivono in bra e ket. Ogni riga di codice è un operatore unitario.\n\n**Risonanza magnetica.** La sfera porta il nome di Felix Bloch, che studiò il moto dello spin dei nuclei. Un impulso medico è una rotazione su quella sfera.\n\n**Chimica teorica.** Energie e probabilità di transizione si scrivono come $\\langle f|\\hat O|i\\rangle$ in ogni articolo, dalla fotosintesi ai laser.\n\n**Una parola spezzata.** Dirac presentò la notazione nel 1939, in un articolo che comincia difendendo l'importanza dei buoni simboli. Divise *bracket*, parentesi, in *bra* e *ket*: la *c* si perse per strada.\n\n**Un Nobel per la sfera.** Bloch e Purcell ebbero il Nobel nel 1952 per la risonanza nucleare, trent'anni prima che diventasse un esame medico.",
   "sources": [],
   "link": "/notazione",
   "lab": "/notazione"
@@ -273,8 +413,28 @@
   "key": "teoria/entanglement/correlazioni/intuizione/1",
   "kind": "TEORIA",
   "node": "teoria:entanglement/correlazioni",
-  "heading": "Entanglement: intuizione",
-  "body": "Due qubit possono trovarsi in uno stato che non si può descrivere guardandoli uno alla volta. È l'**entanglement**: la coppia ha uno stato preciso, i singoli no. Per questo, con il grado al massimo, la freccia di ciascuno ha lunghezza zero.\n\nL'informazione sta nelle **correlazioni**. Alice sceglie una direzione e misura: a ogni esito corrisponde uno stato preciso di Bob, blu per +1 e arancione per −1.\n\nLa superficie azzurra raccoglie tutti gli stati in cui Bob può trovarsi, al variare della direzione scelta da Alice.\n\n- **Entanglement puro:** riempie l'intera sfera.\n- **Abbassa il grado a zero:** si riduce a un punto.\n- **Aggiungi rumore:** si restringe. Sotto una certa soglia l'entanglement scompare, anche se resta una correlazione.\n\n**Non si può usare per comunicare.** Bob non sa quale esito ha ottenuto Alice. In media il suo stato è sempre lo stesso, qualunque direzione lei scelga: lo leggi nell'ultima riga dei valori.",
+  "heading": "Entanglement: intuizione (1 di 2)",
+  "body": "Due qubit possono trovarsi in uno stato che non si può descrivere guardandoli uno alla volta. È l'**entanglement**: la coppia ha uno stato preciso, i singoli no. Per questo, con il grado al massimo, la freccia di ciascuno ha lunghezza zero.\n\nL'informazione sta nelle **correlazioni**. Alice sceglie una direzione e misura: a ogni esito corrisponde uno stato preciso di Bob, blu per +1 e arancione per −1.\n\nLa superficie azzurra raccoglie tutti gli stati in cui Bob può trovarsi, al variare della direzione scelta da Alice.\n\n- **Entanglement puro:** riempie l'intera sfera.\n- **Abbassa il grado a zero:** si riduce a un punto.\n- **Aggiungi rumore:** si restringe. Sotto una certa soglia l'entanglement scompare, anche se resta una correlazione.\n\n**Non si può usare per comunicare.** Bob non sa quale esito ha ottenuto Alice. In media il suo stato è sempre lo stesso, qualunque direzione lei scelga: lo leggi nell'ultima riga dei valori.\n\n### Perché non sono due guanti\n\nSe spedisci un guanto a testa, chi apre la scatola sa subito che cosa ha l'altro. Fin qui nessun mistero: ciascun guanto era già destro o sinistro. Con l'entanglement si può scegliere **quale domanda** fare, e la coppia risponde in accordo per ogni domanda, anche quando le risposte non potevano essere tutte scritte in anticipo. Lo dimostra il [test di Bell](/entanglement/bell).\n\n### Che cosa provare",
+  "sources": [],
+  "link": "/entanglement/correlazioni",
+  "lab": "/entanglement/correlazioni"
+ },
+ {
+  "key": "teoria/entanglement/correlazioni/intuizione/2",
+  "kind": "TEORIA",
+  "node": "teoria:entanglement/correlazioni",
+  "heading": "Entanglement: intuizione (2 di 2)",
+  "body": "- **Ruota la direzione di Alice:** la freccia di Bob la segue, o si oppone, secondo lo stato di partenza.\n- **Grado al 50%:** le due frecce tornano a crescere. Più i singoli sono definiti, meno sono legati.\n- **Visibilità a 0,5:** l'entanglement c'è ancora, ma il test CHSH non lo vede più.\n\n### L'equivoco più comune\n\nMisurare un qubit non «invia un segnale» all'altro. Gli esiti sono casuali da entrambe le parti: l'accordo si scopre solo confrontandoli, e il confronto viaggia al massimo alla velocità della luce.",
+  "sources": [],
+  "link": "/entanglement/correlazioni",
+  "lab": "/entanglement/correlazioni"
+ },
+ {
+  "key": "teoria/entanglement/correlazioni/oggi/1",
+  "kind": "TEORIA",
+  "node": "teoria:entanglement/correlazioni",
+  "heading": "Entanglement: usi attuali e curiosità",
+  "body": "**Chiavi segrete.** Due persone che condividono coppie entangled ottengono la stessa sequenza casuale. Chi intercetta rovina le correlazioni e si fa scoprire.\n\n**Satelliti.** Nel 2017 il satellite cinese Micius ha distribuito fotoni entangled a due stazioni distanti 1203 chilometri. Nella fibra ci si fermava a un centinaio.\n\n**Computer quantistici.** Senza entanglement un computer ordinario saprebbe imitarli con facilità. È anche l'ingrediente dei codici che correggono gli errori.\n\n**Misure più fini.** Atomi e fotoni correlati riducono il rumore sotto il limite dei singoli: si usa per orologi e per le [onde gravitazionali](/fondamenti/fisica/indeterminazione).\n\n**Alle energie più alte.** Nel 2024 l'esperimento ATLAS del CERN ha pubblicato su Nature l'osservazione dell'entanglement tra quark top: le particelle elementari più pesanti, che vivono meno di un miliardesimo di miliardesimo di secondo.\n\n**Il nome.** Lo coniò Schrödinger nel 1935: *Verschränkung*, intreccio. Lo definì il tratto caratteristico della meccanica quantistica.",
   "sources": [],
   "link": "/entanglement/correlazioni",
   "lab": "/entanglement/correlazioni"
@@ -303,8 +463,28 @@
   "key": "teoria/entanglement/bell/intuizione/1",
   "kind": "TEORIA",
   "node": "teoria:entanglement/bell",
-  "heading": "Test di Bell: intuizione",
-  "body": "Einstein, Podolsky e Rosen pensavano nel 1935 che le correlazioni si potessero spiegare così: ogni coppia parte con istruzioni nascoste, come due guanti in due scatole. Nessun mistero, solo informazione che ci manca.\n\nNel 1964 John Bell trovò che questa idea si può **mettere alla prova**. Alice e Bob scelgono ciascuno tra due direzioni e combinano i risultati in un numero, $S$:\n\n- con istruzioni nascoste e nessuna influenza a distanza, $S$ non supera **2**;\n- la meccanica quantistica arriva a **2√2 ≈ 2,83**.\n\nAvvia l'esperimento con le due sorgenti. Con poche coppie il valore oscilla, poi si assesta: la sorgente quantistica supera 2, l'altra no.\n\nGli esperimenti danno ragione alla meccanica quantistica: Freedman e Clauser nel 1972, Aspect nel 1982, e dal 2015 prove che chiudono insieme le principali scappatoie. Clauser, Aspect e Zeilinger hanno ricevuto il Nobel nel 2022.",
+  "heading": "Test di Bell: intuizione (1 di 2)",
+  "body": "Einstein, Podolsky e Rosen pensavano nel 1935 che le correlazioni si potessero spiegare così: ogni coppia parte con istruzioni nascoste, come due guanti in due scatole. Nessun mistero, solo informazione che ci manca.\n\nNel 1964 John Bell trovò che questa idea si può **mettere alla prova**. Alice e Bob scelgono ciascuno tra due direzioni e combinano i risultati in un numero, $S$:\n\n- con istruzioni nascoste e nessuna influenza a distanza, $S$ non supera **2**;\n- la meccanica quantistica arriva a **2√2 ≈ 2,83**.\n\nAvvia l'esperimento con le due sorgenti. Con poche coppie il valore oscilla, poi si assesta: la sorgente quantistica supera 2, l'altra no.\n\nGli esperimenti danno ragione alla meccanica quantistica: Freedman e Clauser nel 1972, Aspect nel 1982, e dal 2015 prove che chiudono insieme le principali scappatoie. Clauser, Aspect e Zeilinger hanno ricevuto il Nobel nel 2022.\n\n### Perché proprio 2\n\nImmagina che ogni coppia porti scritte le risposte a tutte e quattro le domande possibili. Comunque le scriva, la combinazione vale +2 o −2. La media di numeri così non può superare 2. Trovare 2,8 significa che **quel foglietto non esiste**, o che le due parti si influenzano.\n\n### Che cosa provare",
+  "sources": [],
+  "link": "/entanglement/bell",
+  "lab": "/entanglement/bell"
+ },
+ {
+  "key": "teoria/entanglement/bell/intuizione/2",
+  "kind": "TEORIA",
+  "node": "teoria:entanglement/bell",
+  "heading": "Test di Bell: intuizione (2 di 2)",
+  "body": "- **Visibilità a 0,71:** il valore scende a 2. È la soglia che un laboratorio deve superare: sotto, il rumore nasconde tutto.\n- **Tutti gli angoli uguali:** nessuna violazione. Serve scegliere direzioni intermedie.\n- **Poche coppie:** la sorgente nascosta può sembrare sopra 2 per caso. Per convincere servono molti dati.\n\n### L'equivoco più comune\n\nBell non ha dimostrato che «tutto è collegato» né che si possa comunicare a distanza. Ha mostrato che tre idee ragionevoli, insieme, contraddicono gli esperimenti.",
+  "sources": [],
+  "link": "/entanglement/bell",
+  "lab": "/entanglement/bell"
+ },
+ {
+  "key": "teoria/entanglement/bell/oggi/1",
+  "kind": "TEORIA",
+  "node": "teoria:entanglement/bell",
+  "heading": "Test di Bell: usi attuali e curiosità",
+  "body": "**Numeri casuali certificati.** Se il test è violato, gli esiti non potevano essere noti a nessuno. L'Università del Colorado e il NIST offrono un servizio pubblico, CURBy, che pubblica numeri casuali con questa garanzia.\n\n**Sicurezza senza fidarsi.** Violare la disuguaglianza certifica un collegamento crittografico anche se gli apparecchi vengono da un fornitore sospetto. I primi esperimenti sono del 2022.\n\n**Collaudo dei dispositivi.** Il valore di $S$ è un voto unico per dire quanto è buona una sorgente di coppie o un collegamento tra computer quantistici.\n\n**Centomila giocatori.** Il 30 novembre 2016 circa 100 000 persone hanno giocato online producendo 97 milioni di scelte. Dodici laboratori in cinque continenti le hanno usate per decidere le misure: tutti hanno trovato la violazione.\n\n**Un lavoro della domenica.** Bell si occupava di acceleratori al CERN. Ai fondamenti della meccanica quantistica dedicava il tempo libero.",
   "sources": [],
   "link": "/entanglement/bell",
   "lab": "/entanglement/bell"
@@ -333,8 +513,28 @@
   "key": "teoria/computer/circuiti/intuizione/1",
   "kind": "TEORIA",
   "node": "teoria:computer/circuiti",
-  "heading": "Circuiti quantistici: intuizione",
-  "body": "Un computer quantistico non prova tutte le risposte insieme per poi scegliere quella giusta. Se fosse così, la misura darebbe una risposta a caso.\n\nIl lavoro vero è far **interferire** le ampiezze: quelle delle risposte sbagliate si cancellano, quelle delle risposte giuste si rinforzano. Un algoritmo quantistico è un modo ingegnoso di ottenere questo effetto, e se ne conoscono pochi.\n\nLe porte sono di due tipi:\n\n- **su un qubit:** ruotano la freccia sulla sfera;\n- **su due qubit:** possono creare entanglement, e allora le frecce si accorciano.\n\nSegui la ricerca di Grover un passo alla volta: fino a metà circuito le probabilità sono tutte uguali. Cambia solo un segno, invisibile a una misura. Poi quel segno diventa certezza.",
+  "heading": "Circuiti quantistici: intuizione (1 di 2)",
+  "body": "Un computer quantistico non prova tutte le risposte insieme per poi scegliere quella giusta. Se fosse così, la misura darebbe una risposta a caso.\n\nIl lavoro vero è far **interferire** le ampiezze: quelle delle risposte sbagliate si cancellano, quelle delle risposte giuste si rinforzano. Un algoritmo quantistico è un modo ingegnoso di ottenere questo effetto, e se ne conoscono pochi.\n\nLe porte sono di due tipi:\n\n- **su un qubit:** ruotano la freccia sulla sfera;\n- **su due qubit:** possono creare entanglement, e allora le frecce si accorciano.\n\nSegui la ricerca di Grover un passo alla volta: fino a metà circuito le probabilità sono tutte uguali. Cambia solo un segno, invisibile a una misura. Poi quel segno diventa certezza.\n\n### Quanto cresce\n\nOgni qubit in più raddoppia i numeri necessari a descrivere lo stato. Quattro ne chiedono 16, trenta un miliardo, cinquanta riempirebbero un centro dati. La crescita spiega perché simularli è difficile, **non** perché siano veloci: la velocità viene dall'interferenza, e solo per alcuni problemi.\n\n### Che cosa provare\n\n- **Coppia di Bell, un passo alla volta:** dopo la seconda porta le frecce dei singoli si annullano.\n- **Teletrasporto:** lo stato arriva sul terzo qubit e sparisce dal primo. Nulla viene copiato, e servono due bit ordinari per completarlo.\n- **Aggiungi una H due volte:** torna tutto come prima. Una porta casuale non saprebbe farlo.\n\n### L'equivoco più comune",
+  "sources": [],
+  "link": "/computer/circuiti",
+  "lab": "/computer/circuiti"
+ },
+ {
+  "key": "teoria/computer/circuiti/intuizione/2",
+  "kind": "TEORIA",
+  "node": "teoria:computer/circuiti",
+  "heading": "Circuiti quantistici: intuizione (2 di 2)",
+  "body": "Non è un computer normale più veloce. Per scrivere, navigare o fare fogli di calcolo non dà alcun vantaggio.",
+  "sources": [],
+  "link": "/computer/circuiti",
+  "lab": "/computer/circuiti"
+ },
+ {
+  "key": "teoria/computer/circuiti/oggi/1",
+  "kind": "TEORIA",
+  "node": "teoria:computer/circuiti",
+  "heading": "Circuiti quantistici: usi attuali e curiosità",
+  "body": "**Chimica e materiali.** Simulare molecole è l'uso più naturale: un sistema quantistico ne imita un altro. Oggi però i metodi ordinari reggono ancora la sfida, come racconta il capitolo sul [legame chimico](/fondamenti/chimica/legame).\n\n**Correzione degli errori.** È il lavoro principale dei laboratori. Molti qubit fisici ne formano uno logico, più affidabile se gli errori di partenza sono sotto una soglia.\n\n**Accesso da casa.** Diversi produttori permettono di eseguire piccoli circuiti su macchine vere, via Internet.\n\n**Sotto la soglia.** Con il processore Willow, Google ha mostrato che ingrandendo il codice l'errore si dimezza a ogni passo. Il risultato è uscito su Nature: 101 qubit fisici per conservarne uno logico.\n\n**Il record del 2026.** In ottobre 2026 Quantinuum ha annunciato operazioni logiche con circa cinque errori su un milione. È un dato dell'azienda.\n\n**Il più freddo.** I processori superconduttori lavorano a circa un centesimo di grado sopra lo zero assoluto: molto meno dello spazio profondo, che è a 2,7.",
   "sources": [],
   "link": "/computer/circuiti",
   "lab": "/computer/circuiti"
@@ -353,8 +553,28 @@
   "key": "teoria/computer/shor/intuizione/1",
   "kind": "TEORIA",
   "node": "teoria:computer/shor",
-  "heading": "Algoritmo di Shor: intuizione",
-  "body": "Moltiplicare due numeri primi è facile, tornare indietro è difficile. Su questa differenza si regge la crittografia RSA. Nel 1994 Peter Shor mostrò che un computer quantistico potrebbe colmarla.\n\nL'idea è trasformare la fattorizzazione nella ricerca di un **periodo**. Le potenze di un numero, divise per $N$, danno resti che si ripetono: 7, 4, 13, 1, 7, 4, 13, 1… Trovato il periodo, i fattori si ricavano con un calcolo da scuola.\n\nLa trasformata di Fourier quantistica fa emergere il periodo come una serie di **picchi**. Ogni misura cade quasi sempre su un picco, e una frazione rivela il periodo.\n\nA volte non funziona: il periodo può essere dispari o la misura poco utile. Si ripete, e bastano pochi tentativi.\n\n**Quanto è vicino il pericolo?** Le dimostrazioni fatte finora riguardano numeri piccolissimi. Per una chiave RSA da 2048 bit una stima del 2025 parla di meno di un milione di qubit fisici, molti più di quelli disponibili. Gli standard di crittografia resistente sono già pubblicati, perché i dati copiati oggi si potrebbero decifrare domani.",
+  "heading": "Algoritmo di Shor: intuizione (1 di 2)",
+  "body": "Moltiplicare due numeri primi è facile, tornare indietro è difficile. Su questa differenza si regge la crittografia RSA. Nel 1994 Peter Shor mostrò che un computer quantistico potrebbe colmarla.\n\nL'idea è trasformare la fattorizzazione nella ricerca di un **periodo**. Le potenze di un numero, divise per $N$, danno resti che si ripetono: 7, 4, 13, 1, 7, 4, 13, 1… Trovato il periodo, i fattori si ricavano con un calcolo da scuola.\n\nLa trasformata di Fourier quantistica fa emergere il periodo come una serie di **picchi**. Ogni misura cade quasi sempre su un picco, e una frazione rivela il periodo.\n\nA volte non funziona: il periodo può essere dispari o la misura poco utile. Si ripete, e bastano pochi tentativi.\n\n**Quanto è vicino il pericolo?** Le dimostrazioni fatte finora riguardano numeri piccolissimi. Per una chiave RSA da 2048 bit le stime scendono di anno in anno: meno di un milione di qubit fisici nel 2025, decine di migliaia in alcuni progetti del 2026. Sono comunque macchine che oggi non esistono. Gli standard di crittografia resistente sono già pubblicati, perché i dati copiati oggi si potrebbero decifrare domani.\n\n### Che cosa provare\n\n- **Cambia base:** con alcune il periodo è pari e i fattori escono, con altre no. Prova il 15 con base 14.\n- **Ripeti la misura:** ogni volta cade su un picco diverso. Il periodo emerge confrontandone alcuni.\n- **Passa da 15 a 35:** il registro cresce, i picchi si moltiplicano e si stringono.\n\n### L'equivoco più comune",
+  "sources": [],
+  "link": "/computer/shor",
+  "lab": "/computer/shor"
+ },
+ {
+  "key": "teoria/computer/shor/intuizione/2",
+  "kind": "TEORIA",
+  "node": "teoria:computer/shor",
+  "heading": "Algoritmo di Shor: intuizione (2 di 2)",
+  "body": "L'algoritmo non rompe «tutta la crittografia». Colpisce RSA e curve ellittiche, usate per scambiare le chiavi e firmare. I cifrari come AES restano solidi: basta una chiave più lunga.",
+  "sources": [],
+  "link": "/computer/shor",
+  "lab": "/computer/shor"
+ },
+ {
+  "key": "teoria/computer/shor/oggi/1",
+  "kind": "TEORIA",
+  "node": "teoria:computer/shor",
+  "heading": "Algoritmo di Shor: usi attuali e curiosità",
+  "body": "**La nuova crittografia.** Nell'agosto 2024 il NIST ha pubblicato i primi tre standard pensati per resistere a questo algoritmo. Quello per scambiare le chiavi si chiama ML-KEM.\n\n**È già nel tuo browser.** I principali browser lo usano senza avvisare. A settembre 2026 proteggeva circa il 70% del traffico tra visitatori e rete Cloudflare; a inizio 2024 era il 2%.\n\n**Dati con lunga vita.** Cartelle cliniche e segreti industriali copiati oggi si potrebbero leggere tra anni. Per questo il cambio è cominciato prima della macchina.\n\n**La stima che scende.** Per una chiave RSA da 2048 bit si parlava di 20 milioni di qubit nel 2019, di meno di un milione nel 2025. Nel 2026 due studi scendono a circa 10 000 atomi, con tempi molto lunghi, e a 22 593 qubit di un altro tipo in tre giorni. Sono progetti: quelle macchine non esistono.\n\n**Quindici.** Nel 2001 il primo esperimento fattorizzò 15 in 3 × 5, con sette spin nucleari di una molecola.",
   "sources": [],
   "link": "/computer/shor",
   "lab": "/computer/shor"
@@ -373,8 +593,28 @@
   "key": "teoria/relativita/spaziotempo/intuizione/1",
   "kind": "TEORIA",
   "node": "teoria:relativita/spaziotempo",
-  "heading": "Spazio-tempo: intuizione",
-  "body": "Einstein parte da due affermazioni. Le leggi della fisica sono le stesse per tutti gli osservatori in moto uniforme. La luce nel vuoto ha la stessa velocità per tutti, anche per chi le corre dietro.\n\nLa seconda ha un prezzo: **spazio e tempo non possono essere uguali per tutti**. Se due persone misurano la stessa velocità per lo stesso raggio, devono essere in disaccordo su distanze e durate.\n\nNel diagramma il tempo sale e lo spazio va di lato. La luce corre sulle diagonali gialle. Gli assi blu sono quelli di chi si muove: si chiudono a forbice verso la luce, senza mai raggiungerla.\n\n**Prova.** Lascia B fuori dalla zona gialla e aumenta la velocità: a un certo punto B avviene *prima* di A. Non è un paradosso, perché nessun segnale può collegare i due eventi. Porta B dentro la zona gialla: ora l'ordine è lo stesso per tutti. **Causa ed effetto sono al sicuro.**\n\n**Che cosa resta uguale per tutti.** L'intervallo, una specie di distanza che tiene insieme spazio e tempo. La relatività, nonostante il nome, è costruita su ciò che non è relativo.",
+  "heading": "Spazio-tempo: intuizione (1 di 2)",
+  "body": "Einstein parte da due affermazioni. Le leggi della fisica sono le stesse per tutti gli osservatori in moto uniforme. La luce nel vuoto ha la stessa velocità per tutti, anche per chi le corre dietro.\n\nLa seconda ha un prezzo: **spazio e tempo non possono essere uguali per tutti**. Se due persone misurano la stessa velocità per lo stesso raggio, devono essere in disaccordo su distanze e durate.\n\nNel diagramma il tempo sale e lo spazio va di lato. La luce corre sulle diagonali gialle. Gli assi blu sono quelli di chi si muove: si chiudono a forbice verso la luce, senza mai raggiungerla.\n\n**Prova.** Lascia B fuori dalla zona gialla e aumenta la velocità: a un certo punto B avviene *prima* di A. Non è un paradosso, perché nessun segnale può collegare i due eventi. Porta B dentro la zona gialla: ora l'ordine è lo stesso per tutti. **Causa ed effetto sono al sicuro.**\n\n**Che cosa resta uguale per tutti.** L'intervallo, una specie di distanza che tiene insieme spazio e tempo. La relatività, nonostante il nome, è costruita su ciò che non è relativo.\n\n### Quanto conta nella vita di tutti i giorni\n\nA 130 km/h il tempo rallenta di meno di un centesimo di milionesimo di milionesimo. Al 10% della velocità della luce la differenza è mezzo punto percentuale, all'87% il tempo si dimezza. Il fattore $\\gamma$ resta vicino a 1 a lungo, poi esplode.\n\n### L'equivoco più comune",
+  "sources": [],
+  "link": "/relativita/spaziotempo",
+  "lab": "/relativita/spaziotempo"
+ },
+ {
+  "key": "teoria/relativita/spaziotempo/intuizione/2",
+  "kind": "TEORIA",
+  "node": "teoria:relativita/spaziotempo",
+  "heading": "Spazio-tempo: intuizione (2 di 2)",
+  "body": "«Tutto è relativo» è quasi il contrario della teoria. Sono relativi durata, lunghezza e simultaneità; sono uguali per tutti la velocità della luce, l'intervallo e l'ordine tra causa ed effetto.",
+  "sources": [],
+  "link": "/relativita/spaziotempo",
+  "lab": "/relativita/spaziotempo"
+ },
+ {
+  "key": "teoria/relativita/spaziotempo/oggi/1",
+  "kind": "TEORIA",
+  "node": "teoria:relativita/spaziotempo",
+  "heading": "Spazio-tempo: usi attuali e curiosità",
+  "body": "**Acceleratori.** Nel Large Hadron Collider i protoni fanno 11 245 giri al secondo di un anello lungo 27 km, con $\\gamma$ vicino a 7000. Senza la relatività non resterebbero in pista nemmeno per un giro.\n\n**Luce di sincrotrone.** Elettroni quasi alla velocità della luce, deviati da magneti, emettono raggi X in un fascio strettissimo. Servono per studiare proteine, batterie e dipinti antichi.\n\n**Elettromagnetismo.** Il magnetismo di un filo percorso da corrente è, in fondo, un effetto relativistico della forza elettrica: ogni motore è una prova quotidiana.\n\n**Che cosa si vedrebbe davvero.** Un oggetto velocissimo in foto non apparirebbe schiacciato, ma **ruotato**: la luce delle parti lontane è partita prima. Terrell e Penrose lo calcolarono nel 1959. Nel 2025 un gruppo di Vienna l'ha riprodotto con impulsi laser e una macchina fotografica rapidissima.\n\n**Un maestro severo.** [Minkowski](/scienziati/minkowski) era stato professore di Einstein e lo ricordava pigro. Nel 1908 fu lui a trasformare la teoria dell'allievo in geometria.",
   "sources": [],
   "link": "/relativita/spaziotempo",
   "lab": "/relativita/spaziotempo"
@@ -393,8 +633,28 @@
   "key": "teoria/relativita/orologi/intuizione/1",
   "kind": "TEORIA",
   "node": "teoria:relativita/orologi",
-  "heading": "Orologi: intuizione",
-  "body": "Un orologio in movimento batte più lentamente di uno fermo. Non è un difetto dell'orologio: rallentano allo stesso modo gli atomi, il cuore, tutto.\n\n**Gemelli.** Chi parte e torna trova il fratello più vecchio. Non è una situazione simmetrica, perché solo chi viaggia inverte la rotta. Chi va dritto nello spazio-tempo è chi invecchia di più.\n\n**Muoni.** Nascono in alto nell'atmosfera e vivono in media circa due milionesimi di secondo. Alla velocità della luce farebbero poco più di 600 metri. Eppure arrivano a terra, perché per noi il loro orologio va piano. Dal loro punto di vista è l'atmosfera a essere sottile.\n\n**Satelliti.** Qui si aggiunge la gravità: **più sei in alto, più il tempo corre**. Per un satellite GPS la velocità toglie circa 7 microsecondi al giorno e la gravità ne aggiunge circa 45. Restano 38 microsecondi, che senza correzione diventerebbero un errore di chilometri ogni giorno.\n\nLa relatività generale, quindi, lavora ogni volta che apri una mappa.",
+  "heading": "Orologi: intuizione (1 di 2)",
+  "body": "Un orologio in movimento batte più lentamente di uno fermo. Non è un difetto dell'orologio: rallentano allo stesso modo gli atomi, il cuore, tutto.\n\n**Gemelli.** Chi parte e torna trova il fratello più vecchio. Non è una situazione simmetrica, perché solo chi viaggia inverte la rotta. Chi va dritto nello spazio-tempo è chi invecchia di più.\n\n**Muoni.** Nascono in alto nell'atmosfera e vivono in media circa due milionesimi di secondo. Alla velocità della luce farebbero poco più di 600 metri. Eppure arrivano a terra, perché per noi il loro orologio va piano. Dal loro punto di vista è l'atmosfera a essere sottile.\n\n**Satelliti.** Qui si aggiunge la gravità: **più sei in alto, più il tempo corre**. Per un satellite GPS la velocità toglie circa 7 microsecondi al giorno e la gravità ne aggiunge circa 45. Restano 38 microsecondi, che senza correzione diventerebbero un errore di chilometri ogni giorno.\n\nLa relatività generale, quindi, lavora ogni volta che apri una mappa.\n\n### Che cosa provare\n\n- **Gemelli all'80% di $c$:** il rapporto tra le età è 0,6, qualunque sia la distanza.\n- **Muoni:** confronta quanti arrivano con quanti ne arriverebbero senza relatività. Non è una correzione, è la differenza tra vederli e non vederli.\n- **Satelliti:** a bassa quota vince la velocità e l'orologio resta indietro; sopra circa 3200 km vince la gravità. In mezzo c'è una quota in cui i due effetti si compensano.\n\n### L'equivoco più comune",
+  "sources": [],
+  "link": "/relativita/orologi",
+  "lab": "/relativita/orologi"
+ },
+ {
+  "key": "teoria/relativita/orologi/intuizione/2",
+  "kind": "TEORIA",
+  "node": "teoria:relativita/orologi",
+  "heading": "Orologi: intuizione (2 di 2)",
+  "body": "Chi viaggia non si accorge di nulla. Il suo orologio batte un secondo al secondo, il cuore pure. La differenza compare solo al ritorno, **confrontando** i due orologi.",
+  "sources": [],
+  "link": "/relativita/orologi",
+  "lab": "/relativita/orologi"
+ },
+ {
+  "key": "teoria/relativita/orologi/oggi/1",
+  "kind": "TEORIA",
+  "node": "teoria:relativita/orologi",
+  "heading": "Orologi: usi attuali e curiosità",
+  "body": "**GPS e telefoni.** Ogni satellite ha un orologio corretto prima del lancio per l'effetto che vedi qui. Senza, la posizione peggiorerebbe di chilometri al giorno.\n\n**Misurare l’altezza con il tempo.** Un orologio più in alto va più in fretta. Nel 2020 due orologi ottici, in cima e alla base della torre Skytree di Tokyo, hanno misurato l'effetto dei 450 metri di dislivello.\n\n**Il tempo della Luna.** Lassù gli orologi avanzano di circa 56 milionesimi di secondo al giorno rispetto alla Terra. Il NIST ha proposto un tempo lunare, base per un futuro sistema di navigazione.\n\n**La differenza in un millimetro.** Nel 2022 un gruppo in Colorado ha visto il tempo scorrere in modo diverso tra la cima e il fondo di una nuvola di atomi alta un millimetro.\n\n**Orologi in prima classe.** Nel 1971 Hafele e Keating fecero il giro del mondo su aerei di linea con quattro orologi al cesio. Al ritorno le differenze, di decine e centinaia di miliardesimi di secondo, erano quelle previste.",
   "sources": [],
   "link": "/relativita/orologi",
   "lab": "/relativita/orologi"
@@ -413,8 +673,28 @@
   "key": "teoria/relativita/orbite/intuizione/1",
   "kind": "TEORIA",
   "node": "teoria:relativita/orbite",
-  "heading": "Buco nero: intuizione",
-  "body": "Per Newton la gravità è una forza. Per Einstein **non c'è forza**: la massa curva lo spazio-tempo e i corpi seguono la via più dritta possibile. In uno spazio curvo, la via più dritta può chiudersi in un'orbita.\n\nQuasi tutto si vede dalle differenze con la linea grigia di Newton.\n\n- **La rosetta.** L'orbita non si chiude: a ogni giro il punto più vicino avanza. Per Mercurio l'effetto è minuscolo, qui è di molti gradi.\n- **Il limite.** Sotto una certa distanza le orbite stabili non esistono più. Per un buco nero che non ruota è tre volte il raggio dell'orizzonte.\n- **La luce.** Non ha massa, ma piega comunque. Se mira troppo vicino può fare uno o più giri prima di scappare, oppure non scappare più.\n\n**Attenzione all'imbuto.** La superficie mostra la geometria dello spazio, cioè quanto le distanze vere superano quelle disegnate su un foglio. **Non è una buca in cui si scivola.** Le orbite dipendono soprattutto da come cambia il tempo, che qui non si vede.",
+  "heading": "Buco nero: intuizione (1 di 2)",
+  "body": "Per Newton la gravità è una forza. Per Einstein **non c'è forza**: la massa curva lo spazio-tempo e i corpi seguono la via più dritta possibile. In uno spazio curvo, la via più dritta può chiudersi in un'orbita.\n\nQuasi tutto si vede dalle differenze con la linea grigia di Newton.\n\n- **La rosetta.** L'orbita non si chiude: a ogni giro il punto più vicino avanza. Per Mercurio l'effetto è minuscolo, qui è di molti gradi.\n- **Il limite.** Sotto una certa distanza le orbite stabili non esistono più. Per un buco nero che non ruota è tre volte il raggio dell'orizzonte.\n- **La luce.** Non ha massa, ma piega comunque. Se mira troppo vicino può fare uno o più giri prima di scappare, oppure non scappare più.\n\n**Attenzione all'imbuto.** La superficie mostra la geometria dello spazio, cioè quanto le distanze vere superano quelle disegnate su un foglio. **Non è una buca in cui si scivola.** Le orbite dipendono soprattutto da come cambia il tempo, che qui non si vede.\n\n### Quanto è compatto\n\nUn buco nero non è un aspirapolvere. Se il Sole diventasse di colpo un buco nero avrebbe un raggio di 3 chilometri, e la Terra continuerebbe a girargli attorno come adesso. Per la Terra il raggio sarebbe di 9 millimetri. Gli effetti strani compaiono solo **da vicino**.\n\n### Che cosa provare",
+  "sources": [],
+  "link": "/relativita/orbite",
+  "lab": "/relativita/orbite"
+ },
+ {
+  "key": "teoria/relativita/orbite/intuizione/2",
+  "kind": "TEORIA",
+  "node": "teoria:relativita/orbite",
+  "heading": "Buco nero: intuizione (2 di 2)",
+  "body": "- **Abbassa il momento angolare** poco alla volta: l'orbita diventa una rosetta con sempre più petali, poi di colpo cade.\n- **Un raggio di luce** con mira vicina alla soglia di 5,196: fa quasi un giro completo prima di fuggire. Da lì nasce l'anello delle immagini vere.\n\n### L'equivoco più comune\n\nChi cade non si blocca sull'orizzonte. Lo vede così solo chi guarda da lontano, perché la luce impiega sempre di più a uscire. Per chi cade il tempo scorre normale e il passaggio non ha nulla di speciale.",
+  "sources": [],
+  "link": "/relativita/orbite",
+  "lab": "/relativita/orbite"
+ },
+ {
+  "key": "teoria/relativita/orbite/oggi/1",
+  "kind": "TEORIA",
+  "node": "teoria:relativita/orbite",
+  "heading": "Buco nero: usi attuali e curiosità",
+  "body": "**Fotografare un buco nero.** Nel 2019 otto radiotelescopi collegati, l'Event Horizon Telescope, hanno mostrato l'ombra di quello al centro della galassia M87: 6,5 miliardi di volte il Sole, a 55 milioni di anni luce.\n\n**Ascoltare le fusioni.** Quando due buchi neri si uniscono lo spazio vibra. Gli [interferometri laser](/laser/applicazioni) ne hanno registrate a centinaia: è un nuovo modo di fare astronomia.\n\n**Mandare sonde lontano.** Il calcolo delle rotte interplanetarie e il segnale che torna dalle sonde includono la curvatura prodotta dal Sole.\n\n**Hawking aveva ragione.** Nel gennaio 2025 è arrivato il segnale più nitido mai ricevuto. L'analisi mostra che la superficie del buco nero finale è maggiore della somma delle due di partenza, come Hawking aveva previsto nel 1971.\n\n**Calcolato in trincea.** [Schwarzschild](/scienziati/schwarzschild) trovò questa soluzione alla fine del 1915, mentre era soldato sul fronte orientale. Einstein non si aspettava che ne esistesse una esatta.",
   "sources": [],
   "link": "/relativita/orbite",
   "lab": "/relativita/orbite"
@@ -433,8 +713,28 @@
   "key": "teoria/relativita/verifiche/intuizione/1",
   "kind": "TEORIA",
   "node": "teoria:relativita/verifiche",
-  "heading": "Verifiche della relatività generale: intuizione",
-  "body": "Una teoria nuova deve spiegare ciò che la vecchia non spiegava, e poi rischiare con una previsione.\n\n**Mercurio.** L'ellisse di Mercurio ruota lentamente. Quasi tutto l'effetto viene dagli altri pianeti, ma nell'Ottocento avanzavano circa 43 secondi d'arco per secolo. Qualcuno ipotizzò un pianeta nascosto, Vulcano. Nel 1915 Einstein ottenne quel numero **senza aggiungere nulla e senza parametri da regolare**.\n\n**La luce.** La previsione era che una stella vista accanto al Sole apparisse spostata di 1,75 secondi d'arco. Durante l'eclissi del 1919 due spedizioni inglesi misurarono valori compatibili con quello e non con la metà, che ci si aspetterebbe da Newton. Le misure moderne con le onde radio confermano con precisione molto maggiore.\n\n**Oggi.** La stella S2 gira in 16 anni attorno al buco nero al centro della galassia. Nel 2020 è stata misurata la sua rosetta: circa 12 primi d'arco per orbita, come previsto.\n\nUn secondo d'arco è la larghezza di una moneta da un euro vista da quasi cinque chilometri.",
+  "heading": "Verifiche della relatività generale: intuizione (1 di 2)",
+  "body": "Una teoria nuova deve spiegare ciò che la vecchia non spiegava, e poi rischiare con una previsione.\n\n**Mercurio.** L'ellisse di Mercurio ruota lentamente. Quasi tutto l'effetto viene dagli altri pianeti, ma nell'Ottocento avanzavano circa 43 secondi d'arco per secolo. Qualcuno ipotizzò un pianeta nascosto, Vulcano. Nel 1915 Einstein ottenne quel numero **senza aggiungere nulla e senza parametri da regolare**.\n\n**La luce.** La previsione era che una stella vista accanto al Sole apparisse spostata di 1,75 secondi d'arco. Durante l'eclissi del 1919 due spedizioni inglesi misurarono valori compatibili con quello e non con la metà, che ci si aspetterebbe da Newton. Le misure moderne con le onde radio confermano con precisione molto maggiore.\n\n**Oggi.** La stella S2 gira in 16 anni attorno al buco nero al centro della galassia. Nel 2020 è stata misurata la sua rosetta: circa 12 primi d'arco per orbita, come previsto.\n\nUn secondo d'arco è la larghezza di una moneta da un euro vista da quasi cinque chilometri.\n\n### Che cosa provare\n\n- **Allunga l'orbita:** con eccentricità 0,9 il pianeta passa vicinissimo al Sole e l'effetto si moltiplica.\n- **Allontana il pianeta:** per la Terra restano meno di 4 secondi d'arco al secolo. Mercurio era l'unico candidato possibile con gli strumenti dell'Ottocento.\n- **Allontana il raggio di luce** dal bordo del Sole: la deviazione cala in proporzione inversa alla distanza.\n\n### L'equivoco più comune",
+  "sources": [],
+  "link": "/relativita/verifiche",
+  "lab": "/relativita/verifiche"
+ },
+ {
+  "key": "teoria/relativita/verifiche/intuizione/2",
+  "kind": "TEORIA",
+  "node": "teoria:relativita/verifiche",
+  "heading": "Verifiche della relatività generale: intuizione (2 di 2)",
+  "body": "Newton non è «sbagliato». È il limite della teoria di Einstein quando la gravità è debole e le velocità sono basse, ed è quello che si usa per costruire ponti e mandare razzi sulla Luna.",
+  "sources": [],
+  "link": "/relativita/verifiche",
+  "lab": "/relativita/verifiche"
+ },
+ {
+  "key": "teoria/relativita/verifiche/oggi/1",
+  "kind": "TEORIA",
+  "node": "teoria:relativita/verifiche",
+  "heading": "Verifiche della relatività generale: usi attuali e curiosità",
+  "body": "**Pesare la materia oscura.** Una galassia piega la luce di quelle dietro. Dalla deformazione si ricava quanta massa c'è, anche quella che non brilla.\n\n**Telescopi naturali.** Lo stesso effetto ingrandisce oggetti lontanissimi: si vedono galassie che nessuno specchio potrebbe raggiungere.\n\n**Trovare pianeti.** Se una stella con un pianeta passa davanti a un'altra, la luce della seconda si accende per qualche ora in modo caratteristico.\n\n**Un anello perfetto, vicino a noi.** Nel 2025 il telescopio Euclid ha rivelato un anello di Einstein completo in NGC 6505, galassia nota da oltre un secolo e a soli 590 milioni di anni luce. Nessuno l'aveva notato.\n\n**Il laboratorio migliore.** Due pulsar che si girano attorno, osservate per sedici anni, confermano l'energia persa in onde gravitazionali entro circa una parte su diecimila.\n\n**Un articolo sul New York Times.** Nel novembre 1919 il risultato dell'eclissi finì sui giornali di tutto il mondo e rese Einstein celebre in pochi giorni.",
   "sources": [],
   "link": "/relativita/verifiche",
   "lab": "/relativita/verifiche"
@@ -4318,6 +4618,2352 @@
   ],
   "link": "/fondamenti/fisica/quanti?par=8",
   "lab": "/fondamenti/fisica/quanti?par=8"
+ },
+ {
+  "key": "fondamenti/capitolo/indeterminazione/1-la-disuguaglianza/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:indeterminazione",
+  "heading": "Indeterminazione: Che cosa afferma, La disuguaglianza",
+  "body": "Prepara molte volte lo stesso stato. Su metà delle copie misura la posizione, sull'altra metà l'impulso. I risultati si sparpagliano: chiama $\\Delta x$ e $\\Delta p$ i due scarti. Qualunque stato tu abbia preparato, vale\n\n$$\\Delta x\\,\\Delta p \\geq \\frac\\hbar2$$\n\nLo dimostrò Kennard nel 1927, pochi mesi dopo l'articolo in cui Heisenberg aveva introdotto l'idea in forma qualitativa.\n\nNota che nessuna copia viene misurata due volte. La formula **non descrive il disturbo** di una misura sull'altra: dice che uno stato con entrambi gli scarti piccoli non esiste.",
+  "sources": [
+   {
+    "title": "Stanford Encyclopedia of Philosophy, il principio di indeterminazione",
+    "url": "https://plato.stanford.edu/entries/qt-uncertainty/"
+   },
+   {
+    "title": "Busch, Lahti e Werner, errore e disturbo, 2015",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.114.070402"
+   },
+   {
+    "title": "LIGO, compressione dipendente dalla frequenza, 2023",
+    "url": "https://www.ligo.caltech.edu/news/ligo20231023"
+   },
+   {
+    "title": "Science, un oggetto di 10 kg vicino al minimo, 2021",
+    "url": "https://doi.org/10.1126/science.abh2634"
+   },
+   {
+    "title": "Northwestern, vita dello stato 2p",
+    "url": "https://cfp.physics.northwestern.edu/gabrielse-group/lasercoolinghydrogenbeam.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/indeterminazione",
+  "lab": "/fondamenti/fisica/indeterminazione"
+ },
+ {
+  "key": "fondamenti/capitolo/indeterminazione/1-quanto-conta/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:indeterminazione",
+  "heading": "Indeterminazione: Che cosa afferma, Quanto conta",
+  "body": "- Elettrone in un atomo; Posizione nota entro: 0,1 nm; Velocità incerta di almeno: 580 km/s\n- Atomo di rubidio in trappola; Posizione nota entro: 1 µm; Velocità incerta di almeno: 0,37 mm/s\n- Granello da 1 µg; Posizione nota entro: 1 nm; Velocità incerta di almeno: 5 · 10⁻¹⁷ m/s\n\nPer il granello la velocità incerta porta a uno spostamento di un milionesimo di millimetro in circa sette mesi: nessuno se ne accorge.",
+  "sources": [
+   {
+    "title": "Stanford Encyclopedia of Philosophy, il principio di indeterminazione",
+    "url": "https://plato.stanford.edu/entries/qt-uncertainty/"
+   },
+   {
+    "title": "Busch, Lahti e Werner, errore e disturbo, 2015",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.114.070402"
+   },
+   {
+    "title": "LIGO, compressione dipendente dalla frequenza, 2023",
+    "url": "https://www.ligo.caltech.edu/news/ligo20231023"
+   },
+   {
+    "title": "Science, un oggetto di 10 kg vicino al minimo, 2021",
+    "url": "https://doi.org/10.1126/science.abh2634"
+   },
+   {
+    "title": "Northwestern, vita dello stato 2p",
+    "url": "https://cfp.physics.northwestern.edu/gabrielse-group/lasercoolinghydrogenbeam.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/indeterminazione",
+  "lab": "/fondamenti/fisica/indeterminazione"
+ },
+ {
+  "key": "fondamenti/capitolo/indeterminazione/2-dalle-onde/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:indeterminazione",
+  "heading": "Indeterminazione: Da dove viene, Dalle onde",
+  "body": "Un'onda con una sola lunghezza d'onda ha impulso preciso, $p = \\hbar k$, ma si estende ovunque. Per ottenere un gruppo corto bisogna sommare onde con $k$ diversi, che si rinforzano in un punto e si cancellano altrove. Più corto è il gruppo, più lunghezze d'onda servono.\n\nÈ un fatto di matematica, valido per qualunque onda: $\\Delta x\\,\\Delta k \\geq \\tfrac12$. Una nota brevissima non ha un'altezza definita, un impulso laser cortissimo contiene molti colori. La meccanica quantistica aggiunge solo $p = \\hbar k$.",
+  "sources": [
+   {
+    "title": "Stanford Encyclopedia of Philosophy, il principio di indeterminazione",
+    "url": "https://plato.stanford.edu/entries/qt-uncertainty/"
+   },
+   {
+    "title": "Busch, Lahti e Werner, errore e disturbo, 2015",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.114.070402"
+   },
+   {
+    "title": "LIGO, compressione dipendente dalla frequenza, 2023",
+    "url": "https://www.ligo.caltech.edu/news/ligo20231023"
+   },
+   {
+    "title": "Science, un oggetto di 10 kg vicino al minimo, 2021",
+    "url": "https://doi.org/10.1126/science.abh2634"
+   },
+   {
+    "title": "Northwestern, vita dello stato 2p",
+    "url": "https://cfp.physics.northwestern.edu/gabrielse-group/lasercoolinghydrogenbeam.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/indeterminazione?par=2",
+  "lab": "/fondamenti/fisica/indeterminazione?par=2"
+ },
+ {
+  "key": "fondamenti/capitolo/indeterminazione/2-dagli-operatori/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:indeterminazione",
+  "heading": "Indeterminazione: Da dove viene, Dagli operatori",
+  "body": "La dimostrazione generale, di Robertson, vale per ogni coppia di grandezze $\\hat A$ e $\\hat B$. Si pone $\\hat a = \\hat A-\\langle A\\rangle$ e $\\hat b = \\hat B-\\langle B\\rangle$ e si applica la disuguaglianza di Schwarz ai vettori $\\hat a|\\psi\\rangle$ e $\\hat b|\\psi\\rangle$:\n\n$$(\\Delta A)^2(\\Delta B)^2 = \\langle\\hat a^2\\rangle\\langle\\hat b^2\\rangle \\geq |\\langle\\hat a\\hat b\\rangle|^2$$\n\nIl prodotto si divide in una parte simmetrica e una antisimmetrica: $\\hat a\\hat b = \\tfrac12\\{\\hat a,\\hat b\\}+\\tfrac12[\\hat a,\\hat b]$. Il valore medio della prima è reale, quello della seconda immaginario, quindi i loro quadrati si sommano. Trascurando il primo:\n\n$$\\Delta A\\,\\Delta B \\geq \\tfrac12\\left|\\langle[\\hat A,\\hat B]\\rangle\\right|$$\n\nCon $[\\hat x,\\hat p] = i\\hbar$ si ritrova il risultato di Kennard. Due grandezze che **commutano** non hanno questo limite.",
+  "sources": [
+   {
+    "title": "Stanford Encyclopedia of Philosophy, il principio di indeterminazione",
+    "url": "https://plato.stanford.edu/entries/qt-uncertainty/"
+   },
+   {
+    "title": "Busch, Lahti e Werner, errore e disturbo, 2015",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.114.070402"
+   },
+   {
+    "title": "LIGO, compressione dipendente dalla frequenza, 2023",
+    "url": "https://www.ligo.caltech.edu/news/ligo20231023"
+   },
+   {
+    "title": "Science, un oggetto di 10 kg vicino al minimo, 2021",
+    "url": "https://doi.org/10.1126/science.abh2634"
+   },
+   {
+    "title": "Northwestern, vita dello stato 2p",
+    "url": "https://cfp.physics.northwestern.edu/gabrielse-group/lasercoolinghydrogenbeam.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/indeterminazione?par=2",
+  "lab": "/fondamenti/fisica/indeterminazione?par=2"
+ },
+ {
+  "key": "fondamenti/capitolo/indeterminazione/2-lo-stato-migliore/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:indeterminazione",
+  "heading": "Indeterminazione: Da dove viene, Lo stato migliore",
+  "body": "L'uguaglianza richiede due cose: che i due vettori siano proporzionali e che la parte simmetrica sia nulla. Per posizione e impulso, con valori medi nulli:\n\n$$-i\\hbar\\,\\psi' = i\\lambda\\,x\\,\\psi \\quad\\Rightarrow\\quad \\psi \\propto e^{-\\lambda x^2/2\\hbar}$$\n\nSolo la **gaussiana** raggiunge il minimo. È lo stato più basso di un oscillatore armonico, ed è il profilo del fascio di un buon [laser](/laser/fascio).\n\nLasciata libera, una gaussiana si allarga: l'impulso resta uguale, la posizione si sparge.\n\n$$\\Delta x(t) = \\Delta x_0\\sqrt{1+\\left(\\frac{\\hbar t}{2m\\,\\Delta x_0^2}\\right)^2}$$\n\nUn elettrone localizzato entro 0,1 nm raddoppia il suo scarto in 0,3 femtosecondi.\n\nFigura. Ogni stato occupa almeno un’area fissata nel piano posizione e impulso. Si può schiacciarla in una direzione, ma si allarga nell’altra.",
+  "sources": [
+   {
+    "title": "Stanford Encyclopedia of Philosophy, il principio di indeterminazione",
+    "url": "https://plato.stanford.edu/entries/qt-uncertainty/"
+   },
+   {
+    "title": "Busch, Lahti e Werner, errore e disturbo, 2015",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.114.070402"
+   },
+   {
+    "title": "LIGO, compressione dipendente dalla frequenza, 2023",
+    "url": "https://www.ligo.caltech.edu/news/ligo20231023"
+   },
+   {
+    "title": "Science, un oggetto di 10 kg vicino al minimo, 2021",
+    "url": "https://doi.org/10.1126/science.abh2634"
+   },
+   {
+    "title": "Northwestern, vita dello stato 2p",
+    "url": "https://cfp.physics.northwestern.edu/gabrielse-group/lasercoolinghydrogenbeam.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/indeterminazione?par=2",
+  "lab": "/fondamenti/fisica/indeterminazione?par=2"
+ },
+ {
+  "key": "fondamenti/capitolo/indeterminazione/3-niente-sta-davvero-fermo/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:indeterminazione",
+  "heading": "Indeterminazione: Le conseguenze, Niente sta davvero fermo",
+  "body": "Una pallina in fondo a una molla può restare immobile. Una particella no: posizione e impulso sarebbero entrambi nulli. L'energia minima si stima scrivendo $p\\simeq\\hbar/2x$:\n\n$$E(x) = \\frac{\\hbar^2}{8mx^2}+\\tfrac12m\\omega^2x^2 \\quad\\Rightarrow\\quad E_{min} = \\tfrac12\\hbar\\omega$$\n\nIn questo caso la stima coincide con il risultato esatto. È l'**energia di punto zero**. Si vede nell'elio: a pressione normale resta liquido anche vicino allo zero assoluto, perché quel movimento vince sulla debole attrazione tra gli atomi.",
+  "sources": [
+   {
+    "title": "Stanford Encyclopedia of Philosophy, il principio di indeterminazione",
+    "url": "https://plato.stanford.edu/entries/qt-uncertainty/"
+   },
+   {
+    "title": "Busch, Lahti e Werner, errore e disturbo, 2015",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.114.070402"
+   },
+   {
+    "title": "LIGO, compressione dipendente dalla frequenza, 2023",
+    "url": "https://www.ligo.caltech.edu/news/ligo20231023"
+   },
+   {
+    "title": "Science, un oggetto di 10 kg vicino al minimo, 2021",
+    "url": "https://doi.org/10.1126/science.abh2634"
+   },
+   {
+    "title": "Northwestern, vita dello stato 2p",
+    "url": "https://cfp.physics.northwestern.edu/gabrielse-group/lasercoolinghydrogenbeam.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/indeterminazione?par=3",
+  "lab": "/fondamenti/fisica/indeterminazione?par=3"
+ },
+ {
+  "key": "fondamenti/capitolo/indeterminazione/3-perche-gli-atomi-hanno-una-dimensione/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:indeterminazione",
+  "heading": "Indeterminazione: Le conseguenze, Perché gli atomi hanno una dimensione",
+  "body": "L'attrazione del protone vorrebbe l'elettrone sul nucleo. Stringerlo, però, costa energia cinetica. Con $p\\simeq\\hbar/a$:\n\n$$E(a) = \\frac{\\hbar^2}{2ma^2}-\\frac{e^2}{4\\pi\\varepsilon_0a}$$\n\nIl minimo è in $a_0 = 4\\pi\\varepsilon_0\\hbar^2/me^2 = 0{,}053$ nm e vale $-13{,}6$ eV.\n\nFigura. L’energia cinetica cresce come 1/a², l’attrazione solo come 1/a: a piccole distanze la prima vince sempre.\n\n**Una stima fortunata.** I valori escono esatti perché si è scelto $p\\simeq\\hbar/a$ e non $\\hbar/2a$. Il ragionamento garantisce che un minimo esiste e l'ordine di grandezza, non le cifre. Quelle vengono dall'[equazione di Schrödinger](/schrodinger/idrogeno).",
+  "sources": [
+   {
+    "title": "Stanford Encyclopedia of Philosophy, il principio di indeterminazione",
+    "url": "https://plato.stanford.edu/entries/qt-uncertainty/"
+   },
+   {
+    "title": "Busch, Lahti e Werner, errore e disturbo, 2015",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.114.070402"
+   },
+   {
+    "title": "LIGO, compressione dipendente dalla frequenza, 2023",
+    "url": "https://www.ligo.caltech.edu/news/ligo20231023"
+   },
+   {
+    "title": "Science, un oggetto di 10 kg vicino al minimo, 2021",
+    "url": "https://doi.org/10.1126/science.abh2634"
+   },
+   {
+    "title": "Northwestern, vita dello stato 2p",
+    "url": "https://cfp.physics.northwestern.edu/gabrielse-group/lasercoolinghydrogenbeam.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/indeterminazione?par=3",
+  "lab": "/fondamenti/fisica/indeterminazione?par=3"
+ },
+ {
+  "key": "fondamenti/capitolo/indeterminazione/3-la-fenditura/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:indeterminazione",
+  "heading": "Indeterminazione: Le conseguenze, La fenditura",
+  "body": "Un fascio passa in una fenditura larga $a$. Subito dopo la posizione trasversale è nota entro $a$, quindi l'impulso trasversale deve spargersi. La diffrazione lo conferma: il primo zero cade a $\\sin\\theta = \\lambda/a$, cioè\n\n$$\\Delta p_x \\simeq p\\,\\frac{\\lambda}{a} = \\frac ha$$\n\nStringere la fenditura **allarga** il fascio.\n\nFigura. La curva rossa è l’intensità sullo schermo. Le due onde hanno la stessa lunghezza d’onda.",
+  "sources": [
+   {
+    "title": "Stanford Encyclopedia of Philosophy, il principio di indeterminazione",
+    "url": "https://plato.stanford.edu/entries/qt-uncertainty/"
+   },
+   {
+    "title": "Busch, Lahti e Werner, errore e disturbo, 2015",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.114.070402"
+   },
+   {
+    "title": "LIGO, compressione dipendente dalla frequenza, 2023",
+    "url": "https://www.ligo.caltech.edu/news/ligo20231023"
+   },
+   {
+    "title": "Science, un oggetto di 10 kg vicino al minimo, 2021",
+    "url": "https://doi.org/10.1126/science.abh2634"
+   },
+   {
+    "title": "Northwestern, vita dello stato 2p",
+    "url": "https://cfp.physics.northwestern.edu/gabrielse-group/lasercoolinghydrogenbeam.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/indeterminazione?par=3",
+  "lab": "/fondamenti/fisica/indeterminazione?par=3"
+ },
+ {
+  "key": "fondamenti/capitolo/indeterminazione/4-una-relazione-diversa/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:indeterminazione",
+  "heading": "Indeterminazione: Energia e tempo, Una relazione diversa",
+  "body": "Si scrive spesso $\\Delta E\\,\\Delta t\\geq\\hbar/2$, ma il significato cambia: il tempo non è una grandezza misurata sul sistema, è il parametro con cui lo si descrive. Nella forma di Mandelstam e Tamm $\\Delta t$ è **il tempo che serve perché qualcosa cambi** in modo visibile. Uno stato con energia esatta non cambia mai. Uno che cambia in fretta ha un'energia incerta.",
+  "sources": [
+   {
+    "title": "Stanford Encyclopedia of Philosophy, il principio di indeterminazione",
+    "url": "https://plato.stanford.edu/entries/qt-uncertainty/"
+   },
+   {
+    "title": "Busch, Lahti e Werner, errore e disturbo, 2015",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.114.070402"
+   },
+   {
+    "title": "LIGO, compressione dipendente dalla frequenza, 2023",
+    "url": "https://www.ligo.caltech.edu/news/ligo20231023"
+   },
+   {
+    "title": "Science, un oggetto di 10 kg vicino al minimo, 2021",
+    "url": "https://doi.org/10.1126/science.abh2634"
+   },
+   {
+    "title": "Northwestern, vita dello stato 2p",
+    "url": "https://cfp.physics.northwestern.edu/gabrielse-group/lasercoolinghydrogenbeam.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/indeterminazione?par=4",
+  "lab": "/fondamenti/fisica/indeterminazione?par=4"
+ },
+ {
+  "key": "fondamenti/capitolo/indeterminazione/4-la-larghezza-delle-righe/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:indeterminazione",
+  "heading": "Indeterminazione: Energia e tempo, La larghezza delle righe",
+  "body": "Uno stato eccitato che vive in media $\\tau$ ha un'energia definita solo entro\n\n$$\\Gamma = \\frac\\hbar\\tau, \\qquad \\Delta\\nu = \\frac{1}{2\\pi\\tau}$$\n\nLo stato 2p dell'idrogeno vive 1,6 ns: la sua riga ha una larghezza naturale di 100 MHz. Uno stato usato negli orologi ottici vive molti secondi e ha una riga di una frazione di hertz.\n\nAl contrario, la larghezza misura la vita. Il bosone Z si disintegra in circa $2{,}6\\cdot10^{-25}$ s: nessun cronometro ci arriva, ma la sua massa è sparsa su 2,5 GeV e da lì si ricava il tempo.\n\n**L’energia in prestito.** Si legge che una particella può «prendere in prestito» energia purché la restituisca in fretta. È un'immagine, non una legge: in ogni istante l'energia media si conserva, e la relazione non autorizza eccezioni.",
+  "sources": [
+   {
+    "title": "Stanford Encyclopedia of Philosophy, il principio di indeterminazione",
+    "url": "https://plato.stanford.edu/entries/qt-uncertainty/"
+   },
+   {
+    "title": "Busch, Lahti e Werner, errore e disturbo, 2015",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.114.070402"
+   },
+   {
+    "title": "LIGO, compressione dipendente dalla frequenza, 2023",
+    "url": "https://www.ligo.caltech.edu/news/ligo20231023"
+   },
+   {
+    "title": "Science, un oggetto di 10 kg vicino al minimo, 2021",
+    "url": "https://doi.org/10.1126/science.abh2634"
+   },
+   {
+    "title": "Northwestern, vita dello stato 2p",
+    "url": "https://cfp.physics.northwestern.edu/gabrielse-group/lasercoolinghydrogenbeam.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/indeterminazione?par=4",
+  "lab": "/fondamenti/fisica/indeterminazione?par=4"
+ },
+ {
+  "key": "fondamenti/capitolo/indeterminazione/5-il-microscopio-di-heisenberg/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:indeterminazione",
+  "heading": "Indeterminazione: Misurare e disturbare, Il microscopio di Heisenberg",
+  "body": "Nel 1927 Heisenberg immaginò di guardare un elettrone con un microscopio. Per vedere bene serve luce di piccola lunghezza d'onda, ma ogni fotone porta un impulso $h/\\lambda$ e lo trasmette in parte all'elettrone. Più nitida la posizione, più forte la spinta.\n\nL'esempio è utile e fuorviante insieme. È utile perché mostra che ogni misura è un'interazione. È fuorviante perché fa pensare che l'elettrone avesse già posizione e impulso precisi, rovinati dal fotone.",
+  "sources": [
+   {
+    "title": "Stanford Encyclopedia of Philosophy, il principio di indeterminazione",
+    "url": "https://plato.stanford.edu/entries/qt-uncertainty/"
+   },
+   {
+    "title": "Busch, Lahti e Werner, errore e disturbo, 2015",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.114.070402"
+   },
+   {
+    "title": "LIGO, compressione dipendente dalla frequenza, 2023",
+    "url": "https://www.ligo.caltech.edu/news/ligo20231023"
+   },
+   {
+    "title": "Science, un oggetto di 10 kg vicino al minimo, 2021",
+    "url": "https://doi.org/10.1126/science.abh2634"
+   },
+   {
+    "title": "Northwestern, vita dello stato 2p",
+    "url": "https://cfp.physics.northwestern.edu/gabrielse-group/lasercoolinghydrogenbeam.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/indeterminazione?par=5",
+  "lab": "/fondamenti/fisica/indeterminazione?par=5"
+ },
+ {
+  "key": "fondamenti/capitolo/indeterminazione/5-una-discussione-recente/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:indeterminazione",
+  "heading": "Indeterminazione: Misurare e disturbare, Una discussione recente",
+  "body": "Errore di una misura e disturbo prodotto sono un terzo tema, distinto dagli scarti di Kennard. Nel 2003 Ozawa propose una disuguaglianza più complessa, e nel 2012 alcuni esperimenti trovarono coppie di errore e disturbo sotto $\\hbar/2$. I giornali scrissero che Heisenberg aveva torto.\n\nBusch, Lahti e Werner obiettarono che dipende da come si definiscono errore e disturbo: con definizioni valide per lo strumento, e non per un singolo stato, il limite regge. Nessuno ha messo in dubbio $\\Delta x\\,\\Delta p\\geq\\hbar/2$ per gli stati.",
+  "sources": [
+   {
+    "title": "Stanford Encyclopedia of Philosophy, il principio di indeterminazione",
+    "url": "https://plato.stanford.edu/entries/qt-uncertainty/"
+   },
+   {
+    "title": "Busch, Lahti e Werner, errore e disturbo, 2015",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.114.070402"
+   },
+   {
+    "title": "LIGO, compressione dipendente dalla frequenza, 2023",
+    "url": "https://www.ligo.caltech.edu/news/ligo20231023"
+   },
+   {
+    "title": "Science, un oggetto di 10 kg vicino al minimo, 2021",
+    "url": "https://doi.org/10.1126/science.abh2634"
+   },
+   {
+    "title": "Northwestern, vita dello stato 2p",
+    "url": "https://cfp.physics.northwestern.edu/gabrielse-group/lasercoolinghydrogenbeam.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/indeterminazione?par=5",
+  "lab": "/fondamenti/fisica/indeterminazione?par=5"
+ },
+ {
+  "key": "fondamenti/capitolo/indeterminazione/5-aggirare-il-limite/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:indeterminazione",
+  "heading": "Indeterminazione: Misurare e disturbare, Aggirare il limite",
+  "body": "La disuguaglianza fissa un'area, non una forma. Se interessa una sola grandezza si può **comprimere** l'incertezza su quella e scaricarla sull'altra.\n\nÈ ciò che fa LIGO con la luce. Il rumore dei fotoni ha due facce: a frequenze alte conta l'incertezza sul loro arrivo, a frequenze basse la spinta irregolare sugli specchi. Dal 2023 la luce iniettata nell'interferometro è compressa in modo diverso a seconda della frequenza, così da ridurre ogni volta il rumore che pesa di più.",
+  "sources": [
+   {
+    "title": "Stanford Encyclopedia of Philosophy, il principio di indeterminazione",
+    "url": "https://plato.stanford.edu/entries/qt-uncertainty/"
+   },
+   {
+    "title": "Busch, Lahti e Werner, errore e disturbo, 2015",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.114.070402"
+   },
+   {
+    "title": "LIGO, compressione dipendente dalla frequenza, 2023",
+    "url": "https://www.ligo.caltech.edu/news/ligo20231023"
+   },
+   {
+    "title": "Science, un oggetto di 10 kg vicino al minimo, 2021",
+    "url": "https://doi.org/10.1126/science.abh2634"
+   },
+   {
+    "title": "Northwestern, vita dello stato 2p",
+    "url": "https://cfp.physics.northwestern.edu/gabrielse-group/lasercoolinghydrogenbeam.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/indeterminazione?par=5",
+  "lab": "/fondamenti/fisica/indeterminazione?par=5"
+ },
+ {
+  "key": "fondamenti/capitolo/indeterminazione/6-oggi/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:indeterminazione",
+  "heading": "Indeterminazione: Oggi",
+  "body": "**Onde gravitazionali.** Con la compressione dipendente dalla frequenza LIGO si aspettava di rivelare circa il 60% di fusioni in più.\n\n**Oggetti grandi quasi fermi.** Nel 2021 il moto collettivo degli specchi di LIGO, equivalente a un corpo di 10 kg, è stato raffreddato fino a 77 miliardesimi di grado: in media 10,8 quanti di vibrazione sopra il minimo.\n\n**Crittografia quantistica.** Chi intercetta un fotone deve scegliere quale grandezza misurare. Se sbaglia scelta altera l'altra, e i due interlocutori se ne accorgono confrontando una parte dei dati.\n\n**Impulsi ultracorti.** Un impulso di pochi femtosecondi contiene per forza un'ampia banda di colori: la stessa relazione decide quali [laser](/laser/impulsi) possono generarlo.\n\n**Microscopi elettronici.** Per vedere dettagli più fini servono impulsi maggiori, cioè elettroni più veloci. È lo stesso scambio del microscopio di Heisenberg.",
+  "sources": [
+   {
+    "title": "Stanford Encyclopedia of Philosophy, il principio di indeterminazione",
+    "url": "https://plato.stanford.edu/entries/qt-uncertainty/"
+   },
+   {
+    "title": "Busch, Lahti e Werner, errore e disturbo, 2015",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.114.070402"
+   },
+   {
+    "title": "LIGO, compressione dipendente dalla frequenza, 2023",
+    "url": "https://www.ligo.caltech.edu/news/ligo20231023"
+   },
+   {
+    "title": "Science, un oggetto di 10 kg vicino al minimo, 2021",
+    "url": "https://doi.org/10.1126/science.abh2634"
+   },
+   {
+    "title": "Northwestern, vita dello stato 2p",
+    "url": "https://cfp.physics.northwestern.edu/gabrielse-group/lasercoolinghydrogenbeam.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/indeterminazione?par=6",
+  "lab": "/fondamenti/fisica/indeterminazione?par=6"
+ },
+ {
+  "key": "fondamenti/capitolo/indeterminazione/7-equivoci/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:indeterminazione",
+  "heading": "Indeterminazione: Equivoci",
+  "body": "- È un limite degli strumenti; In realtà: Vale per lo stato, anche con strumenti perfetti\n- Guardare disturba, tutto qui; In realtà: Il disturbo esiste, ma la relazione riguarda misure su copie diverse\n- Nulla si può conoscere con precisione; In realtà: Una grandezza sola può essere netta quanto si vuole\n- Vale per ogni coppia di grandezze; In realtà: Solo per quelle che non commutano: $x$ e $p_y$ si conoscono insieme\n- È come guardare un’auto in corsa in una foto mossa; In realtà: La foto mossa nasconde valori che esistono; qui quei valori non sono definiti",
+  "sources": [
+   {
+    "title": "Stanford Encyclopedia of Philosophy, il principio di indeterminazione",
+    "url": "https://plato.stanford.edu/entries/qt-uncertainty/"
+   },
+   {
+    "title": "Busch, Lahti e Werner, errore e disturbo, 2015",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.114.070402"
+   },
+   {
+    "title": "LIGO, compressione dipendente dalla frequenza, 2023",
+    "url": "https://www.ligo.caltech.edu/news/ligo20231023"
+   },
+   {
+    "title": "Science, un oggetto di 10 kg vicino al minimo, 2021",
+    "url": "https://doi.org/10.1126/science.abh2634"
+   },
+   {
+    "title": "Northwestern, vita dello stato 2p",
+    "url": "https://cfp.physics.northwestern.edu/gabrielse-group/lasercoolinghydrogenbeam.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/indeterminazione?par=7",
+  "lab": "/fondamenti/fisica/indeterminazione?par=7"
+ },
+ {
+  "key": "fondamenti/capitolo/indeterminazione/8-esercizi/esercizio-1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:indeterminazione",
+  "heading": "Indeterminazione, esercizio svolto 1",
+  "body": "Un elettrone è localizzato entro $\\Delta x=0{,}1$ nm. Qual è l'incertezza minima sulla velocità?\n\nSoluzione. $\\Delta v = \\dfrac{\\hbar}{2m\\,\\Delta x} = \\dfrac{1{,}055\\cdot10^{-34}}{2\\cdot9{,}11\\cdot10^{-31}\\cdot10^{-10}} \\simeq 5{,}8\\cdot10^5$ m/s, cioè 580 km/s.",
+  "sources": [
+   {
+    "title": "Stanford Encyclopedia of Philosophy, il principio di indeterminazione",
+    "url": "https://plato.stanford.edu/entries/qt-uncertainty/"
+   },
+   {
+    "title": "Busch, Lahti e Werner, errore e disturbo, 2015",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.114.070402"
+   },
+   {
+    "title": "LIGO, compressione dipendente dalla frequenza, 2023",
+    "url": "https://www.ligo.caltech.edu/news/ligo20231023"
+   },
+   {
+    "title": "Science, un oggetto di 10 kg vicino al minimo, 2021",
+    "url": "https://doi.org/10.1126/science.abh2634"
+   },
+   {
+    "title": "Northwestern, vita dello stato 2p",
+    "url": "https://cfp.physics.northwestern.edu/gabrielse-group/lasercoolinghydrogenbeam.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/indeterminazione?par=8",
+  "lab": "/fondamenti/fisica/indeterminazione?par=8"
+ },
+ {
+  "key": "fondamenti/capitolo/indeterminazione/8-esercizi/esercizio-2",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:indeterminazione",
+  "heading": "Indeterminazione, esercizio svolto 2",
+  "body": "Il bosone Z ha larghezza $\\Gamma = 2{,}495$ GeV. Quanto vive?\n\nSoluzione. $\\tau = \\hbar/\\Gamma = 6{,}582\\cdot10^{-25}/2{,}495 \\simeq 2{,}6\\cdot10^{-25}$ s. La luce, in quel tempo, percorre un decimo del raggio di un protone.",
+  "sources": [
+   {
+    "title": "Stanford Encyclopedia of Philosophy, il principio di indeterminazione",
+    "url": "https://plato.stanford.edu/entries/qt-uncertainty/"
+   },
+   {
+    "title": "Busch, Lahti e Werner, errore e disturbo, 2015",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.114.070402"
+   },
+   {
+    "title": "LIGO, compressione dipendente dalla frequenza, 2023",
+    "url": "https://www.ligo.caltech.edu/news/ligo20231023"
+   },
+   {
+    "title": "Science, un oggetto di 10 kg vicino al minimo, 2021",
+    "url": "https://doi.org/10.1126/science.abh2634"
+   },
+   {
+    "title": "Northwestern, vita dello stato 2p",
+    "url": "https://cfp.physics.northwestern.edu/gabrielse-group/lasercoolinghydrogenbeam.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/indeterminazione?par=8",
+  "lab": "/fondamenti/fisica/indeterminazione?par=8"
+ },
+ {
+  "key": "fondamenti/capitolo/indeterminazione/8-esercizi/esercizio-3",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:indeterminazione",
+  "heading": "Indeterminazione, esercizio svolto 3",
+  "body": "Calcola $\\Delta x\\,\\Delta p$ per lo stato più basso di una buca infinita larga $L$.\n\nSoluzione. Per simmetria $\\langle p\\rangle=0$ e $\\Delta p = \\pi\\hbar/L$. L'integrale dà $\\Delta x = L\\sqrt{\\tfrac1{12}-\\tfrac1{2\\pi^2}} \\simeq 0{,}181\\,L$. Il prodotto è $0{,}568\\,\\hbar$: solo il 14% sopra il minimo. Confronta con il laboratorio, scegliendo «In una buca».",
+  "sources": [
+   {
+    "title": "Stanford Encyclopedia of Philosophy, il principio di indeterminazione",
+    "url": "https://plato.stanford.edu/entries/qt-uncertainty/"
+   },
+   {
+    "title": "Busch, Lahti e Werner, errore e disturbo, 2015",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.114.070402"
+   },
+   {
+    "title": "LIGO, compressione dipendente dalla frequenza, 2023",
+    "url": "https://www.ligo.caltech.edu/news/ligo20231023"
+   },
+   {
+    "title": "Science, un oggetto di 10 kg vicino al minimo, 2021",
+    "url": "https://doi.org/10.1126/science.abh2634"
+   },
+   {
+    "title": "Northwestern, vita dello stato 2p",
+    "url": "https://cfp.physics.northwestern.edu/gabrielse-group/lasercoolinghydrogenbeam.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/indeterminazione?par=8",
+  "lab": "/fondamenti/fisica/indeterminazione?par=8"
+ },
+ {
+  "key": "fondamenti/capitolo/indeterminazione/8-esercizi/esercizio-4",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:indeterminazione",
+  "heading": "Indeterminazione, esercizio svolto 4",
+  "body": "Dopo quanto tempo raddoppia lo scarto di un pacchetto libero? Calcola il caso di un elettrone con $\\Delta x_0 = 0{,}1$ nm e di un granello da 1 µg con $\\Delta x_0 = 1$ nm.\n\nSoluzione. Serve $\\hbar t/2m\\Delta x_0^2=\\sqrt3$, cioè $t = 2\\sqrt3\\,m\\,\\Delta x_0^2/\\hbar$. Elettrone: $3{,}0\\cdot10^{-16}$ s. Granello: $3{,}3\\cdot10^7$ s, circa un anno.",
+  "sources": [
+   {
+    "title": "Stanford Encyclopedia of Philosophy, il principio di indeterminazione",
+    "url": "https://plato.stanford.edu/entries/qt-uncertainty/"
+   },
+   {
+    "title": "Busch, Lahti e Werner, errore e disturbo, 2015",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.114.070402"
+   },
+   {
+    "title": "LIGO, compressione dipendente dalla frequenza, 2023",
+    "url": "https://www.ligo.caltech.edu/news/ligo20231023"
+   },
+   {
+    "title": "Science, un oggetto di 10 kg vicino al minimo, 2021",
+    "url": "https://doi.org/10.1126/science.abh2634"
+   },
+   {
+    "title": "Northwestern, vita dello stato 2p",
+    "url": "https://cfp.physics.northwestern.edu/gabrielse-group/lasercoolinghydrogenbeam.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/indeterminazione?par=8",
+  "lab": "/fondamenti/fisica/indeterminazione?par=8"
+ },
+ {
+  "key": "fondamenti/capitolo/indeterminazione/8-esercizi/esercizio-5",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:indeterminazione",
+  "heading": "Indeterminazione, esercizio svolto 5",
+  "body": "Applica la disuguaglianza di Robertson a $S_x$ e $S_y$ per uno spin $\\tfrac12$ orientato lungo $z$. È raggiunto il minimo?\n\nSoluzione. $[S_x,S_y]=i\\hbar S_z$, quindi $\\Delta S_x\\,\\Delta S_y\\geq\\tfrac\\hbar2|\\langle S_z\\rangle| = \\hbar^2/4$. Dato che $\\langle S_x\\rangle=0$ e $S_x^2=\\hbar^2/4$, si ha $\\Delta S_x=\\Delta S_y=\\hbar/2$: il prodotto è esattamente $\\hbar^2/4$. Attenzione: per uno spin lungo $x$ il limite vale zero e non dice nulla, perché qui il membro di destra dipende dallo stato.",
+  "sources": [
+   {
+    "title": "Stanford Encyclopedia of Philosophy, il principio di indeterminazione",
+    "url": "https://plato.stanford.edu/entries/qt-uncertainty/"
+   },
+   {
+    "title": "Busch, Lahti e Werner, errore e disturbo, 2015",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.114.070402"
+   },
+   {
+    "title": "LIGO, compressione dipendente dalla frequenza, 2023",
+    "url": "https://www.ligo.caltech.edu/news/ligo20231023"
+   },
+   {
+    "title": "Science, un oggetto di 10 kg vicino al minimo, 2021",
+    "url": "https://doi.org/10.1126/science.abh2634"
+   },
+   {
+    "title": "Northwestern, vita dello stato 2p",
+    "url": "https://cfp.physics.northwestern.edu/gabrielse-group/lasercoolinghydrogenbeam.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/indeterminazione?par=8",
+  "lab": "/fondamenti/fisica/indeterminazione?par=8"
+ },
+ {
+  "key": "fondamenti/capitolo/spin/1-l-esperimento-di-stern-e-gerlach/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:momento-angolare-e-spin",
+  "heading": "Momento angolare e spin: La scoperta, L’esperimento di Stern e Gerlach",
+  "body": "Nel 1922, a Francoforte, Otto Stern e Walther Gerlach fecero passare atomi d'argento in un campo magnetico più intenso da un lato che dall'altro. Un piccolo magnete in quel campo viene spinto secondo il suo orientamento:\n\n$$F_z = \\mu_z\\,\\frac{\\partial B_z}{\\partial z}$$\n\nSe gli atomi fossero orientati a caso, sullo schermo comparirebbe una striscia continua. Comparvero **due** macchie, e nulla in mezzo.\n\nFigura. Gli atomi d’argento sono neutri, quindi il campo agisce solo sul loro magnetismo.\n\nFigura. La targa di Francoforte che ricorda l’esperimento.",
+  "sources": [
+   {
+    "title": "Physics Today, la storia di Stern e Gerlach",
+    "url": "https://doi.org/10.1063/1.1650229"
+   },
+   {
+    "title": "Rauch e altri, rotazione dei neutroni, 1975",
+    "url": "https://doi.org/10.1016/0375-9601%2875%2990798-7"
+   },
+   {
+    "title": "Momento magnetico dell'elettrone, 2023",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.130.071801"
+   },
+   {
+    "title": "Nobel per la medicina 2003",
+    "url": "https://www.nobelprize.org/prizes/medicine/2003/press-release/"
+   },
+   {
+    "title": "Nobel per la fisica 2007",
+    "url": "https://www.nobelprize.org/prizes/physics/2007/press-release/"
+   },
+   {
+    "title": "Scanner Iseult a 11,7 T",
+    "url": "https://healthcare-in-europe.com/en/news/11-7-tesla-first-images-world-most-powerful-mri-scanner.html"
+   },
+   {
+    "title": "Osservatorio di Parigi, Andromeda a 21 cm",
+    "url": "https://observatoiredeparis.psl.eu/the-andromeda-galaxy-seen-as-never-at-the-21-cm.html?lang=en"
+   },
+   {
+    "title": "IBM, memorie MRAM",
+    "url": "https://research.ibm.com/publications/advances-in-spin-transfer-torque-mram"
+   }
+  ],
+  "link": "/fondamenti/fisica/spin",
+  "lab": "/fondamenti/fisica/spin"
+ },
+ {
+  "key": "fondamenti/capitolo/spin/1-il-sigaro-e-la-teoria-sbagliata/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:momento-angolare-e-spin",
+  "heading": "Momento angolare e spin: La scoperta, Il sigaro e la teoria sbagliata",
+  "body": "Il deposito d'argento era così sottile da non vedersi. Comparve quando Stern si chinò sulla lastra: fumava sigari economici, ricchi di zolfo, e il fiato trasformò l'argento in solfuro, che è nero.\n\nI due credettero di aver confermato l'atomo di Bohr. Oggi sappiamo che l'elettrone esterno dell'argento ha momento angolare orbitale **zero**: le due macchie vengono da altro. Lo spin fu proposto solo nel 1925, da Uhlenbeck e Goudsmit, per spiegare gli spettri.",
+  "sources": [
+   {
+    "title": "Physics Today, la storia di Stern e Gerlach",
+    "url": "https://doi.org/10.1063/1.1650229"
+   },
+   {
+    "title": "Rauch e altri, rotazione dei neutroni, 1975",
+    "url": "https://doi.org/10.1016/0375-9601%2875%2990798-7"
+   },
+   {
+    "title": "Momento magnetico dell'elettrone, 2023",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.130.071801"
+   },
+   {
+    "title": "Nobel per la medicina 2003",
+    "url": "https://www.nobelprize.org/prizes/medicine/2003/press-release/"
+   },
+   {
+    "title": "Nobel per la fisica 2007",
+    "url": "https://www.nobelprize.org/prizes/physics/2007/press-release/"
+   },
+   {
+    "title": "Scanner Iseult a 11,7 T",
+    "url": "https://healthcare-in-europe.com/en/news/11-7-tesla-first-images-world-most-powerful-mri-scanner.html"
+   },
+   {
+    "title": "Osservatorio di Parigi, Andromeda a 21 cm",
+    "url": "https://observatoiredeparis.psl.eu/the-andromeda-galaxy-seen-as-never-at-the-21-cm.html?lang=en"
+   },
+   {
+    "title": "IBM, memorie MRAM",
+    "url": "https://research.ibm.com/publications/advances-in-spin-transfer-torque-mram"
+   }
+  ],
+  "link": "/fondamenti/fisica/spin",
+  "lab": "/fondamenti/fisica/spin"
+ },
+ {
+  "key": "fondamenti/capitolo/spin/1-perche-proprio-due/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:momento-angolare-e-spin",
+  "heading": "Momento angolare e spin: La scoperta, Perché proprio due",
+  "body": "Un momento angolare quantistico $j$ ha $2j+1$ orientazioni. Quelli orbitali sono interi e danno un numero dispari di macchie: 1, 3, 5. Per averne due serve $2j+1=2$, cioè\n\n$$j = \\tfrac12, \\qquad S_z = \\pm\\tfrac\\hbar2$$\n\nNon è un movimento nello spazio. Una sfera grande quanto il limite sperimentale per l'elettrone, sotto $10^{-18}$ m, dovrebbe avere la superficie molto più veloce della luce. Lo spin è una proprietà della particella, come massa e carica, e l'[equazione di Dirac](/dirac/energie) lo contiene senza aggiunte.",
+  "sources": [
+   {
+    "title": "Physics Today, la storia di Stern e Gerlach",
+    "url": "https://doi.org/10.1063/1.1650229"
+   },
+   {
+    "title": "Rauch e altri, rotazione dei neutroni, 1975",
+    "url": "https://doi.org/10.1016/0375-9601%2875%2990798-7"
+   },
+   {
+    "title": "Momento magnetico dell'elettrone, 2023",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.130.071801"
+   },
+   {
+    "title": "Nobel per la medicina 2003",
+    "url": "https://www.nobelprize.org/prizes/medicine/2003/press-release/"
+   },
+   {
+    "title": "Nobel per la fisica 2007",
+    "url": "https://www.nobelprize.org/prizes/physics/2007/press-release/"
+   },
+   {
+    "title": "Scanner Iseult a 11,7 T",
+    "url": "https://healthcare-in-europe.com/en/news/11-7-tesla-first-images-world-most-powerful-mri-scanner.html"
+   },
+   {
+    "title": "Osservatorio di Parigi, Andromeda a 21 cm",
+    "url": "https://observatoiredeparis.psl.eu/the-andromeda-galaxy-seen-as-never-at-the-21-cm.html?lang=en"
+   },
+   {
+    "title": "IBM, memorie MRAM",
+    "url": "https://research.ibm.com/publications/advances-in-spin-transfer-torque-mram"
+   }
+  ],
+  "link": "/fondamenti/fisica/spin",
+  "lab": "/fondamenti/fisica/spin"
+ },
+ {
+  "key": "fondamenti/capitolo/spin/2-le-regole-di-commutazione/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:momento-angolare-e-spin",
+  "heading": "Momento angolare e spin: La matematica, Le regole di commutazione",
+  "body": "Tutto il momento angolare segue da una sola regola:\n\n$$[J_x,J_y]=i\\hbar J_z \\quad\\text{e cicliche}$$\n\nSi definiscono $J_\\pm = J_x\\pm iJ_y$. Da $[J_z,J_\\pm]=\\pm\\hbar J_\\pm$ segue che $J_+$ alza il valore di $J_z$ di $\\hbar$ e $J_-$ lo abbassa. La scala deve finire in alto e in basso, perché $J_z^2$ non può superare $J^2$. Le uniche possibilità sono\n\n$$J^2 = \\hbar^2j(j+1), \\qquad J_z = m\\hbar, \\quad m=-j,\\dots,j, \\qquad j = 0,\\tfrac12,1,\\tfrac32,\\dots$$\n\nI valori **semiinteri** escono dall'algebra. Per il moto orbitale sono esclusi, perché la funzione d'onda deve tornare uguale dopo un giro.",
+  "sources": [
+   {
+    "title": "Physics Today, la storia di Stern e Gerlach",
+    "url": "https://doi.org/10.1063/1.1650229"
+   },
+   {
+    "title": "Rauch e altri, rotazione dei neutroni, 1975",
+    "url": "https://doi.org/10.1016/0375-9601%2875%2990798-7"
+   },
+   {
+    "title": "Momento magnetico dell'elettrone, 2023",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.130.071801"
+   },
+   {
+    "title": "Nobel per la medicina 2003",
+    "url": "https://www.nobelprize.org/prizes/medicine/2003/press-release/"
+   },
+   {
+    "title": "Nobel per la fisica 2007",
+    "url": "https://www.nobelprize.org/prizes/physics/2007/press-release/"
+   },
+   {
+    "title": "Scanner Iseult a 11,7 T",
+    "url": "https://healthcare-in-europe.com/en/news/11-7-tesla-first-images-world-most-powerful-mri-scanner.html"
+   },
+   {
+    "title": "Osservatorio di Parigi, Andromeda a 21 cm",
+    "url": "https://observatoiredeparis.psl.eu/the-andromeda-galaxy-seen-as-never-at-the-21-cm.html?lang=en"
+   },
+   {
+    "title": "IBM, memorie MRAM",
+    "url": "https://research.ibm.com/publications/advances-in-spin-transfer-torque-mram"
+   }
+  ],
+  "link": "/fondamenti/fisica/spin?par=2",
+  "lab": "/fondamenti/fisica/spin?par=2"
+ },
+ {
+  "key": "fondamenti/capitolo/spin/2-le-matrici-di-pauli/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:momento-angolare-e-spin",
+  "heading": "Momento angolare e spin: La matematica, Le matrici di Pauli",
+  "body": "Per $j=\\tfrac12$ bastano due stati e tre matrici, $\\mathbf S = \\tfrac\\hbar2\\boldsymbol\\sigma$:\n\n$$\\sigma_x = \\begin{pmatrix}0&1\\\\1&0\\end{pmatrix}, \\quad \\sigma_y = \\begin{pmatrix}0&-i\\\\i&0\\end{pmatrix}, \\quad \\sigma_z = \\begin{pmatrix}1&0\\\\0&-1\\end{pmatrix}$$\n\nIl quadrato di ciascuna è 1, e due diverse anticommutano. Lo stato che punta nella direzione di angoli $\\theta$ e $\\varphi$ è\n\n$$|\\mathbf n\\rangle = \\cos\\tfrac\\theta2\\,|{\\uparrow}\\rangle + e^{i\\varphi}\\sin\\tfrac\\theta2\\,|{\\downarrow}\\rangle$$\n\nÈ lo stesso oggetto che nei computer quantistici si chiama [qubit](/notazione).",
+  "sources": [
+   {
+    "title": "Physics Today, la storia di Stern e Gerlach",
+    "url": "https://doi.org/10.1063/1.1650229"
+   },
+   {
+    "title": "Rauch e altri, rotazione dei neutroni, 1975",
+    "url": "https://doi.org/10.1016/0375-9601%2875%2990798-7"
+   },
+   {
+    "title": "Momento magnetico dell'elettrone, 2023",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.130.071801"
+   },
+   {
+    "title": "Nobel per la medicina 2003",
+    "url": "https://www.nobelprize.org/prizes/medicine/2003/press-release/"
+   },
+   {
+    "title": "Nobel per la fisica 2007",
+    "url": "https://www.nobelprize.org/prizes/physics/2007/press-release/"
+   },
+   {
+    "title": "Scanner Iseult a 11,7 T",
+    "url": "https://healthcare-in-europe.com/en/news/11-7-tesla-first-images-world-most-powerful-mri-scanner.html"
+   },
+   {
+    "title": "Osservatorio di Parigi, Andromeda a 21 cm",
+    "url": "https://observatoiredeparis.psl.eu/the-andromeda-galaxy-seen-as-never-at-the-21-cm.html?lang=en"
+   },
+   {
+    "title": "IBM, memorie MRAM",
+    "url": "https://research.ibm.com/publications/advances-in-spin-transfer-torque-mram"
+   }
+  ],
+  "link": "/fondamenti/fisica/spin?par=2",
+  "lab": "/fondamenti/fisica/spin?par=2"
+ },
+ {
+  "key": "fondamenti/capitolo/spin/2-misure-in-fila/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:momento-angolare-e-spin",
+  "heading": "Momento angolare e spin: La matematica, Misure in fila",
+  "body": "Un atomo esce «su» da un magnete. Entra in un secondo, inclinato di $\\theta$. La probabilità che esca ancora «su» è\n\n$$P = |\\langle\\mathbf n|{\\uparrow}\\rangle|^2 = \\cos^2\\tfrac\\theta2$$\n\nA 90° fa ½: chi è definito lungo $z$ è del tutto indefinito lungo $x$. Le conseguenze si vedono con tre magneti.\n\n**La prova decisiva.** Metti il secondo magnete a 90° e fai passare solo un ramo: dal terzo escono di nuovo tutti e due i risultati. Riunisci i rami: tornano tutti «su». Non è il magnete a cambiare lo stato, ma il fatto che una strada sia stata **selezionata**.",
+  "sources": [
+   {
+    "title": "Physics Today, la storia di Stern e Gerlach",
+    "url": "https://doi.org/10.1063/1.1650229"
+   },
+   {
+    "title": "Rauch e altri, rotazione dei neutroni, 1975",
+    "url": "https://doi.org/10.1016/0375-9601%2875%2990798-7"
+   },
+   {
+    "title": "Momento magnetico dell'elettrone, 2023",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.130.071801"
+   },
+   {
+    "title": "Nobel per la medicina 2003",
+    "url": "https://www.nobelprize.org/prizes/medicine/2003/press-release/"
+   },
+   {
+    "title": "Nobel per la fisica 2007",
+    "url": "https://www.nobelprize.org/prizes/physics/2007/press-release/"
+   },
+   {
+    "title": "Scanner Iseult a 11,7 T",
+    "url": "https://healthcare-in-europe.com/en/news/11-7-tesla-first-images-world-most-powerful-mri-scanner.html"
+   },
+   {
+    "title": "Osservatorio di Parigi, Andromeda a 21 cm",
+    "url": "https://observatoiredeparis.psl.eu/the-andromeda-galaxy-seen-as-never-at-the-21-cm.html?lang=en"
+   },
+   {
+    "title": "IBM, memorie MRAM",
+    "url": "https://research.ibm.com/publications/advances-in-spin-transfer-torque-mram"
+   }
+  ],
+  "link": "/fondamenti/fisica/spin?par=2",
+  "lab": "/fondamenti/fisica/spin?par=2"
+ },
+ {
+  "key": "fondamenti/capitolo/spin/3-la-rotazione-di-uno-spin/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:momento-angolare-e-spin",
+  "heading": "Momento angolare e spin: Due giri per tornare, La rotazione di uno spin",
+  "body": "Ruotare uno spin attorno a $\\mathbf n$ di un angolo $\\alpha$ significa applicare\n\n$$U = e^{-i\\alpha\\,\\mathbf n\\cdot\\boldsymbol\\sigma/2} = \\cos\\tfrac\\alpha2 - i\\,\\mathbf n\\cdot\\boldsymbol\\sigma\\,\\sin\\tfrac\\alpha2$$\n\nCon $\\alpha = 360°$ si ottiene $U=-1$: lo stato **cambia segno**. Servono 720° per tornare al punto di partenza.\n\nUn segno globale non si misura. Se però si ruota solo una delle due strade di un interferometro, quel segno trasforma le creste in valli.",
+  "sources": [
+   {
+    "title": "Physics Today, la storia di Stern e Gerlach",
+    "url": "https://doi.org/10.1063/1.1650229"
+   },
+   {
+    "title": "Rauch e altri, rotazione dei neutroni, 1975",
+    "url": "https://doi.org/10.1016/0375-9601%2875%2990798-7"
+   },
+   {
+    "title": "Momento magnetico dell'elettrone, 2023",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.130.071801"
+   },
+   {
+    "title": "Nobel per la medicina 2003",
+    "url": "https://www.nobelprize.org/prizes/medicine/2003/press-release/"
+   },
+   {
+    "title": "Nobel per la fisica 2007",
+    "url": "https://www.nobelprize.org/prizes/physics/2007/press-release/"
+   },
+   {
+    "title": "Scanner Iseult a 11,7 T",
+    "url": "https://healthcare-in-europe.com/en/news/11-7-tesla-first-images-world-most-powerful-mri-scanner.html"
+   },
+   {
+    "title": "Osservatorio di Parigi, Andromeda a 21 cm",
+    "url": "https://observatoiredeparis.psl.eu/the-andromeda-galaxy-seen-as-never-at-the-21-cm.html?lang=en"
+   },
+   {
+    "title": "IBM, memorie MRAM",
+    "url": "https://research.ibm.com/publications/advances-in-spin-transfer-torque-mram"
+   }
+  ],
+  "link": "/fondamenti/fisica/spin?par=3",
+  "lab": "/fondamenti/fisica/spin?par=3"
+ },
+ {
+  "key": "fondamenti/capitolo/spin/3-l-esperimento-con-i-neutroni/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:momento-angolare-e-spin",
+  "heading": "Momento angolare e spin: Due giri per tornare, L’esperimento con i neutroni",
+  "body": "Nel 1975 due gruppi lo osservarono. Un cristallo di silicio divide in due un fascio di neutroni, un campo magnetico fa ruotare lo spin su una sola strada, poi i fasci si ricongiungono.\n\nFigura. Dopo un giro completo l’interferenza è rovesciata; torna uguale solo dopo due. Contrasto ideale: negli esperimenti è minore.\n\n**Provalo con una cintura.** Blocca un capo di una cintura e gira l'altro di 360°: la torsione non si toglie senza ruotare i capi. Girala di 720°: basta passare un capo attorno al resto e la cintura torna piatta. Lo spazio delle rotazioni ha la stessa proprietà.",
+  "sources": [
+   {
+    "title": "Physics Today, la storia di Stern e Gerlach",
+    "url": "https://doi.org/10.1063/1.1650229"
+   },
+   {
+    "title": "Rauch e altri, rotazione dei neutroni, 1975",
+    "url": "https://doi.org/10.1016/0375-9601%2875%2990798-7"
+   },
+   {
+    "title": "Momento magnetico dell'elettrone, 2023",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.130.071801"
+   },
+   {
+    "title": "Nobel per la medicina 2003",
+    "url": "https://www.nobelprize.org/prizes/medicine/2003/press-release/"
+   },
+   {
+    "title": "Nobel per la fisica 2007",
+    "url": "https://www.nobelprize.org/prizes/physics/2007/press-release/"
+   },
+   {
+    "title": "Scanner Iseult a 11,7 T",
+    "url": "https://healthcare-in-europe.com/en/news/11-7-tesla-first-images-world-most-powerful-mri-scanner.html"
+   },
+   {
+    "title": "Osservatorio di Parigi, Andromeda a 21 cm",
+    "url": "https://observatoiredeparis.psl.eu/the-andromeda-galaxy-seen-as-never-at-the-21-cm.html?lang=en"
+   },
+   {
+    "title": "IBM, memorie MRAM",
+    "url": "https://research.ibm.com/publications/advances-in-spin-transfer-torque-mram"
+   }
+  ],
+  "link": "/fondamenti/fisica/spin?par=3",
+  "lab": "/fondamenti/fisica/spin?par=3"
+ },
+ {
+  "key": "fondamenti/capitolo/spin/4-il-fattore-g/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:momento-angolare-e-spin",
+  "heading": "Momento angolare e spin: Spin e magnetismo, Il fattore g",
+  "body": "Lo spin rende la particella un piccolo magnete:\n\n$$\\boldsymbol\\mu = -g\\,\\frac{e}{2m}\\,\\mathbf S, \\qquad \\mu_B = \\frac{e\\hbar}{2m} = 5{,}788\\cdot10^{-5}\\ \\text{eV/T}$$\n\nUna carica che gira avrebbe $g=1$. L'equazione di Dirac dà $g=2$. L'elettrodinamica quantistica aggiunge una piccola correzione, che inizia con $\\alpha/2\\pi$. Il valore misurato nel 2023 è\n\n$$\\frac g2 = 1{,}001\\,159\\,652\\,180\\,59(13)$$\n\ncon un'incertezza di 0,13 parti su mille miliardi. È uno dei confronti più severi tra teoria ed esperimento.",
+  "sources": [
+   {
+    "title": "Physics Today, la storia di Stern e Gerlach",
+    "url": "https://doi.org/10.1063/1.1650229"
+   },
+   {
+    "title": "Rauch e altri, rotazione dei neutroni, 1975",
+    "url": "https://doi.org/10.1016/0375-9601%2875%2990798-7"
+   },
+   {
+    "title": "Momento magnetico dell'elettrone, 2023",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.130.071801"
+   },
+   {
+    "title": "Nobel per la medicina 2003",
+    "url": "https://www.nobelprize.org/prizes/medicine/2003/press-release/"
+   },
+   {
+    "title": "Nobel per la fisica 2007",
+    "url": "https://www.nobelprize.org/prizes/physics/2007/press-release/"
+   },
+   {
+    "title": "Scanner Iseult a 11,7 T",
+    "url": "https://healthcare-in-europe.com/en/news/11-7-tesla-first-images-world-most-powerful-mri-scanner.html"
+   },
+   {
+    "title": "Osservatorio di Parigi, Andromeda a 21 cm",
+    "url": "https://observatoiredeparis.psl.eu/the-andromeda-galaxy-seen-as-never-at-the-21-cm.html?lang=en"
+   },
+   {
+    "title": "IBM, memorie MRAM",
+    "url": "https://research.ibm.com/publications/advances-in-spin-transfer-torque-mram"
+   }
+  ],
+  "link": "/fondamenti/fisica/spin?par=4",
+  "lab": "/fondamenti/fisica/spin?par=4"
+ },
+ {
+  "key": "fondamenti/capitolo/spin/4-due-livelli-in-un-campo/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:momento-angolare-e-spin",
+  "heading": "Momento angolare e spin: Spin e magnetismo, Due livelli in un campo",
+  "body": "In un campo $B$ i due stati di uno spin ½ si separano di $\\Delta E = 2\\mu B$. Per il protone, a 3 tesla, sono 0,53 milionesimi di elettronvolt: cinquantamila volte meno dell'agitazione termica del corpo.\n\nFigura. Separazione dei due stati di un protone. Il più basso è lungo il campo.\n\nPer questo a 37 °C i due stati sono quasi ugualmente popolati: c'è uno squilibrio di circa **dieci protoni su un milione**. La risonanza magnetica vive di quella differenza, resa visibile dal numero enorme di protoni nell'acqua.",
+  "sources": [
+   {
+    "title": "Physics Today, la storia di Stern e Gerlach",
+    "url": "https://doi.org/10.1063/1.1650229"
+   },
+   {
+    "title": "Rauch e altri, rotazione dei neutroni, 1975",
+    "url": "https://doi.org/10.1016/0375-9601%2875%2990798-7"
+   },
+   {
+    "title": "Momento magnetico dell'elettrone, 2023",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.130.071801"
+   },
+   {
+    "title": "Nobel per la medicina 2003",
+    "url": "https://www.nobelprize.org/prizes/medicine/2003/press-release/"
+   },
+   {
+    "title": "Nobel per la fisica 2007",
+    "url": "https://www.nobelprize.org/prizes/physics/2007/press-release/"
+   },
+   {
+    "title": "Scanner Iseult a 11,7 T",
+    "url": "https://healthcare-in-europe.com/en/news/11-7-tesla-first-images-world-most-powerful-mri-scanner.html"
+   },
+   {
+    "title": "Osservatorio di Parigi, Andromeda a 21 cm",
+    "url": "https://observatoiredeparis.psl.eu/the-andromeda-galaxy-seen-as-never-at-the-21-cm.html?lang=en"
+   },
+   {
+    "title": "IBM, memorie MRAM",
+    "url": "https://research.ibm.com/publications/advances-in-spin-transfer-torque-mram"
+   }
+  ],
+  "link": "/fondamenti/fisica/spin?par=4",
+  "lab": "/fondamenti/fisica/spin?par=4"
+ },
+ {
+  "key": "fondamenti/capitolo/spin/4-la-precessione/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:momento-angolare-e-spin",
+  "heading": "Momento angolare e spin: Spin e magnetismo, La precessione",
+  "body": "Dall'equazione di Schrödinger con $H = -\\gamma\\,\\mathbf S\\cdot\\mathbf B$, il valore medio dello spin segue\n\n$$\\frac{d\\langle\\mathbf S\\rangle}{dt} = \\gamma\\,\\langle\\mathbf S\\rangle\\times\\mathbf B$$\n\nÈ l'equazione di una trottola: la freccia ruota attorno al campo con la **frequenza di Larmor** $\\nu_L = \\gamma B/2\\pi$. Per il protone sono 42,58 MHz per tesla: onde radio.",
+  "sources": [
+   {
+    "title": "Physics Today, la storia di Stern e Gerlach",
+    "url": "https://doi.org/10.1063/1.1650229"
+   },
+   {
+    "title": "Rauch e altri, rotazione dei neutroni, 1975",
+    "url": "https://doi.org/10.1016/0375-9601%2875%2990798-7"
+   },
+   {
+    "title": "Momento magnetico dell'elettrone, 2023",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.130.071801"
+   },
+   {
+    "title": "Nobel per la medicina 2003",
+    "url": "https://www.nobelprize.org/prizes/medicine/2003/press-release/"
+   },
+   {
+    "title": "Nobel per la fisica 2007",
+    "url": "https://www.nobelprize.org/prizes/physics/2007/press-release/"
+   },
+   {
+    "title": "Scanner Iseult a 11,7 T",
+    "url": "https://healthcare-in-europe.com/en/news/11-7-tesla-first-images-world-most-powerful-mri-scanner.html"
+   },
+   {
+    "title": "Osservatorio di Parigi, Andromeda a 21 cm",
+    "url": "https://observatoiredeparis.psl.eu/the-andromeda-galaxy-seen-as-never-at-the-21-cm.html?lang=en"
+   },
+   {
+    "title": "IBM, memorie MRAM",
+    "url": "https://research.ibm.com/publications/advances-in-spin-transfer-torque-mram"
+   }
+  ],
+  "link": "/fondamenti/fisica/spin?par=4",
+  "lab": "/fondamenti/fisica/spin?par=4"
+ },
+ {
+  "key": "fondamenti/capitolo/spin/4-la-risonanza/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:momento-angolare-e-spin",
+  "heading": "Momento angolare e spin: Spin e magnetismo, La risonanza",
+  "body": "Per ribaltare lo spin si aggiunge un campo debole che oscilla. Se la frequenza è quella di Larmor, le piccole spinte arrivano sempre al momento giusto e si sommano. La formula di Rabi, con $\\Omega$ intensità dell'impulso e $\\delta$ distanza dalla risonanza, entrambe in hertz:\n\n$$P(t) = \\frac{\\Omega^2}{\\Omega^2+\\delta^2}\\,\\sin^2\\!\\left(\\pi\\sqrt{\\Omega^2+\\delta^2}\\;t\\right)$$\n\nLa durata decide l'angolo: un impulso «da 90°» porta la freccia sull'equatore, uno «da 180°» la capovolge. La stessa operazione fa funzionare la risonanza magnetica, gli orologi atomici e le [porte di un computer quantistico](/computer/circuiti).",
+  "sources": [
+   {
+    "title": "Physics Today, la storia di Stern e Gerlach",
+    "url": "https://doi.org/10.1063/1.1650229"
+   },
+   {
+    "title": "Rauch e altri, rotazione dei neutroni, 1975",
+    "url": "https://doi.org/10.1016/0375-9601%2875%2990798-7"
+   },
+   {
+    "title": "Momento magnetico dell'elettrone, 2023",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.130.071801"
+   },
+   {
+    "title": "Nobel per la medicina 2003",
+    "url": "https://www.nobelprize.org/prizes/medicine/2003/press-release/"
+   },
+   {
+    "title": "Nobel per la fisica 2007",
+    "url": "https://www.nobelprize.org/prizes/physics/2007/press-release/"
+   },
+   {
+    "title": "Scanner Iseult a 11,7 T",
+    "url": "https://healthcare-in-europe.com/en/news/11-7-tesla-first-images-world-most-powerful-mri-scanner.html"
+   },
+   {
+    "title": "Osservatorio di Parigi, Andromeda a 21 cm",
+    "url": "https://observatoiredeparis.psl.eu/the-andromeda-galaxy-seen-as-never-at-the-21-cm.html?lang=en"
+   },
+   {
+    "title": "IBM, memorie MRAM",
+    "url": "https://research.ibm.com/publications/advances-in-spin-transfer-torque-mram"
+   }
+  ],
+  "link": "/fondamenti/fisica/spin?par=4",
+  "lab": "/fondamenti/fisica/spin?par=4"
+ },
+ {
+  "key": "fondamenti/capitolo/spin/5-singoletto-e-tripletto/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:momento-angolare-e-spin",
+  "heading": "Momento angolare e spin: Più spin insieme, Singoletto e tripletto",
+  "body": "Due spin ½ danno quattro stati. Raggruppati per spin totale sono tre con $S=1$ e uno con $S=0$:\n\n$$|{\\uparrow\\uparrow}\\rangle,\\quad \\tfrac{1}{\\sqrt2}\\big(|{\\uparrow\\downarrow}\\rangle+|{\\downarrow\\uparrow}\\rangle\\big),\\quad |{\\downarrow\\downarrow}\\rangle \\qquad\\text{e}\\qquad \\tfrac{1}{\\sqrt2}\\big(|{\\uparrow\\downarrow}\\rangle-|{\\downarrow\\uparrow}\\rangle\\big)$$\n\nL'ultimo, il **singoletto**, è uno [stato di Bell](/entanglement/correlazioni): lo spin totale è esattamente zero, quello di ciascun elettrone è del tutto indefinito.\n\nGli elettroni devono avere uno stato totale antisimmetrico. Il singoletto lo è già nello spin, quindi nello spazio i due possono sovrapporsi: è la coppia che forma il [legame chimico](/fondamenti/chimica/legame).",
+  "sources": [
+   {
+    "title": "Physics Today, la storia di Stern e Gerlach",
+    "url": "https://doi.org/10.1063/1.1650229"
+   },
+   {
+    "title": "Rauch e altri, rotazione dei neutroni, 1975",
+    "url": "https://doi.org/10.1016/0375-9601%2875%2990798-7"
+   },
+   {
+    "title": "Momento magnetico dell'elettrone, 2023",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.130.071801"
+   },
+   {
+    "title": "Nobel per la medicina 2003",
+    "url": "https://www.nobelprize.org/prizes/medicine/2003/press-release/"
+   },
+   {
+    "title": "Nobel per la fisica 2007",
+    "url": "https://www.nobelprize.org/prizes/physics/2007/press-release/"
+   },
+   {
+    "title": "Scanner Iseult a 11,7 T",
+    "url": "https://healthcare-in-europe.com/en/news/11-7-tesla-first-images-world-most-powerful-mri-scanner.html"
+   },
+   {
+    "title": "Osservatorio di Parigi, Andromeda a 21 cm",
+    "url": "https://observatoiredeparis.psl.eu/the-andromeda-galaxy-seen-as-never-at-the-21-cm.html?lang=en"
+   },
+   {
+    "title": "IBM, memorie MRAM",
+    "url": "https://research.ibm.com/publications/advances-in-spin-transfer-torque-mram"
+   }
+  ],
+  "link": "/fondamenti/fisica/spin?par=5",
+  "lab": "/fondamenti/fisica/spin?par=5"
+ },
+ {
+  "key": "fondamenti/capitolo/spin/5-la-riga-a-21-centimetri/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:momento-angolare-e-spin",
+  "heading": "Momento angolare e spin: Più spin insieme, La riga a 21 centimetri",
+  "body": "Nell'idrogeno anche il protone ha spin ½. Gli stati con spin paralleli e opposti differiscono di 5,9 milionesimi di elettronvolt. Il passaggio emette onde radio a 1420 MHz, lunghe **21 cm**.\n\nUn atomo isolato impiega in media circa dieci milioni di anni. Le nubi di idrogeno però sono immense, e quella riga attraversa la polvere che ferma la luce visibile. Così si è disegnata la struttura delle galassie.",
+  "sources": [
+   {
+    "title": "Physics Today, la storia di Stern e Gerlach",
+    "url": "https://doi.org/10.1063/1.1650229"
+   },
+   {
+    "title": "Rauch e altri, rotazione dei neutroni, 1975",
+    "url": "https://doi.org/10.1016/0375-9601%2875%2990798-7"
+   },
+   {
+    "title": "Momento magnetico dell'elettrone, 2023",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.130.071801"
+   },
+   {
+    "title": "Nobel per la medicina 2003",
+    "url": "https://www.nobelprize.org/prizes/medicine/2003/press-release/"
+   },
+   {
+    "title": "Nobel per la fisica 2007",
+    "url": "https://www.nobelprize.org/prizes/physics/2007/press-release/"
+   },
+   {
+    "title": "Scanner Iseult a 11,7 T",
+    "url": "https://healthcare-in-europe.com/en/news/11-7-tesla-first-images-world-most-powerful-mri-scanner.html"
+   },
+   {
+    "title": "Osservatorio di Parigi, Andromeda a 21 cm",
+    "url": "https://observatoiredeparis.psl.eu/the-andromeda-galaxy-seen-as-never-at-the-21-cm.html?lang=en"
+   },
+   {
+    "title": "IBM, memorie MRAM",
+    "url": "https://research.ibm.com/publications/advances-in-spin-transfer-torque-mram"
+   }
+  ],
+  "link": "/fondamenti/fisica/spin?par=5",
+  "lab": "/fondamenti/fisica/spin?par=5"
+ },
+ {
+  "key": "fondamenti/capitolo/spin/6-oggi/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:momento-angolare-e-spin",
+  "heading": "Momento angolare e spin: Oggi",
+  "body": "Figura. Sezione della testa ottenuta con la risonanza magnetica: si vedono i protoni dell’acqua e dei grassi.\n\n**Risonanza magnetica.** Un campo che varia da punto a punto dà a ogni posizione la sua frequenza, e da lì si ricostruisce l'immagine. Lo scanner Iseult in Francia usa 11,7 tesla: in quattro minuti distingue dettagli di 0,2 mm. Il Nobel per la medicina arrivò nel 2003.\n\n**Dischi e sensori.** Strati magnetici sottilissimi fanno passare meglio gli elettroni con uno spin che con l'altro. La magnetoresistenza gigante, scoperta nel 1988, ha reso possibili i dischi capienti. Fert e Grünberg ebbero il Nobel nel 2007.\n\n**Memorie MRAM.** Il bit è l'orientamento di uno strato magnetico, letto con una corrente di [tunnel](/schrodinger/tunnel) e scritto con elettroni di spin allineato. Conserva i dati senza alimentazione.\n\n**Il secondo.** Dal 1967 è definito dal ribaltamento dello spin nel cesio 133: 9 192 631 770 oscillazioni.\n\n**Qubit di spin.** Un elettrone in una trappola di silicio, o un difetto nel diamante, è un qubit naturale. Il secondo funziona anche a temperatura ambiente come sensore di campi magnetici.",
+  "sources": [
+   {
+    "title": "Physics Today, la storia di Stern e Gerlach",
+    "url": "https://doi.org/10.1063/1.1650229"
+   },
+   {
+    "title": "Rauch e altri, rotazione dei neutroni, 1975",
+    "url": "https://doi.org/10.1016/0375-9601%2875%2990798-7"
+   },
+   {
+    "title": "Momento magnetico dell'elettrone, 2023",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.130.071801"
+   },
+   {
+    "title": "Nobel per la medicina 2003",
+    "url": "https://www.nobelprize.org/prizes/medicine/2003/press-release/"
+   },
+   {
+    "title": "Nobel per la fisica 2007",
+    "url": "https://www.nobelprize.org/prizes/physics/2007/press-release/"
+   },
+   {
+    "title": "Scanner Iseult a 11,7 T",
+    "url": "https://healthcare-in-europe.com/en/news/11-7-tesla-first-images-world-most-powerful-mri-scanner.html"
+   },
+   {
+    "title": "Osservatorio di Parigi, Andromeda a 21 cm",
+    "url": "https://observatoiredeparis.psl.eu/the-andromeda-galaxy-seen-as-never-at-the-21-cm.html?lang=en"
+   },
+   {
+    "title": "IBM, memorie MRAM",
+    "url": "https://research.ibm.com/publications/advances-in-spin-transfer-torque-mram"
+   }
+  ],
+  "link": "/fondamenti/fisica/spin?par=6",
+  "lab": "/fondamenti/fisica/spin?par=6"
+ },
+ {
+  "key": "fondamenti/capitolo/spin/7-equivoci/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:momento-angolare-e-spin",
+  "heading": "Momento angolare e spin: Equivoci",
+  "body": "- L’elettrone gira su sé stesso; In realtà: Non ha una superficie che ruota: è una proprietà interna\n- Lo spin punta su o giù; In realtà: Può puntare ovunque: sono i risultati di una misura a essere due\n- Stern e Gerlach cercavano lo spin; In realtà: Cercavano la quantizzazione delle orbite di Bohr\n- La risonanza magnetica usa radiazioni ionizzanti; In realtà: Usa onde radio: un fotone ha circa un centomiliardesimo dell’energia di un raggio X\n- Spin opposti si attirano; In realtà: Il legame viene dalla forma dell’onda nello spazio, che il singoletto permette",
+  "sources": [
+   {
+    "title": "Physics Today, la storia di Stern e Gerlach",
+    "url": "https://doi.org/10.1063/1.1650229"
+   },
+   {
+    "title": "Rauch e altri, rotazione dei neutroni, 1975",
+    "url": "https://doi.org/10.1016/0375-9601%2875%2990798-7"
+   },
+   {
+    "title": "Momento magnetico dell'elettrone, 2023",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.130.071801"
+   },
+   {
+    "title": "Nobel per la medicina 2003",
+    "url": "https://www.nobelprize.org/prizes/medicine/2003/press-release/"
+   },
+   {
+    "title": "Nobel per la fisica 2007",
+    "url": "https://www.nobelprize.org/prizes/physics/2007/press-release/"
+   },
+   {
+    "title": "Scanner Iseult a 11,7 T",
+    "url": "https://healthcare-in-europe.com/en/news/11-7-tesla-first-images-world-most-powerful-mri-scanner.html"
+   },
+   {
+    "title": "Osservatorio di Parigi, Andromeda a 21 cm",
+    "url": "https://observatoiredeparis.psl.eu/the-andromeda-galaxy-seen-as-never-at-the-21-cm.html?lang=en"
+   },
+   {
+    "title": "IBM, memorie MRAM",
+    "url": "https://research.ibm.com/publications/advances-in-spin-transfer-torque-mram"
+   }
+  ],
+  "link": "/fondamenti/fisica/spin?par=7",
+  "lab": "/fondamenti/fisica/spin?par=7"
+ },
+ {
+  "key": "fondamenti/capitolo/spin/8-esercizi/esercizio-1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:momento-angolare-e-spin",
+  "heading": "Momento angolare e spin, esercizio svolto 1",
+  "body": "Un atomo esce «su» da un magnete verticale. Quale probabilità ha di uscire «su» da uno inclinato di 60°?\n\nSoluzione. $\\cos^2 30° = 0{,}75$.",
+  "sources": [
+   {
+    "title": "Physics Today, la storia di Stern e Gerlach",
+    "url": "https://doi.org/10.1063/1.1650229"
+   },
+   {
+    "title": "Rauch e altri, rotazione dei neutroni, 1975",
+    "url": "https://doi.org/10.1016/0375-9601%2875%2990798-7"
+   },
+   {
+    "title": "Momento magnetico dell'elettrone, 2023",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.130.071801"
+   },
+   {
+    "title": "Nobel per la medicina 2003",
+    "url": "https://www.nobelprize.org/prizes/medicine/2003/press-release/"
+   },
+   {
+    "title": "Nobel per la fisica 2007",
+    "url": "https://www.nobelprize.org/prizes/physics/2007/press-release/"
+   },
+   {
+    "title": "Scanner Iseult a 11,7 T",
+    "url": "https://healthcare-in-europe.com/en/news/11-7-tesla-first-images-world-most-powerful-mri-scanner.html"
+   },
+   {
+    "title": "Osservatorio di Parigi, Andromeda a 21 cm",
+    "url": "https://observatoiredeparis.psl.eu/the-andromeda-galaxy-seen-as-never-at-the-21-cm.html?lang=en"
+   },
+   {
+    "title": "IBM, memorie MRAM",
+    "url": "https://research.ibm.com/publications/advances-in-spin-transfer-torque-mram"
+   }
+  ],
+  "link": "/fondamenti/fisica/spin?par=8",
+  "lab": "/fondamenti/fisica/spin?par=8"
+ },
+ {
+  "key": "fondamenti/capitolo/spin/8-esercizi/esercizio-2",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:momento-angolare-e-spin",
+  "heading": "Momento angolare e spin, esercizio svolto 2",
+  "body": "A quale frequenza risuonano i protoni a 1,5 T e a 3 T?\n\nSoluzione. $42{,}58\\cdot1{,}5 = 63{,}9$ MHz e $127{,}7$ MHz. La seconda è appena sopra la banda della radio FM.",
+  "sources": [
+   {
+    "title": "Physics Today, la storia di Stern e Gerlach",
+    "url": "https://doi.org/10.1063/1.1650229"
+   },
+   {
+    "title": "Rauch e altri, rotazione dei neutroni, 1975",
+    "url": "https://doi.org/10.1016/0375-9601%2875%2990798-7"
+   },
+   {
+    "title": "Momento magnetico dell'elettrone, 2023",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.130.071801"
+   },
+   {
+    "title": "Nobel per la medicina 2003",
+    "url": "https://www.nobelprize.org/prizes/medicine/2003/press-release/"
+   },
+   {
+    "title": "Nobel per la fisica 2007",
+    "url": "https://www.nobelprize.org/prizes/physics/2007/press-release/"
+   },
+   {
+    "title": "Scanner Iseult a 11,7 T",
+    "url": "https://healthcare-in-europe.com/en/news/11-7-tesla-first-images-world-most-powerful-mri-scanner.html"
+   },
+   {
+    "title": "Osservatorio di Parigi, Andromeda a 21 cm",
+    "url": "https://observatoiredeparis.psl.eu/the-andromeda-galaxy-seen-as-never-at-the-21-cm.html?lang=en"
+   },
+   {
+    "title": "IBM, memorie MRAM",
+    "url": "https://research.ibm.com/publications/advances-in-spin-transfer-torque-mram"
+   }
+  ],
+  "link": "/fondamenti/fisica/spin?par=8",
+  "lab": "/fondamenti/fisica/spin?par=8"
+ },
+ {
+  "key": "fondamenti/capitolo/spin/8-esercizi/esercizio-3",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:momento-angolare-e-spin",
+  "heading": "Momento angolare e spin, esercizio svolto 3",
+  "body": "Nell'esperimento di Stern e Gerlach gli atomi d'argento, $m = 1{,}79\\cdot10^{-25}$ kg, vanno a 550 m/s in un magnete lungo 3,5 cm con gradiente di 1000 T/m. Di quanto sono deviati all'uscita?\n\nSoluzione. $F = \\mu_B\\cdot1000 = 9{,}27\\cdot10^{-21}$ N, quindi $a = 5{,}2\\cdot10^4$ m/s². Il tempo è $6{,}4\\cdot10^{-5}$ s e $\\tfrac12at^2 \\simeq 0{,}10$ mm. Le due macchie distano circa 0,2 mm: per questo erano difficili da vedere.",
+  "sources": [
+   {
+    "title": "Physics Today, la storia di Stern e Gerlach",
+    "url": "https://doi.org/10.1063/1.1650229"
+   },
+   {
+    "title": "Rauch e altri, rotazione dei neutroni, 1975",
+    "url": "https://doi.org/10.1016/0375-9601%2875%2990798-7"
+   },
+   {
+    "title": "Momento magnetico dell'elettrone, 2023",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.130.071801"
+   },
+   {
+    "title": "Nobel per la medicina 2003",
+    "url": "https://www.nobelprize.org/prizes/medicine/2003/press-release/"
+   },
+   {
+    "title": "Nobel per la fisica 2007",
+    "url": "https://www.nobelprize.org/prizes/physics/2007/press-release/"
+   },
+   {
+    "title": "Scanner Iseult a 11,7 T",
+    "url": "https://healthcare-in-europe.com/en/news/11-7-tesla-first-images-world-most-powerful-mri-scanner.html"
+   },
+   {
+    "title": "Osservatorio di Parigi, Andromeda a 21 cm",
+    "url": "https://observatoiredeparis.psl.eu/the-andromeda-galaxy-seen-as-never-at-the-21-cm.html?lang=en"
+   },
+   {
+    "title": "IBM, memorie MRAM",
+    "url": "https://research.ibm.com/publications/advances-in-spin-transfer-torque-mram"
+   }
+  ],
+  "link": "/fondamenti/fisica/spin?par=8",
+  "lab": "/fondamenti/fisica/spin?par=8"
+ },
+ {
+  "key": "fondamenti/capitolo/spin/8-esercizi/esercizio-4",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:momento-angolare-e-spin",
+  "heading": "Momento angolare e spin, esercizio svolto 4",
+  "body": "Un magnete a 90° lascia passare metà degli atomi. Se invece ne metti $N$ in fila, ciascuno ruotato di $90°/N$ rispetto al precedente, quanti passano? Prova $N=10$.\n\nSoluzione. $P = \\left[\\cos^2(45°/N)\\right]^N$. Per $N=10$: $(\\cos^2 4{,}5°)^{10} \\simeq 0{,}94$. Con molti passi tende a 1: misure frequenti accompagnano lo stato invece di distruggerlo.",
+  "sources": [
+   {
+    "title": "Physics Today, la storia di Stern e Gerlach",
+    "url": "https://doi.org/10.1063/1.1650229"
+   },
+   {
+    "title": "Rauch e altri, rotazione dei neutroni, 1975",
+    "url": "https://doi.org/10.1016/0375-9601%2875%2990798-7"
+   },
+   {
+    "title": "Momento magnetico dell'elettrone, 2023",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.130.071801"
+   },
+   {
+    "title": "Nobel per la medicina 2003",
+    "url": "https://www.nobelprize.org/prizes/medicine/2003/press-release/"
+   },
+   {
+    "title": "Nobel per la fisica 2007",
+    "url": "https://www.nobelprize.org/prizes/physics/2007/press-release/"
+   },
+   {
+    "title": "Scanner Iseult a 11,7 T",
+    "url": "https://healthcare-in-europe.com/en/news/11-7-tesla-first-images-world-most-powerful-mri-scanner.html"
+   },
+   {
+    "title": "Osservatorio di Parigi, Andromeda a 21 cm",
+    "url": "https://observatoiredeparis.psl.eu/the-andromeda-galaxy-seen-as-never-at-the-21-cm.html?lang=en"
+   },
+   {
+    "title": "IBM, memorie MRAM",
+    "url": "https://research.ibm.com/publications/advances-in-spin-transfer-torque-mram"
+   }
+  ],
+  "link": "/fondamenti/fisica/spin?par=8",
+  "lab": "/fondamenti/fisica/spin?par=8"
+ },
+ {
+  "key": "fondamenti/capitolo/spin/8-esercizi/esercizio-5",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:momento-angolare-e-spin",
+  "heading": "Momento angolare e spin, esercizio svolto 5",
+  "body": "Trova gli autovalori di $\\mathbf S_1\\cdot\\mathbf S_2$ per due spin ½.\n\nSoluzione. Da $\\mathbf S^2 = \\mathbf S_1^2+\\mathbf S_2^2+2\\,\\mathbf S_1\\cdot\\mathbf S_2$ segue $\\mathbf S_1\\cdot\\mathbf S_2 = \\tfrac{\\hbar^2}{2}\\left[S(S+1)-\\tfrac32\\right]$. Tripletto: $+\\tfrac{\\hbar^2}{4}$. Singoletto: $-\\tfrac{3\\hbar^2}{4}$. La differenza, moltiplicata per l'accoppiamento, è l'energia della riga a 21 cm.",
+  "sources": [
+   {
+    "title": "Physics Today, la storia di Stern e Gerlach",
+    "url": "https://doi.org/10.1063/1.1650229"
+   },
+   {
+    "title": "Rauch e altri, rotazione dei neutroni, 1975",
+    "url": "https://doi.org/10.1016/0375-9601%2875%2990798-7"
+   },
+   {
+    "title": "Momento magnetico dell'elettrone, 2023",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.130.071801"
+   },
+   {
+    "title": "Nobel per la medicina 2003",
+    "url": "https://www.nobelprize.org/prizes/medicine/2003/press-release/"
+   },
+   {
+    "title": "Nobel per la fisica 2007",
+    "url": "https://www.nobelprize.org/prizes/physics/2007/press-release/"
+   },
+   {
+    "title": "Scanner Iseult a 11,7 T",
+    "url": "https://healthcare-in-europe.com/en/news/11-7-tesla-first-images-world-most-powerful-mri-scanner.html"
+   },
+   {
+    "title": "Osservatorio di Parigi, Andromeda a 21 cm",
+    "url": "https://observatoiredeparis.psl.eu/the-andromeda-galaxy-seen-as-never-at-the-21-cm.html?lang=en"
+   },
+   {
+    "title": "IBM, memorie MRAM",
+    "url": "https://research.ibm.com/publications/advances-in-spin-transfer-torque-mram"
+   }
+  ],
+  "link": "/fondamenti/fisica/spin?par=8",
+  "lab": "/fondamenti/fisica/spin?par=8"
+ },
+ {
+  "key": "fondamenti/capitolo/spin/8-esercizi/esercizio-6",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:momento-angolare-e-spin",
+  "heading": "Momento angolare e spin, esercizio svolto 6",
+  "body": "Dimostra che $(\\mathbf n\\cdot\\boldsymbol\\sigma)^2=1$ e ricava la formula della rotazione.\n\nSoluzione. $(\\mathbf n\\cdot\\boldsymbol\\sigma)^2 = \\sum_{ij}n_in_j\\sigma_i\\sigma_j$. I termini con $i\\neq j$ si cancellano a coppie perché $\\sigma_i\\sigma_j=-\\sigma_j\\sigma_i$; restano $n_x^2+n_y^2+n_z^2=1$. Nella serie di $e^{-i\\alpha\\,\\mathbf n\\cdot\\boldsymbol\\sigma/2}$ le potenze pari danno $\\cos\\tfrac\\alpha2$, le dispari $-i\\,\\mathbf n\\cdot\\boldsymbol\\sigma\\sin\\tfrac\\alpha2$.",
+  "sources": [
+   {
+    "title": "Physics Today, la storia di Stern e Gerlach",
+    "url": "https://doi.org/10.1063/1.1650229"
+   },
+   {
+    "title": "Rauch e altri, rotazione dei neutroni, 1975",
+    "url": "https://doi.org/10.1016/0375-9601%2875%2990798-7"
+   },
+   {
+    "title": "Momento magnetico dell'elettrone, 2023",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevLett.130.071801"
+   },
+   {
+    "title": "Nobel per la medicina 2003",
+    "url": "https://www.nobelprize.org/prizes/medicine/2003/press-release/"
+   },
+   {
+    "title": "Nobel per la fisica 2007",
+    "url": "https://www.nobelprize.org/prizes/physics/2007/press-release/"
+   },
+   {
+    "title": "Scanner Iseult a 11,7 T",
+    "url": "https://healthcare-in-europe.com/en/news/11-7-tesla-first-images-world-most-powerful-mri-scanner.html"
+   },
+   {
+    "title": "Osservatorio di Parigi, Andromeda a 21 cm",
+    "url": "https://observatoiredeparis.psl.eu/the-andromeda-galaxy-seen-as-never-at-the-21-cm.html?lang=en"
+   },
+   {
+    "title": "IBM, memorie MRAM",
+    "url": "https://research.ibm.com/publications/advances-in-spin-transfer-torque-mram"
+   }
+  ],
+  "link": "/fondamenti/fisica/spin?par=8",
+  "lab": "/fondamenti/fisica/spin?par=8"
+ },
+ {
+  "key": "fondamenti/capitolo/legame/1-due-protoni-e-un-elettrone/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:legame-chimico",
+  "heading": "Legame chimico: Il caso più semplice, Due protoni e un elettrone",
+  "body": "I nuclei pesano migliaia di volte più degli elettroni e si muovono molto più lentamente. Si può quindi tenerli fermi a una distanza $R$, risolvere il problema degli elettroni e ripetere per ogni $R$. È l'**approssimazione di Born e Oppenheimer**. Il risultato è una curva $E(R)$: se ha un minimo sotto l'energia degli atomi separati, c'è un legame.\n\nLo ione $\\mathrm{H_2^+}$ è il caso minimo. Quando i protoni sono lontani l'elettrone può stare su A oppure su B, con la stessa energia. Quando si avvicinano, le due onde $\\varphi_A$ e $\\varphi_B$ si sovrappongono e la scelta diventa: sommarle o sottrarle.",
+  "sources": [
+   {
+    "title": "Levine e Head-Gordon, origine del legame covalente, 2020",
+    "url": "https://escholarship.org/uc/item/8mk224b5"
+   },
+   {
+    "title": "LibreTexts, il legame secondo Slater e Ruedenberg",
+    "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Quantum_Tutorials_%28Rioux%29/03%3A_Chemical_Bonding/3.06%3A_The_Covalent_Bond_According_to_Slater_and_Ruedenberg"
+   },
+   {
+    "title": "energia di dissociazione di H₂, 2019",
+    "url": "https://arxiv.org/abs/1902.09471"
+   },
+   {
+    "title": "NIST, dati sperimentali del benzene",
+    "url": "https://cccbdb.nist.gov/exp2x.asp?casno=71432&charge=0"
+   },
+   {
+    "title": "Nobel per la chimica 1998",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1998/press-release/"
+   },
+   {
+    "title": "Science, ordine di legame al microscopio, 2012",
+    "url": "https://doi.org/10.1126/science.1225621"
+   },
+   {
+    "title": "Supercomputing News, premio Gordon Bell 2026",
+    "url": "https://www.supercomputing.news/hpc/gordon-bell-prize-2026-femoco-lineshine"
+   }
+  ],
+  "link": "/fondamenti/chimica/legame",
+  "lab": "/fondamenti/chimica/legame"
+ },
+ {
+  "key": "fondamenti/capitolo/legame/1-la-derivazione/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:legame-chimico",
+  "heading": "Legame chimico: Il caso più semplice, La derivazione",
+  "body": "Si cerca $\\psi = c_A\\varphi_A+c_B\\varphi_B$ e si definiscono tre numeri:\n\n$$\\alpha = \\langle\\varphi_A|\\hat H|\\varphi_A\\rangle, \\quad \\beta = \\langle\\varphi_A|\\hat H|\\varphi_B\\rangle, \\quad S = \\langle\\varphi_A|\\varphi_B\\rangle$$\n\nRendere minima l'energia rispetto a $c_A$ e $c_B$ porta a un sistema che ha soluzione solo se\n\n$$\\begin{vmatrix}\\alpha-E & \\beta-ES\\\\ \\beta-ES & \\alpha-E\\end{vmatrix}=0 \\quad\\Rightarrow\\quad E_\\pm = \\frac{\\alpha\\pm\\beta}{1\\pm S}$$\n\n- $E_+$, onda **sommata**: densità tra i nuclei, energia più bassa. È l'orbitale legante.\n- $E_-$, onda **sottratta**: un nodo a metà strada, energia più alta. È l'antilegante.\n\nIl denominatore ha una conseguenza: l'antilegante sale **più di quanto** il legante scenda. Riempirli entrambi non lascia le cose in pari, respinge. Per questo due atomi di elio non si legano.\n\nNella pagina di [chimica](/fondamenti/chimica) puoi cambiare la distanza e vedere le due curve.",
+  "sources": [
+   {
+    "title": "Levine e Head-Gordon, origine del legame covalente, 2020",
+    "url": "https://escholarship.org/uc/item/8mk224b5"
+   },
+   {
+    "title": "LibreTexts, il legame secondo Slater e Ruedenberg",
+    "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Quantum_Tutorials_%28Rioux%29/03%3A_Chemical_Bonding/3.06%3A_The_Covalent_Bond_According_to_Slater_and_Ruedenberg"
+   },
+   {
+    "title": "energia di dissociazione di H₂, 2019",
+    "url": "https://arxiv.org/abs/1902.09471"
+   },
+   {
+    "title": "NIST, dati sperimentali del benzene",
+    "url": "https://cccbdb.nist.gov/exp2x.asp?casno=71432&charge=0"
+   },
+   {
+    "title": "Nobel per la chimica 1998",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1998/press-release/"
+   },
+   {
+    "title": "Science, ordine di legame al microscopio, 2012",
+    "url": "https://doi.org/10.1126/science.1225621"
+   },
+   {
+    "title": "Supercomputing News, premio Gordon Bell 2026",
+    "url": "https://www.supercomputing.news/hpc/gordon-bell-prize-2026-femoco-lineshine"
+   }
+  ],
+  "link": "/fondamenti/chimica/legame",
+  "lab": "/fondamenti/chimica/legame"
+ },
+ {
+  "key": "fondamenti/capitolo/legame/2-la-spiegazione-che-non-basta/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:legame-chimico",
+  "heading": "Legame chimico: Da dove viene l’energia, La spiegazione che non basta",
+  "body": "Si legge ovunque: «l'elettrone sta tra i nuclei e li attira entrambi». È vero in parte. Il calcolo permette di separare i contributi, e la storia è più interessante.\n\nFigura. Ione H₂⁺ con orbitali che si adattano alla distanza. Variazioni rispetto ad atomo e protone lontani.\n\nAvvicina i protoni partendo da destra.\n\n1. **All'inizio scende l'energia cinetica.** L'elettrone ha più spazio, la sua onda è meno ripida. L'energia potenziale invece sale.\n2. **Vicino all'equilibrio le parti si scambiano.** L'orbitale si contrae attorno ai nuclei: l'energia cinetica risale e quella potenziale crolla.\n\nAll'equilibrio vale il **teorema del viriale**: l'energia cinetica è aumentata esattamente di quanto è scesa quella totale.",
+  "sources": [
+   {
+    "title": "Levine e Head-Gordon, origine del legame covalente, 2020",
+    "url": "https://escholarship.org/uc/item/8mk224b5"
+   },
+   {
+    "title": "LibreTexts, il legame secondo Slater e Ruedenberg",
+    "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Quantum_Tutorials_%28Rioux%29/03%3A_Chemical_Bonding/3.06%3A_The_Covalent_Bond_According_to_Slater_and_Ruedenberg"
+   },
+   {
+    "title": "energia di dissociazione di H₂, 2019",
+    "url": "https://arxiv.org/abs/1902.09471"
+   },
+   {
+    "title": "NIST, dati sperimentali del benzene",
+    "url": "https://cccbdb.nist.gov/exp2x.asp?casno=71432&charge=0"
+   },
+   {
+    "title": "Nobel per la chimica 1998",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1998/press-release/"
+   },
+   {
+    "title": "Science, ordine di legame al microscopio, 2012",
+    "url": "https://doi.org/10.1126/science.1225621"
+   },
+   {
+    "title": "Supercomputing News, premio Gordon Bell 2026",
+    "url": "https://www.supercomputing.news/hpc/gordon-bell-prize-2026-femoco-lineshine"
+   }
+  ],
+  "link": "/fondamenti/chimica/legame?par=2",
+  "lab": "/fondamenti/chimica/legame?par=2"
+ },
+ {
+  "key": "fondamenti/capitolo/legame/2-una-questione-ancora-aperta/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:legame-chimico",
+  "heading": "Legame chimico: Da dove viene l’energia, Una questione ancora aperta",
+  "body": "Ruedenberg mostrò nel 1962 che il motore iniziale è la **delocalizzazione**: l'onda che si estende su due centri. La contrazione viene dopo e ne accresce l'effetto.\n\nVale per ogni legame? Uno studio del 2020 ha trovato che per $\\mathrm{H_2^+}$ e $\\mathrm{H_2}$ l'energia cinetica scende nel primo incontro, ma per legami tra atomi più pesanti può salire, perché gli elettroni interni respingono quelli del legame. Il punto comune resta l'interferenza tra le onde.",
+  "sources": [
+   {
+    "title": "Levine e Head-Gordon, origine del legame covalente, 2020",
+    "url": "https://escholarship.org/uc/item/8mk224b5"
+   },
+   {
+    "title": "LibreTexts, il legame secondo Slater e Ruedenberg",
+    "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Quantum_Tutorials_%28Rioux%29/03%3A_Chemical_Bonding/3.06%3A_The_Covalent_Bond_According_to_Slater_and_Ruedenberg"
+   },
+   {
+    "title": "energia di dissociazione di H₂, 2019",
+    "url": "https://arxiv.org/abs/1902.09471"
+   },
+   {
+    "title": "NIST, dati sperimentali del benzene",
+    "url": "https://cccbdb.nist.gov/exp2x.asp?casno=71432&charge=0"
+   },
+   {
+    "title": "Nobel per la chimica 1998",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1998/press-release/"
+   },
+   {
+    "title": "Science, ordine di legame al microscopio, 2012",
+    "url": "https://doi.org/10.1126/science.1225621"
+   },
+   {
+    "title": "Supercomputing News, premio Gordon Bell 2026",
+    "url": "https://www.supercomputing.news/hpc/gordon-bell-prize-2026-femoco-lineshine"
+   }
+  ],
+  "link": "/fondamenti/chimica/legame?par=2",
+  "lab": "/fondamenti/chimica/legame?par=2"
+ },
+ {
+  "key": "fondamenti/capitolo/legame/3-la-molecola-di-idrogeno/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:legame-chimico",
+  "heading": "Legame chimico: Due elettroni, La molecola di idrogeno",
+  "body": "Due elettroni occupano lo stesso orbitale legante se hanno spin opposti, cioè nello stato di [singoletto](/fondamenti/fisica/spin). La funzione d'onda più semplice è $\\psi = \\sigma(1)\\,\\sigma(2)$. Sviluppandola:\n\n$$\\sigma\\sigma \\propto \\underbrace{\\varphi_A(1)\\varphi_B(2)+\\varphi_B(1)\\varphi_A(2)}_{\\text{un elettrone per atomo}}+\\underbrace{\\varphi_A(1)\\varphi_A(2)+\\varphi_B(1)\\varphi_B(2)}_{\\text{due sullo stesso atomo}}$$\n\nMetà del peso va a stati ionici, $\\mathrm{H^+H^-}$. Vicino all'equilibrio è un difetto tollerabile. Allontanando gli atomi è assurdo: si dovrebbero ottenere due atomi neutri.\n\nHeitler e London, nel 1927, tennero solo la prima parte. La loro descrizione si separa bene ma trascura la condivisione. **La verità sta in una combinazione**, e la differenza tra il modello a orbitali e il risultato esatto si chiama energia di **correlazione**.",
+  "sources": [
+   {
+    "title": "Levine e Head-Gordon, origine del legame covalente, 2020",
+    "url": "https://escholarship.org/uc/item/8mk224b5"
+   },
+   {
+    "title": "LibreTexts, il legame secondo Slater e Ruedenberg",
+    "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Quantum_Tutorials_%28Rioux%29/03%3A_Chemical_Bonding/3.06%3A_The_Covalent_Bond_According_to_Slater_and_Ruedenberg"
+   },
+   {
+    "title": "energia di dissociazione di H₂, 2019",
+    "url": "https://arxiv.org/abs/1902.09471"
+   },
+   {
+    "title": "NIST, dati sperimentali del benzene",
+    "url": "https://cccbdb.nist.gov/exp2x.asp?casno=71432&charge=0"
+   },
+   {
+    "title": "Nobel per la chimica 1998",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1998/press-release/"
+   },
+   {
+    "title": "Science, ordine di legame al microscopio, 2012",
+    "url": "https://doi.org/10.1126/science.1225621"
+   },
+   {
+    "title": "Supercomputing News, premio Gordon Bell 2026",
+    "url": "https://www.supercomputing.news/hpc/gordon-bell-prize-2026-femoco-lineshine"
+   }
+  ],
+  "link": "/fondamenti/chimica/legame?par=3",
+  "lab": "/fondamenti/chimica/legame?par=3"
+ },
+ {
+  "key": "fondamenti/capitolo/legame/3-quanto-e-precisa-la-teoria/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:legame-chimico",
+  "heading": "Legame chimico: Due elettroni, Quanto è precisa la teoria",
+  "body": "Per $\\mathrm{H_2}$ il calcolo si può fare quasi senza approssimazioni, aggiungendo relatività ed elettrodinamica quantistica. Nel 2019 l'energia per separare la molecola è stata misurata e calcolata:\n\n- misura: 35 999,582 834(11) cm⁻¹\n- teoria: 35 999,582 820(26) cm⁻¹\n\nCoincidono entro meno di un miliardesimo. La chimica, qui, è fisica verificata a dieci cifre.",
+  "sources": [
+   {
+    "title": "Levine e Head-Gordon, origine del legame covalente, 2020",
+    "url": "https://escholarship.org/uc/item/8mk224b5"
+   },
+   {
+    "title": "LibreTexts, il legame secondo Slater e Ruedenberg",
+    "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Quantum_Tutorials_%28Rioux%29/03%3A_Chemical_Bonding/3.06%3A_The_Covalent_Bond_According_to_Slater_and_Ruedenberg"
+   },
+   {
+    "title": "energia di dissociazione di H₂, 2019",
+    "url": "https://arxiv.org/abs/1902.09471"
+   },
+   {
+    "title": "NIST, dati sperimentali del benzene",
+    "url": "https://cccbdb.nist.gov/exp2x.asp?casno=71432&charge=0"
+   },
+   {
+    "title": "Nobel per la chimica 1998",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1998/press-release/"
+   },
+   {
+    "title": "Science, ordine di legame al microscopio, 2012",
+    "url": "https://doi.org/10.1126/science.1225621"
+   },
+   {
+    "title": "Supercomputing News, premio Gordon Bell 2026",
+    "url": "https://www.supercomputing.news/hpc/gordon-bell-prize-2026-femoco-lineshine"
+   }
+  ],
+  "link": "/fondamenti/chimica/legame?par=3",
+  "lab": "/fondamenti/chimica/legame?par=3"
+ },
+ {
+  "key": "fondamenti/capitolo/legame/4-dal-covalente-allo-ionico/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:legame-chimico",
+  "heading": "Legame chimico: Atomi diversi, Dal covalente allo ionico",
+  "body": "Se i due atomi non sono uguali, le energie di partenza sono diverse. Trascurando $S$ e chiamando $\\Delta$ la differenza e $\\beta$ l'accoppiamento:\n\n$$E_\\pm = \\bar E \\pm \\sqrt{\\left(\\tfrac\\Delta2\\right)^2+\\beta^2}$$\n\nL'orbitale legante si sposta verso l'atomo con l'energia più bassa, quello più **elettronegativo**. Quanta carica passa dipende solo da un rapporto:\n\n$$q = \\frac{\\Delta/2}{\\sqrt{(\\Delta/2)^2+\\beta^2}}$$\n\nCovalente, polare e ionico **non sono tre tipi di legame**: sono tre zone della stessa curva. Lo stesso modello descrive un qubit, due [buche di potenziale](/schrodinger/livelli) vicine e un atomo nella luce.",
+  "sources": [
+   {
+    "title": "Levine e Head-Gordon, origine del legame covalente, 2020",
+    "url": "https://escholarship.org/uc/item/8mk224b5"
+   },
+   {
+    "title": "LibreTexts, il legame secondo Slater e Ruedenberg",
+    "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Quantum_Tutorials_%28Rioux%29/03%3A_Chemical_Bonding/3.06%3A_The_Covalent_Bond_According_to_Slater_and_Ruedenberg"
+   },
+   {
+    "title": "energia di dissociazione di H₂, 2019",
+    "url": "https://arxiv.org/abs/1902.09471"
+   },
+   {
+    "title": "NIST, dati sperimentali del benzene",
+    "url": "https://cccbdb.nist.gov/exp2x.asp?casno=71432&charge=0"
+   },
+   {
+    "title": "Nobel per la chimica 1998",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1998/press-release/"
+   },
+   {
+    "title": "Science, ordine di legame al microscopio, 2012",
+    "url": "https://doi.org/10.1126/science.1225621"
+   },
+   {
+    "title": "Supercomputing News, premio Gordon Bell 2026",
+    "url": "https://www.supercomputing.news/hpc/gordon-bell-prize-2026-femoco-lineshine"
+   }
+  ],
+  "link": "/fondamenti/chimica/legame?par=4",
+  "lab": "/fondamenti/chimica/legame?par=4"
+ },
+ {
+  "key": "fondamenti/capitolo/legame/4-azoto-e-ossigeno/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:legame-chimico",
+  "heading": "Legame chimico: Atomi diversi, Azoto e ossigeno",
+  "body": "Con più elettroni si riempiono i livelli dal basso, due per orbitale. Quando due orbitali hanno la stessa energia, gli elettroni si dispongono separati e con spin paralleli.\n\nFigura. Elettroni di valenza. Blu leganti, arancione antileganti. Le altezze sono schematiche.\n\nNell'ossigeno restano **due elettroni spaiati**, quindi la molecola è magnetica. La formula con i trattini, O=O, li mostra tutti accoppiati e sbaglia. Gli orbitali molecolari spiegano il fatto senza aggiunte.\n\nFigura. Ossigeno liquido versato tra i poli di un magnete: il filo viene deviato.\n\n- H₂; Ordine di legame: 1; Lunghezza: 74 pm; Energia per separarla: 436 kJ/mol\n- N₂; Ordine di legame: 3; Lunghezza: 110 pm; Energia per separarla: 945 kJ/mol\n- O₂; Ordine di legame: 2; Lunghezza: 121 pm; Energia per separarla: 498 kJ/mol\n- F₂; Ordine di legame: 1; Lunghezza: 141 pm; Energia per separarla: 159 kJ/mol\n- HF; Ordine di legame: 1, polare; Lunghezza: 92 pm; Energia per separarla: 570 kJ/mol\n\nA 25 °C. Il legame triplo dell’azoto è tra i più forti: per questo l’aria è inerte e produrre fertilizzanti costa tanta energia.",
+  "sources": [
+   {
+    "title": "Levine e Head-Gordon, origine del legame covalente, 2020",
+    "url": "https://escholarship.org/uc/item/8mk224b5"
+   },
+   {
+    "title": "LibreTexts, il legame secondo Slater e Ruedenberg",
+    "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Quantum_Tutorials_%28Rioux%29/03%3A_Chemical_Bonding/3.06%3A_The_Covalent_Bond_According_to_Slater_and_Ruedenberg"
+   },
+   {
+    "title": "energia di dissociazione di H₂, 2019",
+    "url": "https://arxiv.org/abs/1902.09471"
+   },
+   {
+    "title": "NIST, dati sperimentali del benzene",
+    "url": "https://cccbdb.nist.gov/exp2x.asp?casno=71432&charge=0"
+   },
+   {
+    "title": "Nobel per la chimica 1998",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1998/press-release/"
+   },
+   {
+    "title": "Science, ordine di legame al microscopio, 2012",
+    "url": "https://doi.org/10.1126/science.1225621"
+   },
+   {
+    "title": "Supercomputing News, premio Gordon Bell 2026",
+    "url": "https://www.supercomputing.news/hpc/gordon-bell-prize-2026-femoco-lineshine"
+   }
+  ],
+  "link": "/fondamenti/chimica/legame?par=4",
+  "lab": "/fondamenti/chimica/legame?par=4"
+ },
+ {
+  "key": "fondamenti/capitolo/legame/5-il-metodo-di-huckel/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:legame-chimico",
+  "heading": "Legame chimico: Molecole più grandi, Il metodo di Hückel",
+  "body": "Nelle molecole piane con doppi legami alternati ogni carbonio mette a disposizione un orbitale $p$, perpendicolare al piano. Hückel, nel 1931, li trattò da soli con tre regole: stessa energia $\\alpha$ su ogni atomo, accoppiamento $\\beta$ solo tra vicini, sovrapposizione trascurata.\n\nResta una matrice che ricalca il disegno della molecola. Per una catena e per un anello di $N$ atomi:\n\n$$E_k = \\alpha+2\\beta\\cos\\frac{k\\pi}{N+1}, \\qquad E_k = \\alpha+2\\beta\\cos\\frac{2\\pi k}{N}$$\n\nDato che $\\beta$ è negativo, $\\alpha+2\\beta$ è l'energia più bassa.",
+  "sources": [
+   {
+    "title": "Levine e Head-Gordon, origine del legame covalente, 2020",
+    "url": "https://escholarship.org/uc/item/8mk224b5"
+   },
+   {
+    "title": "LibreTexts, il legame secondo Slater e Ruedenberg",
+    "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Quantum_Tutorials_%28Rioux%29/03%3A_Chemical_Bonding/3.06%3A_The_Covalent_Bond_According_to_Slater_and_Ruedenberg"
+   },
+   {
+    "title": "energia di dissociazione di H₂, 2019",
+    "url": "https://arxiv.org/abs/1902.09471"
+   },
+   {
+    "title": "NIST, dati sperimentali del benzene",
+    "url": "https://cccbdb.nist.gov/exp2x.asp?casno=71432&charge=0"
+   },
+   {
+    "title": "Nobel per la chimica 1998",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1998/press-release/"
+   },
+   {
+    "title": "Science, ordine di legame al microscopio, 2012",
+    "url": "https://doi.org/10.1126/science.1225621"
+   },
+   {
+    "title": "Supercomputing News, premio Gordon Bell 2026",
+    "url": "https://www.supercomputing.news/hpc/gordon-bell-prize-2026-femoco-lineshine"
+   }
+  ],
+  "link": "/fondamenti/chimica/legame?par=5",
+  "lab": "/fondamenti/chimica/legame?par=5"
+ },
+ {
+  "key": "fondamenti/capitolo/legame/5-perche-il-benzene-e-speciale/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:legame-chimico",
+  "heading": "Legame chimico: Molecole più grandi, Perché il benzene è speciale",
+  "body": "Sei atomi in anello danno livelli a $+2$, $+1$, $+1$, $-1$, $-1$, $-2$ in unità di $\\beta$. Sei elettroni riempiono i tre leganti e guadagnano $2|\\beta|$ rispetto a tre doppi legami isolati.\n\nI sei legami sono **uguali**: 139,7 pm, a metà tra il singolo dell'etano, 153,5, e il doppio dell'etilene, 133,9. Non è una molecola che oscilla tra due disegni: è una sola, che i trattini non sanno rappresentare.\n\nLa regola generale: un anello è stabile con $4n+2$ elettroni, cioè 2, 6, 10. Con 4 due elettroni restano spaiati, e la molecola preferisce deformarsi. Provalo con il ciclobutadiene.",
+  "sources": [
+   {
+    "title": "Levine e Head-Gordon, origine del legame covalente, 2020",
+    "url": "https://escholarship.org/uc/item/8mk224b5"
+   },
+   {
+    "title": "LibreTexts, il legame secondo Slater e Ruedenberg",
+    "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Quantum_Tutorials_%28Rioux%29/03%3A_Chemical_Bonding/3.06%3A_The_Covalent_Bond_According_to_Slater_and_Ruedenberg"
+   },
+   {
+    "title": "energia di dissociazione di H₂, 2019",
+    "url": "https://arxiv.org/abs/1902.09471"
+   },
+   {
+    "title": "NIST, dati sperimentali del benzene",
+    "url": "https://cccbdb.nist.gov/exp2x.asp?casno=71432&charge=0"
+   },
+   {
+    "title": "Nobel per la chimica 1998",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1998/press-release/"
+   },
+   {
+    "title": "Science, ordine di legame al microscopio, 2012",
+    "url": "https://doi.org/10.1126/science.1225621"
+   },
+   {
+    "title": "Supercomputing News, premio Gordon Bell 2026",
+    "url": "https://www.supercomputing.news/hpc/gordon-bell-prize-2026-femoco-lineshine"
+   }
+  ],
+  "link": "/fondamenti/chimica/legame?par=5",
+  "lab": "/fondamenti/chimica/legame?par=5"
+ },
+ {
+  "key": "fondamenti/capitolo/legame/5-colore-e-conduzione/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:legame-chimico",
+  "heading": "Legame chimico: Molecole più grandi, Colore e conduzione",
+  "body": "Più lunga è la catena, più i livelli si infittiscono e più diminuisce il salto tra l'ultimo pieno e il primo vuoto. L'etilene assorbe nell'ultravioletto. Il carotene, con undici doppi legami alternati, assorbe il blu: per questo le carote sono arancioni.\n\nIn un solido gli atomi sono miliardi di miliardi e i livelli formano **bande** continue. Metalli, semiconduttori e [diodi laser](/laser/tipi) nascono da qui.",
+  "sources": [
+   {
+    "title": "Levine e Head-Gordon, origine del legame covalente, 2020",
+    "url": "https://escholarship.org/uc/item/8mk224b5"
+   },
+   {
+    "title": "LibreTexts, il legame secondo Slater e Ruedenberg",
+    "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Quantum_Tutorials_%28Rioux%29/03%3A_Chemical_Bonding/3.06%3A_The_Covalent_Bond_According_to_Slater_and_Ruedenberg"
+   },
+   {
+    "title": "energia di dissociazione di H₂, 2019",
+    "url": "https://arxiv.org/abs/1902.09471"
+   },
+   {
+    "title": "NIST, dati sperimentali del benzene",
+    "url": "https://cccbdb.nist.gov/exp2x.asp?casno=71432&charge=0"
+   },
+   {
+    "title": "Nobel per la chimica 1998",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1998/press-release/"
+   },
+   {
+    "title": "Science, ordine di legame al microscopio, 2012",
+    "url": "https://doi.org/10.1126/science.1225621"
+   },
+   {
+    "title": "Supercomputing News, premio Gordon Bell 2026",
+    "url": "https://www.supercomputing.news/hpc/gordon-bell-prize-2026-femoco-lineshine"
+   }
+  ],
+  "link": "/fondamenti/chimica/legame?par=5",
+  "lab": "/fondamenti/chimica/legame?par=5"
+ },
+ {
+  "key": "fondamenti/capitolo/legame/6-i-legami-deboli/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:legame-chimico",
+  "heading": "Legame chimico: I legami deboli",
+  "body": "Anche atomi che non condividono elettroni si attirano. Le nuvole fluttuano, e la fluttuazione di una orienta quella dell'altra: ne risulta un'attrazione che cala come $1/r^6$, spiegata da London nel 1930. È la forza di **van der Waals**.\n\nIl **legame a idrogeno** è più forte. Un idrogeno legato a un atomo elettronegativo resta quasi scoperto e attira una coppia di elettroni di un'altra molecola.\n\n- Covalente; Energia tipica: 150–950 kJ/mol; Dove: dentro le molecole\n- A idrogeno; Energia tipica: 5–40 kJ/mol; Dove: acqua, DNA, proteine\n- Van der Waals; Energia tipica: 0,5–10 kJ/mol; Dove: gas liquefatti, grafite, zampe del geco\n- Agitazione termica a 25 °C; Energia tipica: 2,5 kJ/mol; Dove: il termine di paragone\n\nLa vita sfrutta questa differenza. I legami forti conservano la struttura, quelli deboli si aprono e si chiudono a temperatura ambiente: così due filamenti di DNA si separano senza rompersi.",
+  "sources": [
+   {
+    "title": "Levine e Head-Gordon, origine del legame covalente, 2020",
+    "url": "https://escholarship.org/uc/item/8mk224b5"
+   },
+   {
+    "title": "LibreTexts, il legame secondo Slater e Ruedenberg",
+    "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Quantum_Tutorials_%28Rioux%29/03%3A_Chemical_Bonding/3.06%3A_The_Covalent_Bond_According_to_Slater_and_Ruedenberg"
+   },
+   {
+    "title": "energia di dissociazione di H₂, 2019",
+    "url": "https://arxiv.org/abs/1902.09471"
+   },
+   {
+    "title": "NIST, dati sperimentali del benzene",
+    "url": "https://cccbdb.nist.gov/exp2x.asp?casno=71432&charge=0"
+   },
+   {
+    "title": "Nobel per la chimica 1998",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1998/press-release/"
+   },
+   {
+    "title": "Science, ordine di legame al microscopio, 2012",
+    "url": "https://doi.org/10.1126/science.1225621"
+   },
+   {
+    "title": "Supercomputing News, premio Gordon Bell 2026",
+    "url": "https://www.supercomputing.news/hpc/gordon-bell-prize-2026-femoco-lineshine"
+   }
+  ],
+  "link": "/fondamenti/chimica/legame?par=6",
+  "lab": "/fondamenti/chimica/legame?par=6"
+ },
+ {
+  "key": "fondamenti/capitolo/legame/7-oggi/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:legame-chimico",
+  "heading": "Legame chimico: Oggi",
+  "body": "**Il funzionale della densità.** Con $N$ elettroni la funzione d'onda dipende da $3N$ coordinate. Kohn mostrò che per lo stato più basso basta la **densità**, che ne ha tre. Il metodo gli valse il Nobel nel 1998 ed è il cavallo da lavoro della chimica al calcolatore: farmaci, batterie, catalizzatori.\n\n**Vedere i legami.** Dal 2012 un microscopio a forza atomica, con una sola molecola di monossido di carbonio sulla punta, distingue legami di ordine diverso dentro la stessa molecola.\n\n**Il banco di prova dei computer quantistici.** Il nucleo di ferro e molibdeno dell'enzima nitrogenasi trasforma l'azoto dell'aria a temperatura ambiente. Era indicato come problema ideale per un computer quantistico. Nel 2026 il premio Gordon Bell è andato a un gruppo che lo ha affrontato in 105 minuti su un supercomputer **classico**. Il calcolo riguarda un modello semplificato: la chimica dell'enzima vero resta da spiegare.\n\n**Schermi OLED.** Molecole con doppi legami alternati emettono luce quando elettroni e lacune si incontrano. La lunghezza della parte coniugata ne regola il colore.",
+  "sources": [
+   {
+    "title": "Levine e Head-Gordon, origine del legame covalente, 2020",
+    "url": "https://escholarship.org/uc/item/8mk224b5"
+   },
+   {
+    "title": "LibreTexts, il legame secondo Slater e Ruedenberg",
+    "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Quantum_Tutorials_%28Rioux%29/03%3A_Chemical_Bonding/3.06%3A_The_Covalent_Bond_According_to_Slater_and_Ruedenberg"
+   },
+   {
+    "title": "energia di dissociazione di H₂, 2019",
+    "url": "https://arxiv.org/abs/1902.09471"
+   },
+   {
+    "title": "NIST, dati sperimentali del benzene",
+    "url": "https://cccbdb.nist.gov/exp2x.asp?casno=71432&charge=0"
+   },
+   {
+    "title": "Nobel per la chimica 1998",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1998/press-release/"
+   },
+   {
+    "title": "Science, ordine di legame al microscopio, 2012",
+    "url": "https://doi.org/10.1126/science.1225621"
+   },
+   {
+    "title": "Supercomputing News, premio Gordon Bell 2026",
+    "url": "https://www.supercomputing.news/hpc/gordon-bell-prize-2026-femoco-lineshine"
+   }
+  ],
+  "link": "/fondamenti/chimica/legame?par=7",
+  "lab": "/fondamenti/chimica/legame?par=7"
+ },
+ {
+  "key": "fondamenti/capitolo/legame/8-equivoci/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:legame-chimico",
+  "heading": "Legame chimico: Equivoci",
+  "body": "- Il legame è un’attrazione tra spin opposti; In realtà: Gli spin opposti permettono ai due elettroni di stare nello stesso orbitale\n- Rompere un legame libera energia; In realtà: Richiede sempre energia: a liberarla è la formazione di legami più forti\n- Gli atomi vogliono otto elettroni; In realtà: È una regola pratica: idrogeno, boro, zolfo e metalli la violano\n- Il benzene oscilla tra due forme; In realtà: È un solo stato, con sei legami uguali\n- Gli orbitali sono oggetti che si toccano; In realtà: Sono funzioni usate per costruire lo stato: basi diverse descrivono la stessa molecola",
+  "sources": [
+   {
+    "title": "Levine e Head-Gordon, origine del legame covalente, 2020",
+    "url": "https://escholarship.org/uc/item/8mk224b5"
+   },
+   {
+    "title": "LibreTexts, il legame secondo Slater e Ruedenberg",
+    "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Quantum_Tutorials_%28Rioux%29/03%3A_Chemical_Bonding/3.06%3A_The_Covalent_Bond_According_to_Slater_and_Ruedenberg"
+   },
+   {
+    "title": "energia di dissociazione di H₂, 2019",
+    "url": "https://arxiv.org/abs/1902.09471"
+   },
+   {
+    "title": "NIST, dati sperimentali del benzene",
+    "url": "https://cccbdb.nist.gov/exp2x.asp?casno=71432&charge=0"
+   },
+   {
+    "title": "Nobel per la chimica 1998",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1998/press-release/"
+   },
+   {
+    "title": "Science, ordine di legame al microscopio, 2012",
+    "url": "https://doi.org/10.1126/science.1225621"
+   },
+   {
+    "title": "Supercomputing News, premio Gordon Bell 2026",
+    "url": "https://www.supercomputing.news/hpc/gordon-bell-prize-2026-femoco-lineshine"
+   }
+  ],
+  "link": "/fondamenti/chimica/legame?par=8",
+  "lab": "/fondamenti/chimica/legame?par=8"
+ },
+ {
+  "key": "fondamenti/capitolo/legame/9-esercizi/esercizio-1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:legame-chimico",
+  "heading": "Legame chimico, esercizio svolto 1",
+  "body": "Il legame di $\\mathrm{H_2}$ vale 436 kJ/mol. A quanti elettronvolt per molecola corrisponde? Quale luce può romperlo?\n\nSoluzione. $436/96{,}49 = 4{,}52$ eV. $\\lambda = 1239{,}8/4{,}52 \\simeq 274$ nm: ultravioletto. In pratica l'idrogeno non assorbe quella luce, e servono lunghezze d'onda molto più corte.",
+  "sources": [
+   {
+    "title": "Levine e Head-Gordon, origine del legame covalente, 2020",
+    "url": "https://escholarship.org/uc/item/8mk224b5"
+   },
+   {
+    "title": "LibreTexts, il legame secondo Slater e Ruedenberg",
+    "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Quantum_Tutorials_%28Rioux%29/03%3A_Chemical_Bonding/3.06%3A_The_Covalent_Bond_According_to_Slater_and_Ruedenberg"
+   },
+   {
+    "title": "energia di dissociazione di H₂, 2019",
+    "url": "https://arxiv.org/abs/1902.09471"
+   },
+   {
+    "title": "NIST, dati sperimentali del benzene",
+    "url": "https://cccbdb.nist.gov/exp2x.asp?casno=71432&charge=0"
+   },
+   {
+    "title": "Nobel per la chimica 1998",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1998/press-release/"
+   },
+   {
+    "title": "Science, ordine di legame al microscopio, 2012",
+    "url": "https://doi.org/10.1126/science.1225621"
+   },
+   {
+    "title": "Supercomputing News, premio Gordon Bell 2026",
+    "url": "https://www.supercomputing.news/hpc/gordon-bell-prize-2026-femoco-lineshine"
+   }
+  ],
+  "link": "/fondamenti/chimica/legame?par=9",
+  "lab": "/fondamenti/chimica/legame?par=9"
+ },
+ {
+  "key": "fondamenti/capitolo/legame/9-esercizi/esercizio-2",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:legame-chimico",
+  "heading": "Legame chimico, esercizio svolto 2",
+  "body": "Togli un elettrone a $\\mathrm{N_2}$ e uno a $\\mathrm{O_2}$. Quale legame si indebolisce e quale si rafforza?\n\nSoluzione. $\\mathrm{N_2^+}$ perde un elettrone legante: l'ordine passa da 3 a 2,5 e si indebolisce. $\\mathrm{O_2^+}$ ne perde uno **antilegante**: l'ordine sale da 2 a 2,5 e la molecola si accorcia.",
+  "sources": [
+   {
+    "title": "Levine e Head-Gordon, origine del legame covalente, 2020",
+    "url": "https://escholarship.org/uc/item/8mk224b5"
+   },
+   {
+    "title": "LibreTexts, il legame secondo Slater e Ruedenberg",
+    "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Quantum_Tutorials_%28Rioux%29/03%3A_Chemical_Bonding/3.06%3A_The_Covalent_Bond_According_to_Slater_and_Ruedenberg"
+   },
+   {
+    "title": "energia di dissociazione di H₂, 2019",
+    "url": "https://arxiv.org/abs/1902.09471"
+   },
+   {
+    "title": "NIST, dati sperimentali del benzene",
+    "url": "https://cccbdb.nist.gov/exp2x.asp?casno=71432&charge=0"
+   },
+   {
+    "title": "Nobel per la chimica 1998",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1998/press-release/"
+   },
+   {
+    "title": "Science, ordine di legame al microscopio, 2012",
+    "url": "https://doi.org/10.1126/science.1225621"
+   },
+   {
+    "title": "Supercomputing News, premio Gordon Bell 2026",
+    "url": "https://www.supercomputing.news/hpc/gordon-bell-prize-2026-femoco-lineshine"
+   }
+  ],
+  "link": "/fondamenti/chimica/legame?par=9",
+  "lab": "/fondamenti/chimica/legame?par=9"
+ },
+ {
+  "key": "fondamenti/capitolo/legame/9-esercizi/esercizio-3",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:legame-chimico",
+  "heading": "Legame chimico, esercizio svolto 3",
+  "body": "Mostra che l'orbitale antilegante sale più di quanto il legante scenda.\n\nSoluzione. Rispetto ad $\\alpha$: $E_+-\\alpha = \\dfrac{\\beta-\\alpha S}{1+S}$ e $E_--\\alpha = -\\dfrac{\\beta-\\alpha S}{1-S}$. Il numeratore è lo stesso e negativo; con $S>0$ il secondo denominatore è più piccolo, quindi il secondo spostamento è maggiore.",
+  "sources": [
+   {
+    "title": "Levine e Head-Gordon, origine del legame covalente, 2020",
+    "url": "https://escholarship.org/uc/item/8mk224b5"
+   },
+   {
+    "title": "LibreTexts, il legame secondo Slater e Ruedenberg",
+    "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Quantum_Tutorials_%28Rioux%29/03%3A_Chemical_Bonding/3.06%3A_The_Covalent_Bond_According_to_Slater_and_Ruedenberg"
+   },
+   {
+    "title": "energia di dissociazione di H₂, 2019",
+    "url": "https://arxiv.org/abs/1902.09471"
+   },
+   {
+    "title": "NIST, dati sperimentali del benzene",
+    "url": "https://cccbdb.nist.gov/exp2x.asp?casno=71432&charge=0"
+   },
+   {
+    "title": "Nobel per la chimica 1998",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1998/press-release/"
+   },
+   {
+    "title": "Science, ordine di legame al microscopio, 2012",
+    "url": "https://doi.org/10.1126/science.1225621"
+   },
+   {
+    "title": "Supercomputing News, premio Gordon Bell 2026",
+    "url": "https://www.supercomputing.news/hpc/gordon-bell-prize-2026-femoco-lineshine"
+   }
+  ],
+  "link": "/fondamenti/chimica/legame?par=9",
+  "lab": "/fondamenti/chimica/legame?par=9"
+ },
+ {
+  "key": "fondamenti/capitolo/legame/9-esercizi/esercizio-4",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:legame-chimico",
+  "heading": "Legame chimico, esercizio svolto 4",
+  "body": "Trova i livelli π del butadiene e il guadagno per delocalizzazione.\n\nSoluzione. Con $x=(E-\\alpha)/\\beta$ il determinante dà $x^4-3x^2+1=0$, quindi $x=\\pm1{,}618$ e $\\pm0{,}618$. Quattro elettroni nei due livelli più bassi: $2(1{,}618+0{,}618)=4{,}472$. Due doppi legami isolati danno 4: il guadagno è $0{,}472\\,|\\beta|$.",
+  "sources": [
+   {
+    "title": "Levine e Head-Gordon, origine del legame covalente, 2020",
+    "url": "https://escholarship.org/uc/item/8mk224b5"
+   },
+   {
+    "title": "LibreTexts, il legame secondo Slater e Ruedenberg",
+    "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Quantum_Tutorials_%28Rioux%29/03%3A_Chemical_Bonding/3.06%3A_The_Covalent_Bond_According_to_Slater_and_Ruedenberg"
+   },
+   {
+    "title": "energia di dissociazione di H₂, 2019",
+    "url": "https://arxiv.org/abs/1902.09471"
+   },
+   {
+    "title": "NIST, dati sperimentali del benzene",
+    "url": "https://cccbdb.nist.gov/exp2x.asp?casno=71432&charge=0"
+   },
+   {
+    "title": "Nobel per la chimica 1998",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1998/press-release/"
+   },
+   {
+    "title": "Science, ordine di legame al microscopio, 2012",
+    "url": "https://doi.org/10.1126/science.1225621"
+   },
+   {
+    "title": "Supercomputing News, premio Gordon Bell 2026",
+    "url": "https://www.supercomputing.news/hpc/gordon-bell-prize-2026-femoco-lineshine"
+   }
+  ],
+  "link": "/fondamenti/chimica/legame?par=9",
+  "lab": "/fondamenti/chimica/legame?par=9"
+ },
+ {
+  "key": "fondamenti/capitolo/legame/9-esercizi/esercizio-5",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:legame-chimico",
+  "heading": "Legame chimico, esercizio svolto 5",
+  "body": "Per due atomi diversi ricava la quota di elettrone sull'atomo B nell'orbitale legante.\n\nSoluzione. Con energie $\\pm\\Delta/2$ e accoppiamento $\\beta$, scrivi $\\psi=\\sin\\theta\\,\\varphi_A+\\cos\\theta\\,\\varphi_B$. La diagonalizzazione dà $\\cos2\\theta = \\dfrac{\\Delta/2}{\\sqrt{(\\Delta/2)^2+\\beta^2}}$. La quota su B è $\\cos^2\\theta = \\tfrac12(1+\\cos2\\theta)$ e due elettroni portano a B una carica netta $2\\cos^2\\theta-1=\\cos2\\theta$.",
+  "sources": [
+   {
+    "title": "Levine e Head-Gordon, origine del legame covalente, 2020",
+    "url": "https://escholarship.org/uc/item/8mk224b5"
+   },
+   {
+    "title": "LibreTexts, il legame secondo Slater e Ruedenberg",
+    "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Quantum_Tutorials_%28Rioux%29/03%3A_Chemical_Bonding/3.06%3A_The_Covalent_Bond_According_to_Slater_and_Ruedenberg"
+   },
+   {
+    "title": "energia di dissociazione di H₂, 2019",
+    "url": "https://arxiv.org/abs/1902.09471"
+   },
+   {
+    "title": "NIST, dati sperimentali del benzene",
+    "url": "https://cccbdb.nist.gov/exp2x.asp?casno=71432&charge=0"
+   },
+   {
+    "title": "Nobel per la chimica 1998",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1998/press-release/"
+   },
+   {
+    "title": "Science, ordine di legame al microscopio, 2012",
+    "url": "https://doi.org/10.1126/science.1225621"
+   },
+   {
+    "title": "Supercomputing News, premio Gordon Bell 2026",
+    "url": "https://www.supercomputing.news/hpc/gordon-bell-prize-2026-femoco-lineshine"
+   }
+  ],
+  "link": "/fondamenti/chimica/legame?par=9",
+  "lab": "/fondamenti/chimica/legame?par=9"
+ },
+ {
+  "key": "fondamenti/capitolo/legame/9-esercizi/esercizio-6",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:legame-chimico",
+  "heading": "Legame chimico, esercizio svolto 6",
+  "body": "Dal teorema del viriale, $2\\langle T\\rangle+\\langle V\\rangle=0$ all'equilibrio, dimostra che formando un legame l'energia cinetica aumenta.\n\nSoluzione. Con $E=T+V$ segue $T=-E$. Vale per gli atomi separati e per la molecola all'equilibrio, quindi $\\Delta T=-\\Delta E$. Se il legame si forma $\\Delta E<0$, dunque $\\Delta T>0$ e $\\Delta V=2\\Delta E$. Non contraddice il grafico: lontano dall'equilibrio il teorema ha un termine in più, $R\\,dE/dR$.",
+  "sources": [
+   {
+    "title": "Levine e Head-Gordon, origine del legame covalente, 2020",
+    "url": "https://escholarship.org/uc/item/8mk224b5"
+   },
+   {
+    "title": "LibreTexts, il legame secondo Slater e Ruedenberg",
+    "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Quantum_Tutorials_%28Rioux%29/03%3A_Chemical_Bonding/3.06%3A_The_Covalent_Bond_According_to_Slater_and_Ruedenberg"
+   },
+   {
+    "title": "energia di dissociazione di H₂, 2019",
+    "url": "https://arxiv.org/abs/1902.09471"
+   },
+   {
+    "title": "NIST, dati sperimentali del benzene",
+    "url": "https://cccbdb.nist.gov/exp2x.asp?casno=71432&charge=0"
+   },
+   {
+    "title": "Nobel per la chimica 1998",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1998/press-release/"
+   },
+   {
+    "title": "Science, ordine di legame al microscopio, 2012",
+    "url": "https://doi.org/10.1126/science.1225621"
+   },
+   {
+    "title": "Supercomputing News, premio Gordon Bell 2026",
+    "url": "https://www.supercomputing.news/hpc/gordon-bell-prize-2026-femoco-lineshine"
+   }
+  ],
+  "link": "/fondamenti/chimica/legame?par=9",
+  "lab": "/fondamenti/chimica/legame?par=9"
  },
  {
   "key": "esperimento/young/1",
