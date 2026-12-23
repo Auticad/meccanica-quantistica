@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F10: i laser</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+html, body { background: #fff; }
+body { margin: 0; color: #1c1c1c; font: 16px/1.62 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
+.page { max-width: 860px; margin: 0 auto; padding: 40px 28px 72px; }
+.cover { border-bottom: 3px solid #e6a817; padding-bottom: 20px; margin-bottom: 24px; }
+.kicker, .meta { font-size: 13px; color: #5f5f5f; margin: 0; }
+h1 { font-size: 36px; line-height: 1.15; margin: 10px 0; color: #e6a817; }
+.subtitle { font-size: 18px; margin: 0 0 8px; }
+h2 { font-size: 25px; line-height: 1.25; color: #e6a817; margin: 46px 0 14px; }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+li { margin: 4px 0; }
+a { color: #8a6200; }
+.summary, .toc { background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 20px; margin: 0 0 24px; }
+.summary p { margin: 0; }
+.toc ol { margin: 4px 0 0; padding-left: 22px; }
+.toc a { color: #1c1c1c; text-decoration: none; }
+code { font-family: "IBM Plex Mono", Consolas, monospace; font-size: .88em; background: #f0ede8; color: #8b4513; padding: 1px 5px; border-radius: 3px; }
+.label { display: inline-block; background: #f5edd8; color: #5c4a14; font: 12px "IBM Plex Mono", Consolas, monospace; padding: 3px 10px; border-left: 3px solid #e6a817; }
+pre { margin: 0 0 18px; background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 16px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; }
+pre code { background: none; color: #000; padding: 0; font-size: inherit; }
+pre .k { color: #b8860b; font-weight: 600; }
+pre .s { color: #2e7d32; }
+pre .v { color: #6a1b9a; font-style: italic; }
+pre .c { color: #6a6a6a; font-style: italic; }
+pre .f { color: #1565c0; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 14.5px; }
+thead th { background: #e6a817; color: #1c1c1c; text-align: left; padding: 8px 10px; }
+td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
+.warn { background: #fff8e1; border-left: 3px solid #e6a817; padding: 12px 16px; margin: 0 0 18px; }
+.ok { background: #e8f5e9; border-left: 3px solid #2e7d32; padding: 12px 16px; margin: 0 0 18px; }
+@media print {
+  @page { size: A4; margin: 14mm 0; }
+  body { font-size: 11pt; }
+  .page { max-width: none; padding: 0 12mm; }
+  pre { white-space: pre-wrap; }
+  pre, table, .warn, .ok, .summary, .toc { break-inside: avoid; }
+}
+p code, li code, td code { overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<div class="page">
+<header class="cover">
+<p class="kicker">Meccanica Quantistica</p>
+<h1>F10: i laser</h1>
+<p class="subtitle">Una sezione nuova a livello universitario, con laboratori, immagini e problemi risolti.</p>
+<p class="meta">23 dicembre 2026</p>
+</header>
+<div class="summary"><p><strong>In sintesi.</strong> La sezione Laser ha dodici capitoli, otto laboratori, nove foto a licenza libera e 36 problemi risolti. Il nuovo formato a capitoli è stato usato anche per «Quanti» in Fondamenti. La scheda dell'effetto tunnel ha un'introduzione più ricca e una parte «Oggi e curiosità». Ricerca, chat, quiz e mappa conoscono già i testi nuovi.</p></div>
+<nav class="toc"><strong>Indice</strong><ol>
+<li><a href="#s1">I dodici capitoli</a></li><li><a href="#s2">I laboratori</a></li><li><a href="#s3">Come si legge un capitolo</a></li><li><a href="#s4">Foto e fonti</a></li><li><a href="#s5">Che cosa provare sul PC</a></li><li><a href="#s6">Verifiche e limiti</a></li><li><a href="#s7">Aggiungere un capitolo</a></li></ol></nav>
+
+<h2 id="s1">1. I dodici capitoli</h2>
+<table><thead><tr><th>Capitolo</th><th>Che cosa spiega</th></tr></thead><tbody>
+<tr><td>Storia</td><td>da Einstein nel 1917 al rubino di Maiman, fino agli attosecondi</td></tr>
+<tr><td>Luce e atomi</td><td>assorbimento, emissione spontanea e stimolata, coefficienti di Einstein, larghezza delle righe</td></tr>
+<tr><td>Inversione e guadagno</td><td>perché due livelli non bastano, tre e quattro livelli, soglia, oscillazioni all'accensione</td></tr>
+<tr><td>La cavità</td><td>modi, vita del fotone, criterio di stabilità ricavato con le matrici</td></tr>
+<tr><td>Il fascio gaussiano</td><td>vita, divergenza, fuoco di una lente, qualità del fascio</td></tr>
+<tr><td>Coerenza</td><td>nel tempo e nello spazio, limite di Schawlow e Townes, granuli di luce</td></tr>
+<tr><td>Impulsi</td><td>Q-switch, mode locking, amplificazione di impulsi allungati, attosecondi</td></tr>
+<tr><td>I tipi di laser</td><td>stato solido, fibra, gas, diodi, cascata quantica, elettroni liberi</td></tr>
+<tr><td>Ottica non lineare</td><td>seconda armonica, accordo di fase, coppie di fotoni</td></tr>
+<tr><td>Applicazioni</td><td>fibre, chip, LIGO, orologi, medicina, atomi freddi, fusione, stelle artificiali</td></tr>
+<tr><td>Sicurezza</td><td>perché l'occhio è vulnerabile, classi, protezioni</td></tr>
+<tr><td>Problemi e quiz</td><td>cinque problemi che uniscono più capitoli e 24 domande nel quiz</td></tr>
+</tbody></table>
+
+<h2 id="s2">2. I laboratori</h2>
+<table><thead><tr><th>Laboratorio</th><th>Che cosa puoi cambiare</th></tr></thead><tbody>
+<tr><td>Amplificatore</td><td>quanti atomi sono eccitati: il fascio si spegne o cresce</td></tr>
+<tr><td>Accensione e impulso gigante</td><td>pompaggio e tempi di vita, in continuo o in Q-switch</td></tr>
+<tr><td>Risonatore in 3D</td><td>distanza e curvatura degli specchi, fino a perdere la stabilità</td></tr>
+<tr><td>Fascio e lente</td><td>lunghezza d'onda, vita e focale</td></tr>
+<tr><td>Interferometro</td><td>quattro sorgenti, dal LED al laser a un modo</td></tr>
+<tr><td>Somma di modi</td><td>numero di modi e fasi agganciate o casuali</td></tr>
+<tr><td>Accordo di fase</td><td>luce raddoppiata con e senza accordo</td></tr>
+<tr><td>Ordini di grandezza</td><td>potenza e diametro: classe e filtro necessario</td></tr>
+</tbody></table>
+<div class="warn"><p>Il calcolatore della sicurezza serve a capire gli ordini di grandezza. Non sostituisce la norma EN 60825-1 né chi si occupa di sicurezza laser, e non vale per infrarosso, ultravioletto e impulsi.</p></div>
+
+<h2 id="s3">3. Come si legge un capitolo</h2>
+<p>A sinistra c'è l'indice con i sottotitoli. Si apre un paragrafo alla volta, così la pagina resta corta. Con «Mostra tutto di seguito» il capitolo diventa una pagina sola. Sul telefono l'indice si chiude in una riga.</p>
+<p>In Fondamenti gli argomenti restano brevi. «Quanti: Planck, Einstein, de Broglie» ha in più il pulsante «Leggi il capitolo completo».</p>
+
+<h2 id="s4">4. Foto e fonti</h2>
+<p>I disegni e i grafici sono fatti per l'app. Le nove foto vengono da Wikimedia Commons e riportano autore e licenza. Si caricano dal sito, quindi <strong>serve la connessione</strong>: senza rete compare un avviso al posto della foto e il testo resta leggibile.</p>
+<p>Ogni capitolo finisce con le fonti. I dati recenti, come la fibra cava del 2025 e l'impulso da 19,2 attosecondi, hanno il collegamento alla pagina originale.</p>
+
+<h2 id="s5">5. Che cosa provare sul PC</h2>
+<ol>
+<li>Apri l'app dall'icona sul Desktop. Dopo l'aggiornamento prepara la nuova versione: alcuni minuti.</li>
+<li>Apri <strong>Laser</strong>, poi La cavità, e sposta gli specchi finché il risonatore diventa instabile.</li>
+<li>Apri <strong>Schrödinger, Tunnel</strong> e leggi la scheda «Oggi e curiosità».</li>
+<li>In Stato ripeti la misura della ricerca, ora con 54 domande, e il controllo di tema, ora con 21 messaggi.</li>
+</ol>
+<p>Al primo avvio i testi nuovi vengono preparati per la ricerca per significato: è una spesa unica, molto piccola, sulla chiave OpenAI.</p>
+<h3>Commit</h3>
+<pre><code><span class="k">cd</span> <span class="s">C:\dev\meccanica-quantistica</span>
+<span class="k">git</span> add <span class="f">-A</span>
+<span class="k">git</span> commit <span class="f">-m</span> <span class="s">"F10: sezione Laser, capitolo sui quanti, introduzione del tunnel"</span>
+<span class="k">git</span> push</code></pre>
+<p>In About puoi aggiungere i topic <code>laser</code> e <code>optics</code>.</p>
+
+<h2 id="s6">6. Verifiche e limiti</h2>
+<table><thead><tr><th>Che cosa</th><th>Esito</th></tr></thead><tbody>
+<tr><td>Test del motore di calcolo e dei testi</td><td>56 su 56, sei nuovi sui laser</td></tr>
+<tr><td>Test del backend con PostgreSQL</td><td>31 su 31</td></tr>
+<tr><td>Capitoli a 1300 e 390 pixel</td><td>nessuna formula illeggibile, nessuna pagina più larga dello schermo</td></tr>
+<tr><td>Laboratori portati ai valori estremi</td><td>nessun risultato non valido</td></tr>
+<tr><td>Ricerca con le sole parole</td><td>48 su 54; trovate tutte le sei domande sui laser</td></tr>
+<tr><td>Ricerca per significato e chat</td><td><strong>da misurare sul PC</strong>, con le chiavi vere</td></tr>
+</tbody></table>
+<ul>
+<li>L'accensione usa le equazioni di bilancio per un laser a quattro livelli con un solo modo. Un laser vero ha più modi e risposte più irregolari.</li>
+<li>Risonatore e fascio valgono per raggi vicini all'asse. Nel disegno 3D il diametro è ingrandito.</li>
+<li>L'accordo di fase vale finché si converte una piccola parte della potenza.</li>
+<li>I testi sono scritti con l'AI e non rivisti da uno specialista.</li>
+</ul>
+
+<h2 id="s7">7. Aggiungere un capitolo</h2>
+<ol>
+<li>Scrivi il capitolo in <code>frontend/src/content/chapters</code>, sul modello di <code>quanti.ts</code>.</li>
+<li>Registralo in <code>index.ts</code>. Per un argomento di Fondamenti aggiungi anche <code>chapter</code> in <code>foundations.ts</code>.</li>
+<li>Aggiorna l'indice letto da ricerca e chat ed esegui i test:</li>
+</ol>
+<pre><code><span class="k">cd</span> <span class="s">C:\dev\meccanica-quantistica\frontend</span>
+<span class="k">npm</span> run indice
+<span class="k">npm</span> test</code></pre>
+</div>
+</body>
+</html>

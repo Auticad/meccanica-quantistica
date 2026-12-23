@@ -1,4 +1,4 @@
-export interface Topic { title: string; text: string; ask: string; answer: string }
+export interface Topic { title: string; text: string; ask: string; answer: string; /** Capitolo lungo che approfondisce l'argomento. */ chapter?: string }
 const r = String.raw
 
 export const MATHS: Topic[] = [
@@ -111,7 +111,7 @@ Un numero comodo da ricordare: $\frac{e^2}{4\pi\varepsilon_0} \simeq 1{,}44$ eV�
 Secondo la fisica classica un elettrone in orbita irradia, perde energia e cade nel nucleo in circa $10^{-11}$ secondi. La materia esiste, quindi serviva un'altra teoria.`,
     ask: r`Quanto vale $V$ alla distanza di $0{,}0529$ nm da un protone? Confrontala con l'energia dell'idrogeno, $-13{,}6$ eV.`,
     answer: r`$V = -1{,}44/0{,}0529 \simeq -27{,}2$ eV, il doppio dell'energia totale. L'altra metà, $+13{,}6$ eV, è energia cinetica: è il **teorema del viriale**.` },
-  { title: 'Quanti: Planck, Einstein, de Broglie', text: r`
+  { title: 'Quanti: Planck, Einstein, de Broglie', chapter: 'quanti', text: r`
 Tre passi in ventiquattro anni.
 
 - **1900, Planck.** Lo spettro di un corpo caldo si spiega solo se l'energia viene scambiata a pacchetti $h\nu$. Il laboratorio qui sopra mostra che cosa succede senza quell'ipotesi.

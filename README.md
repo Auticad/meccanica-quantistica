@@ -12,6 +12,7 @@ Laboratori che risolvono le equazioni della fisica quantistica e confrontano il 
 - **Entanglement:** correlazioni in 3D tra due qubit e test di Bell (CHSH) contro un modello a variabili nascoste.
 - **Computer quantistico:** circuiti fino a 4 qubit (Bell, GHZ, teletrasporto, Grover, QFT) e algoritmo di Shor per numeri fino a 35.
 - **Relatività:** diagramma di Minkowski, orologi (gemelli, muoni, GPS), orbite e luce attorno a un buco nero in 3D, perielio di Mercurio e deviazione della luce.
+- **Laser:** dodici capitoli a livello universitario, otto laboratori (cavità in 3D, impulsi, fascio gaussiano, coerenza), 36 problemi risolti.
 - **Fondamenti** di matematica, fisica e chimica: 21 argomenti con esercizi svolti, serie di Fourier, corpo nero, legame di H₂⁺, tavola periodica.
 - **Approfondimenti:** otto esperimenti storici con i numeri da provare, falsi miti, interpretazioni a confronto, applicazioni, formulario di 58 formule con unità e fonti.
 
@@ -25,7 +26,9 @@ I laboratori sulle equazioni hanno la teoria su due livelli, intuizione e deriva
 
 **Schede su richiesta:** se chiedi di uno scienziato in tema che manca, puoi crearne la scheda da Wikipedia. Entra solo ciò che ha una frase di riscontro nella fonte; la scheda resta segnata come generata e si può eliminare.
 
-**Quiz:** 96 domande con spiegazione, fonte e ripasso degli errori. **Mappa 3D:** legami documentati tra scienziati e laboratori e, separata, la somiglianza calcolata sui testi.
+**Quiz:** 120 domande con spiegazione, fonte e ripasso degli errori. **Mappa 3D:** legami documentati tra scienziati e laboratori e, separata, la somiglianza calcolata sui testi.
+
+Le foto della sezione Laser vengono da Wikimedia Commons, con autore e licenza indicati sotto ciascuna: non rientrano nella licenza MIT e si caricano solo con la connessione.
 
 I testi sono scritti con l'aiuto dell'AI e non rivisti da uno specialista. Decisioni e fasi: [docs/progetto.md](docs/progetto.md).
 

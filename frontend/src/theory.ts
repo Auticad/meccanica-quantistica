@@ -1,7 +1,12 @@
 // Testi dei laboratori, su due livelli: prima l'idea, poi la derivazione. Le formule sono in LaTeX.
 const r = String.raw
 
-export interface Theory { intuition: string; derivation: string }
+import { TUNNEL_TODAY } from './theoryToday.ts'
+
+export interface Fact { name: string; text: string }
+/** Usi attuali e curiosità, con le fonti. */
+export interface Today { uses: Fact[]; facts: Fact[]; sources: string }
+export interface Theory { intuition: string; derivation: string; today?: Today }
 
 export const WAVES: Theory = {
   intuition: r`
@@ -70,14 +75,24 @@ $$E_n = \hbar\omega\left(n + \tfrac12\right), \qquad n = 0, 1, 2, \dots$$
 }
 
 export const TUNNEL: Theory = {
+  today: TUNNEL_TODAY,
   intuition: r`
 Lancia una pallina contro un muro più alto della sua energia: torna sempre indietro. Un elettrone a volte si trova dall'altra parte. È l'**effetto tunnel**.
 
-L'onda non si ferma di colpo sulla barriera: si attenua. Se la barriera è sottile, dall'altro lato resta un'ampiezza non nulla.
+L'onda non si ferma di colpo sulla barriera: dentro si attenua in modo esponenziale. Se la barriera è sottile, dall'altro lato resta un'ampiezza non nulla, e quindi una probabilità di trovare lì la particella. L'elettrone non scava e non prende energia in prestito: esce con la stessa energia con cui è entrato.
 
-- **Raddoppia la larghezza:** la probabilità di passare crolla, circa in modo esponenziale.
+### Quanto conta lo spessore
+
+Per un elettrone bloccato da una barriera di 4,5 eV, tipica di un metallo nel vuoto, la probabilità cala di circa **nove volte per ogni decimo di nanometro**, meno del diametro di un atomo. Nessun altro effetto comune è così sensibile alla distanza. È il motivo per cui il tunnel è sia uno strumento preciso sia un problema per chi progetta chip.
+
+### Che cosa provare con i cursori
+
+- **Raddoppia la larghezza:** la probabilità di passare crolla.
+- **Aumenta la massa:** crolla ancora. Per questo il tunnel riguarda elettroni e nuclei leggeri, non le palline.
 - **Sali sopra la barriera:** una parte viene comunque riflessa. Classicamente non succede.
-- **Prova le due barriere:** a certe energie il passaggio è quasi completo. È il principio del diodo a effetto tunnel risonante.
+- **Prova le due barriere:** a certe energie il passaggio è quasi completo. È il principio del diodo a tunnel risonante.
+
+### L'equivoco più comune
 
 L'elettrone non si divide in due: a dividersi è l'onda di probabilità. Una misura lo trova intero, da una parte o dall'altra.`,
   derivation: r`

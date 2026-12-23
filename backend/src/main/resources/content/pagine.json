@@ -54,7 +54,27 @@
   "kind": "TEORIA",
   "node": "teoria:schrodinger/tunnel",
   "heading": "Effetto tunnel: intuizione",
-  "body": "Lancia una pallina contro un muro più alto della sua energia: torna sempre indietro. Un elettrone a volte si trova dall'altra parte. È l'**effetto tunnel**.\n\nL'onda non si ferma di colpo sulla barriera: si attenua. Se la barriera è sottile, dall'altro lato resta un'ampiezza non nulla.\n\n- **Raddoppia la larghezza:** la probabilità di passare crolla, circa in modo esponenziale.\n- **Sali sopra la barriera:** una parte viene comunque riflessa. Classicamente non succede.\n- **Prova le due barriere:** a certe energie il passaggio è quasi completo. È il principio del diodo a effetto tunnel risonante.\n\nL'elettrone non si divide in due: a dividersi è l'onda di probabilità. Una misura lo trova intero, da una parte o dall'altra.",
+  "body": "Lancia una pallina contro un muro più alto della sua energia: torna sempre indietro. Un elettrone a volte si trova dall'altra parte. È l'**effetto tunnel**.\n\nL'onda non si ferma di colpo sulla barriera: dentro si attenua in modo esponenziale. Se la barriera è sottile, dall'altro lato resta un'ampiezza non nulla, e quindi una probabilità di trovare lì la particella. L'elettrone non scava e non prende energia in prestito: esce con la stessa energia con cui è entrato.\n\n### Quanto conta lo spessore\n\nPer un elettrone bloccato da una barriera di 4,5 eV, tipica di un metallo nel vuoto, la probabilità cala di circa **nove volte per ogni decimo di nanometro**, meno del diametro di un atomo. Nessun altro effetto comune è così sensibile alla distanza. È il motivo per cui il tunnel è sia uno strumento preciso sia un problema per chi progetta chip.\n\n### Che cosa provare con i cursori\n\n- **Raddoppia la larghezza:** la probabilità di passare crolla.\n- **Aumenta la massa:** crolla ancora. Per questo il tunnel riguarda elettroni e nuclei leggeri, non le palline.\n- **Sali sopra la barriera:** una parte viene comunque riflessa. Classicamente non succede.\n- **Prova le due barriere:** a certe energie il passaggio è quasi completo. È il principio del diodo a tunnel risonante.\n\n### L'equivoco più comune\n\nL'elettrone non si divide in due: a dividersi è l'onda di probabilità. Una misura lo trova intero, da una parte o dall'altra.",
+  "sources": [],
+  "link": "/schrodinger/tunnel",
+  "lab": "/schrodinger/tunnel"
+ },
+ {
+  "key": "teoria/schrodinger/tunnel/oggi/1",
+  "kind": "TEORIA",
+  "node": "teoria:schrodinger/tunnel",
+  "heading": "Effetto tunnel: usi attuali e curiosità (1 di 2)",
+  "body": "**Memorie flash.** Chiavette, SSD e telefoni conservano i dati come elettroni chiusi dietro un isolante spesso circa 8–12 nm. Per scrivere o cancellare si applica un campo elettrico intenso, che rende la barriera più sottile per gli elettroni: passano per tunnel. Ogni passaggio danneggia un po' l'isolante, e per questo le memorie si consumano.\n\n**Microscopio a scansione.** Una punta che termina con un solo atomo scorre a circa un nanometro dalla superficie. La corrente di tunnel cambia così tanto con la distanza da rivelare i singoli atomi. Binnig e Rohrer ebbero il Nobel nel 1986.\n\n**Computer quantistici.** Molti qubit superconduttori usano una **giunzione Josephson**: due superconduttori separati da un isolante sottilissimo, attraversato per tunnel da coppie di elettroni.\n\n**Transistor.** Qui il tunnel è un nemico. Se l'isolante che comanda il transistor è di pochi atomi, gli elettroni lo attraversano e il chip consuma anche da fermo.\n\n**Il Sole.** Al centro ci sono circa 15 milioni di gradi. Per vincere del tutto la repulsione tra due protoni ne servirebbero, secondo la fisica classica, centinaia di milioni. I protoni si fondono perché attraversano la barriera per tunnel.\n\n**Un Nobel recente.** Il Nobel per la fisica 2025 è andato a Clarke, Devoret e Martinis. Nel 1984 e 1985 mostrarono l'effetto tunnel in un circuito elettrico intero, abbastanza grande da stare in una mano: a passare la barriera non era una particella, ma lo stato di tutto il circuito.",
+  "sources": [],
+  "link": "/schrodinger/tunnel",
+  "lab": "/schrodinger/tunnel"
+ },
+ {
+  "key": "teoria/schrodinger/tunnel/oggi/2",
+  "kind": "TEORIA",
+  "node": "teoria:schrodinger/tunnel",
+  "heading": "Effetto tunnel: usi attuali e curiosità (2 di 2)",
+  "body": "**La prima applicazione.** Fu nel nucleo atomico. Nel 1928 Gamow, e indipendentemente Gurney e Condon, spiegarono con il tunnel la radioattività alfa. La sensibilità alla barriera spiega perché alcuni nuclei vivono frazioni di secondo e altri miliardi di anni.",
   "sources": [],
   "link": "/schrodinger/tunnel",
   "lab": "/schrodinger/tunnel"
@@ -860,6 +880,3446 @@
   "lab": null
  },
  {
+  "key": "laser/capitolo/storia/1-1917-einstein/1",
+  "kind": "LASER",
+  "node": "laser:storia",
+  "heading": "Laser, storia: Dall’idea al maser, 1917: Einstein",
+  "body": "Einstein cerca un modo semplice per ricavare la legge di Planck. Immagina atomi con due livelli in equilibrio con la luce e si accorge che assorbimento ed emissione spontanea non bastano: i conti tornano solo se la luce presente può anche **spingere** un atomo eccitato a emettere. È l'emissione stimolata.\n\nPer decenni resta un dettaglio teorico. In equilibrio termico gli atomi a riposo sono sempre più di quelli eccitati, quindi l'assorbimento vince. Nessuno pensa a un amplificatore.",
+  "sources": [
+   {
+    "title": "American Physical Society, i laboratori Hughes",
+    "url": "https://aps.org/funding-recognition/historic-sites/hughes"
+   },
+   {
+    "title": "American Institute of Physics, cronologia di maser e laser",
+    "url": "https://history.aip.org/phn/masers-lasers.html"
+   },
+   {
+    "title": "Physics Today, Bell Labs e il rubino",
+    "url": "https://physicstoday.aip.org/features/bell-labs-and-the-ruby-laser"
+   },
+   {
+    "title": "Physics World, la nascita del laser",
+    "url": "https://physicsworld.com/a/and-then-there-was-light/"
+   }
+  ],
+  "link": "/laser/storia",
+  "lab": "/laser/storia"
+ },
+ {
+  "key": "laser/capitolo/storia/1-1954-il-maser/1",
+  "kind": "LASER",
+  "node": "laser:storia",
+  "heading": "Laser, storia: Dall’idea al maser, 1954: il maser",
+  "body": "Charles Townes lavora con le microonde, dove l'emissione spontanea è debolissima. Con James Gordon e Herbert Zeiger separa le molecole di ammoniaca eccitate da quelle a riposo e le manda in una cavità metallica: le microonde si amplificano. Nasce il **maser**, *microwave amplification by stimulated emission of radiation*.\n\nNel 1964 Townes riceve il Nobel insieme a Nikolaj Basov e Aleksandr Prochorov, che a Mosca avevano sviluppato le stesse idee.",
+  "sources": [
+   {
+    "title": "American Physical Society, i laboratori Hughes",
+    "url": "https://aps.org/funding-recognition/historic-sites/hughes"
+   },
+   {
+    "title": "American Institute of Physics, cronologia di maser e laser",
+    "url": "https://history.aip.org/phn/masers-lasers.html"
+   },
+   {
+    "title": "Physics Today, Bell Labs e il rubino",
+    "url": "https://physicstoday.aip.org/features/bell-labs-and-the-ruby-laser"
+   },
+   {
+    "title": "Physics World, la nascita del laser",
+    "url": "https://physicsworld.com/a/and-then-there-was-light/"
+   }
+  ],
+  "link": "/laser/storia",
+  "lab": "/laser/storia"
+ },
+ {
+  "key": "laser/capitolo/storia/2-perche-era-difficile/1",
+  "kind": "LASER",
+  "node": "laser:storia",
+  "heading": "Laser, storia: La gara per la luce, Perché era difficile",
+  "body": "Nel dicembre 1958 Townes e Arthur Schawlow pubblicano il progetto di un «maser ottico». Il passaggio alla luce ha due ostacoli:\n\n- la frequenza è decine di migliaia di volte più alta, e l'emissione spontanea cresce con il **cubo** della frequenza: gli atomi restano eccitati per poco;\n- una cavità grande quanto l'onda, come nelle microonde, sarebbe invisibile a occhio nudo. La soluzione è una cavità **aperta**: due specchi uno di fronte all'altro.\n\nNegli stessi mesi Gordon Gould, dottorando alla Columbia, riempie un quaderno con idee simili e usa la parola **laser**. Chiederà il brevetto troppo tardi e combatterà in tribunale per quasi trent'anni: il primo brevetto sul pompaggio ottico arriva nel 1977.",
+  "sources": [
+   {
+    "title": "American Physical Society, i laboratori Hughes",
+    "url": "https://aps.org/funding-recognition/historic-sites/hughes"
+   },
+   {
+    "title": "American Institute of Physics, cronologia di maser e laser",
+    "url": "https://history.aip.org/phn/masers-lasers.html"
+   },
+   {
+    "title": "Physics Today, Bell Labs e il rubino",
+    "url": "https://physicstoday.aip.org/features/bell-labs-and-the-ruby-laser"
+   },
+   {
+    "title": "Physics World, la nascita del laser",
+    "url": "https://physicsworld.com/a/and-then-there-was-light/"
+   }
+  ],
+  "link": "/laser/storia?par=2",
+  "lab": "/laser/storia?par=2"
+ },
+ {
+  "key": "laser/capitolo/storia/2-16-maggio-1960/1",
+  "kind": "LASER",
+  "node": "laser:storia",
+  "heading": "Laser, storia: La gara per la luce, 16 maggio 1960",
+  "body": "Theodore Maiman, agli Hughes Research Laboratories di Malibu, avvolge una lampada a lampo attorno a un cilindretto di rubino con le facce argentate. Molti ritenevano il rubino inadatto. Maiman aveva rifatto le misure e sapeva che non era così. Il rubino emette un impulso rosso a 694 nm: è il primo laser.\n\nL'articolo viene respinto da *Physical Review Letters* ed esce su *Nature*. I giornali parlano di «raggio della morte».\n\nFigura. Rubini artificiali illuminati con luce verde: il cromo la assorbe ed emette rosso. È il primo passo di ogni laser a rubino.\n\n**Una soluzione in cerca di un problema.** Così fu definito il laser nei primi anni. Nessuno dei suoi inventori aveva in mente i codici a barre, Internet o la chirurgia dell'occhio: è un buon esempio di ricerca di base le cui applicazioni arrivano dopo, e altrove.",
+  "sources": [
+   {
+    "title": "American Physical Society, i laboratori Hughes",
+    "url": "https://aps.org/funding-recognition/historic-sites/hughes"
+   },
+   {
+    "title": "American Institute of Physics, cronologia di maser e laser",
+    "url": "https://history.aip.org/phn/masers-lasers.html"
+   },
+   {
+    "title": "Physics Today, Bell Labs e il rubino",
+    "url": "https://physicstoday.aip.org/features/bell-labs-and-the-ruby-laser"
+   },
+   {
+    "title": "Physics World, la nascita del laser",
+    "url": "https://physicsworld.com/a/and-then-there-was-light/"
+   }
+  ],
+  "link": "/laser/storia?par=2",
+  "lab": "/laser/storia?par=2"
+ },
+ {
+  "key": "laser/capitolo/storia/3-linea-del-tempo/1",
+  "kind": "LASER",
+  "node": "laser:storia",
+  "heading": "Laser, storia: Linea del tempo",
+  "body": "- 1917; Che cosa: Einstein introduce l’emissione stimolata\n- 1954; Che cosa: maser ad ammoniaca\n- 1960; Che cosa: laser a rubino; a dicembre elio-neon, il primo a emettere di continuo\n- 1961; Che cosa: prima generazione di seconda armonica\n- 1962; Che cosa: laser a semiconduttore; primo Q-switch\n- 1964; Che cosa: Nd:YAG e anidride carbonica\n- 1970; Che cosa: diodi laser continui a temperatura ambiente; fibre ottiche a bassa perdita\n- 1985; Che cosa: amplificazione di impulsi allungati\n- 1997; Che cosa: Nobel per il raffreddamento con luce laser\n- 2005; Che cosa: Nobel per i pettini di frequenze\n- 2015; Che cosa: LIGO rivela le onde gravitazionali\n- 2018; Che cosa: Nobel per pinzette ottiche e impulsi intensi\n- 2023; Che cosa: Nobel per gli impulsi ad attosecondi",
+  "sources": [
+   {
+    "title": "American Physical Society, i laboratori Hughes",
+    "url": "https://aps.org/funding-recognition/historic-sites/hughes"
+   },
+   {
+    "title": "American Institute of Physics, cronologia di maser e laser",
+    "url": "https://history.aip.org/phn/masers-lasers.html"
+   },
+   {
+    "title": "Physics Today, Bell Labs e il rubino",
+    "url": "https://physicstoday.aip.org/features/bell-labs-and-the-ruby-laser"
+   },
+   {
+    "title": "Physics World, la nascita del laser",
+    "url": "https://physicsworld.com/a/and-then-there-was-light/"
+   }
+  ],
+  "link": "/laser/storia?par=3",
+  "lab": "/laser/storia?par=3"
+ },
+ {
+  "key": "laser/capitolo/storia/4-esercizi-e-fonti/esercizio-1",
+  "kind": "LASER",
+  "node": "laser:storia",
+  "heading": "Laser, storia, esercizio svolto 1",
+  "body": "Quante volte è più grande la frequenza del rubino, 694 nm, rispetto a quella del maser ad ammoniaca, 24 GHz?\n\nSoluzione. $\\nu = c/\\lambda = 4{,}32\\cdot10^{14}$ Hz. Il rapporto è circa $18\\,000$.",
+  "sources": [
+   {
+    "title": "American Physical Society, i laboratori Hughes",
+    "url": "https://aps.org/funding-recognition/historic-sites/hughes"
+   },
+   {
+    "title": "American Institute of Physics, cronologia di maser e laser",
+    "url": "https://history.aip.org/phn/masers-lasers.html"
+   },
+   {
+    "title": "Physics Today, Bell Labs e il rubino",
+    "url": "https://physicstoday.aip.org/features/bell-labs-and-the-ruby-laser"
+   },
+   {
+    "title": "Physics World, la nascita del laser",
+    "url": "https://physicsworld.com/a/and-then-there-was-light/"
+   }
+  ],
+  "link": "/laser/storia?par=4",
+  "lab": "/laser/storia?par=4"
+ },
+ {
+  "key": "laser/capitolo/storia/4-esercizi-e-fonti/esercizio-2",
+  "kind": "LASER",
+  "node": "laser:storia",
+  "heading": "Laser, storia, esercizio svolto 2",
+  "body": "A parità di ogni altra cosa, l'emissione spontanea cresce come $\\nu^3$. Di quanto aumenta tra i due?\n\nSoluzione. $18\\,000^3 \\simeq 5{,}8\\cdot10^{12}$. È il motivo per cui il maser è venuto prima del laser.",
+  "sources": [
+   {
+    "title": "American Physical Society, i laboratori Hughes",
+    "url": "https://aps.org/funding-recognition/historic-sites/hughes"
+   },
+   {
+    "title": "American Institute of Physics, cronologia di maser e laser",
+    "url": "https://history.aip.org/phn/masers-lasers.html"
+   },
+   {
+    "title": "Physics Today, Bell Labs e il rubino",
+    "url": "https://physicstoday.aip.org/features/bell-labs-and-the-ruby-laser"
+   },
+   {
+    "title": "Physics World, la nascita del laser",
+    "url": "https://physicsworld.com/a/and-then-there-was-light/"
+   }
+  ],
+  "link": "/laser/storia?par=4",
+  "lab": "/laser/storia?par=4"
+ },
+ {
+  "key": "laser/capitolo/luce-e-atomi/1-assorbire-emettere-copiare/1",
+  "kind": "LASER",
+  "node": "laser:luce-e-atomi",
+  "heading": "Laser, luce e atomi: I tre processi, Assorbire, emettere, copiare",
+  "body": "Figura. Il terzo processo è il cuore del laser: il fotone in arrivo non viene consumato e ne esce un altro uguale.\n\nConsideriamo due livelli con $E_2-E_1 = h\\nu$, popolati da $N_1$ e $N_2$ atomi per unità di volume, e luce con densità di energia $u(\\nu)$.\n\n- **Assorbimento.** Atomi al secondo: $B_{12}\\,u\\,N_1$.\n- **Emissione spontanea.** Non serve luce: $A\\,N_2$. L'inverso di $A$ è la vita del livello, $\\tau = 1/A$ se non ci sono altri modi di diseccitarsi.\n- **Emissione stimolata.** $B_{21}\\,u\\,N_2$.\n\nIl fotone stimolato ha **stessa frequenza, direzione, polarizzazione e fase** di quello che lo provoca. Il motivo quantistico è che i fotoni sono bosoni: se in uno stato ce ne sono già $n$, la probabilità di aggiungerne uno è proporzionale a $n+1$. La parte $n$ è l'emissione stimolata, l'$1$ è quella spontanea.",
+  "sources": [
+   {
+    "title": "Feynman, vol. I, cap. 42",
+    "url": "https://www.feynmanlectures.caltech.edu/I_42.html"
+   },
+   {
+    "title": "Feynman, vol. III, cap. 4, fotoni come bosoni",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   }
+  ],
+  "link": "/laser/luce-e-atomi",
+  "lab": "/laser/luce-e-atomi"
+ },
+ {
+  "key": "laser/capitolo/luce-e-atomi/2-la-dimostrazione/1",
+  "kind": "LASER",
+  "node": "laser:luce-e-atomi",
+  "heading": "Laser, luce e atomi: I coefficienti di Einstein, La dimostrazione",
+  "body": "In equilibrio termico, tanti atomi salgono quanti scendono:\n\n$$B_{12}\\,u\\,N_1 = A\\,N_2 + B_{21}\\,u\\,N_2$$\n\nRicaviamo $u$ e usiamo la distribuzione di Boltzmann, $N_1/N_2 = e^{h\\nu/kT}$, per livelli non degeneri:\n\n$$u = \\frac{A}{B_{12}\\,e^{h\\nu/kT}-B_{21}}$$\n\nQuesta deve coincidere con la legge di Planck a **ogni** temperatura:\n\n$$u = \\frac{8\\pi h\\nu^3}{c^3}\\,\\frac{1}{e^{h\\nu/kT}-1}$$\n\nQuando $T$ tende all'infinito $u$ deve crescere senza limite, quindi il denominatore deve annullarsi: $B_{12} = B_{21} = B$. Il resto segue subito:\n\n$$\\frac AB = \\frac{8\\pi h\\nu^3}{c^3}$$",
+  "sources": [
+   {
+    "title": "Feynman, vol. I, cap. 42",
+    "url": "https://www.feynmanlectures.caltech.edu/I_42.html"
+   },
+   {
+    "title": "Feynman, vol. III, cap. 4, fotoni come bosoni",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   }
+  ],
+  "link": "/laser/luce-e-atomi?par=2",
+  "lab": "/laser/luce-e-atomi?par=2"
+ },
+ {
+  "key": "laser/capitolo/luce-e-atomi/2-che-cosa-ci-dice/1",
+  "kind": "LASER",
+  "node": "laser:luce-e-atomi",
+  "heading": "Laser, luce e atomi: I coefficienti di Einstein, Che cosa ci dice",
+  "body": "**Primo.** Assorbimento ed emissione stimolata hanno la stessa probabilità. Vince chi ha più atomi. Un mezzo amplifica solo se $N_2 > N_1$.\n\n**Secondo.** In equilibrio il rapporto tra emissione stimolata e spontanea è $1/(e^{h\\nu/kT}-1)$.\n\n- Microonde, 24 GHz; Temperatura: 300 K; Stimolata su spontanea: 260\n- Luce verde, 500 nm; Temperatura: 3000 K, lampadina; Stimolata su spontanea: 0,00007\n- Luce verde, 500 nm; Temperatura: 300 K; Stimolata su spontanea: 2 · 10⁻⁴²\n\nUna lampadina non è un laser nemmeno un po’: quasi tutta la sua luce è spontanea.\n\n**Terzo.** $A$ cresce con il cubo della frequenza a parità di $B$. Costruire laser a raggi X è difficile perché gli atomi si svuotano da soli in tempi brevissimi.",
+  "sources": [
+   {
+    "title": "Feynman, vol. I, cap. 42",
+    "url": "https://www.feynmanlectures.caltech.edu/I_42.html"
+   },
+   {
+    "title": "Feynman, vol. III, cap. 4, fotoni come bosoni",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   }
+  ],
+  "link": "/laser/luce-e-atomi?par=2",
+  "lab": "/laser/luce-e-atomi?par=2"
+ },
+ {
+  "key": "laser/capitolo/luce-e-atomi/3-perche-una-riga-ha-una-larghezza/1",
+  "kind": "LASER",
+  "node": "laser:luce-e-atomi",
+  "heading": "Laser, luce e atomi: Righe larghe, Perché una riga ha una larghezza",
+  "body": "Una riga spettrale non è mai infinitamente sottile. Le cause sono due famiglie.\n\n**Allargamento omogeneo:** è uguale per tutti gli atomi. La vita finita dà una larghezza $\\Delta\\nu = 1/2\\pi\\tau$; gli urti, che interrompono l'emissione, ne aggiungono altra. La forma è **lorentziana**.\n\n**Allargamento disomogeneo:** ogni atomo ha la sua frequenza. In un gas dipende dalla velocità, per effetto Doppler, e la forma è **gaussiana**:\n\n$$\\Delta\\nu_D = \\frac{2\\nu}{c}\\sqrt{\\frac{2kT\\ln2}{m}}$$\n\nFigura. A parità di larghezza, la lorentziana ha code molto più estese.\n\n**Esempio.** Neon a 400 K, $m = 20$ u, 632,8 nm: $\\Delta\\nu_D \\simeq 1{,}5$ GHz. La larghezza naturale è cento volte più piccola.",
+  "sources": [
+   {
+    "title": "Feynman, vol. I, cap. 42",
+    "url": "https://www.feynmanlectures.caltech.edu/I_42.html"
+   },
+   {
+    "title": "Feynman, vol. III, cap. 4, fotoni come bosoni",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   }
+  ],
+  "link": "/laser/luce-e-atomi?par=3",
+  "lab": "/laser/luce-e-atomi?par=3"
+ },
+ {
+  "key": "laser/capitolo/luce-e-atomi/3-la-sezione-d-urto/1",
+  "kind": "LASER",
+  "node": "laser:luce-e-atomi",
+  "heading": "Laser, luce e atomi: Righe larghe, La sezione d’urto",
+  "body": "Conviene riassumere tutto in un'area: la **sezione d'urto** $\\sigma$, cioè quanto è grande il bersaglio che un atomo offre a un fotone di quella frequenza.\n\n$$\\sigma(\\nu) = \\frac{\\lambda^2}{8\\pi n^2}\\,A\\,g(\\nu)$$\n\n$g(\\nu)$ è la forma della riga, con area 1, e $n$ l'indice di rifrazione. Una riga stretta concentra la sezione d'urto; una larga la distribuisce. È un compromesso che ritorna spesso: molta banda serve per impulsi corti, ma riduce il guadagno.",
+  "sources": [
+   {
+    "title": "Feynman, vol. I, cap. 42",
+    "url": "https://www.feynmanlectures.caltech.edu/I_42.html"
+   },
+   {
+    "title": "Feynman, vol. III, cap. 4, fotoni come bosoni",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   }
+  ],
+  "link": "/laser/luce-e-atomi?par=3",
+  "lab": "/laser/luce-e-atomi?par=3"
+ },
+ {
+  "key": "laser/capitolo/luce-e-atomi/5-esercizi-e-fonti/esercizio-1",
+  "kind": "LASER",
+  "node": "laser:luce-e-atomi",
+  "heading": "Laser, luce e atomi, esercizio svolto 1",
+  "body": "Il livello alto del rubino vive 3 ms. Quanti atomi su un milione emettono spontaneamente in 1 µs?\n\nSoluzione. $10^{-6}/3\\cdot10^{-3} = 3{,}3\\cdot10^{-4}$: circa 330 su un milione.",
+  "sources": [
+   {
+    "title": "Feynman, vol. I, cap. 42",
+    "url": "https://www.feynmanlectures.caltech.edu/I_42.html"
+   },
+   {
+    "title": "Feynman, vol. III, cap. 4, fotoni come bosoni",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   }
+  ],
+  "link": "/laser/luce-e-atomi?par=5",
+  "lab": "/laser/luce-e-atomi?par=5"
+ },
+ {
+  "key": "laser/capitolo/luce-e-atomi/5-esercizi-e-fonti/esercizio-2",
+  "kind": "LASER",
+  "node": "laser:luce-e-atomi",
+  "heading": "Laser, luce e atomi, esercizio svolto 2",
+  "body": "A quale temperatura l'emissione stimolata uguaglia quella spontanea a 1064 nm?\n\nSoluzione. Serve $e^{h\\nu/kT} = 2$, cioè $T = h\\nu/(k\\ln2)$. Con $h\\nu = 1{,}165$ eV si ha $T \\simeq 19\\,500$ K, più del triplo della superficie del Sole.",
+  "sources": [
+   {
+    "title": "Feynman, vol. I, cap. 42",
+    "url": "https://www.feynmanlectures.caltech.edu/I_42.html"
+   },
+   {
+    "title": "Feynman, vol. III, cap. 4, fotoni come bosoni",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   }
+  ],
+  "link": "/laser/luce-e-atomi?par=5",
+  "lab": "/laser/luce-e-atomi?par=5"
+ },
+ {
+  "key": "laser/capitolo/luce-e-atomi/5-esercizi-e-fonti/esercizio-3",
+  "kind": "LASER",
+  "node": "laser:luce-e-atomi",
+  "heading": "Laser, luce e atomi, esercizio svolto 3",
+  "body": "Ripeti la dimostrazione con livelli che hanno degenerazione $g_1$ e $g_2$.\n\nSoluzione. Ora $N_1/N_2 = (g_1/g_2)\\,e^{h\\nu/kT}$. Il denominatore diventa $B_{12}\\frac{g_1}{g_2}e^{h\\nu/kT}-B_{21}$, che per $T$ infinita si annulla se $g_1B_{12} = g_2B_{21}$. Il rapporto $A/B_{21}$ non cambia. La condizione di guadagno diventa $N_2/g_2 > N_1/g_1$.",
+  "sources": [
+   {
+    "title": "Feynman, vol. I, cap. 42",
+    "url": "https://www.feynmanlectures.caltech.edu/I_42.html"
+   },
+   {
+    "title": "Feynman, vol. III, cap. 4, fotoni come bosoni",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   }
+  ],
+  "link": "/laser/luce-e-atomi?par=5",
+  "lab": "/laser/luce-e-atomi?par=5"
+ },
+ {
+  "key": "laser/capitolo/inversione/1-crescita-esponenziale/1",
+  "kind": "LASER",
+  "node": "laser:inversione",
+  "heading": "Laser, inversione e guadagno: Il guadagno, Crescita esponenziale",
+  "body": "Un fascio di intensità $I$ attraversa uno spessore $dz$. Ogni atomo in alto aggiunge fotoni, ogni atomo in basso ne toglie:\n\n$$\\frac{dI}{dz} = \\sigma\\,(N_2-N_1)\\,I = g\\,I \\qquad\\Rightarrow\\qquad I(z) = I_0\\,e^{gz}$$\n\nIl coefficiente $g = \\sigma\\,\\Delta N$ è il **guadagno per unità di lunghezza**. Se $\\Delta N < 0$ è la normale legge di assorbimento.",
+  "sources": [
+   {
+    "title": "Paschotta, RP Photonics Encyclopedia: equazioni di bilancio",
+    "url": "https://www.rp-photonics.com/rate_equation_modeling.html"
+   },
+   {
+    "title": "laser a quattro livelli",
+    "url": "https://www.rp-photonics.com/four_level_and_three_level_laser_gain_media.html"
+   }
+  ],
+  "link": "/laser/inversione",
+  "lab": "/laser/inversione"
+ },
+ {
+  "key": "laser/capitolo/inversione/1-saturazione/1",
+  "kind": "LASER",
+  "node": "laser:inversione",
+  "heading": "Laser, inversione e guadagno: Il guadagno, Saturazione",
+  "body": "Il guadagno non può continuare per sempre: ogni fotone creato consuma un atomo eccitato. Quando l'intensità è alta, l'inversione cala:\n\n$$g(I) = \\frac{g_0}{1+I/I_{sat}}, \\qquad I_{sat} = \\frac{h\\nu}{\\sigma\\tau}$$\n\nAlla **intensità di saturazione** il guadagno è dimezzato. È lo stesso meccanismo che stabilizza il laser: la potenza cresce finché il guadagno scende a pareggiare le perdite.\n\n**Esempio.** Nd:YAG: $\\sigma = 2{,}8\\cdot10^{-23}$ m², $\\tau = 230$ µs, $h\\nu = 1{,}87\\cdot10^{-19}$ J. Risulta $I_{sat} \\simeq 2{,}9\\cdot10^7$ W/m², cioè 2,9 kW/cm².",
+  "sources": [
+   {
+    "title": "Paschotta, RP Photonics Encyclopedia: equazioni di bilancio",
+    "url": "https://www.rp-photonics.com/rate_equation_modeling.html"
+   },
+   {
+    "title": "laser a quattro livelli",
+    "url": "https://www.rp-photonics.com/four_level_and_three_level_laser_gain_media.html"
+   }
+  ],
+  "link": "/laser/inversione",
+  "lab": "/laser/inversione"
+ },
+ {
+  "key": "laser/capitolo/inversione/2-due-non-bastano/1",
+  "kind": "LASER",
+  "node": "laser:inversione",
+  "heading": "Laser, inversione e guadagno: Quanti livelli servono, Due non bastano",
+  "body": "Proviamo a pompare con luce alla frequenza della transizione. Se $W$ è la probabilità al secondo di assorbire, uguale a quella di emettere per stimolazione, a regime\n\n$$W N_1 = (W+A)\\,N_2 \\qquad\\Rightarrow\\qquad \\frac{N_2}{N_1+N_2} = \\frac{W}{2W+A} < \\frac12$$\n\nPer quanto si aumenti la luce ci si avvicina a metà, senza superarla. La stessa luce che porta su gli atomi li riporta giù.",
+  "sources": [
+   {
+    "title": "Paschotta, RP Photonics Encyclopedia: equazioni di bilancio",
+    "url": "https://www.rp-photonics.com/rate_equation_modeling.html"
+   },
+   {
+    "title": "laser a quattro livelli",
+    "url": "https://www.rp-photonics.com/four_level_and_three_level_laser_gain_media.html"
+   }
+  ],
+  "link": "/laser/inversione?par=2",
+  "lab": "/laser/inversione?par=2"
+ },
+ {
+  "key": "laser/capitolo/inversione/2-tre-e-quattro-livelli/1",
+  "kind": "LASER",
+  "node": "laser:inversione",
+  "heading": "Laser, inversione e guadagno: Quanti livelli servono, Tre e quattro livelli",
+  "body": "Figura. Nel rubino il livello basso del laser è quello di partenza, pieno. Nel neodimio è un livello vuoto.\n\n**Tre livelli.** Si pompa verso una banda alta, da cui gli atomi cadono subito in un livello che dura a lungo. Il guaio è che il laser termina sul livello di partenza: bisogna svuotarlo di **oltre metà** degli atomi. Il rubino ha circa $1{,}6\\cdot10^{25}$ ioni di cromo per m³, quindi ne servono $8\\cdot10^{24}$ eccitati prima di avere un guadagno qualunque.\n\n**Quattro livelli.** Il laser termina su un livello che a temperatura ambiente è vuoto e che si svuota in fretta. Basta qualche atomo eccitato e l'inversione c'è già.",
+  "sources": [
+   {
+    "title": "Paschotta, RP Photonics Encyclopedia: equazioni di bilancio",
+    "url": "https://www.rp-photonics.com/rate_equation_modeling.html"
+   },
+   {
+    "title": "laser a quattro livelli",
+    "url": "https://www.rp-photonics.com/four_level_and_three_level_laser_gain_media.html"
+   }
+  ],
+  "link": "/laser/inversione?par=2",
+  "lab": "/laser/inversione?par=2"
+ },
+ {
+  "key": "laser/capitolo/inversione/2-come-si-pompa/1",
+  "kind": "LASER",
+  "node": "laser:inversione",
+  "heading": "Laser, inversione e guadagno: Quanti livelli servono, Come si pompa",
+  "body": "**Con la luce.** Lampade a lampo o, oggi, diodi laser. Il diodo emette proprio dove il cristallo assorbe e spreca poco.\n\n**Con una scarica elettrica.** Nei gas gli elettroni urtano gli atomi. Nell’elio-neon l’elio si eccita e cede l’energia al neon, che ha un livello quasi alla stessa altezza.\n\n**Con la corrente.** Nei semiconduttori elettroni e lacune vengono iniettati nella giunzione. È il modo più efficiente.\n\n**Con una reazione chimica.** In alcuni laser di grande potenza le molecole nascono già eccitate.",
+  "sources": [
+   {
+    "title": "Paschotta, RP Photonics Encyclopedia: equazioni di bilancio",
+    "url": "https://www.rp-photonics.com/rate_equation_modeling.html"
+   },
+   {
+    "title": "laser a quattro livelli",
+    "url": "https://www.rp-photonics.com/four_level_and_three_level_laser_gain_media.html"
+   }
+  ],
+  "link": "/laser/inversione?par=2",
+  "lab": "/laser/inversione?par=2"
+ },
+ {
+  "key": "laser/capitolo/inversione/3-guadagno-uguale-a-perdite/1",
+  "kind": "LASER",
+  "node": "laser:inversione",
+  "heading": "Laser, inversione e guadagno: La soglia, Guadagno uguale a perdite",
+  "body": "In un giro completo della cavità la luce attraversa due volte il mezzo, lungo $l$, e perde qualcosa sugli specchi, di riflettività $R_1$ e $R_2$, e altrove, $\\delta$. Il laser parte quando un giro la restituisce almeno uguale:\n\n$$R_1R_2\\,(1-\\delta)\\,e^{2gl} = 1$$\n\nPer perdite piccole:\n\n$$g_{soglia} \\simeq \\frac{-\\ln(R_1R_2)+\\delta}{2l}$$\n\n**Esempio svolto.** Cristallo di Nd:YAG lungo 10 cm, specchi al 100% e al 90%, altre perdite 2%.\n\n1. $-\\ln(0{,}9) = 0{,}105$. Con $\\delta = 0{,}02$ si ha $0{,}125$.\n2. $g = 0{,}125/(2\\cdot0{,}1) \\simeq 0{,}63$ m⁻¹.\n3. $\\Delta N = g/\\sigma = 0{,}63/2{,}8\\cdot10^{-23} \\simeq 2{,}2\\cdot10^{22}$ m⁻³.\n\nIl cristallo contiene circa $1{,}4\\cdot10^{26}$ ioni di neodimio per m³: ne basta eccitato **uno su seimila**. Nel rubino serviva la metà.",
+  "sources": [
+   {
+    "title": "Paschotta, RP Photonics Encyclopedia: equazioni di bilancio",
+    "url": "https://www.rp-photonics.com/rate_equation_modeling.html"
+   },
+   {
+    "title": "laser a quattro livelli",
+    "url": "https://www.rp-photonics.com/four_level_and_three_level_laser_gain_media.html"
+   }
+  ],
+  "link": "/laser/inversione?par=3",
+  "lab": "/laser/inversione?par=3"
+ },
+ {
+  "key": "laser/capitolo/inversione/3-sopra-soglia/1",
+  "kind": "LASER",
+  "node": "laser:inversione",
+  "heading": "Laser, inversione e guadagno: La soglia, Sopra soglia",
+  "body": "Figura. Oltre la soglia l’inversione non cresce più: tutta l’energia aggiunta diventa luce.\n\nÈ un fatto che sorprende. Se l'inversione salisse oltre la soglia, la luce crescerebbe a ogni giro, consumando atomi fino a riportarla lì. Il guadagno resta **bloccato** al valore delle perdite, e la potenza cresce in linea retta:\n\n$$P_{out} = \\eta\\,(P_{pompa}-P_{soglia})$$\n\n$\\eta$ è l'efficienza differenziale. Nei diodi migliori supera la metà.",
+  "sources": [
+   {
+    "title": "Paschotta, RP Photonics Encyclopedia: equazioni di bilancio",
+    "url": "https://www.rp-photonics.com/rate_equation_modeling.html"
+   },
+   {
+    "title": "laser a quattro livelli",
+    "url": "https://www.rp-photonics.com/four_level_and_three_level_laser_gain_media.html"
+   }
+  ],
+  "link": "/laser/inversione?par=3",
+  "lab": "/laser/inversione?par=3"
+ },
+ {
+  "key": "laser/capitolo/inversione/4-le-equazioni-di-bilancio/1",
+  "kind": "LASER",
+  "node": "laser:inversione",
+  "heading": "Laser, inversione e guadagno: Nel tempo, Le equazioni di bilancio",
+  "body": "Con $x$ inversione divisa per quella di soglia, $q$ potenza in unità di saturazione, $r$ pompaggio in unità di soglia, $\\tau$ vita del livello e $\\tau_c$ vita del fotone in cavità:\n\n$$\\frac{dx}{dt} = \\frac{r-x-xq}{\\tau}, \\qquad \\frac{dq}{dt} = \\frac{(x-1)\\,q}{\\tau_c}$$\n\nA regime $x = 1$ e $q = r-1$: ritroviamo l'inversione bloccata e la retta.\n\nAll'accensione però il sistema **oscilla**. L'inversione supera la soglia prima che ci sia luce; la luce esplode e la consuma; poi riparte. Per piccole oscillazioni\n\n$$\\omega^2 \\simeq \\frac{r-1}{\\tau\\,\\tau_c}-\\left(\\frac{r}{2\\tau}\\right)^2$$\n\ne lo smorzamento avviene in un tempo $2\\tau/r$. Nei laser a gas, dove $\\tau$ è corto rispetto a $\\tau_c$, le oscillazioni non ci sono.",
+  "sources": [
+   {
+    "title": "Paschotta, RP Photonics Encyclopedia: equazioni di bilancio",
+    "url": "https://www.rp-photonics.com/rate_equation_modeling.html"
+   },
+   {
+    "title": "laser a quattro livelli",
+    "url": "https://www.rp-photonics.com/four_level_and_three_level_laser_gain_media.html"
+   }
+  ],
+  "link": "/laser/inversione?par=4",
+  "lab": "/laser/inversione?par=4"
+ },
+ {
+  "key": "laser/capitolo/inversione/5-esercizi-e-fonti/esercizio-1",
+  "kind": "LASER",
+  "node": "laser:inversione",
+  "heading": "Laser, inversione e guadagno, esercizio svolto 1",
+  "body": "Un mezzo ha guadagno di 5 m⁻¹. Di quanto cresce la luce in 20 cm?\n\nSoluzione. $e^{5\\cdot0{,}2} = e \\simeq 2{,}7$ volte.",
+  "sources": [
+   {
+    "title": "Paschotta, RP Photonics Encyclopedia: equazioni di bilancio",
+    "url": "https://www.rp-photonics.com/rate_equation_modeling.html"
+   },
+   {
+    "title": "laser a quattro livelli",
+    "url": "https://www.rp-photonics.com/four_level_and_three_level_laser_gain_media.html"
+   }
+  ],
+  "link": "/laser/inversione?par=5",
+  "lab": "/laser/inversione?par=5"
+ },
+ {
+  "key": "laser/capitolo/inversione/5-esercizi-e-fonti/esercizio-2",
+  "kind": "LASER",
+  "node": "laser:inversione",
+  "heading": "Laser, inversione e guadagno, esercizio svolto 2",
+  "body": "Un laser elio-neon ha un tubo di 30 cm, uno specchio al 100% e uno al 99%, senza altre perdite. Quanto deve valere il guadagno alla soglia?\n\nSoluzione. $g = -\\ln(0{,}99)/(2\\cdot0{,}3) \\simeq 0{,}017$ m⁻¹, cioè l'1% per giro. L'elio-neon guadagna poco: per questo servono specchi ottimi.",
+  "sources": [
+   {
+    "title": "Paschotta, RP Photonics Encyclopedia: equazioni di bilancio",
+    "url": "https://www.rp-photonics.com/rate_equation_modeling.html"
+   },
+   {
+    "title": "laser a quattro livelli",
+    "url": "https://www.rp-photonics.com/four_level_and_three_level_laser_gain_media.html"
+   }
+  ],
+  "link": "/laser/inversione?par=5",
+  "lab": "/laser/inversione?par=5"
+ },
+ {
+  "key": "laser/capitolo/inversione/5-esercizi-e-fonti/esercizio-3",
+  "kind": "LASER",
+  "node": "laser:inversione",
+  "heading": "Laser, inversione e guadagno, esercizio svolto 3",
+  "body": "Dimostra che un impulso Q-switch ha potenza di picco $q_{max} = \\frac{\\tau}{\\tau_c}(r-1-\\ln r)$, trascurando pompa ed emissione spontanea durante l'impulso.\n\nSoluzione. Restano $\\dot x = -xq/\\tau$ e $\\dot q = (x-1)q/\\tau_c$. Dividendo, $\\frac{dq}{dx} = -\\frac{\\tau}{\\tau_c}\\,\\frac{x-1}{x}$. Integrando da $x = r$, $q = 0$: $q = \\frac{\\tau}{\\tau_c}\\left(r-x+\\ln\\frac xr\\right)$. Il massimo è dove $\\dot q = 0$, cioè $x = 1$, e dà il risultato. Il laboratorio lo riproduce.",
+  "sources": [
+   {
+    "title": "Paschotta, RP Photonics Encyclopedia: equazioni di bilancio",
+    "url": "https://www.rp-photonics.com/rate_equation_modeling.html"
+   },
+   {
+    "title": "laser a quattro livelli",
+    "url": "https://www.rp-photonics.com/four_level_and_three_level_laser_gain_media.html"
+   }
+  ],
+  "link": "/laser/inversione?par=5",
+  "lab": "/laser/inversione?par=5"
+ },
+ {
+  "key": "laser/capitolo/cavita/1-lo-schema/1",
+  "kind": "LASER",
+  "node": "laser:cavita",
+  "heading": "Laser, la cavità: A che cosa servono gli specchi, Lo schema",
+  "body": "Figura. Gli elementi di ogni laser: mezzo attivo, pompa, specchi.\n\nUn solo passaggio nel mezzo amplifica troppo poco. Gli specchi fanno ripassare la luce decine o migliaia di volte e **selezionano la direzione**: i fotoni emessi di lato escono subito, quelli lungo l'asse restano e si moltiplicano. Uno specchio lascia uscire una piccola parte della luce a ogni rimbalzo: è il fascio.\n\nFigura. Un laser elio-neon aperto. Il bagliore arancione è la scarica nel gas, **non** il fascio: quello è invisibile di lato e si vede solo dove colpisce il foglio.",
+  "sources": [
+   {
+    "title": "Kogelnik e Li, Laser Beams and Resonators, 1966",
+    "url": "https://doi.org/10.1364/AO.5.001550"
+   },
+   {
+    "title": "Paschotta, risonatori ottici",
+    "url": "https://www.rp-photonics.com/optical_resonators.html"
+   }
+  ],
+  "link": "/laser/cavita",
+  "lab": "/laser/cavita"
+ },
+ {
+  "key": "laser/capitolo/cavita/1-quanto-a-lungo-resta-la-luce/1",
+  "kind": "LASER",
+  "node": "laser:cavita",
+  "heading": "Laser, la cavità: A che cosa servono gli specchi, Quanto a lungo resta la luce",
+  "body": "In una cavità lunga $L$ un giro dura $2L/c$. Se a ogni giro resta la frazione $R_1R_2$, la vita del fotone è\n\n$$\\tau_c = \\frac{2L}{c\\,|\\ln(R_1R_2)|}$$\n\nCon $L = 30$ cm e uno specchio al 99% si ottiene $\\tau_c \\simeq 0{,}2$ µs, cioè cento giri. La **finezza** misura lo stesso fatto sulle frequenze: è il rapporto tra la distanza tra due risonanze e la larghezza di ciascuna. Nelle cavità che stabilizzano i laser degli orologi atomici si arriva a centinaia di migliaia.",
+  "sources": [
+   {
+    "title": "Kogelnik e Li, Laser Beams and Resonators, 1966",
+    "url": "https://doi.org/10.1364/AO.5.001550"
+   },
+   {
+    "title": "Paschotta, risonatori ottici",
+    "url": "https://www.rp-photonics.com/optical_resonators.html"
+   }
+  ],
+  "link": "/laser/cavita",
+  "lab": "/laser/cavita"
+ },
+ {
+  "key": "laser/capitolo/cavita/2-modi-longitudinali/1",
+  "kind": "LASER",
+  "node": "laser:cavita",
+  "heading": "Laser, la cavità: I modi, Modi longitudinali",
+  "body": "La luce deve tornare in fase con sé stessa dopo un giro: la cavità contiene un numero intero di mezze onde, $L = m\\lambda/2$. Le frequenze ammesse sono quindi equidistanti:\n\n$$\\nu_m = m\\,\\frac{c}{2L}, \\qquad \\Delta\\nu = \\frac{c}{2L}$$\n\nÈ la [corda con gli estremi fissi](/onde), con un'enorme differenza di scala: in 30 cm di luce rossa ci stanno quasi un milione di mezze onde.\n\n**Quanti modi oscillano?** Quelli che cadono sotto la curva di guadagno. L'elio-neon ha una riga larga 1,5 GHz e in 30 cm i modi distano 500 MHz: ne oscillano circa tre. Un titanio-zaffiro ne ha centinaia di migliaia, e nel capitolo sugli [impulsi](/laser/impulsi) sarà un vantaggio.\n\nPer averne **uno solo** si accorcia la cavità o si aggiunge un filtro, chiamato etalon.",
+  "sources": [
+   {
+    "title": "Kogelnik e Li, Laser Beams and Resonators, 1966",
+    "url": "https://doi.org/10.1364/AO.5.001550"
+   },
+   {
+    "title": "Paschotta, risonatori ottici",
+    "url": "https://www.rp-photonics.com/optical_resonators.html"
+   }
+  ],
+  "link": "/laser/cavita?par=2",
+  "lab": "/laser/cavita?par=2"
+ },
+ {
+  "key": "laser/capitolo/cavita/2-modi-trasversi/1",
+  "kind": "LASER",
+  "node": "laser:cavita",
+  "heading": "Laser, la cavità: I modi, Modi trasversi",
+  "body": "Anche il profilo del fascio deve ripetersi. Le forme possibili si chiamano TEM$_{mn}$: $m$ e $n$ contano le linee buie in orizzontale e in verticale. Il più semplice, TEM$_{00}$, è una macchia rotonda e gaussiana. È quello che si focalizza meglio, quindi di solito si mette in cavità un foro che lascia passare solo lui.",
+  "sources": [
+   {
+    "title": "Kogelnik e Li, Laser Beams and Resonators, 1966",
+    "url": "https://doi.org/10.1364/AO.5.001550"
+   },
+   {
+    "title": "Paschotta, risonatori ottici",
+    "url": "https://www.rp-photonics.com/optical_resonators.html"
+   }
+  ],
+  "link": "/laser/cavita?par=2",
+  "lab": "/laser/cavita?par=2"
+ },
+ {
+  "key": "laser/capitolo/cavita/3-il-criterio/1",
+  "kind": "LASER",
+  "node": "laser:cavita",
+  "heading": "Laser, la cavità: Stabilità, Il criterio",
+  "body": "Due specchi curvi rifocalizzano il fascio a ogni rimbalzo. Se la curvatura è troppo poca o troppa, il raggio si allontana dall'asse ed esce. In ottica dei raggi vicini all'asse ogni elemento è una matrice $2\\times2$ che agisce su altezza e pendenza:\n\n$$\\text{tratto libero: } \\begin{pmatrix}1&L\\\\0&1\\end{pmatrix} \\qquad \\text{specchio: } \\begin{pmatrix}1&0\\\\-2/R&1\\end{pmatrix}$$\n\nUn giro completo è il prodotto di quattro matrici, $M$. Dopo $n$ giri si ha $M^n$, che resta limitata solo se gli autovalori hanno modulo 1, cioè se la semisomma degli elementi sulla diagonale sta tra $-1$ e $1$. Sviluppando il prodotto:\n\n$$0 \\leq g_1g_2 \\leq 1, \\qquad g_i = 1-\\frac{L}{R_i}$$\n\n$R$ è positivo per uno specchio concavo.\n\n- Piani e paralleli; g₁, g₂: 1, 1; Pregi e difetti: al limite: basta un disallineamento minimo\n- Confocale, R = L; g₁, g₂: 0, 0; Pregi e difetti: il fascio più stretto sugli specchi; facile da allineare\n- Emisferico: uno piano, R ≥ L; g₁, g₂: 1, tra 0 e 1; Pregi e difetti: il più usato nell’elio-neon\n- Concentrico, R = L/2; g₁, g₂: −1, −1; Pregi e difetti: fuoco strettissimo al centro, delicato\n- Instabile; g₁, g₂: fuori zona; Pregi e difetti: la luce esce attorno allo specchio: utile nei laser potenti",
+  "sources": [
+   {
+    "title": "Kogelnik e Li, Laser Beams and Resonators, 1966",
+    "url": "https://doi.org/10.1364/AO.5.001550"
+   },
+   {
+    "title": "Paschotta, risonatori ottici",
+    "url": "https://www.rp-photonics.com/optical_resonators.html"
+   }
+  ],
+  "link": "/laser/cavita?par=3",
+  "lab": "/laser/cavita?par=3"
+ },
+ {
+  "key": "laser/capitolo/cavita/4-esercizi-e-fonti/esercizio-1",
+  "kind": "LASER",
+  "node": "laser:cavita",
+  "heading": "Laser, la cavità, esercizio svolto 1",
+  "body": "Un diodo laser ha una cavità di 0,3 mm in un materiale con indice 3,5. Quanto distano i modi?\n\nSoluzione. Nel materiale $\\Delta\\nu = c/2nL = 3\\cdot10^8/(2\\cdot3{,}5\\cdot3\\cdot10^{-4}) \\simeq 143$ GHz, trecento volte più che nell'elio-neon.",
+  "sources": [
+   {
+    "title": "Kogelnik e Li, Laser Beams and Resonators, 1966",
+    "url": "https://doi.org/10.1364/AO.5.001550"
+   },
+   {
+    "title": "Paschotta, risonatori ottici",
+    "url": "https://www.rp-photonics.com/optical_resonators.html"
+   }
+  ],
+  "link": "/laser/cavita?par=4",
+  "lab": "/laser/cavita?par=4"
+ },
+ {
+  "key": "laser/capitolo/cavita/4-esercizi-e-fonti/esercizio-2",
+  "kind": "LASER",
+  "node": "laser:cavita",
+  "heading": "Laser, la cavità, esercizio svolto 2",
+  "body": "Specchi concavi con $R = 1$ m. Per quali distanze il risonatore è stabile?\n\nSoluzione. $g_1 = g_2 = 1-L$, con $L$ in metri. Serve $(1-L)^2 \\leq 1$, cioè $0 < L \\leq 2$ m. A 1 m è confocale, a 2 m concentrico.",
+  "sources": [
+   {
+    "title": "Kogelnik e Li, Laser Beams and Resonators, 1966",
+    "url": "https://doi.org/10.1364/AO.5.001550"
+   },
+   {
+    "title": "Paschotta, risonatori ottici",
+    "url": "https://www.rp-photonics.com/optical_resonators.html"
+   }
+  ],
+  "link": "/laser/cavita?par=4",
+  "lab": "/laser/cavita?par=4"
+ },
+ {
+  "key": "laser/capitolo/cavita/4-esercizi-e-fonti/esercizio-3",
+  "kind": "LASER",
+  "node": "laser:cavita",
+  "heading": "Laser, la cavità, esercizio svolto 3",
+  "body": "Trova il raggio nella vita di un risonatore simmetrico, imponendo che il fronte d'onda abbia la curvatura degli specchi.\n\nSoluzione. La vita è al centro, quindi sugli specchi $z = L/2$. Un fascio gaussiano ha curvatura $R(z) = z+z_R^2/z$. Da $R = L/2+2z_R^2/L$ si ricava $z_R^2 = \\frac L4(2R-L)$ e $w_0^2 = \\lambda z_R/\\pi$. Per $L = R$, confocale, $z_R = L/2$.",
+  "sources": [
+   {
+    "title": "Kogelnik e Li, Laser Beams and Resonators, 1966",
+    "url": "https://doi.org/10.1364/AO.5.001550"
+   },
+   {
+    "title": "Paschotta, risonatori ottici",
+    "url": "https://www.rp-photonics.com/optical_resonators.html"
+   }
+  ],
+  "link": "/laser/cavita?par=4",
+  "lab": "/laser/cavita?par=4"
+ },
+ {
+  "key": "laser/capitolo/fascio/1-vita-rayleigh-divergenza/1",
+  "kind": "LASER",
+  "node": "laser:fascio",
+  "heading": "Laser, il fascio gaussiano: Forma del fascio, Vita, Rayleigh, divergenza",
+  "body": "Figura. Vicino alla vita il fascio è quasi parallelo; lontano è un cono.\n\nL'intensità ha un profilo a campana, $I(\\rho) = I_0\\,e^{-2\\rho^2/w^2}$. Il raggio $w$ è dove scende a $1/e^2$, il 13,5% del massimo. Lungo l'asse:\n\n$$w(z) = w_0\\sqrt{1+\\left(\\frac{z}{z_R}\\right)^2}, \\qquad z_R = \\frac{\\pi w_0^2}{\\lambda}$$\n\n$z_R$ è la **distanza di Rayleigh**: lì l'area è raddoppiata. Molto più lontano il fascio si apre con angolo\n\n$$\\theta = \\frac{\\lambda}{\\pi w_0}$$\n\nIl prodotto $w_0\\,\\theta = \\lambda/\\pi$ è fisso: un fascio stretto diverge molto, uno largo poco.",
+  "sources": [
+   {
+    "title": "Kogelnik e Li, 1966",
+    "url": "https://doi.org/10.1364/AO.5.001550"
+   },
+   {
+    "title": "Paschotta, fasci gaussiani",
+    "url": "https://www.rp-photonics.com/gaussian_beams.html"
+   },
+   {
+    "title": "NASA, laser verso la Luna",
+    "url": "https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/"
+   }
+  ],
+  "link": "/laser/fascio",
+  "lab": "/laser/fascio"
+ },
+ {
+  "key": "laser/capitolo/fascio/1-il-legame-con-l-indeterminazione/1",
+  "kind": "LASER",
+  "node": "laser:fascio",
+  "heading": "Laser, il fascio gaussiano: Forma del fascio, Il legame con l’indeterminazione",
+  "body": "Un fotone in un fascio di raggio $w_0$ ha posizione trasversale incerta di $\\Delta x = w_0/2$. La sua direzione è incerta, quindi lo è l'impulso trasversale: $\\Delta p_x = \\hbar/w_0$. Il prodotto vale $\\hbar/2$, il minimo permesso. Il fascio gaussiano è, di fianco, lo **stesso pacchetto** che trovi nel laboratorio delle [onde](/onde): la distanza $z$ prende il posto del tempo.",
+  "sources": [
+   {
+    "title": "Kogelnik e Li, 1966",
+    "url": "https://doi.org/10.1364/AO.5.001550"
+   },
+   {
+    "title": "Paschotta, fasci gaussiani",
+    "url": "https://www.rp-photonics.com/gaussian_beams.html"
+   },
+   {
+    "title": "NASA, laser verso la Luna",
+    "url": "https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/"
+   }
+  ],
+  "link": "/laser/fascio",
+  "lab": "/laser/fascio"
+ },
+ {
+  "key": "laser/capitolo/fascio/2-quanto-si-allarga/1",
+  "kind": "LASER",
+  "node": "laser:fascio",
+  "heading": "Laser, il fascio gaussiano: Numeri utili, Quanto si allarga",
+  "body": "- Elio-neon, 633 nm; Raggio nella vita: 0,5 mm; Distanza di Rayleigh: 1,24 m; Raggio a 1 km: 40 cm\n- Stesso, allargato 20 volte; Raggio nella vita: 10 mm; Distanza di Rayleigh: 496 m; Raggio a 1 km: 2,2 cm\n- CO₂, 10,6 µm; Raggio nella vita: 3 mm; Distanza di Rayleigh: 2,7 m; Raggio a 1 km: 1,1 m\n\nPer mandare un fascio lontano bisogna prima **allargarlo**: per questo si usa un telescopio al contrario.\n\nFigura. Uno dei riflettori lasciati sulla Luna. Un telescopio da 3,5 m potrebbe in teoria illuminare un cerchio di una settantina di metri; l’atmosfera lo allarga a un paio di chilometri, e di ogni impulso tornano pochissimi fotoni.",
+  "sources": [
+   {
+    "title": "Kogelnik e Li, 1966",
+    "url": "https://doi.org/10.1364/AO.5.001550"
+   },
+   {
+    "title": "Paschotta, fasci gaussiani",
+    "url": "https://www.rp-photonics.com/gaussian_beams.html"
+   },
+   {
+    "title": "NASA, laser verso la Luna",
+    "url": "https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/"
+   }
+  ],
+  "link": "/laser/fascio?par=2",
+  "lab": "/laser/fascio?par=2"
+ },
+ {
+  "key": "laser/capitolo/fascio/3-stringere-il-fascio/1",
+  "kind": "LASER",
+  "node": "laser:fascio",
+  "heading": "Laser, il fascio gaussiano: Fuoco e qualità, Stringere il fascio",
+  "body": "Una lente di focale $f$ su un fascio di raggio $w$ dà nel fuoco\n\n$$w_f \\simeq \\frac{\\lambda f}{\\pi w}, \\qquad \\text{profondità di fuoco} = \\frac{2\\pi w_f^2}{\\lambda}$$\n\nCon 1 W a 1064 nm, $w = 5$ mm e $f = 5$ cm si ottengono 3,4 µm di raggio: l'intensità arriva a **5,5 MW/cm²**, sufficiente a bruciare molti materiali. Il prezzo è che il punto resta nitido per appena 68 µm.\n\nFigura. Tre laser focalizzati nello stesso punto, resi visibili con polvere di grafite. Si vedono la vita e la riapertura; dove si sovrappongono la luce appare bianca.",
+  "sources": [
+   {
+    "title": "Kogelnik e Li, 1966",
+    "url": "https://doi.org/10.1364/AO.5.001550"
+   },
+   {
+    "title": "Paschotta, fasci gaussiani",
+    "url": "https://www.rp-photonics.com/gaussian_beams.html"
+   },
+   {
+    "title": "NASA, laser verso la Luna",
+    "url": "https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/"
+   }
+  ],
+  "link": "/laser/fascio?par=3",
+  "lab": "/laser/fascio?par=3"
+ },
+ {
+  "key": "laser/capitolo/fascio/3-il-fattore-m/1",
+  "kind": "LASER",
+  "node": "laser:fascio",
+  "heading": "Laser, il fascio gaussiano: Fuoco e qualità, Il fattore M²",
+  "body": "I fasci reali non sono gaussiani perfetti. $M^2$ dice quante volte il prodotto tra raggio e divergenza supera il minimo: 1 è l'ideale, 1,1 un buon laser a fibra, qualche decina una barra di diodi. A parità di lente il punto è $M^2$ volte più largo e l'intensità $M^4$ volte minore. Per tagliare lamiera conta quanto la potenza.",
+  "sources": [
+   {
+    "title": "Kogelnik e Li, 1966",
+    "url": "https://doi.org/10.1364/AO.5.001550"
+   },
+   {
+    "title": "Paschotta, fasci gaussiani",
+    "url": "https://www.rp-photonics.com/gaussian_beams.html"
+   },
+   {
+    "title": "NASA, laser verso la Luna",
+    "url": "https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/"
+   }
+  ],
+  "link": "/laser/fascio?par=3",
+  "lab": "/laser/fascio?par=3"
+ },
+ {
+  "key": "laser/capitolo/fascio/4-esercizi-e-fonti/esercizio-1",
+  "kind": "LASER",
+  "node": "laser:fascio",
+  "heading": "Laser, il fascio gaussiano, esercizio svolto 1",
+  "body": "Un puntatore verde, 532 nm, ha $w_0 = 0{,}4$ mm. Quanto è largo a 100 m?\n\nSoluzione. $\\theta = 532\\cdot10^{-9}/(\\pi\\cdot4\\cdot10^{-4}) = 0{,}42$ mrad. A 100 m il raggio è circa 4,2 cm, il diametro 8,5 cm.",
+  "sources": [
+   {
+    "title": "Kogelnik e Li, 1966",
+    "url": "https://doi.org/10.1364/AO.5.001550"
+   },
+   {
+    "title": "Paschotta, fasci gaussiani",
+    "url": "https://www.rp-photonics.com/gaussian_beams.html"
+   },
+   {
+    "title": "NASA, laser verso la Luna",
+    "url": "https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/"
+   }
+  ],
+  "link": "/laser/fascio?par=4",
+  "lab": "/laser/fascio?par=4"
+ },
+ {
+  "key": "laser/capitolo/fascio/4-esercizi-e-fonti/esercizio-2",
+  "kind": "LASER",
+  "node": "laser:fascio",
+  "heading": "Laser, il fascio gaussiano, esercizio svolto 2",
+  "body": "Perché i lettori di dischi sono passati dall'infrarosso, 780 nm, al blu, 405 nm?\n\nSoluzione. Il raggio nel fuoco è proporzionale a $\\lambda$. A parità di lente l'area scende di $(780/405)^2 \\simeq 3{,}7$ volte. Lenti più aperte e tracce più vicine spiegano il resto del salto da 0,7 a 25 GB.",
+  "sources": [
+   {
+    "title": "Kogelnik e Li, 1966",
+    "url": "https://doi.org/10.1364/AO.5.001550"
+   },
+   {
+    "title": "Paschotta, fasci gaussiani",
+    "url": "https://www.rp-photonics.com/gaussian_beams.html"
+   },
+   {
+    "title": "NASA, laser verso la Luna",
+    "url": "https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/"
+   }
+  ],
+  "link": "/laser/fascio?par=4",
+  "lab": "/laser/fascio?par=4"
+ },
+ {
+  "key": "laser/capitolo/fascio/4-esercizi-e-fonti/esercizio-3",
+  "kind": "LASER",
+  "node": "laser:fascio",
+  "heading": "Laser, il fascio gaussiano, esercizio svolto 3",
+  "body": "Verifica che $\\Delta x\\,\\Delta p_x = \\hbar/2$ per il fascio gaussiano.\n\nSoluzione. L'intensità $e^{-2x^2/w_0^2}$ è una gaussiana con scarto $\\Delta x = w_0/2$. In campo lontano l'intensità angolare è $e^{-2\\alpha^2/\\theta^2}$, con scarto $\\theta/2$. Quindi $\\Delta p_x = \\frac h\\lambda\\,\\frac\\theta2 = \\frac{h}{2\\pi w_0} = \\frac{\\hbar}{w_0}$, e il prodotto è $\\hbar/2$.",
+  "sources": [
+   {
+    "title": "Kogelnik e Li, 1966",
+    "url": "https://doi.org/10.1364/AO.5.001550"
+   },
+   {
+    "title": "Paschotta, fasci gaussiani",
+    "url": "https://www.rp-photonics.com/gaussian_beams.html"
+   },
+   {
+    "title": "NASA, laser verso la Luna",
+    "url": "https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/"
+   }
+  ],
+  "link": "/laser/fascio?par=4",
+  "lab": "/laser/fascio?par=4"
+ },
+ {
+  "key": "laser/capitolo/coerenza/1-coerenza-temporale/1",
+  "kind": "LASER",
+  "node": "laser:coerenza",
+  "heading": "Laser, coerenza: Nel tempo e nello spazio, Coerenza temporale",
+  "body": "Dividiamo un fascio in due, facciamo percorrere alle metà cammini diversi e ricombiniamole. Se la differenza è piccola compaiono frange nitide; oltre una certa **lunghezza di coerenza** spariscono. L'onda non «ricorda» più la propria fase.\n\nLa memoria dipende da quanto è pura la frequenza. Per uno spettro gaussiano largo $\\Delta\\nu$:\n\n$$l_c = \\sqrt{\\frac{2\\ln2}{\\pi}}\\;\\frac{c}{\\Delta\\nu} \\simeq 0{,}66\\,\\frac{c}{\\Delta\\nu}$$\n\nLa visibilità delle frange è la trasformata di Fourier dello spettro: misurandola si ricostruisce la forma della riga senza uno spettrometro.\n\n- Luce bianca; Larghezza: 300 nm; Lunghezza di coerenza: meno di 1 µm\n- LED rosso; Larghezza: 20 nm; Lunghezza di coerenza: 13 µm\n- Elio-neon a più modi; Larghezza: 1,5 GHz; Lunghezza di coerenza: 13 cm\n- Elio-neon stabilizzato; Larghezza: 1 MHz; Lunghezza di coerenza: 200 m\n- Laser per orologi atomici; Larghezza: meno di 1 Hz; Lunghezza di coerenza: oltre 200 000 km",
+  "sources": [
+   {
+    "title": "Schawlow e Townes, 1958",
+    "url": "https://doi.org/10.1103/PhysRev.112.1940"
+   },
+   {
+    "title": "Paschotta, coerenza",
+    "url": "https://www.rp-photonics.com/coherence_length.html"
+   }
+  ],
+  "link": "/laser/coerenza",
+  "lab": "/laser/coerenza"
+ },
+ {
+  "key": "laser/capitolo/coerenza/1-coerenza-spaziale/1",
+  "kind": "LASER",
+  "node": "laser:coerenza",
+  "heading": "Laser, coerenza: Nel tempo e nello spazio, Coerenza spaziale",
+  "body": "Riguarda punti diversi del fascio nello stesso istante. In un laser su un solo modo trasverso le fasi sono legate su tutta la sezione: per questo il fascio si può focalizzare fino al limite della diffrazione. Una lampada grande ha ogni punto indipendente dagli altri.\n\nSi può rendere coerente anche la luce di una lampada, con un foro e un filtro, ma resta pochissima luce. Il laser dà coerenza **e** potenza.",
+  "sources": [
+   {
+    "title": "Schawlow e Townes, 1958",
+    "url": "https://doi.org/10.1103/PhysRev.112.1940"
+   },
+   {
+    "title": "Paschotta, coerenza",
+    "url": "https://www.rp-photonics.com/coherence_length.html"
+   }
+  ],
+  "link": "/laser/coerenza",
+  "lab": "/laser/coerenza"
+ },
+ {
+  "key": "laser/capitolo/coerenza/2-da-provare/1",
+  "kind": "LASER",
+  "node": "laser:coerenza",
+  "heading": "Laser, coerenza: Prova: le frange, Da provare",
+  "body": "Prova l'elio-neon a tre modi: le frange si spengono e poi **ritornano**. Dopo un cammino pari a un giro completo della cavità le tre frequenze sono di nuovo d'accordo.",
+  "sources": [
+   {
+    "title": "Schawlow e Townes, 1958",
+    "url": "https://doi.org/10.1103/PhysRev.112.1940"
+   },
+   {
+    "title": "Paschotta, coerenza",
+    "url": "https://www.rp-photonics.com/coherence_length.html"
+   }
+  ],
+  "link": "/laser/coerenza?par=2",
+  "lab": "/laser/coerenza?par=2"
+ },
+ {
+  "key": "laser/capitolo/coerenza/3-il-limite-quantistico/1",
+  "kind": "LASER",
+  "node": "laser:coerenza",
+  "heading": "Laser, coerenza: Che cosa la limita, Il limite quantistico",
+  "body": "Anche in un laser perfetto ogni tanto un atomo emette spontaneamente nel modo del fascio, con fase casuale. La fase dell'onda fa piccoli passi a caso e la riga si allarga. Schawlow e Townes ne calcolarono il minimo:\n\n$$\\Delta\\nu_{ST} = \\frac{\\pi h\\nu\\,(\\Delta\\nu_c)^2}{P}, \\qquad \\Delta\\nu_c = \\frac{1}{2\\pi\\tau_c}$$\n\nPer un elio-neon da 1 mW con cavità di 30 cm e specchio al 99% dà circa **0,6 millesimi di hertz**. I laser reali sono milioni di volte più larghi: vibrazioni e temperatura muovono gli specchi. Un laser migliore si ottiene con più potenza e, soprattutto, con una cavità che trattiene la luce più a lungo.",
+  "sources": [
+   {
+    "title": "Schawlow e Townes, 1958",
+    "url": "https://doi.org/10.1103/PhysRev.112.1940"
+   },
+   {
+    "title": "Paschotta, coerenza",
+    "url": "https://www.rp-photonics.com/coherence_length.html"
+   }
+  ],
+  "link": "/laser/coerenza?par=3",
+  "lab": "/laser/coerenza?par=3"
+ },
+ {
+  "key": "laser/capitolo/coerenza/3-i-granuli-di-luce/1",
+  "kind": "LASER",
+  "node": "laser:coerenza",
+  "heading": "Laser, coerenza: Che cosa la limita, I granuli di luce",
+  "body": "Figura. Speckle: un foglio illuminato da un laser sembra coperto di granuli che si muovono quando sposti la testa.\n\nIl foglio è ruvido. Da ogni punto arrivano all'occhio onde coerenti con fasi casuali: in alcune direzioni si sommano, in altre si annullano. È un disturbo per i proiettori laser, ma anche uno strumento: se i granuli si agitano, qualcosa sotto si muove. In medicina si usano per vedere la circolazione del sangue.",
+  "sources": [
+   {
+    "title": "Schawlow e Townes, 1958",
+    "url": "https://doi.org/10.1103/PhysRev.112.1940"
+   },
+   {
+    "title": "Paschotta, coerenza",
+    "url": "https://www.rp-photonics.com/coherence_length.html"
+   }
+  ],
+  "link": "/laser/coerenza?par=3",
+  "lab": "/laser/coerenza?par=3"
+ },
+ {
+  "key": "laser/capitolo/coerenza/3-laser-lampada-e-fotoni/1",
+  "kind": "LASER",
+  "node": "laser:coerenza",
+  "heading": "Laser, coerenza: Che cosa la limita, Laser, lampada e fotoni",
+  "body": "La differenza più profonda si vede contando i fotoni. In un laser ben sopra soglia arrivano a caso e in modo indipendente: su una media di $N$ il numero oscilla di $\\sqrt N$ (statistica di Poisson). Nella luce termica di un solo modo arrivano **a gruppi**, e l'oscillazione è grande quanto $N$.\n\nIl laser è descritto da uno **stato coerente**, quello che più somiglia a un'onda classica. Il numero di fotoni non è definito: definirlo renderebbe del tutto incerta la fase.",
+  "sources": [
+   {
+    "title": "Schawlow e Townes, 1958",
+    "url": "https://doi.org/10.1103/PhysRev.112.1940"
+   },
+   {
+    "title": "Paschotta, coerenza",
+    "url": "https://www.rp-photonics.com/coherence_length.html"
+   }
+  ],
+  "link": "/laser/coerenza?par=3",
+  "lab": "/laser/coerenza?par=3"
+ },
+ {
+  "key": "laser/capitolo/coerenza/4-esercizi-e-fonti/esercizio-1",
+  "kind": "LASER",
+  "node": "laser:coerenza",
+  "heading": "Laser, coerenza, esercizio svolto 1",
+  "body": "Un interferometro ha bracci che differiscono di 1 m, quindi 2 m di cammino. Basta un laser con riga di 10 MHz?\n\nSoluzione. $l_c = 0{,}66\\cdot3\\cdot10^8/10^7 \\simeq 20$ m: sì, ampiamente.",
+  "sources": [
+   {
+    "title": "Schawlow e Townes, 1958",
+    "url": "https://doi.org/10.1103/PhysRev.112.1940"
+   },
+   {
+    "title": "Paschotta, coerenza",
+    "url": "https://www.rp-photonics.com/coherence_length.html"
+   }
+  ],
+  "link": "/laser/coerenza?par=4",
+  "lab": "/laser/coerenza?par=4"
+ },
+ {
+  "key": "laser/capitolo/coerenza/4-esercizi-e-fonti/esercizio-2",
+  "kind": "LASER",
+  "node": "laser:coerenza",
+  "heading": "Laser, coerenza, esercizio svolto 2",
+  "body": "Un LED emette a 630 nm con larghezza di 20 nm. Calcola larghezza in frequenza e lunghezza di coerenza.\n\nSoluzione. $\\Delta\\nu = c\\,\\Delta\\lambda/\\lambda^2 = 1{,}5\\cdot10^{13}$ Hz, quindi $l_c \\simeq 13$ µm. È sfruttata nella tomografia ottica dell'occhio, OCT: solo gli strati alla distanza giusta danno frange, e si ottiene una sezione della retina.",
+  "sources": [
+   {
+    "title": "Schawlow e Townes, 1958",
+    "url": "https://doi.org/10.1103/PhysRev.112.1940"
+   },
+   {
+    "title": "Paschotta, coerenza",
+    "url": "https://www.rp-photonics.com/coherence_length.html"
+   }
+  ],
+  "link": "/laser/coerenza?par=4",
+  "lab": "/laser/coerenza?par=4"
+ },
+ {
+  "key": "laser/capitolo/coerenza/4-esercizi-e-fonti/esercizio-3",
+  "kind": "LASER",
+  "node": "laser:coerenza",
+  "heading": "Laser, coerenza, esercizio svolto 3",
+  "body": "Mostra che con modi equidistanti la visibilità torna a 1 per un cammino $2L$.\n\nSoluzione. La visibilità è $\\left|\\frac1N\\sum_k e^{2\\pi i\\nu_kd/c}\\right|$ con $\\nu_k = \\nu_0+k\\,c/2L$. Per $d = 2L$ ogni termine acquista $e^{2\\pi ik} = 1$, quindi la somma vale $N$ e la visibilità 1.",
+  "sources": [
+   {
+    "title": "Schawlow e Townes, 1958",
+    "url": "https://doi.org/10.1103/PhysRev.112.1940"
+   },
+   {
+    "title": "Paschotta, coerenza",
+    "url": "https://www.rp-photonics.com/coherence_length.html"
+   }
+  ],
+  "link": "/laser/coerenza?par=4",
+  "lab": "/laser/coerenza?par=4"
+ },
+ {
+  "key": "laser/capitolo/impulsi/1-q-switch/1",
+  "kind": "LASER",
+  "node": "laser:impulsi",
+  "heading": "Laser, impulsi: Accumulare e liberare, Q-switch",
+  "body": "Si impedisce al laser di partire, per esempio bloccando la cavità, mentre la pompa continua a eccitare atomi. L'inversione sale molto oltre la soglia. Poi si apre la cavità di colpo: la luce cresce in pochi giri e porta via l'energia accumulata in un **impulso gigante** di alcuni nanosecondi.\n\nUn Nd:YAG che emette 100 mJ in 5 ns ha una potenza di picco di **20 MW**, pur consumando in media come una lampadina. È la tecnica usata per rimuovere tatuaggi, misurare distanze e marcare metalli. La simulazione è nel capitolo sull'[inversione](/laser/inversione?par=4).",
+  "sources": [
+   {
+    "title": "Nobel 2018",
+    "url": "https://www.nobelprize.org/prizes/physics/2018/press-release/"
+   },
+   {
+    "title": "Nobel 2023",
+    "url": "https://www.nobelprize.org/prizes/physics/2023/press-release/"
+   },
+   {
+    "title": "ICFO, 19,2 attosecondi",
+    "url": "https://www.icfo.eu/news/2594/breaking-barriers-in-attoscience-with-the-shortest-light-pulse-ever-created/"
+   },
+   {
+    "title": "Paschotta, mode locking",
+    "url": "https://www.rp-photonics.com/mode_locking.html"
+   }
+  ],
+  "link": "/laser/impulsi",
+  "lab": "/laser/impulsi"
+ },
+ {
+  "key": "laser/capitolo/impulsi/2-mode-locking/1",
+  "kind": "LASER",
+  "node": "laser:impulsi",
+  "heading": "Laser, impulsi: Mettere d’accordo i modi, Mode locking",
+  "body": "In cavità oscillano $N$ frequenze equidistanti. Se le fasi sono casuali l'intensità è rumore. Se tutte valgono zero nello stesso istante, i campi si sommano:\n\n$$E(t) \\propto \\frac{\\sin(N\\pi t/T)}{\\sin(\\pi t/T)}, \\qquad T = \\frac{2L}{c}$$\n\nUna volta per giro nasce un picco con intensità $N$ volte la media, lungo circa $0{,}886\\,T/N$. In pratica **un solo impulso rimbalza** tra gli specchi, e ne esce una copia a ogni passaggio.",
+  "sources": [
+   {
+    "title": "Nobel 2018",
+    "url": "https://www.nobelprize.org/prizes/physics/2018/press-release/"
+   },
+   {
+    "title": "Nobel 2023",
+    "url": "https://www.nobelprize.org/prizes/physics/2023/press-release/"
+   },
+   {
+    "title": "ICFO, 19,2 attosecondi",
+    "url": "https://www.icfo.eu/news/2594/breaking-barriers-in-attoscience-with-the-shortest-light-pulse-ever-created/"
+   },
+   {
+    "title": "Paschotta, mode locking",
+    "url": "https://www.rp-photonics.com/mode_locking.html"
+   }
+  ],
+  "link": "/laser/impulsi?par=2",
+  "lab": "/laser/impulsi?par=2"
+ },
+ {
+  "key": "laser/capitolo/impulsi/2-come-si-ottiene/1",
+  "kind": "LASER",
+  "node": "laser:impulsi",
+  "heading": "Laser, impulsi: Mettere d’accordo i modi, Come si ottiene",
+  "body": "**Modulatore.** Un otturatore ottico si apre una volta per giro: passa solo la luce che arriva in quel momento.\n\n**Assorbitore saturabile.** Un materiale che assorbe la luce debole e lascia passare quella forte. Il picco più alto perde meno e vince.\n\n**Effetto Kerr.** L’indice di rifrazione cresce con l’intensità, quindi un impulso forte si autofocalizza e passa meglio in un foro. Nel titanio-zaffiro dà impulsi sotto i 10 fs.",
+  "sources": [
+   {
+    "title": "Nobel 2018",
+    "url": "https://www.nobelprize.org/prizes/physics/2018/press-release/"
+   },
+   {
+    "title": "Nobel 2023",
+    "url": "https://www.nobelprize.org/prizes/physics/2023/press-release/"
+   },
+   {
+    "title": "ICFO, 19,2 attosecondi",
+    "url": "https://www.icfo.eu/news/2594/breaking-barriers-in-attoscience-with-the-shortest-light-pulse-ever-created/"
+   },
+   {
+    "title": "Paschotta, mode locking",
+    "url": "https://www.rp-photonics.com/mode_locking.html"
+   }
+  ],
+  "link": "/laser/impulsi?par=2",
+  "lab": "/laser/impulsi?par=2"
+ },
+ {
+  "key": "laser/capitolo/impulsi/2-durata-e-banda/1",
+  "kind": "LASER",
+  "node": "laser:impulsi",
+  "heading": "Laser, impulsi: Mettere d’accordo i modi, Durata e banda",
+  "body": "Un impulso corto contiene per forza molti colori. Per un impulso gaussiano\n\n$$\\Delta t\\,\\Delta\\nu \\geq \\frac{2\\ln2}{\\pi} \\simeq 0{,}441$$\n\n**Esempio.** Per 10 fs a 800 nm servono $\\Delta\\nu = 44$ THz, cioè $\\Delta\\lambda = \\lambda^2\\Delta\\nu/c \\simeq 94$ nm. È lo stesso teorema di Fourier dietro il principio di [indeterminazione](/fondamenti/fisica?apri=indeterminazione), applicato a tempo ed energia.\n\nC'è un effetto collaterale prezioso. Lo spettro di un treno regolare di impulsi è un **pettine** di righe equidistanti e fisse: un righello per le frequenze ottiche. Vale il Nobel 2005 a Hänsch e Hall, e fa funzionare gli orologi ottici.",
+  "sources": [
+   {
+    "title": "Nobel 2018",
+    "url": "https://www.nobelprize.org/prizes/physics/2018/press-release/"
+   },
+   {
+    "title": "Nobel 2023",
+    "url": "https://www.nobelprize.org/prizes/physics/2023/press-release/"
+   },
+   {
+    "title": "ICFO, 19,2 attosecondi",
+    "url": "https://www.icfo.eu/news/2594/breaking-barriers-in-attoscience-with-the-shortest-light-pulse-ever-created/"
+   },
+   {
+    "title": "Paschotta, mode locking",
+    "url": "https://www.rp-photonics.com/mode_locking.html"
+   }
+  ],
+  "link": "/laser/impulsi?par=2",
+  "lab": "/laser/impulsi?par=2"
+ },
+ {
+  "key": "laser/capitolo/impulsi/3-allungare-per-amplificare/1",
+  "kind": "LASER",
+  "node": "laser:impulsi",
+  "heading": "Laser, impulsi: Impulsi estremi, Allungare per amplificare",
+  "body": "Un impulso di pochi femtosecondi, se amplificato direttamente, distrugge l'amplificatore. Nel 1985 Donna Strickland e Gérard Mourou trovano la via d'uscita, premiata con il Nobel nel 2018.\n\nFigura. Amplificazione di impulsi allungati, CPA. L’area cresce solo nel secondo passaggio; nel terzo l’energia resta la stessa e la durata crolla.\n\nUn reticolo separa i colori e fa percorrere loro strade diverse: l'impulso si allunga migliaia di volte e la potenza di picco cala altrettanto. Si amplifica in sicurezza, poi un secondo reticolo rimette i colori in fila. Con questo metodo si superano i **petawatt**, milioni di miliardi di watt, per qualche decina di femtosecondi.\n\nLo stesso schema, in piccolo, taglia la cornea negli interventi agli occhi: l'impulso finisce prima che il calore si propaghi.",
+  "sources": [
+   {
+    "title": "Nobel 2018",
+    "url": "https://www.nobelprize.org/prizes/physics/2018/press-release/"
+   },
+   {
+    "title": "Nobel 2023",
+    "url": "https://www.nobelprize.org/prizes/physics/2023/press-release/"
+   },
+   {
+    "title": "ICFO, 19,2 attosecondi",
+    "url": "https://www.icfo.eu/news/2594/breaking-barriers-in-attoscience-with-the-shortest-light-pulse-ever-created/"
+   },
+   {
+    "title": "Paschotta, mode locking",
+    "url": "https://www.rp-photonics.com/mode_locking.html"
+   }
+  ],
+  "link": "/laser/impulsi?par=3",
+  "lab": "/laser/impulsi?par=3"
+ },
+ {
+  "key": "laser/capitolo/impulsi/3-attosecondi/1",
+  "kind": "LASER",
+  "node": "laser:impulsi",
+  "heading": "Laser, impulsi: Impulsi estremi, Attosecondi",
+  "body": "La luce visibile non può fare impulsi più corti di un suo periodo, circa 2 fs. Per andare oltre serve luce di frequenza più alta. Un impulso intenso su un gas strappa un elettrone dall'atomo, lo accelera e, quando il campo si inverte, lo fa **ricadere**. L'energia guadagnata esce come un lampo di ultravioletto o raggi X, con una energia massima di\n\n$$E_{max} \\simeq I_p+3{,}17\\,U_p$$\n\ndove $I_p$ è l'energia di ionizzazione e $U_p$ l'energia media di oscillazione dell'elettrone nel campo. Il primo passo è un [effetto tunnel](/schrodinger/tunnel).\n\nIl Nobel 2023 è andato ad Agostini, Krausz e L'Huillier per questi metodi. Nel dicembre 2025 l'istituto ICFO di Barcellona ha annunciato un impulso di **19,2 attosecondi**: meno dell'unità atomica di tempo, 24,2 as, quella su cui si muove l'elettrone dell'idrogeno.",
+  "sources": [
+   {
+    "title": "Nobel 2018",
+    "url": "https://www.nobelprize.org/prizes/physics/2018/press-release/"
+   },
+   {
+    "title": "Nobel 2023",
+    "url": "https://www.nobelprize.org/prizes/physics/2023/press-release/"
+   },
+   {
+    "title": "ICFO, 19,2 attosecondi",
+    "url": "https://www.icfo.eu/news/2594/breaking-barriers-in-attoscience-with-the-shortest-light-pulse-ever-created/"
+   },
+   {
+    "title": "Paschotta, mode locking",
+    "url": "https://www.rp-photonics.com/mode_locking.html"
+   }
+  ],
+  "link": "/laser/impulsi?par=3",
+  "lab": "/laser/impulsi?par=3"
+ },
+ {
+  "key": "laser/capitolo/impulsi/4-esercizi-e-fonti/esercizio-1",
+  "kind": "LASER",
+  "node": "laser:impulsi",
+  "heading": "Laser, impulsi, esercizio svolto 1",
+  "body": "Quanto spazio occupa un impulso di 10 fs?\n\nSoluzione. $3\\cdot10^8\\cdot10^{-14} = 3$ µm: un ventesimo dello spessore di un capello.",
+  "sources": [
+   {
+    "title": "Nobel 2018",
+    "url": "https://www.nobelprize.org/prizes/physics/2018/press-release/"
+   },
+   {
+    "title": "Nobel 2023",
+    "url": "https://www.nobelprize.org/prizes/physics/2023/press-release/"
+   },
+   {
+    "title": "ICFO, 19,2 attosecondi",
+    "url": "https://www.icfo.eu/news/2594/breaking-barriers-in-attoscience-with-the-shortest-light-pulse-ever-created/"
+   },
+   {
+    "title": "Paschotta, mode locking",
+    "url": "https://www.rp-photonics.com/mode_locking.html"
+   }
+  ],
+  "link": "/laser/impulsi?par=4",
+  "lab": "/laser/impulsi?par=4"
+ },
+ {
+  "key": "laser/capitolo/impulsi/4-esercizi-e-fonti/esercizio-2",
+  "kind": "LASER",
+  "node": "laser:impulsi",
+  "heading": "Laser, impulsi, esercizio svolto 2",
+  "body": "Un titanio-zaffiro ha una cavità di 1,5 m e potenza media di 1 W, con impulsi di 10 fs. Trova la frequenza degli impulsi, l'energia e la potenza di picco di ciascuno.\n\nSoluzione. $c/2L = 100$ MHz. Energia $1/10^8 = 10$ nJ. Picco circa $10\\cdot10^{-9}/10^{-14} = 1$ MW.",
+  "sources": [
+   {
+    "title": "Nobel 2018",
+    "url": "https://www.nobelprize.org/prizes/physics/2018/press-release/"
+   },
+   {
+    "title": "Nobel 2023",
+    "url": "https://www.nobelprize.org/prizes/physics/2023/press-release/"
+   },
+   {
+    "title": "ICFO, 19,2 attosecondi",
+    "url": "https://www.icfo.eu/news/2594/breaking-barriers-in-attoscience-with-the-shortest-light-pulse-ever-created/"
+   },
+   {
+    "title": "Paschotta, mode locking",
+    "url": "https://www.rp-photonics.com/mode_locking.html"
+   }
+  ],
+  "link": "/laser/impulsi?par=4",
+  "lab": "/laser/impulsi?par=4"
+ },
+ {
+  "key": "laser/capitolo/impulsi/4-esercizi-e-fonti/esercizio-3",
+  "kind": "LASER",
+  "node": "laser:impulsi",
+  "heading": "Laser, impulsi, esercizio svolto 3",
+  "body": "Dimostra che la somma di $N$ modi in fase ha intensità di picco $N$ volte la media.\n\nSoluzione. Con ampiezza $E_0$ per modo, al picco i campi si sommano: $I_{picco}\\propto N^2E_0^2$. In media i termini incrociati si annullano, quindi $\\langle I\\rangle\\propto NE_0^2$. Il rapporto è $N$.",
+  "sources": [
+   {
+    "title": "Nobel 2018",
+    "url": "https://www.nobelprize.org/prizes/physics/2018/press-release/"
+   },
+   {
+    "title": "Nobel 2023",
+    "url": "https://www.nobelprize.org/prizes/physics/2023/press-release/"
+   },
+   {
+    "title": "ICFO, 19,2 attosecondi",
+    "url": "https://www.icfo.eu/news/2594/breaking-barriers-in-attoscience-with-the-shortest-light-pulse-ever-created/"
+   },
+   {
+    "title": "Paschotta, mode locking",
+    "url": "https://www.rp-photonics.com/mode_locking.html"
+   }
+  ],
+  "link": "/laser/impulsi?par=4",
+  "lab": "/laser/impulsi?par=4"
+ },
+ {
+  "key": "laser/capitolo/tipi/1-panoramica/1",
+  "kind": "LASER",
+  "node": "laser:tipi",
+  "heading": "Laser, i tipi di laser: Panoramica",
+  "body": "Figura. Dove emettono i laser più comuni. La scala è logaritmica: il visibile è una fetta sottile.\n\n- Rubino; Mezzo e pompa: Cr³⁺ in Al₂O₃, lampada; Lunghezza d’onda: 694 nm; Dove si trova: storia, dermatologia\n- Nd:YAG; Mezzo e pompa: Nd³⁺ in granato, diodi; Lunghezza d’onda: 1064 nm; Dove si trova: industria, medicina, ricerca\n- Titanio-zaffiro; Mezzo e pompa: Ti³⁺ in Al₂O₃, laser verde; Lunghezza d’onda: 650–1100 nm; Dove si trova: impulsi ultracorti\n- Fibra; Mezzo e pompa: Yb³⁺ o Er³⁺ in vetro, diodi; Lunghezza d’onda: 1030–1080 e 1550 nm; Dove si trova: taglio, telecomunicazioni\n- Elio-neon; Mezzo e pompa: gas, scarica; Lunghezza d’onda: 633 nm; Dove si trova: allineamento, misure\n- CO₂; Mezzo e pompa: gas, scarica; Lunghezza d’onda: 9,4–10,6 µm; Dove si trova: taglio, chirurgia, litografia\n- Eccimeri; Mezzo e pompa: gas, scarica impulsata; Lunghezza d’onda: 193, 248, 308 nm; Dove si trova: chip, cornea\n- Diodi; Mezzo e pompa: semiconduttore, corrente; Lunghezza d’onda: 375 nm – 2 µm e oltre; Dove si trova: ovunque\n- Cascata quantica; Mezzo e pompa: semiconduttore a strati, corrente; Lunghezza d’onda: 3–25 µm e terahertz; Dove si trova: analisi di gas\n- Elettroni liberi; Mezzo e pompa: fascio di elettroni in un ondulatore; Lunghezza d’onda: dalle microonde ai raggi X; Dove si trova: grandi laboratori",
+  "sources": [
+   {
+    "title": "Paschotta, tipi di laser",
+    "url": "https://www.rp-photonics.com/lasers.html"
+   },
+   {
+    "title": "Nobel 2000",
+    "url": "https://www.nobelprize.org/prizes/physics/2000/press-release/"
+   },
+   {
+    "title": "Faist e Capasso, Quantum Cascade Laser, 1994",
+    "url": "https://doi.org/10.1126/science.264.5158.553"
+   }
+  ],
+  "link": "/laser/tipi",
+  "lab": "/laser/tipi"
+ },
+ {
+  "key": "laser/capitolo/tipi/2-cristalli-drogati/1",
+  "kind": "LASER",
+  "node": "laser:tipi",
+  "heading": "Laser, i tipi di laser: Stato solido, Cristalli drogati",
+  "body": "Pochi ioni di un metallo in un cristallo trasparente. Nel granato di ittrio e alluminio, **YAG**, circa un atomo di ittrio su cento è sostituito da neodimio. Gli elettroni che contano, nel guscio 4f, sono schermati da quelli esterni: sentono poco il cristallo e danno righe strette.\n\nNel **titanio-zaffiro** è l'opposto: l'elettrone è molto sensibile alle vibrazioni del reticolo, e la riga si allarga fino a coprire 400 nm. È poco adatto a un colore puro, perfetto per impulsi corti.",
+  "sources": [
+   {
+    "title": "Paschotta, tipi di laser",
+    "url": "https://www.rp-photonics.com/lasers.html"
+   },
+   {
+    "title": "Nobel 2000",
+    "url": "https://www.nobelprize.org/prizes/physics/2000/press-release/"
+   },
+   {
+    "title": "Faist e Capasso, Quantum Cascade Laser, 1994",
+    "url": "https://doi.org/10.1126/science.264.5158.553"
+   }
+  ],
+  "link": "/laser/tipi?par=2",
+  "lab": "/laser/tipi?par=2"
+ },
+ {
+  "key": "laser/capitolo/tipi/2-fibre/1",
+  "kind": "LASER",
+  "node": "laser:tipi",
+  "heading": "Laser, i tipi di laser: Stato solido, Fibre",
+  "body": "Il mezzo attivo è il nucleo di una fibra di vetro, lunga metri e larga micrometri. Il calore esce facilmente, perché la superficie è grande rispetto al volume, e la guida impone un fascio quasi perfetto. Una fibra all'itterbio dà molti kilowatt con $M^2$ vicino a 1 ed efficienza dalla presa elettrica di oltre il 30%: per questo ha preso il posto del CO₂ in gran parte del taglio dei metalli.\n\nQuella all'erbio amplifica a 1550 nm, dove il vetro è più trasparente. Senza amplificatori all'erbio i cavi sottomarini non attraverserebbero gli oceani.",
+  "sources": [
+   {
+    "title": "Paschotta, tipi di laser",
+    "url": "https://www.rp-photonics.com/lasers.html"
+   },
+   {
+    "title": "Nobel 2000",
+    "url": "https://www.nobelprize.org/prizes/physics/2000/press-release/"
+   },
+   {
+    "title": "Faist e Capasso, Quantum Cascade Laser, 1994",
+    "url": "https://doi.org/10.1126/science.264.5158.553"
+   }
+  ],
+  "link": "/laser/tipi?par=2",
+  "lab": "/laser/tipi?par=2"
+ },
+ {
+  "key": "laser/capitolo/tipi/3-elio-neon/1",
+  "kind": "LASER",
+  "node": "laser:tipi",
+  "heading": "Laser, i tipi di laser: Gas, Elio-neon",
+  "body": "La scarica eccita l'elio, che è abbondante e ha un livello di lunga vita a 20,61 eV. Il neon ne ha uno a 20,66 eV. Negli urti l'energia passa da uno all'altro e la piccola differenza viene dall'agitazione termica. Il neon si trova così con un livello alto pieno e quello più basso vuoto: inversione. Il guadagno è di pochi percento al metro e la potenza di qualche milliwatt, ma la purezza è ottima.",
+  "sources": [
+   {
+    "title": "Paschotta, tipi di laser",
+    "url": "https://www.rp-photonics.com/lasers.html"
+   },
+   {
+    "title": "Nobel 2000",
+    "url": "https://www.nobelprize.org/prizes/physics/2000/press-release/"
+   },
+   {
+    "title": "Faist e Capasso, Quantum Cascade Laser, 1994",
+    "url": "https://doi.org/10.1126/science.264.5158.553"
+   }
+  ],
+  "link": "/laser/tipi?par=3",
+  "lab": "/laser/tipi?par=3"
+ },
+ {
+  "key": "laser/capitolo/tipi/3-anidride-carbonica-ed-eccimeri/1",
+  "kind": "LASER",
+  "node": "laser:tipi",
+  "heading": "Laser, i tipi di laser: Gas, Anidride carbonica ed eccimeri",
+  "body": "**CO₂.** Qui non saltano gli elettroni: cambia il modo in cui la molecola **vibra**. L'energia in gioco è piccola, 0,12 eV, e l'azoto aggiunto al gas la trasferisce con efficienza. Rende il 10–20% e supera facilmente il kilowatt.\n\n**Eccimeri.** Argon e fluoro non formano molecole stabili, tranne quando sono eccitati. Emesso il fotone, la molecola si rompe: il livello basso **non esiste**, quindi l'inversione è automatica. A 193 nm rimodella la cornea e ha stampato i chip per un ventennio.",
+  "sources": [
+   {
+    "title": "Paschotta, tipi di laser",
+    "url": "https://www.rp-photonics.com/lasers.html"
+   },
+   {
+    "title": "Nobel 2000",
+    "url": "https://www.nobelprize.org/prizes/physics/2000/press-release/"
+   },
+   {
+    "title": "Faist e Capasso, Quantum Cascade Laser, 1994",
+    "url": "https://doi.org/10.1126/science.264.5158.553"
+   }
+  ],
+  "link": "/laser/tipi?par=3",
+  "lab": "/laser/tipi?par=3"
+ },
+ {
+  "key": "laser/capitolo/tipi/4-il-diodo-laser/1",
+  "kind": "LASER",
+  "node": "laser:tipi",
+  "heading": "Laser, i tipi di laser: Semiconduttori, Il diodo laser",
+  "body": "Figura. Un diodo laser accordabile della NASA accanto alla cruna di un ago. È pensato per misurare gas, anche su altri pianeti.\n\nIn una giunzione percorsa da corrente elettroni e lacune si incontrano ed emettono luce. Finché la corrente è bassa è un LED. Oltre soglia, nella zona sottile dove sono confinati, ci sono più elettroni in banda di conduzione che posti liberi in quella di valenza: è l'equivalente dell'inversione. Le facce del cristallo tagliate fanno da specchi.\n\nIl guadagno è enorme, migliaia di volte quello dell'elio-neon, e la cavità può essere di un decimo di millimetro. Le **eterostrutture**, strati di semiconduttori diversi che intrappolano elettroni e luce, sono valse il Nobel 2000 ad Alfërov e Kroemer.\n\n**VCSEL.** Emettono dalla superficie invece che dal bordo. Se ne fanno a migliaia su un solo wafer: sono nel riconoscimento del volto dei telefoni e nei collegamenti dei centri dati.",
+  "sources": [
+   {
+    "title": "Paschotta, tipi di laser",
+    "url": "https://www.rp-photonics.com/lasers.html"
+   },
+   {
+    "title": "Nobel 2000",
+    "url": "https://www.nobelprize.org/prizes/physics/2000/press-release/"
+   },
+   {
+    "title": "Faist e Capasso, Quantum Cascade Laser, 1994",
+    "url": "https://doi.org/10.1126/science.264.5158.553"
+   }
+  ],
+  "link": "/laser/tipi?par=4",
+  "lab": "/laser/tipi?par=4"
+ },
+ {
+  "key": "laser/capitolo/tipi/4-cascata-quantica/1",
+  "kind": "LASER",
+  "node": "laser:tipi",
+  "heading": "Laser, i tipi di laser: Semiconduttori, Cascata quantica",
+  "body": "Il colore di un diodo dipende dal materiale. In un laser a cascata quantica dipende dallo **spessore** degli strati: ogni strato di pochi nanometri è una [buca di potenziale](/schrodinger/livelli) e la luce nasce dal salto tra due suoi livelli. Lo stesso elettrone scende poi nella buca successiva ed emette ancora, decine di volte. È la meccanica quantistica dei primi esercizi trasformata in prodotto. Fu realizzato ai Bell Labs nel 1994 dal gruppo di Federico Capasso.",
+  "sources": [
+   {
+    "title": "Paschotta, tipi di laser",
+    "url": "https://www.rp-photonics.com/lasers.html"
+   },
+   {
+    "title": "Nobel 2000",
+    "url": "https://www.nobelprize.org/prizes/physics/2000/press-release/"
+   },
+   {
+    "title": "Faist e Capasso, Quantum Cascade Laser, 1994",
+    "url": "https://doi.org/10.1126/science.264.5158.553"
+   }
+  ],
+  "link": "/laser/tipi?par=4",
+  "lab": "/laser/tipi?par=4"
+ },
+ {
+  "key": "laser/capitolo/tipi/5-elettroni-liberi/1",
+  "kind": "LASER",
+  "node": "laser:tipi",
+  "heading": "Laser, i tipi di laser: Elettroni liberi",
+  "body": "Qui gli atomi non ci sono. Un fascio di elettroni quasi alla velocità della luce attraversa magneti alternati, che lo fanno serpeggiare. La lunghezza d'onda emessa è\n\n$$\\lambda = \\frac{\\lambda_u}{2\\gamma^2}\\left(1+\\frac{K^2}{2}\\right)$$\n\n$\\lambda_u$ è il periodo dei magneti, $\\gamma$ il [fattore di Lorentz](/relativita/spaziotempo) e $K$ un numero vicino a 1 che ne misura l'intensità. La relatività accorcia centimetri fino a decimi di nanometro: con $\\lambda_u = 3$ cm, $K = 1$ ed elettroni da 14 GeV si ottengono **0,03 nm**, raggi X duri. La luce prodotta raggruppa gli elettroni in pacchetti, che emettono in fase e si amplificano da soli. Servono a filmare le reazioni chimiche.",
+  "sources": [
+   {
+    "title": "Paschotta, tipi di laser",
+    "url": "https://www.rp-photonics.com/lasers.html"
+   },
+   {
+    "title": "Nobel 2000",
+    "url": "https://www.nobelprize.org/prizes/physics/2000/press-release/"
+   },
+   {
+    "title": "Faist e Capasso, Quantum Cascade Laser, 1994",
+    "url": "https://doi.org/10.1126/science.264.5158.553"
+   }
+  ],
+  "link": "/laser/tipi?par=5",
+  "lab": "/laser/tipi?par=5"
+ },
+ {
+  "key": "laser/capitolo/tipi/6-esercizi-e-fonti/esercizio-1",
+  "kind": "LASER",
+  "node": "laser:tipi",
+  "heading": "Laser, i tipi di laser, esercizio svolto 1",
+  "body": "Qual è l'energia di un fotone da 10,6 µm? Confrontala con l'agitazione termica a 300 K, 0,026 eV.\n\nSoluzione. $1{,}24/10{,}6 = 0{,}117$ eV, circa 4,5 volte $kT$. Il livello basso non è del tutto vuoto a temperatura ambiente: per questo i laser a CO₂ vanno raffreddati.",
+  "sources": [
+   {
+    "title": "Paschotta, tipi di laser",
+    "url": "https://www.rp-photonics.com/lasers.html"
+   },
+   {
+    "title": "Nobel 2000",
+    "url": "https://www.nobelprize.org/prizes/physics/2000/press-release/"
+   },
+   {
+    "title": "Faist e Capasso, Quantum Cascade Laser, 1994",
+    "url": "https://doi.org/10.1126/science.264.5158.553"
+   }
+  ],
+  "link": "/laser/tipi?par=6",
+  "lab": "/laser/tipi?par=6"
+ },
+ {
+  "key": "laser/capitolo/tipi/6-esercizi-e-fonti/esercizio-2",
+  "kind": "LASER",
+  "node": "laser:tipi",
+  "heading": "Laser, i tipi di laser, esercizio svolto 2",
+  "body": "Un laser a cascata usa la transizione tra secondo e primo livello di una buca infinita di GaAs, $m = 0{,}067\\,m_e$. Quale larghezza serve per 10 µm?\n\nSoluzione. Serve $E_2-E_1 = 3E_1 = 0{,}124$ eV, quindi $E_1 = 0{,}0413$ eV. Per un elettrone libero in 1 nm $E_1 = 0{,}376$ eV; con la massa efficace 5,61 eV. Allora $L = \\sqrt{5{,}61/0{,}0413} \\simeq 11{,}7$ nm. Con barriere finite viene più stretta.",
+  "sources": [
+   {
+    "title": "Paschotta, tipi di laser",
+    "url": "https://www.rp-photonics.com/lasers.html"
+   },
+   {
+    "title": "Nobel 2000",
+    "url": "https://www.nobelprize.org/prizes/physics/2000/press-release/"
+   },
+   {
+    "title": "Faist e Capasso, Quantum Cascade Laser, 1994",
+    "url": "https://doi.org/10.1126/science.264.5158.553"
+   }
+  ],
+  "link": "/laser/tipi?par=6",
+  "lab": "/laser/tipi?par=6"
+ },
+ {
+  "key": "laser/capitolo/tipi/6-esercizi-e-fonti/esercizio-3",
+  "kind": "LASER",
+  "node": "laser:tipi",
+  "heading": "Laser, i tipi di laser, esercizio svolto 3",
+  "body": "Verifica il risultato di 0,03 nm per il laser a elettroni liberi.\n\nSoluzione. $\\gamma = 14\\cdot10^9/511\\,000 = 27\\,400$. $\\lambda = \\frac{0{,}03}{2\\cdot7{,}51\\cdot10^8}\\cdot1{,}5 = 3{,}0\\cdot10^{-11}$ m.",
+  "sources": [
+   {
+    "title": "Paschotta, tipi di laser",
+    "url": "https://www.rp-photonics.com/lasers.html"
+   },
+   {
+    "title": "Nobel 2000",
+    "url": "https://www.nobelprize.org/prizes/physics/2000/press-release/"
+   },
+   {
+    "title": "Faist e Capasso, Quantum Cascade Laser, 1994",
+    "url": "https://doi.org/10.1126/science.264.5158.553"
+   }
+  ],
+  "link": "/laser/tipi?par=6",
+  "lab": "/laser/tipi?par=6"
+ },
+ {
+  "key": "laser/capitolo/non-lineare/1-la-risposta-del-materiale/1",
+  "kind": "LASER",
+  "node": "laser:non-lineare",
+  "heading": "Laser, ottica non lineare: Quando la luce cambia colore, La risposta del materiale",
+  "body": "Il campo elettrico della luce sposta gli elettroni di un materiale, che oscillano e riemettono. Con luce normale lo spostamento è proporzionale al campo, e la frequenza non cambia. Con un laser contano anche i termini successivi:\n\n$$P = \\varepsilon_0\\left(\\chi^{(1)}E+\\chi^{(2)}E^2+\\chi^{(3)}E^3+\\dots\\right)$$\n\nCon $E = E_0\\cos\\omega t$ il secondo termine dà $E^2 = \\tfrac{E_0^2}{2}(1+\\cos2\\omega t)$: una parte oscilla a **frequenza doppia**. È la **seconda armonica**, osservata nel 1961, un anno dopo il primo laser.\n\nNei fotoni: due fotoni $\\hbar\\omega$ scompaiono e ne nasce uno $2\\hbar\\omega$. L'energia si conserva.\n\n**Un vincolo di simmetria.** Se il cristallo è uguale a sé stesso visto allo specchio rispetto a un punto, $\\chi^{(2)} = 0$. Vetro, gas e liquidi non raddoppiano; servono cristalli come KTP, BBO o niobato di litio.",
+  "sources": [
+   {
+    "title": "Franken e altri, 1961",
+    "url": "https://doi.org/10.1103/PhysRevLett.7.118"
+   },
+   {
+    "title": "Paschotta, accordo di fase",
+    "url": "https://www.rp-photonics.com/phase_matching.html"
+   }
+  ],
+  "link": "/laser/non-lineare",
+  "lab": "/laser/non-lineare"
+ },
+ {
+  "key": "laser/capitolo/non-lineare/1-il-puntatore-verde/1",
+  "kind": "LASER",
+  "node": "laser:non-lineare",
+  "heading": "Laser, ottica non lineare: Quando la luce cambia colore, Il puntatore verde",
+  "body": "Figura. Dentro un puntatore verde comune ci sono tre lunghezze d’onda. Quella che vedi è l’ultima.\n\n**Un avvertimento pratico.** Nei puntatori economici il filtro che ferma l'infrarosso a volte manca. La luce a 808 e 1064 nm esce insieme al verde: non si vede, non fa chiudere le palpebre e può essere più intensa del verde.",
+  "sources": [
+   {
+    "title": "Franken e altri, 1961",
+    "url": "https://doi.org/10.1103/PhysRevLett.7.118"
+   },
+   {
+    "title": "Paschotta, accordo di fase",
+    "url": "https://www.rp-photonics.com/phase_matching.html"
+   }
+  ],
+  "link": "/laser/non-lineare",
+  "lab": "/laser/non-lineare"
+ },
+ {
+  "key": "laser/capitolo/non-lineare/2-il-problema/1",
+  "kind": "LASER",
+  "node": "laser:non-lineare",
+  "heading": "Laser, ottica non lineare: L’accordo di fase, Il problema",
+  "body": "La luce raddoppiata nasce in ogni punto del cristallo, ma i due colori viaggiano a velocità diverse perché l'indice di rifrazione dipende dalla frequenza. Dopo una **lunghezza di coerenza**\n\n$$L_c = \\frac{\\lambda}{4\\,(n_{2\\omega}-n_\\omega)}$$\n\nla luce nuova è fuori fase con quella già presente e la cancella. Con una differenza d'indice di 0,02 a 1064 nm, $L_c = 13$ µm. La potenza lungo il cristallo va come\n\n$$P_{2\\omega} \\propto P_\\omega^2\\,L^2\\left(\\frac{\\sin(\\Delta k\\,L/2)}{\\Delta k\\,L/2}\\right)^2$$",
+  "sources": [
+   {
+    "title": "Franken e altri, 1961",
+    "url": "https://doi.org/10.1103/PhysRevLett.7.118"
+   },
+   {
+    "title": "Paschotta, accordo di fase",
+    "url": "https://www.rp-photonics.com/phase_matching.html"
+   }
+  ],
+  "link": "/laser/non-lineare?par=2",
+  "lab": "/laser/non-lineare?par=2"
+ },
+ {
+  "key": "laser/capitolo/non-lineare/2-le-soluzioni/1",
+  "kind": "LASER",
+  "node": "laser:non-lineare",
+  "heading": "Laser, ottica non lineare: L’accordo di fase, Le soluzioni",
+  "body": "- **Birifrangenza.** Alcuni cristalli hanno due indici, uno per ogni polarizzazione. Scegliendo l'angolo si fa coincidere $n_{2\\omega}$ di una con $n_\\omega$ dell'altra.\n- **Polarizzazione periodica.** Si inverte l'orientamento del cristallo ogni $L_c$: quando la luce sta per cancellarsi, il segno cambia e torna a sommarsi.",
+  "sources": [
+   {
+    "title": "Franken e altri, 1961",
+    "url": "https://doi.org/10.1103/PhysRevLett.7.118"
+   },
+   {
+    "title": "Paschotta, accordo di fase",
+    "url": "https://www.rp-photonics.com/phase_matching.html"
+   }
+  ],
+  "link": "/laser/non-lineare?par=2",
+  "lab": "/laser/non-lineare?par=2"
+ },
+ {
+  "key": "laser/capitolo/non-lineare/3-una-piccola-mappa/1",
+  "kind": "LASER",
+  "node": "laser:non-lineare",
+  "heading": "Laser, ottica non lineare: Altri effetti, Una piccola mappa",
+  "body": "**Dividere un fotone.** È il processo inverso: un fotone ne genera due, con energie che sommano alla sua. In cavità dà laser accordabili, gli oscillatori parametrici. Un fotone alla volta produce coppie **entangled**: sono quelle usate in molti [test di Bell](/entanglement/bell).\n\n**Effetto Kerr.** L’indice cresce con l’intensità. Un fascio forte si focalizza da solo, e un impulso allarga il proprio spettro: è il supercontinuo, luce bianca con la direzionalità di un laser.\n\n**Assorbire due fotoni.** Avviene solo dove la luce è intensissima, cioè nel fuoco. Permette microscopi che vedono in profondità nei tessuti e stampe 3D con dettagli sotto il micrometro.\n\n**Luce compressa.** Un cristallo non lineare può ridurre il rumore quantistico in una grandezza aumentandolo in un’altra. LIGO la usa per ascoltare più lontano.",
+  "sources": [
+   {
+    "title": "Franken e altri, 1961",
+    "url": "https://doi.org/10.1103/PhysRevLett.7.118"
+   },
+   {
+    "title": "Paschotta, accordo di fase",
+    "url": "https://www.rp-photonics.com/phase_matching.html"
+   }
+  ],
+  "link": "/laser/non-lineare?par=3",
+  "lab": "/laser/non-lineare?par=3"
+ },
+ {
+  "key": "laser/capitolo/non-lineare/4-esercizi-e-fonti/esercizio-1",
+  "kind": "LASER",
+  "node": "laser:non-lineare",
+  "heading": "Laser, ottica non lineare, esercizio svolto 1",
+  "body": "Un laser da 1064 nm viene raddoppiato, poi il risultato si somma con un altro fotone a 1064 nm. Che lunghezza d'onda si ottiene?\n\nSoluzione. Le energie si sommano: $1/\\lambda = 1/532+1/1064 = 3/1064$, quindi 355 nm. È la terza armonica, usata dalla National Ignition Facility.",
+  "sources": [
+   {
+    "title": "Franken e altri, 1961",
+    "url": "https://doi.org/10.1103/PhysRevLett.7.118"
+   },
+   {
+    "title": "Paschotta, accordo di fase",
+    "url": "https://www.rp-photonics.com/phase_matching.html"
+   }
+  ],
+  "link": "/laser/non-lineare?par=4",
+  "lab": "/laser/non-lineare?par=4"
+ },
+ {
+  "key": "laser/capitolo/non-lineare/4-esercizi-e-fonti/esercizio-2",
+  "kind": "LASER",
+  "node": "laser:non-lineare",
+  "heading": "Laser, ottica non lineare, esercizio svolto 2",
+  "body": "Se la potenza in ingresso raddoppia, di quanto cresce la seconda armonica? E se si dimezza il raggio del fascio a parità di potenza?\n\nSoluzione. La seconda armonica dipende dal quadrato dell'intensità. Con potenza doppia cresce di quattro volte. Con raggio dimezzato l'intensità è quattro volte maggiore e l'area un quarto: la potenza prodotta cresce di $16/4 = 4$ volte, finché il fascio resta stretto lungo tutto il cristallo.",
+  "sources": [
+   {
+    "title": "Franken e altri, 1961",
+    "url": "https://doi.org/10.1103/PhysRevLett.7.118"
+   },
+   {
+    "title": "Paschotta, accordo di fase",
+    "url": "https://www.rp-photonics.com/phase_matching.html"
+   }
+  ],
+  "link": "/laser/non-lineare?par=4",
+  "lab": "/laser/non-lineare?par=4"
+ },
+ {
+  "key": "laser/capitolo/non-lineare/4-esercizi-e-fonti/esercizio-3",
+  "kind": "LASER",
+  "node": "laser:non-lineare",
+  "heading": "Laser, ottica non lineare, esercizio svolto 3",
+  "body": "Dimostra che in un mezzo con centro di simmetria $\\chi^{(2)} = 0$.\n\nSoluzione. Invertendo tutti gli assi, $P\\to-P$ ed $E\\to-E$, ma il mezzo resta lo stesso e quindi $\\chi^{(2)}$ non cambia. Il termine quadratico dà $-P = \\varepsilon_0\\chi^{(2)}(-E)^2 = \\varepsilon_0\\chi^{(2)}E^2 = P$. L'unica soluzione è $P = 0$.",
+  "sources": [
+   {
+    "title": "Franken e altri, 1961",
+    "url": "https://doi.org/10.1103/PhysRevLett.7.118"
+   },
+   {
+    "title": "Paschotta, accordo di fase",
+    "url": "https://www.rp-photonics.com/phase_matching.html"
+   }
+  ],
+  "link": "/laser/non-lineare?par=4",
+  "lab": "/laser/non-lineare?par=4"
+ },
+ {
+  "key": "laser/capitolo/applicazioni/1-fibre-ottiche/1",
+  "kind": "LASER",
+  "node": "laser:applicazioni",
+  "heading": "Laser, applicazioni: Informazione, Fibre ottiche",
+  "body": "Un diodo laser si accende e si spegne miliardi di volte al secondo dentro una fibra di vetro. Decine di colori viaggiano insieme senza disturbarsi. Nelle fibre migliori la luce perde 0,14 decibel per chilometro: dopo 21 km ne resta metà.\n\nQuel valore era quasi fermo da quarant'anni. Nel settembre 2025 un gruppo dell'Università di Southampton e di Microsoft ha pubblicato una fibra **cava**, in cui la luce viaggia nell'aria, con **0,091 decibel per chilometro**: metà della luce arriva a 33 km, e più in fretta, perché nell'aria va una volta e mezza più veloce che nel vetro.",
+  "sources": [
+   {
+    "title": "Nature Photonics 2025, fibra cava",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586140"
+   },
+   {
+    "title": "ASML, luce ultravioletta estrema",
+    "url": "https://www.asml.com/en/technology/lithography-principles/light-and-lasers"
+   },
+   {
+    "title": "NASA, distanza della Luna",
+    "url": "https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/"
+   },
+   {
+    "title": "LIGO, il laser",
+    "url": "https://www.ligo.caltech.edu/page/laser"
+   },
+   {
+    "title": "l'interferometro",
+    "url": "https://www.ligo.caltech.edu/page/ligos-ifo"
+   },
+   {
+    "title": "NIST, orologio ad alluminio",
+    "url": "https://www.nist.gov/node/1886246"
+   },
+   {
+    "title": "National Ignition Facility",
+    "url": "https://lasers.llnl.gov/science/pursuit-of-ignition"
+   }
+  ],
+  "link": "/laser/applicazioni",
+  "lab": "/laser/applicazioni"
+ },
+ {
+  "key": "laser/capitolo/applicazioni/1-fabbricare-chip/1",
+  "kind": "LASER",
+  "node": "laser:applicazioni",
+  "heading": "Laser, applicazioni: Informazione, Fabbricare chip",
+  "body": "I transistor più piccoli si stampano con luce ultravioletta estrema a 13,5 nm, che nessuna lampada e nessun laser comune produce. Si procede così: un laser a CO₂ colpisce una gocciolina di stagno fuso larga circa 25 µm, prima per appiattirla, poi per trasformarla in plasma. Il plasma emette a 13,5 nm. Si ripete **50 000 volte al secondo**.",
+  "sources": [
+   {
+    "title": "Nature Photonics 2025, fibra cava",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586140"
+   },
+   {
+    "title": "ASML, luce ultravioletta estrema",
+    "url": "https://www.asml.com/en/technology/lithography-principles/light-and-lasers"
+   },
+   {
+    "title": "NASA, distanza della Luna",
+    "url": "https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/"
+   },
+   {
+    "title": "LIGO, il laser",
+    "url": "https://www.ligo.caltech.edu/page/laser"
+   },
+   {
+    "title": "l'interferometro",
+    "url": "https://www.ligo.caltech.edu/page/ligos-ifo"
+   },
+   {
+    "title": "NIST, orologio ad alluminio",
+    "url": "https://www.nist.gov/node/1886246"
+   },
+   {
+    "title": "National Ignition Facility",
+    "url": "https://lasers.llnl.gov/science/pursuit-of-ignition"
+   }
+  ],
+  "link": "/laser/applicazioni",
+  "lab": "/laser/applicazioni"
+ },
+ {
+  "key": "laser/capitolo/applicazioni/2-distanze/1",
+  "kind": "LASER",
+  "node": "laser:applicazioni",
+  "heading": "Laser, applicazioni: Misurare, Distanze",
+  "body": "Un impulso va e torna: in un nanosecondo la luce copre 30 cm, cioè 15 cm di distanza. È il principio del **LIDAR** su auto, droni e satelliti. Puntando i riflettori lasciati dagli astronauti si misura la distanza della Luna: si allontana di **3,8 cm all'anno**.",
+  "sources": [
+   {
+    "title": "Nature Photonics 2025, fibra cava",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586140"
+   },
+   {
+    "title": "ASML, luce ultravioletta estrema",
+    "url": "https://www.asml.com/en/technology/lithography-principles/light-and-lasers"
+   },
+   {
+    "title": "NASA, distanza della Luna",
+    "url": "https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/"
+   },
+   {
+    "title": "LIGO, il laser",
+    "url": "https://www.ligo.caltech.edu/page/laser"
+   },
+   {
+    "title": "l'interferometro",
+    "url": "https://www.ligo.caltech.edu/page/ligos-ifo"
+   },
+   {
+    "title": "NIST, orologio ad alluminio",
+    "url": "https://www.nist.gov/node/1886246"
+   },
+   {
+    "title": "National Ignition Facility",
+    "url": "https://lasers.llnl.gov/science/pursuit-of-ignition"
+   }
+  ],
+  "link": "/laser/applicazioni?par=2",
+  "lab": "/laser/applicazioni?par=2"
+ },
+ {
+  "key": "laser/capitolo/applicazioni/2-onde-gravitazionali/1",
+  "kind": "LASER",
+  "node": "laser:applicazioni",
+  "heading": "Laser, applicazioni: Misurare, Onde gravitazionali",
+  "body": "Figura. LIGO a Hanford, nello stato di Washington: due bracci ad angolo retto lunghi 4 km.\n\nLIGO è un [interferometro](/approfondimenti/esperimenti?apri=michelson) con bracci di 4 km. Un laser a 1064 nm entra in cavità in cui rimbalza quasi trecento volte: il percorso effettivo supera i mille chilometri. Un'onda gravitazionale allunga un braccio e accorcia l'altro di meno di un millesimo del diametro di un protone, e la luce ricombinata cambia intensità.",
+  "sources": [
+   {
+    "title": "Nature Photonics 2025, fibra cava",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586140"
+   },
+   {
+    "title": "ASML, luce ultravioletta estrema",
+    "url": "https://www.asml.com/en/technology/lithography-principles/light-and-lasers"
+   },
+   {
+    "title": "NASA, distanza della Luna",
+    "url": "https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/"
+   },
+   {
+    "title": "LIGO, il laser",
+    "url": "https://www.ligo.caltech.edu/page/laser"
+   },
+   {
+    "title": "l'interferometro",
+    "url": "https://www.ligo.caltech.edu/page/ligos-ifo"
+   },
+   {
+    "title": "NIST, orologio ad alluminio",
+    "url": "https://www.nist.gov/node/1886246"
+   },
+   {
+    "title": "National Ignition Facility",
+    "url": "https://lasers.llnl.gov/science/pursuit-of-ignition"
+   }
+  ],
+  "link": "/laser/applicazioni?par=2",
+  "lab": "/laser/applicazioni?par=2"
+ },
+ {
+  "key": "laser/capitolo/applicazioni/2-il-tempo/1",
+  "kind": "LASER",
+  "node": "laser:applicazioni",
+  "heading": "Laser, applicazioni: Misurare, Il tempo",
+  "body": "Un orologio ottico confronta un laser finissimo con una transizione atomica. A luglio 2025 il NIST ha annunciato il più accurato mai costruito, con uno ione di alluminio: è affidabile fino alla **diciannovesima cifra decimale**. A quel livello due orologi con un centimetro di dislivello segnano tempi diversi, come prevede la [relatività generale](/relativita/orologi).",
+  "sources": [
+   {
+    "title": "Nature Photonics 2025, fibra cava",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586140"
+   },
+   {
+    "title": "ASML, luce ultravioletta estrema",
+    "url": "https://www.asml.com/en/technology/lithography-principles/light-and-lasers"
+   },
+   {
+    "title": "NASA, distanza della Luna",
+    "url": "https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/"
+   },
+   {
+    "title": "LIGO, il laser",
+    "url": "https://www.ligo.caltech.edu/page/laser"
+   },
+   {
+    "title": "l'interferometro",
+    "url": "https://www.ligo.caltech.edu/page/ligos-ifo"
+   },
+   {
+    "title": "NIST, orologio ad alluminio",
+    "url": "https://www.nist.gov/node/1886246"
+   },
+   {
+    "title": "National Ignition Facility",
+    "url": "https://lasers.llnl.gov/science/pursuit-of-ignition"
+   }
+  ],
+  "link": "/laser/applicazioni?par=2",
+  "lab": "/laser/applicazioni?par=2"
+ },
+ {
+  "key": "laser/capitolo/applicazioni/3-medicina-e-industria/1",
+  "kind": "LASER",
+  "node": "laser:applicazioni",
+  "heading": "Laser, applicazioni: Intervenire sulla materia, Medicina e industria",
+  "body": "**Occhio.** Impulsi a femtosecondi ritagliano un lembo della cornea; un laser a 193 nm ne rimodella la curvatura asportando meno di un micrometro per colpo.\n\n**Chirurgia.** Il colore decide il bersaglio. L’acqua assorbe fortemente a 10,6 µm: taglio superficiale. L’emoglobina assorbe il verde: si chiudono i vasi. A 1064 nm la luce penetra di più.\n\n**Taglio e saldatura.** Qualche kilowatt in un punto di un decimo di millimetro fonde l’acciaio. Un getto di gas soffia via il metallo.\n\n**Stampa 3D in metallo.** Un laser fonde strati di polvere spessi come un foglio di carta. Si ottengono forme impossibili da fresare, come canali di raffreddamento interni.",
+  "sources": [
+   {
+    "title": "Nature Photonics 2025, fibra cava",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586140"
+   },
+   {
+    "title": "ASML, luce ultravioletta estrema",
+    "url": "https://www.asml.com/en/technology/lithography-principles/light-and-lasers"
+   },
+   {
+    "title": "NASA, distanza della Luna",
+    "url": "https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/"
+   },
+   {
+    "title": "LIGO, il laser",
+    "url": "https://www.ligo.caltech.edu/page/laser"
+   },
+   {
+    "title": "l'interferometro",
+    "url": "https://www.ligo.caltech.edu/page/ligos-ifo"
+   },
+   {
+    "title": "NIST, orologio ad alluminio",
+    "url": "https://www.nist.gov/node/1886246"
+   },
+   {
+    "title": "National Ignition Facility",
+    "url": "https://lasers.llnl.gov/science/pursuit-of-ignition"
+   }
+  ],
+  "link": "/laser/applicazioni?par=3",
+  "lab": "/laser/applicazioni?par=3"
+ },
+ {
+  "key": "laser/capitolo/applicazioni/3-raffreddare-con-la-luce/1",
+  "kind": "LASER",
+  "node": "laser:applicazioni",
+  "heading": "Laser, applicazioni: Intervenire sulla materia, Raffreddare con la luce",
+  "body": "Sembra un controsenso, ma un laser può raffreddare. Si sceglie una frequenza appena **sotto** quella che l'atomo assorbe. Un atomo che va incontro al fascio la vede più alta, per effetto Doppler, e assorbe: ogni fotone gli dà una piccola spinta all'indietro. Poi riemette in direzione casuale. Con sei fasci, uno per verso, l'atomo rallenta ovunque vada. Il limite è\n\n$$k\\,T_D = \\frac{\\hbar\\Gamma}{2}$$\n\ncon $\\Gamma$ larghezza della transizione. Per il rubidio sono 146 milionesimi di grado sopra lo zero assoluto. Altre tecniche scendono sotto il milionesimo, fino ai condensati di [Bose](/scienziati/bose) ed Einstein.",
+  "sources": [
+   {
+    "title": "Nature Photonics 2025, fibra cava",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586140"
+   },
+   {
+    "title": "ASML, luce ultravioletta estrema",
+    "url": "https://www.asml.com/en/technology/lithography-principles/light-and-lasers"
+   },
+   {
+    "title": "NASA, distanza della Luna",
+    "url": "https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/"
+   },
+   {
+    "title": "LIGO, il laser",
+    "url": "https://www.ligo.caltech.edu/page/laser"
+   },
+   {
+    "title": "l'interferometro",
+    "url": "https://www.ligo.caltech.edu/page/ligos-ifo"
+   },
+   {
+    "title": "NIST, orologio ad alluminio",
+    "url": "https://www.nist.gov/node/1886246"
+   },
+   {
+    "title": "National Ignition Facility",
+    "url": "https://lasers.llnl.gov/science/pursuit-of-ignition"
+   }
+  ],
+  "link": "/laser/applicazioni?par=3",
+  "lab": "/laser/applicazioni?par=3"
+ },
+ {
+  "key": "laser/capitolo/applicazioni/3-la-fusione/1",
+  "kind": "LASER",
+  "node": "laser:applicazioni",
+  "heading": "Laser, applicazioni: Intervenire sulla materia, La fusione",
+  "body": "Figura. Preamplificatori della National Ignition Facility, in California.\n\n192 fasci entrano in un cilindretto d'oro grande come una gomma da matita. Le pareti emettono raggi X, che comprimono una pallina di deuterio e trizio. Il 5 dicembre 2022 per la prima volta la fusione ha reso più energia di quella portata dalla luce: 3,15 MJ contro 2,05. Il 7 aprile 2025 si è arrivati a **8,6 MJ con 2,08**, quattro volte tanto.\n\n**Che cosa non significa.** Il conto riguarda la luce che colpisce il bersaglio. Per produrla l'impianto preleva dalla rete circa 300 MJ. È un risultato di fisica, non ancora una centrale.",
+  "sources": [
+   {
+    "title": "Nature Photonics 2025, fibra cava",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586140"
+   },
+   {
+    "title": "ASML, luce ultravioletta estrema",
+    "url": "https://www.asml.com/en/technology/lithography-principles/light-and-lasers"
+   },
+   {
+    "title": "NASA, distanza della Luna",
+    "url": "https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/"
+   },
+   {
+    "title": "LIGO, il laser",
+    "url": "https://www.ligo.caltech.edu/page/laser"
+   },
+   {
+    "title": "l'interferometro",
+    "url": "https://www.ligo.caltech.edu/page/ligos-ifo"
+   },
+   {
+    "title": "NIST, orologio ad alluminio",
+    "url": "https://www.nist.gov/node/1886246"
+   },
+   {
+    "title": "National Ignition Facility",
+    "url": "https://lasers.llnl.gov/science/pursuit-of-ignition"
+   }
+  ],
+  "link": "/laser/applicazioni?par=3",
+  "lab": "/laser/applicazioni?par=3"
+ },
+ {
+  "key": "laser/capitolo/applicazioni/4-in-cielo/1",
+  "kind": "LASER",
+  "node": "laser:applicazioni",
+  "heading": "Laser, applicazioni: In cielo",
+  "body": "Figura. Un laser dell’Osservatorio europeo australe, sul monte Paranal in Cile, punta verso il centro della Via Lattea.\n\nIl raggio giallo a 589 nm eccita atomi di sodio a circa 90 km di quota e crea una **stella artificiale**. L'atmosfera la fa tremolare come quelle vere. Un computer misura il tremolio e deforma uno specchio centinaia di volte al secondo per annullarlo. Così un telescopio a terra può vedere dettagli più fini di uno in orbita. È la tecnica che ha permesso di seguire le stelle attorno al buco nero al centro della galassia.",
+  "sources": [
+   {
+    "title": "Nature Photonics 2025, fibra cava",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586140"
+   },
+   {
+    "title": "ASML, luce ultravioletta estrema",
+    "url": "https://www.asml.com/en/technology/lithography-principles/light-and-lasers"
+   },
+   {
+    "title": "NASA, distanza della Luna",
+    "url": "https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/"
+   },
+   {
+    "title": "LIGO, il laser",
+    "url": "https://www.ligo.caltech.edu/page/laser"
+   },
+   {
+    "title": "l'interferometro",
+    "url": "https://www.ligo.caltech.edu/page/ligos-ifo"
+   },
+   {
+    "title": "NIST, orologio ad alluminio",
+    "url": "https://www.nist.gov/node/1886246"
+   },
+   {
+    "title": "National Ignition Facility",
+    "url": "https://lasers.llnl.gov/science/pursuit-of-ignition"
+   }
+  ],
+  "link": "/laser/applicazioni?par=4",
+  "lab": "/laser/applicazioni?par=4"
+ },
+ {
+  "key": "laser/capitolo/applicazioni/5-esercizi-e-fonti/esercizio-1",
+  "kind": "LASER",
+  "node": "laser:applicazioni",
+  "heading": "Laser, applicazioni, esercizio svolto 1",
+  "body": "Un LIDAR riceve l'eco dopo 400 ns. Quanto è lontano l'ostacolo?\n\nSoluzione. $d = ct/2 = 3\\cdot10^8\\cdot4\\cdot10^{-7}/2 = 60$ m.",
+  "sources": [
+   {
+    "title": "Nature Photonics 2025, fibra cava",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586140"
+   },
+   {
+    "title": "ASML, luce ultravioletta estrema",
+    "url": "https://www.asml.com/en/technology/lithography-principles/light-and-lasers"
+   },
+   {
+    "title": "NASA, distanza della Luna",
+    "url": "https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/"
+   },
+   {
+    "title": "LIGO, il laser",
+    "url": "https://www.ligo.caltech.edu/page/laser"
+   },
+   {
+    "title": "l'interferometro",
+    "url": "https://www.ligo.caltech.edu/page/ligos-ifo"
+   },
+   {
+    "title": "NIST, orologio ad alluminio",
+    "url": "https://www.nist.gov/node/1886246"
+   },
+   {
+    "title": "National Ignition Facility",
+    "url": "https://lasers.llnl.gov/science/pursuit-of-ignition"
+   }
+  ],
+  "link": "/laser/applicazioni?par=5",
+  "lab": "/laser/applicazioni?par=5"
+ },
+ {
+  "key": "laser/capitolo/applicazioni/5-esercizi-e-fonti/esercizio-2",
+  "kind": "LASER",
+  "node": "laser:applicazioni",
+  "heading": "Laser, applicazioni, esercizio svolto 2",
+  "body": "Quanta luce resta dopo 100 km con 0,14 e con 0,091 dB/km?\n\nSoluzione. $10^{-14/10} = 4\\%$ e $10^{-9{,}1/10} = 12\\%$: tre volte tanto, quindi si possono distanziare di più gli amplificatori.",
+  "sources": [
+   {
+    "title": "Nature Photonics 2025, fibra cava",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586140"
+   },
+   {
+    "title": "ASML, luce ultravioletta estrema",
+    "url": "https://www.asml.com/en/technology/lithography-principles/light-and-lasers"
+   },
+   {
+    "title": "NASA, distanza della Luna",
+    "url": "https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/"
+   },
+   {
+    "title": "LIGO, il laser",
+    "url": "https://www.ligo.caltech.edu/page/laser"
+   },
+   {
+    "title": "l'interferometro",
+    "url": "https://www.ligo.caltech.edu/page/ligos-ifo"
+   },
+   {
+    "title": "NIST, orologio ad alluminio",
+    "url": "https://www.nist.gov/node/1886246"
+   },
+   {
+    "title": "National Ignition Facility",
+    "url": "https://lasers.llnl.gov/science/pursuit-of-ignition"
+   }
+  ],
+  "link": "/laser/applicazioni?par=5",
+  "lab": "/laser/applicazioni?par=5"
+ },
+ {
+  "key": "laser/capitolo/applicazioni/5-esercizi-e-fonti/esercizio-3",
+  "kind": "LASER",
+  "node": "laser:applicazioni",
+  "heading": "Laser, applicazioni, esercizio svolto 3",
+  "body": "Calcola la temperatura Doppler del rubidio, con vita del livello eccitato di 26,2 ns.\n\nSoluzione. $\\Gamma = 1/\\tau = 3{,}82\\cdot10^7$ s⁻¹. $T_D = \\hbar\\Gamma/2k = 1{,}055\\cdot10^{-34}\\cdot3{,}82\\cdot10^7/(2\\cdot1{,}381\\cdot10^{-23}) \\simeq 146$ µK.",
+  "sources": [
+   {
+    "title": "Nature Photonics 2025, fibra cava",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586140"
+   },
+   {
+    "title": "ASML, luce ultravioletta estrema",
+    "url": "https://www.asml.com/en/technology/lithography-principles/light-and-lasers"
+   },
+   {
+    "title": "NASA, distanza della Luna",
+    "url": "https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/"
+   },
+   {
+    "title": "LIGO, il laser",
+    "url": "https://www.ligo.caltech.edu/page/laser"
+   },
+   {
+    "title": "l'interferometro",
+    "url": "https://www.ligo.caltech.edu/page/ligos-ifo"
+   },
+   {
+    "title": "NIST, orologio ad alluminio",
+    "url": "https://www.nist.gov/node/1886246"
+   },
+   {
+    "title": "National Ignition Facility",
+    "url": "https://lasers.llnl.gov/science/pursuit-of-ignition"
+   }
+  ],
+  "link": "/laser/applicazioni?par=5",
+  "lab": "/laser/applicazioni?par=5"
+ },
+ {
+  "key": "laser/capitolo/sicurezza/1-l-occhio-concentra-la-luce/1",
+  "kind": "LASER",
+  "node": "laser:sicurezza",
+  "heading": "Laser, sicurezza: Perché l’occhio è vulnerabile, L’occhio concentra la luce",
+  "body": "Figura. Un fascio parallelo finisce in un punto di 10–20 µm sulla retina.\n\nDalla pupilla alla retina l'intensità aumenta di circa **centomila volte**. Un puntatore da 1 mW, con una pupilla di pochi millimetri, produce sulla retina un'intensità maggiore di quella del Sole guardato direttamente.\n\n- **400–1400 nm: arriva alla retina.** Il danno è permanente e può essere indolore. Tra 700 e 1400 nm la luce non si vede: le palpebre non si chiudono e si è colpiti senza accorgersene.\n- **Oltre 1400 nm e sotto 400 nm: si ferma prima.** Danneggia cornea e cristallino. Le lunghezze d'onda oltre 1400 nm sono dette «sicure per gli occhi»: è un termine relativo, a potenza alta bruciano la cornea.",
+  "sources": [
+   {
+    "title": "Lawrence Berkeley National Laboratory, classi dei laser",
+    "url": "https://ehs.lbl.gov/resource/laser-classification-explanation/"
+   },
+   {
+    "title": "Harvard, sicurezza laser",
+    "url": "https://www.ehs.harvard.edu/node/7565"
+   }
+  ],
+  "link": "/laser/sicurezza",
+  "lab": "/laser/sicurezza"
+ },
+ {
+  "key": "laser/capitolo/sicurezza/2-le-classi/1",
+  "kind": "LASER",
+  "node": "laser:sicurezza",
+  "heading": "Laser, sicurezza: Le classi",
+  "body": "- 1; Potenza, luce visibile continua: molto bassa, o fascio chiuso; Rischio: nessuno nell’uso normale; Esempi: lettore di dischi, stampante\n- 2; Potenza, luce visibile continua: fino a 1 mW; Rischio: protegge il riflesso delle palpebre, 0,25 s; Esempi: lettore di codici a barre\n- 3R; Potenza, luce visibile continua: fino a 5 mW; Rischio: basso, ma non fissare il fascio; Esempi: alcuni puntatori\n- 3B; Potenza, luce visibile continua: fino a 500 mW; Rischio: danno immediato con fascio diretto o riflesso; Esempi: laboratori, spettacoli\n- 4; Potenza, luce visibile continua: oltre 500 mW; Rischio: pericolosa anche la luce diffusa; ustioni e incendi; Esempi: taglio, chirurgia, ricerca\n\nLa M in 1M e 2M avverte: con una lente o un binocolo il fascio diventa pericoloso.\n\n**Potenza dichiarata e reale.** I puntatori venduti in rete spesso superano di molto la potenza scritta sull’etichetta. Un puntatore che accende un fiammifero è di classe 4. Puntare un laser verso aerei o veicoli è vietato: può abbagliare chi guida.",
+  "sources": [
+   {
+    "title": "Lawrence Berkeley National Laboratory, classi dei laser",
+    "url": "https://ehs.lbl.gov/resource/laser-classification-explanation/"
+   },
+   {
+    "title": "Harvard, sicurezza laser",
+    "url": "https://www.ehs.harvard.edu/node/7565"
+   }
+  ],
+  "link": "/laser/sicurezza?par=2",
+  "lab": "/laser/sicurezza?par=2"
+ },
+ {
+  "key": "laser/capitolo/sicurezza/3-le-regole/1",
+  "kind": "LASER",
+  "node": "laser:sicurezza",
+  "heading": "Laser, sicurezza: Proteggersi, Le regole",
+  "body": "1. Chiudere il fascio dove possibile, e terminarlo su un assorbitore.\n2. Tenerlo a un'altezza diversa da quella degli occhi, seduti e in piedi.\n3. Togliere orologi e anelli: i riflessi sono la causa più comune di incidente.\n4. Allineare a potenza minima.\n5. Usare occhiali **adatti a quella lunghezza d'onda**. Quelli per il verde non fermano l'infrarosso.\n\nL'attenuazione si misura in **densità ottica**: $OD = \\log_{10}(P_{prima}/P_{dopo})$. OD 3 lascia passare un millesimo, OD 6 un milionesimo.",
+  "sources": [
+   {
+    "title": "Lawrence Berkeley National Laboratory, classi dei laser",
+    "url": "https://ehs.lbl.gov/resource/laser-classification-explanation/"
+   },
+   {
+    "title": "Harvard, sicurezza laser",
+    "url": "https://www.ehs.harvard.edu/node/7565"
+   }
+  ],
+  "link": "/laser/sicurezza?par=3",
+  "lab": "/laser/sicurezza?par=3"
+ },
+ {
+  "key": "laser/capitolo/sicurezza/4-esercizi-e-fonti/esercizio-1",
+  "kind": "LASER",
+  "node": "laser:sicurezza",
+  "heading": "Laser, sicurezza, esercizio svolto 1",
+  "body": "Occhiali con OD 4 davanti a un fascio da 2 W. Quanto passa?\n\nSoluzione. $2/10^4 = 0{,}2$ mW, sotto il limite della classe 2 se la luce è visibile.",
+  "sources": [
+   {
+    "title": "Lawrence Berkeley National Laboratory, classi dei laser",
+    "url": "https://ehs.lbl.gov/resource/laser-classification-explanation/"
+   },
+   {
+    "title": "Harvard, sicurezza laser",
+    "url": "https://www.ehs.harvard.edu/node/7565"
+   }
+  ],
+  "link": "/laser/sicurezza?par=4",
+  "lab": "/laser/sicurezza?par=4"
+ },
+ {
+  "key": "laser/capitolo/sicurezza/4-esercizi-e-fonti/esercizio-2",
+  "kind": "LASER",
+  "node": "laser:sicurezza",
+  "heading": "Laser, sicurezza, esercizio svolto 2",
+  "body": "Confronta sulla retina un puntatore da 1 mW, con immagine di 20 µm di diametro, e il Sole: 1000 W/m², pupilla di 2 mm, immagine di 160 µm.\n\nSoluzione. Laser: $10^{-3}/(\\pi\\cdot10^{-10}) \\simeq 3{,}2\\cdot10^6$ W/m². Sole: entrano $1000\\cdot\\pi\\cdot10^{-6} = 3{,}1$ mW su $\\pi(80\\cdot10^{-6})^2 = 2{,}0\\cdot10^{-8}$ m², cioè $1{,}6\\cdot10^5$ W/m². Il puntatore è venti volte più intenso, su un punto molto più piccolo.",
+  "sources": [
+   {
+    "title": "Lawrence Berkeley National Laboratory, classi dei laser",
+    "url": "https://ehs.lbl.gov/resource/laser-classification-explanation/"
+   },
+   {
+    "title": "Harvard, sicurezza laser",
+    "url": "https://www.ehs.harvard.edu/node/7565"
+   }
+  ],
+  "link": "/laser/sicurezza?par=4",
+  "lab": "/laser/sicurezza?par=4"
+ },
+ {
+  "key": "laser/capitolo/problemi/1-problemi/esercizio-1",
+  "kind": "LASER",
+  "node": "laser:problemi",
+  "heading": "Laser, problemi e quiz, esercizio svolto 1",
+  "body": "**Progetta un elio-neon.** Tubo di 25 cm con guadagno 0,08 m⁻¹, uno specchio al 100%, altre perdite 0,5% per giro. Quale riflettività minima deve avere lo specchio di uscita? E per avere il laser al doppio della soglia?\n\nSoluzione. Guadagno per giro: $2\\cdot0{,}08\\cdot0{,}25 = 0{,}04$. Alla soglia $-\\ln R+0{,}005 = 0{,}04$, quindi $R = e^{-0{,}035} = 96{,}6\\%$. Al doppio della soglia le perdite devono essere metà: $-\\ln R = 0{,}015$ e $R = 98{,}5\\%$.",
+  "sources": [],
+  "link": "/laser/problemi",
+  "lab": "/laser/problemi"
+ },
+ {
+  "key": "laser/capitolo/problemi/1-problemi/esercizio-2",
+  "kind": "LASER",
+  "node": "laser:problemi",
+  "heading": "Laser, problemi e quiz, esercizio svolto 2",
+  "body": "**Verso la Luna.** Un laser a 532 nm manda impulsi da 100 mJ. L'atmosfera allarga il fascio fino a un raggio di 1 km sulla Luna. Quanti fotoni colpiscono un riflettore di 0,3 m²?\n\nSoluzione. Fotoni per impulso: $0{,}1/3{,}73\\cdot10^{-19} = 2{,}7\\cdot10^{17}$. Frazione sul riflettore: $0{,}3/(\\pi\\cdot10^6) \\simeq 9{,}5\\cdot10^{-8}$. Arrivano circa $2{,}6\\cdot10^{10}$ fotoni. Al ritorno il fascio si allarga di nuovo e un telescopio ne raccoglie pochi per impulso.",
+  "sources": [],
+  "link": "/laser/problemi",
+  "lab": "/laser/problemi"
+ },
+ {
+  "key": "laser/capitolo/problemi/1-problemi/esercizio-3",
+  "kind": "LASER",
+  "node": "laser:problemi",
+  "heading": "Laser, problemi e quiz, esercizio svolto 3",
+  "body": "**Q-switch completo.** Un Nd:YAG, $\\tau = 230$ µs, ha una cavità di 30 cm con specchi al 100% e al 50%. L'inversione parte da 4 volte la soglia. Trova vita del fotone, frazione di energia estratta e durata approssimativa dell'impulso.\n\nSoluzione. $\\tau_c = 2\\cdot0{,}3/(3\\cdot10^8\\cdot0{,}693) = 2{,}9$ ns. L'inversione finale soddisfa $r-x_f = \\ln(r/x_f)$: con $r = 4$ si trova $x_f \\simeq 0{,}08$, quindi si estrae il 98%. In unità ridotte l'energia è proporzionale a $r-x_f = 3{,}92$ e il picco a $r-1-\\ln r = 1{,}61$: la durata è circa $\\tau_c\\cdot3{,}92/1{,}61 \\simeq 7$ ns. Controllalo nel [laboratorio](/laser/inversione?par=4).",
+  "sources": [],
+  "link": "/laser/problemi",
+  "lab": "/laser/problemi"
+ },
+ {
+  "key": "laser/capitolo/problemi/1-problemi/esercizio-4",
+  "kind": "LASER",
+  "node": "laser:problemi",
+  "heading": "Laser, problemi e quiz, esercizio svolto 4",
+  "body": "**Dal modo al fuoco.** Un risonatore piano-concavo ha $L = 40$ cm e $R = 80$ cm, a 1064 nm. Trova la vita e il raggio nel fuoco di una lente da 5 cm posta a 1 m dallo specchio piano.\n\nSoluzione. Con uno specchio piano $z_R = \\sqrt{L(R-L)} = 0{,}40$ m e la vita è sullo specchio piano: $w_0 = \\sqrt{\\lambda z_R/\\pi} = 0{,}37$ mm. Dopo la lente il raggio è moltiplicato per $f/\\sqrt{(d-f)^2+z_R^2} = 0{,}05/\\sqrt{0{,}95^2+0{,}40^2} = 0{,}0485$: circa 18 µm.",
+  "sources": [],
+  "link": "/laser/problemi",
+  "lab": "/laser/problemi"
+ },
+ {
+  "key": "laser/capitolo/problemi/1-problemi/esercizio-5",
+  "kind": "LASER",
+  "node": "laser:problemi",
+  "heading": "Laser, problemi e quiz, esercizio svolto 5",
+  "body": "**Il limite della riga.** Di quanto si riduce la larghezza di Schawlow e Townes se la cavità è dieci volte più lunga e le perdite per giro dieci volte minori?\n\nSoluzione. $\\tau_c$ cresce di 100 volte e la riga va come $1/\\tau_c^2$: diecimila volte più stretta. È la strategia dei laser per orologi atomici.",
+  "sources": [],
+  "link": "/laser/problemi",
+  "lab": "/laser/problemi"
+ },
+ {
+  "key": "fondamenti/capitolo/quanti/1-che-cosa-si-misurava/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:quanti-planck-einstein-de-broglie",
+  "heading": "Quanti: Planck, Einstein, de Broglie: Il corpo nero, Che cosa si misurava",
+  "body": "Scalda un pezzo di ferro: diventa rosso, poi arancione, poi quasi bianco. Il colore dipende dalla temperatura, non dal materiale.\n\nIl caso ideale è il **corpo nero**, che assorbe tutta la luce che riceve. In laboratorio si realizza con una cavità chiusa e un piccolo foro: la luce che entra rimbalza sulle pareti finché viene assorbita, e quella che esce dal foro è in equilibrio con le pareti. Il suo spettro dipende da una sola grandezza, la temperatura $T$.\n\nAlla fine dell'Ottocento le misure erano precise. Mancava una teoria capace di riprodurle.",
+  "sources": [
+   {
+    "title": "Interferenza di nanoparticelle, Università di Vienna, gennaio 2026",
+    "url": "https://arndt.univie.ac.at/detailview-news/news/publication-in-nature-1/"
+   },
+   {
+    "title": "Spettro della radiazione di fondo, NASA",
+    "url": "https://asd.gsfc.nasa.gov/archive/arcade/cmb_intensity.html"
+   },
+   {
+    "title": "Il nuovo chilogrammo, NIST",
+    "url": "https://www.nist.gov/si-redefinition/kilogram-future"
+   },
+   {
+    "title": "Microscopia al limite del moto termico, Cornell University",
+    "url": "https://news.cornell.edu/stories/2021/05/cornell-researchers-see-atoms-record-resolution"
+   },
+   {
+    "title": "Silicio e luce solare, Università di Delft",
+    "url": "https://ocw.tudelft.nl/wp-content/uploads/solar_energy_section_12_1.pdf"
+   },
+   {
+    "title": "Il comportamento quantistico della luce, American Journal of Physics 2004",
+    "url": "https://people.reed.edu/~beckm/QM/grangier/Thorn_ajp.pdf"
+   },
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 1",
+    "url": "https://www.feynmanlectures.caltech.edu/III_01.html"
+   },
+   {
+    "title": "cap. 4",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   },
+   {
+    "title": "Discorso Nobel per Millikan, 1923",
+    "url": "https://www.nobelprize.org/prizes/physics/1923/ceremony-speech/"
+   },
+   {
+    "title": "Esperimento di Davisson e Germer, HyperPhysics",
+    "url": "https://hyperphysics.gsu.edu/hbase/quantum/davger2.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/quanti",
+  "lab": "/fondamenti/fisica/quanti"
+ },
+ {
+  "key": "fondamenti/capitolo/quanti/1-la-previsione-classica/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:quanti-planck-einstein-de-broglie",
+  "heading": "Quanti: Planck, Einstein, de Broglie: Il corpo nero, La previsione classica",
+  "body": "Dentro la cavità la luce forma onde stazionarie. Il numero di onde possibili, per unità di volume e di frequenza, cresce con il quadrato della frequenza:\n\n$$g(\\nu) = \\frac{8\\pi\\nu^2}{c^3}$$\n\nLa fisica classica assegna a ciascuna la stessa energia media $kT$, a qualunque frequenza. La densità di energia sarebbe quindi\n\n$$u(\\nu) = \\frac{8\\pi\\nu^2}{c^3}\\,kT$$\n\nAlle basse frequenze funziona. Alle alte cresce senza limite, e l'energia totale diventa infinita: è la **catastrofe ultravioletta**.\n\nFigura. Alla temperatura della superficie solare. Verso destra le due curve si avvicinano; verso sinistra quella classica esplode. Passa sul grafico per leggere i valori.",
+  "sources": [
+   {
+    "title": "Interferenza di nanoparticelle, Università di Vienna, gennaio 2026",
+    "url": "https://arndt.univie.ac.at/detailview-news/news/publication-in-nature-1/"
+   },
+   {
+    "title": "Spettro della radiazione di fondo, NASA",
+    "url": "https://asd.gsfc.nasa.gov/archive/arcade/cmb_intensity.html"
+   },
+   {
+    "title": "Il nuovo chilogrammo, NIST",
+    "url": "https://www.nist.gov/si-redefinition/kilogram-future"
+   },
+   {
+    "title": "Microscopia al limite del moto termico, Cornell University",
+    "url": "https://news.cornell.edu/stories/2021/05/cornell-researchers-see-atoms-record-resolution"
+   },
+   {
+    "title": "Silicio e luce solare, Università di Delft",
+    "url": "https://ocw.tudelft.nl/wp-content/uploads/solar_energy_section_12_1.pdf"
+   },
+   {
+    "title": "Il comportamento quantistico della luce, American Journal of Physics 2004",
+    "url": "https://people.reed.edu/~beckm/QM/grangier/Thorn_ajp.pdf"
+   },
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 1",
+    "url": "https://www.feynmanlectures.caltech.edu/III_01.html"
+   },
+   {
+    "title": "cap. 4",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   },
+   {
+    "title": "Discorso Nobel per Millikan, 1923",
+    "url": "https://www.nobelprize.org/prizes/physics/1923/ceremony-speech/"
+   },
+   {
+    "title": "Esperimento di Davisson e Germer, HyperPhysics",
+    "url": "https://hyperphysics.gsu.edu/hbase/quantum/davger2.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/quanti",
+  "lab": "/fondamenti/fisica/quanti"
+ },
+ {
+  "key": "fondamenti/capitolo/quanti/1-l-ipotesi-di-planck/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:quanti-planck-einstein-de-broglie",
+  "heading": "Quanti: Planck, Einstein, de Broglie: Il corpo nero, L’ipotesi di Planck",
+  "body": "Planck suppone che un oscillatore di frequenza $\\nu$ possa avere solo le energie $0,\\ h\\nu,\\ 2h\\nu,\\ 3h\\nu\\dots$ La probabilità di trovarlo a $nh\\nu$ è proporzionale a $e^{-nh\\nu/kT}$. Posto $x = h\\nu/kT$, l'energia media è\n\n$$\\langle E\\rangle = h\\nu\\,\\frac{\\sum_n n\\,e^{-nx}}{\\sum_n e^{-nx}}$$\n\nLa somma in basso è una serie geometrica: $\\sum_n e^{-nx} = \\frac{1}{1-e^{-x}}$. Quella in alto è la sua derivata cambiata di segno: $\\frac{e^{-x}}{(1-e^{-x})^2}$. Il rapporto dà\n\n$$\\langle E\\rangle = \\frac{h\\nu}{e^{h\\nu/kT}-1}$$\n\nDue controlli mostrano perché funziona.\n\n- **Quanto piccolo rispetto a $kT$.** Con $e^x \\simeq 1+x$ si ritrova $\\langle E\\rangle \\simeq kT$: il risultato classico.\n- **Quanto grande rispetto a $kT$.** Resta $h\\nu\\,e^{-h\\nu/kT}$, che è quasi zero. L'agitazione termica non basta per comprare nemmeno un quanto, e le alte frequenze restano spente.\n\n**Come andò davvero.** Si legge spesso che Planck volesse risolvere la catastrofe ultravioletta. Non è così: partì da misure che, alle grandi lunghezze d'onda, non seguivano più la formula di Wien. Il nome «catastrofe ultravioletta» è successivo. Planck considerò a lungo i quanti un espediente di calcolo.",
+  "sources": [
+   {
+    "title": "Interferenza di nanoparticelle, Università di Vienna, gennaio 2026",
+    "url": "https://arndt.univie.ac.at/detailview-news/news/publication-in-nature-1/"
+   },
+   {
+    "title": "Spettro della radiazione di fondo, NASA",
+    "url": "https://asd.gsfc.nasa.gov/archive/arcade/cmb_intensity.html"
+   },
+   {
+    "title": "Il nuovo chilogrammo, NIST",
+    "url": "https://www.nist.gov/si-redefinition/kilogram-future"
+   },
+   {
+    "title": "Microscopia al limite del moto termico, Cornell University",
+    "url": "https://news.cornell.edu/stories/2021/05/cornell-researchers-see-atoms-record-resolution"
+   },
+   {
+    "title": "Silicio e luce solare, Università di Delft",
+    "url": "https://ocw.tudelft.nl/wp-content/uploads/solar_energy_section_12_1.pdf"
+   },
+   {
+    "title": "Il comportamento quantistico della luce, American Journal of Physics 2004",
+    "url": "https://people.reed.edu/~beckm/QM/grangier/Thorn_ajp.pdf"
+   },
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 1",
+    "url": "https://www.feynmanlectures.caltech.edu/III_01.html"
+   },
+   {
+    "title": "cap. 4",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   },
+   {
+    "title": "Discorso Nobel per Millikan, 1923",
+    "url": "https://www.nobelprize.org/prizes/physics/1923/ceremony-speech/"
+   },
+   {
+    "title": "Esperimento di Davisson e Germer, HyperPhysics",
+    "url": "https://hyperphysics.gsu.edu/hbase/quantum/davger2.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/quanti",
+  "lab": "/fondamenti/fisica/quanti"
+ },
+ {
+  "key": "fondamenti/capitolo/quanti/1-ordini-di-grandezza/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:quanti-planck-einstein-de-broglie",
+  "heading": "Quanti: Planck, Einstein, de Broglie: Il corpo nero, Ordini di grandezza",
+  "body": "Il massimo dello spettro si sposta con la temperatura secondo la legge di Wien, $\\lambda_{max}T = 2{,}898\\cdot10^{-3}$ m K.\n\n- Radiazione cosmica di fondo; Temperatura: 2,725 K; Massimo dello spettro: 1,06 mm; Dove cade: microonde\n- Corpo umano; Temperatura: 310 K; Massimo dello spettro: 9,3 µm; Dove cade: infrarosso termico\n- Filamento di una lampadina; Temperatura: 2700 K; Massimo dello spettro: 1,07 µm; Dove cade: infrarosso vicino\n- Superficie del Sole; Temperatura: 5772 K; Massimo dello spettro: 502 nm; Dove cade: visibile, verde\n\nUna lampadina a filamento ha il massimo fuori dal visibile: per questo scalda molto e illumina poco.\n\n**Attenzione al massimo.** Il massimo cambia posto se si riporta l'intensità per intervallo di frequenza invece che di lunghezza d'onda. Dire che «il Sole è verde» dipende da questa scelta: non è una proprietà della luce solare.",
+  "sources": [
+   {
+    "title": "Interferenza di nanoparticelle, Università di Vienna, gennaio 2026",
+    "url": "https://arndt.univie.ac.at/detailview-news/news/publication-in-nature-1/"
+   },
+   {
+    "title": "Spettro della radiazione di fondo, NASA",
+    "url": "https://asd.gsfc.nasa.gov/archive/arcade/cmb_intensity.html"
+   },
+   {
+    "title": "Il nuovo chilogrammo, NIST",
+    "url": "https://www.nist.gov/si-redefinition/kilogram-future"
+   },
+   {
+    "title": "Microscopia al limite del moto termico, Cornell University",
+    "url": "https://news.cornell.edu/stories/2021/05/cornell-researchers-see-atoms-record-resolution"
+   },
+   {
+    "title": "Silicio e luce solare, Università di Delft",
+    "url": "https://ocw.tudelft.nl/wp-content/uploads/solar_energy_section_12_1.pdf"
+   },
+   {
+    "title": "Il comportamento quantistico della luce, American Journal of Physics 2004",
+    "url": "https://people.reed.edu/~beckm/QM/grangier/Thorn_ajp.pdf"
+   },
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 1",
+    "url": "https://www.feynmanlectures.caltech.edu/III_01.html"
+   },
+   {
+    "title": "cap. 4",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   },
+   {
+    "title": "Discorso Nobel per Millikan, 1923",
+    "url": "https://www.nobelprize.org/prizes/physics/1923/ceremony-speech/"
+   },
+   {
+    "title": "Esperimento di Davisson e Germer, HyperPhysics",
+    "url": "https://hyperphysics.gsu.edu/hbase/quantum/davger2.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/quanti",
+  "lab": "/fondamenti/fisica/quanti"
+ },
+ {
+  "key": "fondamenti/capitolo/quanti/2-tre-fatti-inspiegabili/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:quanti-planck-einstein-de-broglie",
+  "heading": "Quanti: Planck, Einstein, de Broglie: L’effetto fotoelettrico, Tre fatti inspiegabili",
+  "body": "La luce che colpisce un metallo può estrarne elettroni. Nell'immagine classica l'onda cede energia poco alla volta, finché l'elettrone ne ha abbastanza. L'esperimento dice altro.\n\n- Luce più intensa?; Previsione classica: elettroni più energetici; Che cosa si osserva: più elettroni, con la stessa energia massima\n- Luce di frequenza bassa?; Previsione classica: basta aspettare o aumentare l’intensità; Che cosa si osserva: sotto una soglia non esce nulla\n- Luce debolissima?; Previsione classica: un’attesa prima dell’emissione; Che cosa si osserva: nessun ritardo misurabile",
+  "sources": [
+   {
+    "title": "Interferenza di nanoparticelle, Università di Vienna, gennaio 2026",
+    "url": "https://arndt.univie.ac.at/detailview-news/news/publication-in-nature-1/"
+   },
+   {
+    "title": "Spettro della radiazione di fondo, NASA",
+    "url": "https://asd.gsfc.nasa.gov/archive/arcade/cmb_intensity.html"
+   },
+   {
+    "title": "Il nuovo chilogrammo, NIST",
+    "url": "https://www.nist.gov/si-redefinition/kilogram-future"
+   },
+   {
+    "title": "Microscopia al limite del moto termico, Cornell University",
+    "url": "https://news.cornell.edu/stories/2021/05/cornell-researchers-see-atoms-record-resolution"
+   },
+   {
+    "title": "Silicio e luce solare, Università di Delft",
+    "url": "https://ocw.tudelft.nl/wp-content/uploads/solar_energy_section_12_1.pdf"
+   },
+   {
+    "title": "Il comportamento quantistico della luce, American Journal of Physics 2004",
+    "url": "https://people.reed.edu/~beckm/QM/grangier/Thorn_ajp.pdf"
+   },
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 1",
+    "url": "https://www.feynmanlectures.caltech.edu/III_01.html"
+   },
+   {
+    "title": "cap. 4",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   },
+   {
+    "title": "Discorso Nobel per Millikan, 1923",
+    "url": "https://www.nobelprize.org/prizes/physics/1923/ceremony-speech/"
+   },
+   {
+    "title": "Esperimento di Davisson e Germer, HyperPhysics",
+    "url": "https://hyperphysics.gsu.edu/hbase/quantum/davger2.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/quanti?par=2",
+  "lab": "/fondamenti/fisica/quanti?par=2"
+ },
+ {
+  "key": "fondamenti/capitolo/quanti/2-l-idea-di-einstein/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:quanti-planck-einstein-de-broglie",
+  "heading": "Quanti: Planck, Einstein, de Broglie: L’effetto fotoelettrico, L’idea di Einstein",
+  "body": "Nel 1905 Einstein propone che la luce stessa sia fatta di quanti. Ogni quanto cede tutta la sua energia $h\\nu$ a un solo elettrone. Una parte, il **lavoro di estrazione** $W$, serve a uscire dal metallo; il resto diventa energia cinetica:\n\n$$E_{max} = h\\nu - W$$\n\nI tre fatti si spiegano subito. L'intensità è il numero di quanti, quindi cambia quanti elettroni escono, non la loro energia. Sotto la soglia $\\nu_0 = W/h$ nessun quanto basta da solo. E l'urto è immediato.\n\nFigura. Due metalli, due soglie, la **stessa pendenza**: è $h$. Il rame richiede luce ultravioletta.",
+  "sources": [
+   {
+    "title": "Interferenza di nanoparticelle, Università di Vienna, gennaio 2026",
+    "url": "https://arndt.univie.ac.at/detailview-news/news/publication-in-nature-1/"
+   },
+   {
+    "title": "Spettro della radiazione di fondo, NASA",
+    "url": "https://asd.gsfc.nasa.gov/archive/arcade/cmb_intensity.html"
+   },
+   {
+    "title": "Il nuovo chilogrammo, NIST",
+    "url": "https://www.nist.gov/si-redefinition/kilogram-future"
+   },
+   {
+    "title": "Microscopia al limite del moto termico, Cornell University",
+    "url": "https://news.cornell.edu/stories/2021/05/cornell-researchers-see-atoms-record-resolution"
+   },
+   {
+    "title": "Silicio e luce solare, Università di Delft",
+    "url": "https://ocw.tudelft.nl/wp-content/uploads/solar_energy_section_12_1.pdf"
+   },
+   {
+    "title": "Il comportamento quantistico della luce, American Journal of Physics 2004",
+    "url": "https://people.reed.edu/~beckm/QM/grangier/Thorn_ajp.pdf"
+   },
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 1",
+    "url": "https://www.feynmanlectures.caltech.edu/III_01.html"
+   },
+   {
+    "title": "cap. 4",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   },
+   {
+    "title": "Discorso Nobel per Millikan, 1923",
+    "url": "https://www.nobelprize.org/prizes/physics/1923/ceremony-speech/"
+   },
+   {
+    "title": "Esperimento di Davisson e Germer, HyperPhysics",
+    "url": "https://hyperphysics.gsu.edu/hbase/quantum/davger2.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/quanti?par=2",
+  "lab": "/fondamenti/fisica/quanti?par=2"
+ },
+ {
+  "key": "fondamenti/capitolo/quanti/2-esempio-svolto/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:quanti-planck-einstein-de-broglie",
+  "heading": "Quanti: Planck, Einstein, de Broglie: L’effetto fotoelettrico, Esempio svolto",
+  "body": "**Luce viola da 400 nm su sodio, $W = 2{,}3$ eV.** Conviene ricordare $hc = 1240$ eV·nm.\n\n1. Energia del fotone: $1240/400 = 3{,}10$ eV.\n2. Energia massima: $3{,}10-2{,}3 = 0{,}80$ eV.\n3. Velocità: $v = \\sqrt{2E/m} = \\sqrt{2\\cdot0{,}80\\cdot1{,}602\\cdot10^{-19}/9{,}109\\cdot10^{-31}} \\simeq 5{,}3\\cdot10^5$ m/s.\n\n**Laser rosso da 633 nm sullo stesso metallo.** Il fotone ha $1{,}96$ eV, meno di $2{,}3$: non esce nulla, neppure con un fascio potente. Solo a intensità enormi, come negli impulsi laser ultracorti, un elettrone può assorbire più fotoni insieme.\n\nPuoi cambiare metallo e lunghezza d'onda tra gli [esperimenti storici](/approfondimenti/esperimenti).",
+  "sources": [
+   {
+    "title": "Interferenza di nanoparticelle, Università di Vienna, gennaio 2026",
+    "url": "https://arndt.univie.ac.at/detailview-news/news/publication-in-nature-1/"
+   },
+   {
+    "title": "Spettro della radiazione di fondo, NASA",
+    "url": "https://asd.gsfc.nasa.gov/archive/arcade/cmb_intensity.html"
+   },
+   {
+    "title": "Il nuovo chilogrammo, NIST",
+    "url": "https://www.nist.gov/si-redefinition/kilogram-future"
+   },
+   {
+    "title": "Microscopia al limite del moto termico, Cornell University",
+    "url": "https://news.cornell.edu/stories/2021/05/cornell-researchers-see-atoms-record-resolution"
+   },
+   {
+    "title": "Silicio e luce solare, Università di Delft",
+    "url": "https://ocw.tudelft.nl/wp-content/uploads/solar_energy_section_12_1.pdf"
+   },
+   {
+    "title": "Il comportamento quantistico della luce, American Journal of Physics 2004",
+    "url": "https://people.reed.edu/~beckm/QM/grangier/Thorn_ajp.pdf"
+   },
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 1",
+    "url": "https://www.feynmanlectures.caltech.edu/III_01.html"
+   },
+   {
+    "title": "cap. 4",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   },
+   {
+    "title": "Discorso Nobel per Millikan, 1923",
+    "url": "https://www.nobelprize.org/prizes/physics/1923/ceremony-speech/"
+   },
+   {
+    "title": "Esperimento di Davisson e Germer, HyperPhysics",
+    "url": "https://hyperphysics.gsu.edu/hbase/quantum/davger2.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/quanti?par=2",
+  "lab": "/fondamenti/fisica/quanti?par=2"
+ },
+ {
+  "key": "fondamenti/capitolo/quanti/2-la-verifica-di-millikan/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:quanti-planck-einstein-de-broglie",
+  "heading": "Quanti: Planck, Einstein, de Broglie: L’effetto fotoelettrico, La verifica di Millikan",
+  "body": "Millikan non credeva all'ipotesi di Einstein e passò circa dieci anni a metterla alla prova. Le sue misure confermarono la retta e diedero un valore preciso di $h$. Einstein ricevette il Nobel del 1921 proprio per la legge dell'effetto fotoelettrico, non per la relatività.\n\n**Una precisazione che spesso manca.** L'effetto fotoelettrico **suggerisce** i fotoni ma non li dimostra. Negli anni Sessanta Lamb e Scully mostrarono che si spiega anche trattando la luce come onda classica e quantizzando solo gli atomi. La prova diretta è un'altra: un singolo fotone su uno specchio semitrasparente viene rivelato da una parte o dall'altra, non da entrambe insieme. L'esperimento è di Grangier, Roger e Aspect, 1986, e oggi si ripete nei laboratori didattici.",
+  "sources": [
+   {
+    "title": "Interferenza di nanoparticelle, Università di Vienna, gennaio 2026",
+    "url": "https://arndt.univie.ac.at/detailview-news/news/publication-in-nature-1/"
+   },
+   {
+    "title": "Spettro della radiazione di fondo, NASA",
+    "url": "https://asd.gsfc.nasa.gov/archive/arcade/cmb_intensity.html"
+   },
+   {
+    "title": "Il nuovo chilogrammo, NIST",
+    "url": "https://www.nist.gov/si-redefinition/kilogram-future"
+   },
+   {
+    "title": "Microscopia al limite del moto termico, Cornell University",
+    "url": "https://news.cornell.edu/stories/2021/05/cornell-researchers-see-atoms-record-resolution"
+   },
+   {
+    "title": "Silicio e luce solare, Università di Delft",
+    "url": "https://ocw.tudelft.nl/wp-content/uploads/solar_energy_section_12_1.pdf"
+   },
+   {
+    "title": "Il comportamento quantistico della luce, American Journal of Physics 2004",
+    "url": "https://people.reed.edu/~beckm/QM/grangier/Thorn_ajp.pdf"
+   },
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 1",
+    "url": "https://www.feynmanlectures.caltech.edu/III_01.html"
+   },
+   {
+    "title": "cap. 4",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   },
+   {
+    "title": "Discorso Nobel per Millikan, 1923",
+    "url": "https://www.nobelprize.org/prizes/physics/1923/ceremony-speech/"
+   },
+   {
+    "title": "Esperimento di Davisson e Germer, HyperPhysics",
+    "url": "https://hyperphysics.gsu.edu/hbase/quantum/davger2.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/quanti?par=2",
+  "lab": "/fondamenti/fisica/quanti?par=2"
+ },
+ {
+  "key": "fondamenti/capitolo/quanti/3-energia-e-impulso/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:quanti-planck-einstein-de-broglie",
+  "heading": "Quanti: Planck, Einstein, de Broglie: Il fotone ha un impulso, Energia e impulso",
+  "body": "Dalla relatività, $E^2 = (pc)^2+(mc^2)^2$. Per un oggetto senza massa resta $p = E/c$. Con $E = h\\nu$:\n\n$$p = \\frac{h\\nu}{c} = \\frac{h}{\\lambda}$$\n\nLa luce quindi spinge. Alla distanza della Terra la luce solare, 1361 W/m², esercita su una superficie nera una pressione di circa $4{,}5\\cdot10^{-6}$ Pa: minuscola, ma sufficiente a cambiare nel tempo l'orbita di un satellite.",
+  "sources": [
+   {
+    "title": "Interferenza di nanoparticelle, Università di Vienna, gennaio 2026",
+    "url": "https://arndt.univie.ac.at/detailview-news/news/publication-in-nature-1/"
+   },
+   {
+    "title": "Spettro della radiazione di fondo, NASA",
+    "url": "https://asd.gsfc.nasa.gov/archive/arcade/cmb_intensity.html"
+   },
+   {
+    "title": "Il nuovo chilogrammo, NIST",
+    "url": "https://www.nist.gov/si-redefinition/kilogram-future"
+   },
+   {
+    "title": "Microscopia al limite del moto termico, Cornell University",
+    "url": "https://news.cornell.edu/stories/2021/05/cornell-researchers-see-atoms-record-resolution"
+   },
+   {
+    "title": "Silicio e luce solare, Università di Delft",
+    "url": "https://ocw.tudelft.nl/wp-content/uploads/solar_energy_section_12_1.pdf"
+   },
+   {
+    "title": "Il comportamento quantistico della luce, American Journal of Physics 2004",
+    "url": "https://people.reed.edu/~beckm/QM/grangier/Thorn_ajp.pdf"
+   },
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 1",
+    "url": "https://www.feynmanlectures.caltech.edu/III_01.html"
+   },
+   {
+    "title": "cap. 4",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   },
+   {
+    "title": "Discorso Nobel per Millikan, 1923",
+    "url": "https://www.nobelprize.org/prizes/physics/1923/ceremony-speech/"
+   },
+   {
+    "title": "Esperimento di Davisson e Germer, HyperPhysics",
+    "url": "https://hyperphysics.gsu.edu/hbase/quantum/davger2.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/quanti?par=3",
+  "lab": "/fondamenti/fisica/quanti?par=3"
+ },
+ {
+  "key": "fondamenti/capitolo/quanti/3-l-effetto-compton/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:quanti-planck-einstein-de-broglie",
+  "heading": "Quanti: Planck, Einstein, de Broglie: Il fotone ha un impulso, L’effetto Compton",
+  "body": "Nel 1923 Compton osserva che i raggi X diffusi da un materiale escono con lunghezza d'onda **maggiore**. Un'onda classica farebbe oscillare gli elettroni alla propria frequenza e uscirebbe invariata.\n\nFigura. L’urto si calcola come quello tra due palle: si conservano energia e impulso, con le formule relativistiche.\n\nDalle due leggi di conservazione, eliminando la velocità dell'elettrone, si ottiene\n\n$$\\lambda' - \\lambda = \\frac{h}{mc}\\,(1-\\cos\\theta), \\qquad \\frac{h}{mc} = 2{,}43\\ \\text{pm}$$\n\nLo spostamento dipende solo dall'angolo, non dal materiale né dalla lunghezza d'onda iniziale.\n\n**Esempio.** Raggi X da 71,0 pm deviati di 90°: escono a 73,4 pm. L'energia passa da 17,46 a 16,89 keV, e i 0,58 keV mancanti vanno all'elettrone.\n\n**Perché non lo vediamo con la luce visibile.** Su 500 nm uno spostamento di 2,4 pm vale cinque parti per milione.",
+  "sources": [
+   {
+    "title": "Interferenza di nanoparticelle, Università di Vienna, gennaio 2026",
+    "url": "https://arndt.univie.ac.at/detailview-news/news/publication-in-nature-1/"
+   },
+   {
+    "title": "Spettro della radiazione di fondo, NASA",
+    "url": "https://asd.gsfc.nasa.gov/archive/arcade/cmb_intensity.html"
+   },
+   {
+    "title": "Il nuovo chilogrammo, NIST",
+    "url": "https://www.nist.gov/si-redefinition/kilogram-future"
+   },
+   {
+    "title": "Microscopia al limite del moto termico, Cornell University",
+    "url": "https://news.cornell.edu/stories/2021/05/cornell-researchers-see-atoms-record-resolution"
+   },
+   {
+    "title": "Silicio e luce solare, Università di Delft",
+    "url": "https://ocw.tudelft.nl/wp-content/uploads/solar_energy_section_12_1.pdf"
+   },
+   {
+    "title": "Il comportamento quantistico della luce, American Journal of Physics 2004",
+    "url": "https://people.reed.edu/~beckm/QM/grangier/Thorn_ajp.pdf"
+   },
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 1",
+    "url": "https://www.feynmanlectures.caltech.edu/III_01.html"
+   },
+   {
+    "title": "cap. 4",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   },
+   {
+    "title": "Discorso Nobel per Millikan, 1923",
+    "url": "https://www.nobelprize.org/prizes/physics/1923/ceremony-speech/"
+   },
+   {
+    "title": "Esperimento di Davisson e Germer, HyperPhysics",
+    "url": "https://hyperphysics.gsu.edu/hbase/quantum/davger2.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/quanti?par=3",
+  "lab": "/fondamenti/fisica/quanti?par=3"
+ },
+ {
+  "key": "fondamenti/capitolo/quanti/4-l-ipotesi-di-de-broglie/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:quanti-planck-einstein-de-broglie",
+  "heading": "Quanti: Planck, Einstein, de Broglie: La materia è un’onda, L’ipotesi di de Broglie",
+  "body": "Se un'onda ha un impulso, una particella può avere una lunghezza d'onda? Nel 1924 de Broglie risponde di sì, con la stessa formula letta al contrario:\n\n$$\\lambda = \\frac hp$$\n\nPer una particella lenta, accelerata fino a un'energia cinetica $E$, vale $p = \\sqrt{2mE}$. Per un elettrone\n\n$$\\lambda \\simeq \\frac{1{,}23\\ \\text{nm}}{\\sqrt{E\\ \\text{in eV}}}$$\n\n- Elettrone; Condizione: 100 eV; Lunghezza d’onda: 0,123 nm; Si vede?: sì, con un cristallo\n- Neutrone lento; Condizione: 0,025 eV; Lunghezza d’onda: 0,181 nm; Si vede?: sì, si usa per studiare i materiali\n- Elettrone veloce; Condizione: 300 keV; Lunghezza d’onda: 1,97 pm; Si vede?: sì, nel microscopio elettronico\n- Fullerene C₆₀; Condizione: 200 m/s; Lunghezza d’onda: 2,8 pm; Si vede?: sì, dal 1999\n- Aggregato di sodio; Condizione: 170 000 u, 160 m/s; Lunghezza d’onda: 15 fm; Si vede?: sì, dal 2026\n- Palla da tennis; Condizione: 58 g, 50 m/s; Lunghezza d’onda: 2,3 · 10⁻³⁴ m; Si vede?: no\n\nPer l’elettrone da 300 keV serve la formula relativistica: quella semplice darebbe un valore sbagliato del 14%.",
+  "sources": [
+   {
+    "title": "Interferenza di nanoparticelle, Università di Vienna, gennaio 2026",
+    "url": "https://arndt.univie.ac.at/detailview-news/news/publication-in-nature-1/"
+   },
+   {
+    "title": "Spettro della radiazione di fondo, NASA",
+    "url": "https://asd.gsfc.nasa.gov/archive/arcade/cmb_intensity.html"
+   },
+   {
+    "title": "Il nuovo chilogrammo, NIST",
+    "url": "https://www.nist.gov/si-redefinition/kilogram-future"
+   },
+   {
+    "title": "Microscopia al limite del moto termico, Cornell University",
+    "url": "https://news.cornell.edu/stories/2021/05/cornell-researchers-see-atoms-record-resolution"
+   },
+   {
+    "title": "Silicio e luce solare, Università di Delft",
+    "url": "https://ocw.tudelft.nl/wp-content/uploads/solar_energy_section_12_1.pdf"
+   },
+   {
+    "title": "Il comportamento quantistico della luce, American Journal of Physics 2004",
+    "url": "https://people.reed.edu/~beckm/QM/grangier/Thorn_ajp.pdf"
+   },
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 1",
+    "url": "https://www.feynmanlectures.caltech.edu/III_01.html"
+   },
+   {
+    "title": "cap. 4",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   },
+   {
+    "title": "Discorso Nobel per Millikan, 1923",
+    "url": "https://www.nobelprize.org/prizes/physics/1923/ceremony-speech/"
+   },
+   {
+    "title": "Esperimento di Davisson e Germer, HyperPhysics",
+    "url": "https://hyperphysics.gsu.edu/hbase/quantum/davger2.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/quanti?par=4",
+  "lab": "/fondamenti/fisica/quanti?par=4"
+ },
+ {
+  "key": "fondamenti/capitolo/quanti/4-la-prova/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:quanti-planck-einstein-de-broglie",
+  "heading": "Quanti: Planck, Einstein, de Broglie: La materia è un’onda, La prova",
+  "body": "Nel 1927 Davisson e Germer mandano elettroni da 54 eV su un cristallo di nichel. A un certo angolo ne torna un numero molto maggiore: i piani di atomi si comportano come un reticolo, e la condizione è la stessa dei raggi X,\n\n$$n\\lambda = 2d\\sin\\theta$$\n\nLa lunghezza d'onda misurata è 0,165 nm. La formula di de Broglie dà 0,167 nm.\n\nFigura. In blu le lunghezze d’onda, in grigio le dimensioni reali. L’aggregato di sodio è mezzo milione di volte più grande della propria onda, eppure interferisce.",
+  "sources": [
+   {
+    "title": "Interferenza di nanoparticelle, Università di Vienna, gennaio 2026",
+    "url": "https://arndt.univie.ac.at/detailview-news/news/publication-in-nature-1/"
+   },
+   {
+    "title": "Spettro della radiazione di fondo, NASA",
+    "url": "https://asd.gsfc.nasa.gov/archive/arcade/cmb_intensity.html"
+   },
+   {
+    "title": "Il nuovo chilogrammo, NIST",
+    "url": "https://www.nist.gov/si-redefinition/kilogram-future"
+   },
+   {
+    "title": "Microscopia al limite del moto termico, Cornell University",
+    "url": "https://news.cornell.edu/stories/2021/05/cornell-researchers-see-atoms-record-resolution"
+   },
+   {
+    "title": "Silicio e luce solare, Università di Delft",
+    "url": "https://ocw.tudelft.nl/wp-content/uploads/solar_energy_section_12_1.pdf"
+   },
+   {
+    "title": "Il comportamento quantistico della luce, American Journal of Physics 2004",
+    "url": "https://people.reed.edu/~beckm/QM/grangier/Thorn_ajp.pdf"
+   },
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 1",
+    "url": "https://www.feynmanlectures.caltech.edu/III_01.html"
+   },
+   {
+    "title": "cap. 4",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   },
+   {
+    "title": "Discorso Nobel per Millikan, 1923",
+    "url": "https://www.nobelprize.org/prizes/physics/1923/ceremony-speech/"
+   },
+   {
+    "title": "Esperimento di Davisson e Germer, HyperPhysics",
+    "url": "https://hyperphysics.gsu.edu/hbase/quantum/davger2.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/quanti?par=4",
+  "lab": "/fondamenti/fisica/quanti?par=4"
+ },
+ {
+  "key": "fondamenti/capitolo/quanti/4-perche-gli-oggetti-grandi-sembrano-classici/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:quanti-planck-einstein-de-broglie",
+  "heading": "Quanti: Planck, Einstein, de Broglie: La materia è un’onda, Perché gli oggetti grandi sembrano classici",
+  "body": "La lunghezza d'onda minuscola è solo metà della risposta. L'altra metà è l'**ambiente**. Ogni molecola d'aria o fotone che urta un oggetto ne registra la posizione, e questo cancella l'interferenza: è la **decoerenza**. Più l'oggetto è grande, più urti riceve.\n\nPer questo gli esperimenti con molecole grandi si fanno nel vuoto spinto. Oggi nessuna misura ha trovato una dimensione oltre la quale la meccanica quantistica smette di valere.",
+  "sources": [
+   {
+    "title": "Interferenza di nanoparticelle, Università di Vienna, gennaio 2026",
+    "url": "https://arndt.univie.ac.at/detailview-news/news/publication-in-nature-1/"
+   },
+   {
+    "title": "Spettro della radiazione di fondo, NASA",
+    "url": "https://asd.gsfc.nasa.gov/archive/arcade/cmb_intensity.html"
+   },
+   {
+    "title": "Il nuovo chilogrammo, NIST",
+    "url": "https://www.nist.gov/si-redefinition/kilogram-future"
+   },
+   {
+    "title": "Microscopia al limite del moto termico, Cornell University",
+    "url": "https://news.cornell.edu/stories/2021/05/cornell-researchers-see-atoms-record-resolution"
+   },
+   {
+    "title": "Silicio e luce solare, Università di Delft",
+    "url": "https://ocw.tudelft.nl/wp-content/uploads/solar_energy_section_12_1.pdf"
+   },
+   {
+    "title": "Il comportamento quantistico della luce, American Journal of Physics 2004",
+    "url": "https://people.reed.edu/~beckm/QM/grangier/Thorn_ajp.pdf"
+   },
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 1",
+    "url": "https://www.feynmanlectures.caltech.edu/III_01.html"
+   },
+   {
+    "title": "cap. 4",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   },
+   {
+    "title": "Discorso Nobel per Millikan, 1923",
+    "url": "https://www.nobelprize.org/prizes/physics/1923/ceremony-speech/"
+   },
+   {
+    "title": "Esperimento di Davisson e Germer, HyperPhysics",
+    "url": "https://hyperphysics.gsu.edu/hbase/quantum/davger2.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/quanti?par=4",
+  "lab": "/fondamenti/fisica/quanti?par=4"
+ },
+ {
+  "key": "fondamenti/capitolo/quanti/5-che-cosa-dice-la-teoria/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:quanti-planck-einstein-de-broglie",
+  "heading": "Quanti: Planck, Einstein, de Broglie: Onda o particella?, Che cosa dice la teoria",
+  "body": "Né l'una né l'altra, nel senso comune delle parole. La teoria usa un solo oggetto: un'**ampiezza** che si propaga come un'onda e il cui modulo quadro dà la probabilità di rivelare un quanto intero in un punto.\n\nIl caso più chiaro è la [doppia fenditura](/schrodinger/fenditure) con una particella alla volta. Ogni arrivo è un puntino isolato. Solo dopo migliaia di arrivi compaiono le frange. Non si tratta quindi di particelle che interferiscono tra loro: è l'ampiezza di ciascuna a passare da entrambe le fenditure.",
+  "sources": [
+   {
+    "title": "Interferenza di nanoparticelle, Università di Vienna, gennaio 2026",
+    "url": "https://arndt.univie.ac.at/detailview-news/news/publication-in-nature-1/"
+   },
+   {
+    "title": "Spettro della radiazione di fondo, NASA",
+    "url": "https://asd.gsfc.nasa.gov/archive/arcade/cmb_intensity.html"
+   },
+   {
+    "title": "Il nuovo chilogrammo, NIST",
+    "url": "https://www.nist.gov/si-redefinition/kilogram-future"
+   },
+   {
+    "title": "Microscopia al limite del moto termico, Cornell University",
+    "url": "https://news.cornell.edu/stories/2021/05/cornell-researchers-see-atoms-record-resolution"
+   },
+   {
+    "title": "Silicio e luce solare, Università di Delft",
+    "url": "https://ocw.tudelft.nl/wp-content/uploads/solar_energy_section_12_1.pdf"
+   },
+   {
+    "title": "Il comportamento quantistico della luce, American Journal of Physics 2004",
+    "url": "https://people.reed.edu/~beckm/QM/grangier/Thorn_ajp.pdf"
+   },
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 1",
+    "url": "https://www.feynmanlectures.caltech.edu/III_01.html"
+   },
+   {
+    "title": "cap. 4",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   },
+   {
+    "title": "Discorso Nobel per Millikan, 1923",
+    "url": "https://www.nobelprize.org/prizes/physics/1923/ceremony-speech/"
+   },
+   {
+    "title": "Esperimento di Davisson e Germer, HyperPhysics",
+    "url": "https://hyperphysics.gsu.edu/hbase/quantum/davger2.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/quanti?par=5",
+  "lab": "/fondamenti/fisica/quanti?par=5"
+ },
+ {
+  "key": "fondamenti/capitolo/quanti/5-errori-comuni/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:quanti-planck-einstein-de-broglie",
+  "heading": "Quanti: Planck, Einstein, de Broglie: Onda o particella?, Errori comuni",
+  "body": "**«Il fotone è una pallina di luce».** Non ha una posizione definita prima di essere rivelato, e in un fascio laser non è definito nemmeno il loro numero.\n\n**«È particella quando lo guardi».** Non serve una persona. Basta un’interazione che lasci traccia del percorso.\n\n**«L’energia è sempre a gradini».** Lo è nei sistemi confinati. Una particella libera può avere qualunque energia; il quanto riguarda quanta ne scambia una certa frequenza.\n\n**«L’elettrone è spalmato».** Ogni misura lo trova intero. A essere estesa è la probabilità.",
+  "sources": [
+   {
+    "title": "Interferenza di nanoparticelle, Università di Vienna, gennaio 2026",
+    "url": "https://arndt.univie.ac.at/detailview-news/news/publication-in-nature-1/"
+   },
+   {
+    "title": "Spettro della radiazione di fondo, NASA",
+    "url": "https://asd.gsfc.nasa.gov/archive/arcade/cmb_intensity.html"
+   },
+   {
+    "title": "Il nuovo chilogrammo, NIST",
+    "url": "https://www.nist.gov/si-redefinition/kilogram-future"
+   },
+   {
+    "title": "Microscopia al limite del moto termico, Cornell University",
+    "url": "https://news.cornell.edu/stories/2021/05/cornell-researchers-see-atoms-record-resolution"
+   },
+   {
+    "title": "Silicio e luce solare, Università di Delft",
+    "url": "https://ocw.tudelft.nl/wp-content/uploads/solar_energy_section_12_1.pdf"
+   },
+   {
+    "title": "Il comportamento quantistico della luce, American Journal of Physics 2004",
+    "url": "https://people.reed.edu/~beckm/QM/grangier/Thorn_ajp.pdf"
+   },
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 1",
+    "url": "https://www.feynmanlectures.caltech.edu/III_01.html"
+   },
+   {
+    "title": "cap. 4",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   },
+   {
+    "title": "Discorso Nobel per Millikan, 1923",
+    "url": "https://www.nobelprize.org/prizes/physics/1923/ceremony-speech/"
+   },
+   {
+    "title": "Esperimento di Davisson e Germer, HyperPhysics",
+    "url": "https://hyperphysics.gsu.edu/hbase/quantum/davger2.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/quanti?par=5",
+  "lab": "/fondamenti/fisica/quanti?par=5"
+ },
+ {
+  "key": "fondamenti/capitolo/quanti/6-tecnologie/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:quanti-planck-einstein-de-broglie",
+  "heading": "Quanti: Planck, Einstein, de Broglie: Dove si usa oggi, Tecnologie",
+  "body": "**Pannelli solari.** Il silicio ha un intervallo di 1,12 eV: assorbe solo fotoni sotto i **1107 nm**. Quelli meno energetici passano; quelli più energetici liberano comunque un solo elettrone e il resto diventa calore. È la soglia di Einstein applicata a un tetto.\n\n**Fotocamere.** Ogni pixel conta elettroni liberati da fotoni. In poca luce la grana della foto non è solo un difetto dell'elettronica: i fotoni arrivano a caso, e su $N$ fotoni il numero oscilla di circa $\\sqrt N$.\n\n**LED.** È l'effetto opposto: un elettrone perde energia ed emette un fotone. Per il blu a 450 nm servono **2,76 eV**, per il rosso a 630 nm 1,97 eV. Ecco perché un LED blu richiede una tensione maggiore di uno rosso.\n\n**Termocamere.** Vedono la radiazione di Planck dei corpi a temperatura ambiente, intorno a 9–10 µm. Edilizia, medicina e manutenzione la usano per misurare a distanza.\n\n**Microscopi elettronici.** A 300 kV la lunghezza d'onda è 1,97 pm, molto meno di un atomo. A limitare l'immagine erano le lenti. Nel 2021 un gruppo della Cornell University le ha aggirate con il calcolo: la sfocatura che resta è quasi tutta il tremolio termico degli atomi.\n\n**Il chilogrammo.** Dal 20 maggio 2019 non è più un cilindro conservato vicino a Parigi. È definito fissando $h = 6{,}62607015\\cdot10^{-34}$ J s. La bilancia di Kibble confronta una potenza meccanica con una elettrica e risale alla massa.",
+  "sources": [
+   {
+    "title": "Interferenza di nanoparticelle, Università di Vienna, gennaio 2026",
+    "url": "https://arndt.univie.ac.at/detailview-news/news/publication-in-nature-1/"
+   },
+   {
+    "title": "Spettro della radiazione di fondo, NASA",
+    "url": "https://asd.gsfc.nasa.gov/archive/arcade/cmb_intensity.html"
+   },
+   {
+    "title": "Il nuovo chilogrammo, NIST",
+    "url": "https://www.nist.gov/si-redefinition/kilogram-future"
+   },
+   {
+    "title": "Microscopia al limite del moto termico, Cornell University",
+    "url": "https://news.cornell.edu/stories/2021/05/cornell-researchers-see-atoms-record-resolution"
+   },
+   {
+    "title": "Silicio e luce solare, Università di Delft",
+    "url": "https://ocw.tudelft.nl/wp-content/uploads/solar_energy_section_12_1.pdf"
+   },
+   {
+    "title": "Il comportamento quantistico della luce, American Journal of Physics 2004",
+    "url": "https://people.reed.edu/~beckm/QM/grangier/Thorn_ajp.pdf"
+   },
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 1",
+    "url": "https://www.feynmanlectures.caltech.edu/III_01.html"
+   },
+   {
+    "title": "cap. 4",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   },
+   {
+    "title": "Discorso Nobel per Millikan, 1923",
+    "url": "https://www.nobelprize.org/prizes/physics/1923/ceremony-speech/"
+   },
+   {
+    "title": "Esperimento di Davisson e Germer, HyperPhysics",
+    "url": "https://hyperphysics.gsu.edu/hbase/quantum/davger2.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/quanti?par=6",
+  "lab": "/fondamenti/fisica/quanti?par=6"
+ },
+ {
+  "key": "fondamenti/capitolo/quanti/7-curiosita/1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:quanti-planck-einstein-de-broglie",
+  "heading": "Quanti: Planck, Einstein, de Broglie: Curiosità",
+  "body": "**Il metallo in due posti.** A gennaio 2026 un gruppo di Vienna ha pubblicato su *Nature* l'interferenza di aggregati di oltre **7000 atomi** di sodio, larghi circa 8 nm e più pesanti di molte proteine. È il record di massa per questo tipo di esperimento.\n\n**Il corpo nero migliore.** Non è in un laboratorio: è l'universo. Il satellite COBE ha misurato la radiazione di fondo a 2,725 K e gli scarti dalla curva di Planck sono sotto le **50 parti per milione**.\n\n**Quanti fotoni.** Un puntatore rosso da 1 milliwatt ne emette circa **3 milioni di miliardi al secondo**. Per questo la luce ci sembra continua.\n\n**La parola «fotone».** Non è di Planck né di Einstein. La rese comune il chimico Gilbert Lewis nel 1926, che però la usava per un'idea diversa, poi abbandonata.",
+  "sources": [
+   {
+    "title": "Interferenza di nanoparticelle, Università di Vienna, gennaio 2026",
+    "url": "https://arndt.univie.ac.at/detailview-news/news/publication-in-nature-1/"
+   },
+   {
+    "title": "Spettro della radiazione di fondo, NASA",
+    "url": "https://asd.gsfc.nasa.gov/archive/arcade/cmb_intensity.html"
+   },
+   {
+    "title": "Il nuovo chilogrammo, NIST",
+    "url": "https://www.nist.gov/si-redefinition/kilogram-future"
+   },
+   {
+    "title": "Microscopia al limite del moto termico, Cornell University",
+    "url": "https://news.cornell.edu/stories/2021/05/cornell-researchers-see-atoms-record-resolution"
+   },
+   {
+    "title": "Silicio e luce solare, Università di Delft",
+    "url": "https://ocw.tudelft.nl/wp-content/uploads/solar_energy_section_12_1.pdf"
+   },
+   {
+    "title": "Il comportamento quantistico della luce, American Journal of Physics 2004",
+    "url": "https://people.reed.edu/~beckm/QM/grangier/Thorn_ajp.pdf"
+   },
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 1",
+    "url": "https://www.feynmanlectures.caltech.edu/III_01.html"
+   },
+   {
+    "title": "cap. 4",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   },
+   {
+    "title": "Discorso Nobel per Millikan, 1923",
+    "url": "https://www.nobelprize.org/prizes/physics/1923/ceremony-speech/"
+   },
+   {
+    "title": "Esperimento di Davisson e Germer, HyperPhysics",
+    "url": "https://hyperphysics.gsu.edu/hbase/quantum/davger2.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/quanti?par=7",
+  "lab": "/fondamenti/fisica/quanti?par=7"
+ },
+ {
+  "key": "fondamenti/capitolo/quanti/8-esercizi/esercizio-1",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:quanti-planck-einstein-de-broglie",
+  "heading": "Quanti: Planck, Einstein, de Broglie, esercizio svolto 1",
+  "body": "Un puntatore laser emette 1 mW a 650 nm. Quanti fotoni al secondo?\n\nSoluzione. Un fotone ha $1240/650 = 1{,}91$ eV, cioè $3{,}06\\cdot10^{-19}$ J. Quindi $10^{-3}/3{,}06\\cdot10^{-19} \\simeq 3{,}3\\cdot10^{15}$ al secondo.",
+  "sources": [
+   {
+    "title": "Interferenza di nanoparticelle, Università di Vienna, gennaio 2026",
+    "url": "https://arndt.univie.ac.at/detailview-news/news/publication-in-nature-1/"
+   },
+   {
+    "title": "Spettro della radiazione di fondo, NASA",
+    "url": "https://asd.gsfc.nasa.gov/archive/arcade/cmb_intensity.html"
+   },
+   {
+    "title": "Il nuovo chilogrammo, NIST",
+    "url": "https://www.nist.gov/si-redefinition/kilogram-future"
+   },
+   {
+    "title": "Microscopia al limite del moto termico, Cornell University",
+    "url": "https://news.cornell.edu/stories/2021/05/cornell-researchers-see-atoms-record-resolution"
+   },
+   {
+    "title": "Silicio e luce solare, Università di Delft",
+    "url": "https://ocw.tudelft.nl/wp-content/uploads/solar_energy_section_12_1.pdf"
+   },
+   {
+    "title": "Il comportamento quantistico della luce, American Journal of Physics 2004",
+    "url": "https://people.reed.edu/~beckm/QM/grangier/Thorn_ajp.pdf"
+   },
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 1",
+    "url": "https://www.feynmanlectures.caltech.edu/III_01.html"
+   },
+   {
+    "title": "cap. 4",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   },
+   {
+    "title": "Discorso Nobel per Millikan, 1923",
+    "url": "https://www.nobelprize.org/prizes/physics/1923/ceremony-speech/"
+   },
+   {
+    "title": "Esperimento di Davisson e Germer, HyperPhysics",
+    "url": "https://hyperphysics.gsu.edu/hbase/quantum/davger2.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/quanti?par=8",
+  "lab": "/fondamenti/fisica/quanti?par=8"
+ },
+ {
+  "key": "fondamenti/capitolo/quanti/8-esercizi/esercizio-2",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:quanti-planck-einstein-de-broglie",
+  "heading": "Quanti: Planck, Einstein, de Broglie, esercizio svolto 2",
+  "body": "A quale temperatura il massimo dello spettro cade a 1 µm?\n\nSoluzione. $T = 2{,}898\\cdot10^{-3}/10^{-6} \\simeq 2900$ K, poco più di un filamento di lampadina.",
+  "sources": [
+   {
+    "title": "Interferenza di nanoparticelle, Università di Vienna, gennaio 2026",
+    "url": "https://arndt.univie.ac.at/detailview-news/news/publication-in-nature-1/"
+   },
+   {
+    "title": "Spettro della radiazione di fondo, NASA",
+    "url": "https://asd.gsfc.nasa.gov/archive/arcade/cmb_intensity.html"
+   },
+   {
+    "title": "Il nuovo chilogrammo, NIST",
+    "url": "https://www.nist.gov/si-redefinition/kilogram-future"
+   },
+   {
+    "title": "Microscopia al limite del moto termico, Cornell University",
+    "url": "https://news.cornell.edu/stories/2021/05/cornell-researchers-see-atoms-record-resolution"
+   },
+   {
+    "title": "Silicio e luce solare, Università di Delft",
+    "url": "https://ocw.tudelft.nl/wp-content/uploads/solar_energy_section_12_1.pdf"
+   },
+   {
+    "title": "Il comportamento quantistico della luce, American Journal of Physics 2004",
+    "url": "https://people.reed.edu/~beckm/QM/grangier/Thorn_ajp.pdf"
+   },
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 1",
+    "url": "https://www.feynmanlectures.caltech.edu/III_01.html"
+   },
+   {
+    "title": "cap. 4",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   },
+   {
+    "title": "Discorso Nobel per Millikan, 1923",
+    "url": "https://www.nobelprize.org/prizes/physics/1923/ceremony-speech/"
+   },
+   {
+    "title": "Esperimento di Davisson e Germer, HyperPhysics",
+    "url": "https://hyperphysics.gsu.edu/hbase/quantum/davger2.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/quanti?par=8",
+  "lab": "/fondamenti/fisica/quanti?par=8"
+ },
+ {
+  "key": "fondamenti/capitolo/quanti/8-esercizi/esercizio-3",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:quanti-planck-einstein-de-broglie",
+  "heading": "Quanti: Planck, Einstein, de Broglie, esercizio svolto 3",
+  "body": "Su un metallo la luce da 400 nm dà elettroni fino a 0,80 eV, quella da 300 nm fino a 1,83 eV. Ricava $h$ e il lavoro di estrazione senza usare il valore noto di $h$.\n\nSoluzione. Le frequenze sono $\\nu_1 = c/\\lambda_1 = 7{,}49\\cdot10^{14}$ Hz e $\\nu_2 = 9{,}99\\cdot10^{14}$ Hz. La pendenza è $h = (1{,}83-0{,}80)/(2{,}50\\cdot10^{14}) \\simeq 4{,}12\\cdot10^{-15}$ eV s, entro lo 0,4% dal valore vero. Poi $W = h\\nu_1-0{,}80 \\simeq 2{,}3$ eV: può essere sodio.",
+  "sources": [
+   {
+    "title": "Interferenza di nanoparticelle, Università di Vienna, gennaio 2026",
+    "url": "https://arndt.univie.ac.at/detailview-news/news/publication-in-nature-1/"
+   },
+   {
+    "title": "Spettro della radiazione di fondo, NASA",
+    "url": "https://asd.gsfc.nasa.gov/archive/arcade/cmb_intensity.html"
+   },
+   {
+    "title": "Il nuovo chilogrammo, NIST",
+    "url": "https://www.nist.gov/si-redefinition/kilogram-future"
+   },
+   {
+    "title": "Microscopia al limite del moto termico, Cornell University",
+    "url": "https://news.cornell.edu/stories/2021/05/cornell-researchers-see-atoms-record-resolution"
+   },
+   {
+    "title": "Silicio e luce solare, Università di Delft",
+    "url": "https://ocw.tudelft.nl/wp-content/uploads/solar_energy_section_12_1.pdf"
+   },
+   {
+    "title": "Il comportamento quantistico della luce, American Journal of Physics 2004",
+    "url": "https://people.reed.edu/~beckm/QM/grangier/Thorn_ajp.pdf"
+   },
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 1",
+    "url": "https://www.feynmanlectures.caltech.edu/III_01.html"
+   },
+   {
+    "title": "cap. 4",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   },
+   {
+    "title": "Discorso Nobel per Millikan, 1923",
+    "url": "https://www.nobelprize.org/prizes/physics/1923/ceremony-speech/"
+   },
+   {
+    "title": "Esperimento di Davisson e Germer, HyperPhysics",
+    "url": "https://hyperphysics.gsu.edu/hbase/quantum/davger2.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/quanti?par=8",
+  "lab": "/fondamenti/fisica/quanti?par=8"
+ },
+ {
+  "key": "fondamenti/capitolo/quanti/8-esercizi/esercizio-4",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:quanti-planck-einstein-de-broglie",
+  "heading": "Quanti: Planck, Einstein, de Broglie, esercizio svolto 4",
+  "body": "Un fotone con energia pari a $mc^2$ dell'elettrone, 511 keV, rimbalza esattamente all'indietro. Quanta energia cede?\n\nSoluzione. Per $\\theta = 180°$ lo spostamento è $2h/mc$. La lunghezza d'onda iniziale è $\\lambda = h/mc$, quella finale $3h/mc$. L'energia diventa un terzo: all'elettrone vanno due terzi, circa 341 keV.",
+  "sources": [
+   {
+    "title": "Interferenza di nanoparticelle, Università di Vienna, gennaio 2026",
+    "url": "https://arndt.univie.ac.at/detailview-news/news/publication-in-nature-1/"
+   },
+   {
+    "title": "Spettro della radiazione di fondo, NASA",
+    "url": "https://asd.gsfc.nasa.gov/archive/arcade/cmb_intensity.html"
+   },
+   {
+    "title": "Il nuovo chilogrammo, NIST",
+    "url": "https://www.nist.gov/si-redefinition/kilogram-future"
+   },
+   {
+    "title": "Microscopia al limite del moto termico, Cornell University",
+    "url": "https://news.cornell.edu/stories/2021/05/cornell-researchers-see-atoms-record-resolution"
+   },
+   {
+    "title": "Silicio e luce solare, Università di Delft",
+    "url": "https://ocw.tudelft.nl/wp-content/uploads/solar_energy_section_12_1.pdf"
+   },
+   {
+    "title": "Il comportamento quantistico della luce, American Journal of Physics 2004",
+    "url": "https://people.reed.edu/~beckm/QM/grangier/Thorn_ajp.pdf"
+   },
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 1",
+    "url": "https://www.feynmanlectures.caltech.edu/III_01.html"
+   },
+   {
+    "title": "cap. 4",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   },
+   {
+    "title": "Discorso Nobel per Millikan, 1923",
+    "url": "https://www.nobelprize.org/prizes/physics/1923/ceremony-speech/"
+   },
+   {
+    "title": "Esperimento di Davisson e Germer, HyperPhysics",
+    "url": "https://hyperphysics.gsu.edu/hbase/quantum/davger2.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/quanti?par=8",
+  "lab": "/fondamenti/fisica/quanti?par=8"
+ },
+ {
+  "key": "fondamenti/capitolo/quanti/8-esercizi/esercizio-5",
+  "kind": "FONDAMENTI",
+  "node": "fondamenti:quanti-planck-einstein-de-broglie",
+  "heading": "Quanti: Planck, Einstein, de Broglie, esercizio svolto 5",
+  "body": "Ricava la legge di Wien da quella di Planck, scritta per lunghezza d'onda: $B_\\lambda \\propto \\lambda^{-5}/(e^{hc/\\lambda kT}-1)$.\n\nSoluzione. Posto $x = hc/\\lambda kT$, si ha $B\\propto x^5/(e^x-1)$. Annullando la derivata: $5(e^x-1) = x\\,e^x$, cioè $x = 5(1-e^{-x})$. Partendo da $x = 5$ e ripetendo il calcolo si arriva a $x = 4{,}9651$. Quindi\n\n$$\\lambda_{max}T = \\frac{hc}{4{,}9651\\,k} \\simeq 2{,}898\\cdot10^{-3}\\ \\text{m K}$$",
+  "sources": [
+   {
+    "title": "Interferenza di nanoparticelle, Università di Vienna, gennaio 2026",
+    "url": "https://arndt.univie.ac.at/detailview-news/news/publication-in-nature-1/"
+   },
+   {
+    "title": "Spettro della radiazione di fondo, NASA",
+    "url": "https://asd.gsfc.nasa.gov/archive/arcade/cmb_intensity.html"
+   },
+   {
+    "title": "Il nuovo chilogrammo, NIST",
+    "url": "https://www.nist.gov/si-redefinition/kilogram-future"
+   },
+   {
+    "title": "Microscopia al limite del moto termico, Cornell University",
+    "url": "https://news.cornell.edu/stories/2021/05/cornell-researchers-see-atoms-record-resolution"
+   },
+   {
+    "title": "Silicio e luce solare, Università di Delft",
+    "url": "https://ocw.tudelft.nl/wp-content/uploads/solar_energy_section_12_1.pdf"
+   },
+   {
+    "title": "Il comportamento quantistico della luce, American Journal of Physics 2004",
+    "url": "https://people.reed.edu/~beckm/QM/grangier/Thorn_ajp.pdf"
+   },
+   {
+    "title": "Feynman, La fisica, vol. III, cap. 1",
+    "url": "https://www.feynmanlectures.caltech.edu/III_01.html"
+   },
+   {
+    "title": "cap. 4",
+    "url": "https://www.feynmanlectures.caltech.edu/III_04.html"
+   },
+   {
+    "title": "Discorso Nobel per Millikan, 1923",
+    "url": "https://www.nobelprize.org/prizes/physics/1923/ceremony-speech/"
+   },
+   {
+    "title": "Esperimento di Davisson e Germer, HyperPhysics",
+    "url": "https://hyperphysics.gsu.edu/hbase/quantum/davger2.html"
+   }
+  ],
+  "link": "/fondamenti/fisica/quanti?par=8",
+  "lab": "/fondamenti/fisica/quanti?par=8"
+ },
+ {
   "key": "esperimento/young/1",
   "kind": "ESPERIMENTO",
   "node": "esperimento:young",
@@ -1242,7 +4702,7 @@
    }
   ],
   "link": "/approfondimenti/applicazioni?apri=laser",
-  "lab": "/schrodinger/livelli"
+  "lab": "/laser"
  },
  {
   "key": "applicazione/risonanza/1",

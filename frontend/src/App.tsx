@@ -7,9 +7,10 @@ import ChatPage from './pages/ChatPage'
 import ComputerPage from './pages/ComputerPage'
 import DiracPage from './pages/DiracPage'
 import EntanglementPage from './pages/EntanglementPage'
-import FoundationsPage from './pages/FoundationsPage'
+import FoundationsPage, { FoundationChapterPage } from './pages/FoundationsPage'
 import HomePage from './pages/HomePage'
 import InsightsPage from './pages/InsightsPage'
+import LaserPage, { LaserChapterPage } from './pages/LaserPage'
 import LoginPage from './pages/LoginPage'
 import NotationPage from './pages/NotationPage'
 import RelativityPage from './pages/RelativityPage'
@@ -36,6 +37,9 @@ export default function App() {
         <Route path="/computer/:lab?" element={<ComputerPage />} />
         <Route path="/relativita/:lab?" element={<RelativityPage />} />
         <Route path="/fondamenti/:lab?" element={<FoundationsPage />} />
+        <Route path="/fondamenti/:lab/:chapter" element={<FoundationChapterPage />} />
+        <Route path="/laser" element={<LaserPage />} />
+        <Route path="/laser/:chapter" element={<LaserChapterPage />} />
         <Route path="/approfondimenti/:lab?" element={<InsightsPage />} />
         <Route path="/scienziati" element={<ScientistsPage />} />
         <Route path="/scienziati/:slug" element={<ScientistPage />} />

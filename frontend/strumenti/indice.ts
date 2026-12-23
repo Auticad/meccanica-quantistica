@@ -4,6 +4,7 @@
  */
 import { readFileSync, writeFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
+import { blockText, FOUNDATION_CHAPTERS, LASER, type ChapterData } from '../src/content/chapters/index.ts'
 import { APPLICATIONS, EXPERIMENTS } from '../src/content/experiments.ts'
 import { FORMULAS, SYMBOLS, symbolsOf, unitText } from '../src/content/formulary.ts'
 import { CHEMISTRY, MATHS, PHYSICS, type Topic } from '../src/content/foundations.ts'
@@ -42,10 +43,11 @@ export function passages(): Passage[] {
   const out: Passage[] = []
   const cite = (keys: SourceKey[]) => keys.map((k) => ({ title: SOURCES[k].title, url: SOURCES[k].url }))
   const add = (kind: string, id: string, heading: string, text: string, link: string, lab: string | null = null, keys: SourceKey[] = []) =>
-    split(text).forEach((body, i, all) => out.push({ key: `${kind.toLowerCase()}/${id}/${i + 1}`, kind, node: `${kind.toLowerCase()}:${id.replace(/\/(intuizione|derivazione|esercizio)$/, '')}`, heading: heading + (all.length > 1 ? ` (${i + 1} di ${all.length})` : ''), body, sources: cite(keys), link, lab }))
+    split(text).forEach((body, i, all) => out.push({ key: `${kind.toLowerCase()}/${id}/${i + 1}`, kind, node: `${kind.toLowerCase()}:${id.replace(/\/(intuizione|oggi|derivazione|esercizio)$/, '')}`, heading: heading + (all.length > 1 ? ` (${i + 1} di ${all.length})` : ''), body, sources: cite(keys), link, lab }))
 
   for (const [t, path, name] of LABS) {
     add('TEORIA', `${path.slice(1)}/intuizione`, `${name}: intuizione`, t.intuition, path, path)
+    if (t.today) add('TEORIA', `${path.slice(1)}/oggi`, `${name}: usi attuali e curiosità`, [...t.today.uses, ...t.today.facts].map((f) => `**${f.name}.** ${f.text}`).join('\n\n'), path, path)
     add('TEORIA', `${path.slice(1)}/derivazione`, `${name}: derivazione`, t.derivation, path, path)
   }
   const topics = (list: Topic[], page: string) => list.forEach((t) => {
@@ -56,6 +58,23 @@ export function passages(): Passage[] {
   topics(MATHS, 'matematica')
   topics(PHYSICS, 'fisica')
   topics(CHEMISTRY, 'chimica')
+  const chapter = (kind: string, c: ChapterData, path: string) => {
+    const all = c.sections.flatMap((s) => s.parts.flatMap((p) => p.blocks.map(blockText))).join('\n')
+    const sources = [...new Map([...all.matchAll(/\[([^\]]+)\]\((https:[^)\s]+)\)/g)].map((m) => [m[2], { title: m[1], url: m[2] }])).values()]
+    // il capitolo dei fondamenti è lo stesso argomento della voce breve; quelli sui laser hanno un nome che si capisce da solo
+    const node = kind === 'LASER' ? `laser:${c.id}` : `fondamenti:${slugOf(c.title)}`, name = kind === 'LASER' ? `Laser, ${c.title.charAt(0).toLowerCase() + c.title.slice(1)}` : c.title
+    c.sections.forEach((s, i) => {
+    const link = path + (i ? `?par=${i + 1}` : '')
+    for (const p of s.parts) {
+      const text = p.blocks.map(blockText).filter((x) => x.trim() && !x.trim().startsWith('Fonti:')).join('\n\n'), id = `${c.id}/${i + 1}-${slugOf(p.title)}`
+      if (text && !/^Per approfondire|^Quiz$/.test(p.title)) out.push(...split(text).map((body, n, all) => ({ key: `${kind.toLowerCase()}/capitolo/${id}/${n + 1}`, kind, node, heading: `${name}: ${p.title.toLowerCase() === s.title.toLowerCase() ? s.title : `${s.title}, ${p.title}`}${all.length > 1 ? ` (${n + 1} di ${all.length})` : ''}`, body, sources, link, lab: link })))
+      const ex = p.blocks.flatMap((b) => (typeof b === 'object' && 'exercises' in b ? b.exercises : []))
+      ex.forEach((e, n) => out.push({ key: `${kind.toLowerCase()}/capitolo/${id}/esercizio-${n + 1}`, kind, node, heading: `${name}, esercizio svolto ${n + 1}`, body: `${e.ask}\n\nSoluzione. ${e.answer}`, sources, link, lab: link }))
+    }
+    })
+  }
+  for (const c of LASER) chapter('LASER', c, `/laser/${c.id}`)
+  for (const { page, chapter: c } of Object.values(FOUNDATION_CHAPTERS)) chapter('FONDAMENTI', c, `/fondamenti/${page}/${c.id}`)
   for (const x of EXPERIMENTS) add('ESPERIMENTO', x.id, `${x.name}, ${x.who}, ${x.year}`, `Domanda. ${x.question}\nApparato. ${x.setup}\nRisultato. ${x.result}\nChe cosa cambia. ${x.change}`, `/approfondimenti/esperimenti?apri=${x.id}`, x.lab?.[0], x.sources)
   for (const m of MYTHS) add('MITO', slugOf(m.claim), `Falso mito: ${m.claim}`, `${m.truth} ${m.why}`, `/approfondimenti/miti?apri=${slugOf(m.claim)}`, m.lab?.[0], [m.source])
   for (const i of INTERPRETATIONS) add('INTERPRETAZIONE', slugOf(i.name), `Interpretazione: ${i.name}`, `La funzione d’onda è: ${i.wave}.\nUna misura: ${i.measure}.\nIl caso è: ${i.chance}.\nCorrelazioni a distanza: ${i.distance}.\nPrevede risultati diversi: ${i.test}.\nPunto di forza: ${i.strong}.\nDifficoltà: ${i.weak}.`.replace(/\.\./g, '.'), '/approfondimenti/interpretazioni', null, [i.source])

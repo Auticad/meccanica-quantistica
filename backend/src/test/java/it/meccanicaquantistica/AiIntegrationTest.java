@@ -379,7 +379,7 @@ class AiIntegrationTest {
     @Test
     void ogniDomandaDelQuizHaSpiegazioneEFonte() throws Exception {
         JsonNode q = json("GET", "/api/quiz", null);
-        assertThat(q.size()).isEqualTo(96);
+        assertThat(q.size()).isEqualTo(120);
         for (JsonNode x : q) {
             String id = x.get("id").asString();
             assertThat(x.get("options").size()).as(id).isEqualTo(4);
@@ -401,7 +401,7 @@ class AiIntegrationTest {
         assertThat(m.get("semantic").asBoolean()).isTrue();
         var ids = new java.util.HashSet<String>();
         m.get("nodes").forEach(n -> ids.add(n.get("id").asString()));
-        assertThat(ids).hasSize(109).contains("scienziato:pauli", "teoria:schrodinger/tunnel", "esperimento:young");
+        assertThat(ids).hasSize(121).contains("laser:cavita", "scienziato:pauli", "teoria:schrodinger/tunnel", "esperimento:young");
         assertThat(m.get("nodes").toString()).contains("\"Effetto tunnel\"").doesNotContain("intuizione").doesNotContain("esercizio svolto");
         m.get("links").forEach(l -> assertThat(ids).contains(l.get("from").asString(), l.get("to").asString()));
         m.get("similar").forEach(l -> assertThat(ids).contains(l.get("a").asString(), l.get("b").asString()));

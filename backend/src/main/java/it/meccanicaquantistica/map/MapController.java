@@ -59,7 +59,7 @@ public class MapController {
                 .query((rs, n) -> new Base("scienziato:" + rs.getString(1), "SCIENZIATO", rs.getString(2), rs.getString(3), "/scienziati/" + rs.getString(1))).list());
         base.addAll(jdbc.sql("""
                         SELECT DISTINCT ON (node) node, kind, heading, link FROM passage
-                        WHERE kind IN ('TEORIA', 'ESPERIMENTO', 'FONDAMENTI', 'MITO', 'INTERPRETAZIONE', 'APPLICAZIONE') ORDER BY node, id""")
+                        WHERE kind IN ('TEORIA', 'ESPERIMENTO', 'FONDAMENTI', 'MITO', 'INTERPRETAZIONE', 'APPLICAZIONE', 'LASER') ORDER BY node, id""")
                 .query((rs, n) -> new Base(rs.getString(1), rs.getString(2), name(rs.getString(2), rs.getString(3)), rs.getString(2), rs.getString(4))).list());
         Set<String> ids = new LinkedHashSet<>(base.stream().map(Base::id).toList());
         Map<String, double[]> vectors = new LinkedHashMap<>();
@@ -111,10 +111,11 @@ public class MapController {
     static String name(String kind, String heading) {
         String h = heading.replaceFirst(" \\(\\d+ di \\d+\\)$", "");
         return switch (kind) {
-            case "TEORIA" -> h.replaceFirst(": (intuizione|derivazione)$", "");
+            case "TEORIA" -> h.replaceFirst(": (intuizione|usi attuali e curiosità|derivazione)$", "");
+            case "LASER" -> h.replaceFirst(", esercizio svolto.*$", "").replaceFirst(": .*$", "");
             case "ESPERIMENTO" -> h.substring(0, h.indexOf(','));
             case "MITO", "INTERPRETAZIONE", "APPLICAZIONE" -> h.substring(h.indexOf(": ") + 2).replaceFirst("\\.$", "");
-            default -> h.replaceFirst(", esercizio svolto$", "");
+            default -> h.replaceFirst(", esercizio svolto.*$", "");
         };
     }
 

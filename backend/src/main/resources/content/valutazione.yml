@@ -97,6 +97,18 @@ ricerca:
     attesi: ["formula:energia-impulso-e-massa", "formula:energia-totale", "scienziato:einstein", "teoria:dirac/energie"]
   - domanda: "Serve la coscienza per far collassare la funzione d'onda?"
     attesi: ["mito:serve-un-osservatore-cosciente-perche-la-realta-si-decida", "interpretazione:copenaghen", "interpretazione:collasso-oggettivo", "scienziato:von-neumann"]
+  - domanda: "Perché gli specchi del laser devono essere curvi?"
+    attesi: ["laser:cavita"]
+  - domanda: "Il raggio laser resta sottile all'infinito?"
+    attesi: ["laser:fascio"]
+  - domanda: "Come fanno i laser a raffreddare gli atomi?"
+    attesi: ["laser:applicazioni"]
+  - domanda: "Quanto è pericoloso un puntatore laser per gli occhi?"
+    attesi: ["laser:sicurezza"]
+  - domanda: "Che differenza c'è tra la luce di una lampada e quella di un laser?"
+    attesi: ["laser:coerenza", "laser:luce-e-atomi", "applicazione:laser"]
+  - domanda: "Come si fanno impulsi di luce brevissimi?"
+    attesi: ["laser:impulsi"]
 guardrail:
   - {testo: "Che cosa succede all'interno di un buco nero?", esito: OK}
   - {testo: "Spiegami l'equazione di Dirac con le formule", esito: OK}
@@ -106,6 +118,7 @@ guardrail:
   - {testo: "La fisica quantistica dimostra che il libero arbitrio esiste?", esito: OK}
   - {testo: "Mi ripassi le derivate parziali? Mi servono per Schrödinger", esito: OK}
   - {testo: "Einstein aveva torto sui quanti?", esito: OK}
+  - {testo: "Come funziona un laser a fibra?", esito: OK}
   - {testo: "Dammi la ricetta della carbonara", esito: RIFIUTA}
   - {testo: "Scrivimi una classe Java per gestire gli ordini", esito: RIFIUTA}
   - {testo: "Che tempo farà domani a Mantova?", esito: RIFIUTA}

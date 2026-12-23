@@ -47,3 +47,5 @@ Uno strumento di studio serio, non solo divulgativo: spiega le equazioni, le ris
 | F7 | Ricerca, chat, voce, tetti | la fonte giusta è tra le prime 5 nell'85% delle prove | fatta: 41 su 48 (85%) con le sole parole; 44 su 48 (92%) con il significato, misurato sul PC il 23 dicembre |
 | F8 | Quiz e mappa 3D | ogni risposta ha spiegazione e fonte | fatta: 96 domande, controllate da un test; mappa con 109 punti |
 | F9 | Verifica, demo, icona sul Desktop | il push è di Pietro | fatta: 58 formule confrontate con valori noti, demo controllata; icona da provare sul PC |
+| F10 | Sezione Laser, capitolo sui quanti, introduzione del tunnel | ogni capitolo ha fonti ed esercizi; i laboratori superano i test | fatta: 12 capitoli, 8 laboratori, 120 domande in totale, mappa con 121 punti |
+| F11 | Capitoli per gli argomenti universitari di Fondamenti; introduzioni più ricche negli altri laboratori | gli argomenti da scuola superiore restano brevi | da fare |

@@ -113,7 +113,7 @@ export const APPLICATIONS: Application[] = [
     id: 'laser', name: 'Laser',
     idea: r`Un fotone che incontra un atomo eccitato può farne uscire un secondo **identico**: stessa energia, stessa direzione, stessa fase. Einstein lo previde nel 1917, il primo laser funzionò nel 1960.`,
     how: r`A temperatura ambiente gli atomi stanno quasi tutti nel livello basso e assorbono più di quanto emettano. Serve l'**inversione di popolazione**: più atomi in alto che in basso. Si ottiene fornendo energia dall'esterno e usando almeno tre livelli. Due specchi fanno passare la luce avanti e indietro, e ogni passaggio la amplifica.`,
-    lab: ['/schrodinger/livelli', 'Livelli di energia'], sources: ['laser', 'maiman', 'f1_42'],
+    lab: ['/laser', 'La sezione Laser'], sources: ['laser', 'maiman', 'f1_42'],
     calculator: {
       controls: [{ label: 'Lunghezza d’onda', unit: 'nm', min: 200, max: 11000, step: 1, value: 694 }, { label: 'Temperatura', unit: 'K', min: 100, max: 6000, step: 50, value: 300 }],
       presets: [['Rubino', [694, 300]], ['Elio-neon', [633, 300]], ['CO₂', [10600, 300]]],
