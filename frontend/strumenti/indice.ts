@@ -60,7 +60,7 @@ export function passages(): Passage[] {
   for (const m of MYTHS) add('MITO', slugOf(m.claim), `Falso mito: ${m.claim}`, `${m.truth} ${m.why}`, `/approfondimenti/miti?apri=${slugOf(m.claim)}`, m.lab?.[0], [m.source])
   for (const i of INTERPRETATIONS) add('INTERPRETAZIONE', slugOf(i.name), `Interpretazione: ${i.name}`, `La funzione d’onda è: ${i.wave}.\nUna misura: ${i.measure}.\nIl caso è: ${i.chance}.\nCorrelazioni a distanza: ${i.distance}.\nPrevede risultati diversi: ${i.test}.\nPunto di forza: ${i.strong}.\nDifficoltà: ${i.weak}.`.replace(/\.\./g, '.'), '/approfondimenti/interpretazioni', null, [i.source])
   for (const a of APPLICATIONS) add('APPLICAZIONE', a.id, `Applicazione: ${a.name}`, `${a.idea}\n\n${a.how}`, `/approfondimenti/applicazioni?apri=${a.id}`, a.lab[0], a.sources)
-  for (const f of FORMULAS) add('FORMULA', slugOf(f.name), `Formula: ${f.name}`, `$$${f.tex}$$\nSimboli: ${symbolsOf(f).map((k) => `$${SYMBOLS[k][0]}$ ${SYMBOLS[k][1]} (${unitText(SYMBOLS[k][2])})`).join('; ')}.`, `/approfondimenti/formulario?cerca=${encodeURIComponent(f.name)}`, f.lab, [f.source])
+  for (const f of FORMULAS) add('FORMULA', slugOf(f.name), `Formula: ${f.name}`, `$$${f.tex}$$\nSimboli: ${symbolsOf(f).map((k) => `$${SYMBOLS[k][0]}$ ${SYMBOLS[k][1]} (${unitText(SYMBOLS[k][2])})`).join('; ')}.${f.note ? `\n${f.note}` : ''}`, `/approfondimenti/formulario?cerca=${encodeURIComponent(f.name)}`, f.lab, [f.source])
   return out.map((p) => ({ ...p, lab: p.lab ?? null }))
 }
 

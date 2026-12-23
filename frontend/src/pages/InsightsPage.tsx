@@ -91,6 +91,7 @@ const FormulaRow = ({ f }: { f: (typeof FORMULAS)[number] }) => (
     <h2>{f.name}</h2>
     <div className="formula"><Tex>{String.raw`\displaystyle ` + f.tex}</Tex></div>
     <ul className="symbols">{symbolsOf(f).map((k) => <li key={k}><Tex>{SYMBOLS[k][0]}</Tex> {SYMBOLS[k][1]}, <span className="unit">{unitText(SYMBOLS[k][2])}</span></li>)}</ul>
+    {f.note && <div className="formula-note"><Text>{f.note}</Text></div>}
     <div className="formula-links">{f.lab && <Link to={f.lab}>Apri il laboratorio</Link>}<a href={SOURCES[f.source].url} target="_blank" rel="noreferrer">{SOURCES[f.source].title}</a></div>
   </article>
 )
@@ -99,7 +100,7 @@ const FormulaRow = ({ f }: { f: (typeof FORMULAS)[number] }) => (
 function Formulary() {
   const [text, setText] = useState(useSearchParams()[0].get('cerca') ?? '')
   const searching = text.trim() !== ''
-  const found = FORMULAS.filter((f) => matches(text, [f.name, f.area, ...symbolsOf(f).map((k) => SYMBOLS[k][1])].join(' ')))
+  const found = FORMULAS.filter((f) => matches(text, [f.name, f.area, f.note ?? '', ...symbolsOf(f).map((k) => SYMBOLS[k][1])].join(' ')))
   return (
     <>
       <div className="search no-print">

@@ -39,7 +39,7 @@ Teoria, esperimenti, formule e fondamenti stanno in `frontend/src`. Dopo una mod
 
 ## Quanto è preciso
 
-Il calcolo avviene nel browser, in TypeScript, senza librerie numeriche. `npm test` confronta il motore con le formule esatte e, dove non esistono, con valori ottenuti in SciPy con un metodo diverso.
+Il calcolo avviene nel browser, in TypeScript, senza librerie numeriche. `npm test` confronta il motore con le formule esatte e, dove non esistono, con valori ottenuti in SciPy con un metodo diverso. Ogni formula del formulario viene letta com'è stampata e confrontata con un valore noto.
 
 | Caso | Errore relativo massimo |
 |---|---|
@@ -56,7 +56,7 @@ L'effetto tunnel e il gradino di Klein, simulati nel tempo, coincidono con il va
 
 ## Avvio
 
-Serve Docker Desktop. Su Windows: doppio clic su `Meccanica-Quantistica.bat`. A mano, in PowerShell:
+Serve Docker Desktop. Su Windows: esegui una volta `Crea icona sul Desktop.bat`, poi usa l'icona **Meccanica Quantistica**, che accende tutto e lo spegne quando chiudi la finestra. In alternativa, doppio clic su `Meccanica-Quantistica.bat`. A mano, in PowerShell:
 
 ```powershell
 .\scripts\init-secrets.ps1

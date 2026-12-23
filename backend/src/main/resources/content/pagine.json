@@ -1351,7 +1351,7 @@
   "kind": "FORMULA",
   "node": "formula:indeterminazione",
   "heading": "Formula: Indeterminazione",
-  "body": "$$\\Delta x\\,\\Delta p \\geq \\frac{\\hbar}{2}$$\nSimboli: $x$ posizione (m); $p$ impulso (kg · m · s⁻¹); $\\hbar$ costante di Planck ridotta (J · s).",
+  "body": "$$\\Delta x\\,\\Delta p \\geq \\frac{\\hbar}{2}$$\nSimboli: $x$ posizione (m); $p$ impulso (kg · m · s⁻¹); $\\hbar$ costante di Planck ridotta (J · s).\n$\\Delta x$ e $\\Delta p$ sono le deviazioni standard di posizione e impulso.",
   "sources": [
    {
     "title": "Feynman, La fisica, vol. III, cap. 16: ampiezze e posizione (in inglese)",
@@ -1396,7 +1396,7 @@
   "kind": "FORMULA",
   "node": "formula:legge-di-stefan-e-boltzmann",
   "heading": "Formula: Legge di Stefan e Boltzmann",
-  "body": "$$I = \\sigma T^4$$\nSimboli: $I$ potenza emessa per area (W · m⁻²); $\\sigma$ costante di Stefan e Boltzmann (W · m⁻² · K⁻⁴); $T$ temperatura (K).",
+  "body": "$$I = \\sigma T^4$$\nSimboli: $I$ potenza emessa per area (W · m⁻²); $\\sigma$ costante di Stefan e Boltzmann (W · m⁻² · K⁻⁴); $T$ temperatura (K).\nVale per un corpo nero, che assorbe tutta la luce che riceve.",
   "sources": [
    {
     "title": "NIST, costanti CODATA 2022",
@@ -1411,7 +1411,7 @@
   "kind": "FORMULA",
   "node": "formula:effetto-fotoelettrico",
   "heading": "Formula: Effetto fotoelettrico",
-  "body": "$$E_{max} = h\\nu - W$$\nSimboli: $E$ energia (J); $h$ costante di Planck (J · s); $\\nu$ frequenza (Hz); $W$ energia di estrazione (J).",
+  "body": "$$E_{max} = h\\nu - W$$\nSimboli: $E$ energia (J); $h$ costante di Planck (J · s); $\\nu$ frequenza (Hz); $W$ energia di estrazione (J).\nÈ l’energia massima degli elettroni emessi. Sotto la soglia $h\\nu = W$ non ne esce nessuno.",
   "sources": [
    {
     "title": "Nobel Prize, discorso per Millikan, 1923",
@@ -1426,7 +1426,7 @@
   "kind": "FORMULA",
   "node": "formula:effetto-compton",
   "heading": "Formula: Effetto Compton",
-  "body": "$$\\lambda' - \\lambda = \\frac{h}{mc}\\,(1-\\cos\\theta)$$\nSimboli: $\\lambda$ lunghezza d’onda (m); $h$ costante di Planck (J · s); $m$ massa (kg); $c$ velocità della luce (m · s⁻¹); $\\theta$ angolo (numero puro).",
+  "body": "$$\\lambda' - \\lambda = \\frac{h}{mc}\\,(1-\\cos\\theta)$$\nSimboli: $\\lambda$ lunghezza d’onda (m); $h$ costante di Planck (J · s); $m$ massa (kg); $c$ velocità della luce (m · s⁻¹); $\\theta$ angolo (numero puro).\n$\\lambda$ prima dell’urto, $\\lambda'$ dopo. L’elettrone è libero e fermo prima dell’urto; $m$ è la sua massa.",
   "sources": [
    {
     "title": "NIST, costanti CODATA 2022",
@@ -1501,7 +1501,7 @@
   "kind": "FORMULA",
   "node": "formula:buca-infinita",
   "heading": "Formula: Buca infinita",
-  "body": "$$E_n = \\frac{n^2\\pi^2\\hbar^2}{2mL^2}$$\nSimboli: $E$ energia (J); $\\hbar$ costante di Planck ridotta (J · s); $m$ massa (kg); $L$ larghezza (m); $n$ numero quantico intero (numero puro).",
+  "body": "$$E_n = \\frac{n^2\\pi^2\\hbar^2}{2mL^2}$$\nSimboli: $E$ energia (J); $\\hbar$ costante di Planck ridotta (J · s); $m$ massa (kg); $L$ larghezza (m); $n$ numero quantico intero (numero puro).\n$n$ parte da 1.",
   "sources": [
    {
     "title": "Branson, Quantum Physics, UC San Diego: indice",
@@ -1516,7 +1516,7 @@
   "kind": "FORMULA",
   "node": "formula:oscillatore-armonico",
   "heading": "Formula: Oscillatore armonico",
-  "body": "$$E_n = \\hbar\\omega\\left(n+\\tfrac12\\right)$$\nSimboli: $E$ energia (J); $\\hbar$ costante di Planck ridotta (J · s); $\\omega$ pulsazione (s⁻¹); $n$ numero quantico intero (numero puro).",
+  "body": "$$E_n = \\hbar\\omega\\left(n+\\tfrac12\\right)$$\nSimboli: $E$ energia (J); $\\hbar$ costante di Planck ridotta (J · s); $\\omega$ pulsazione (s⁻¹); $n$ numero quantico intero (numero puro).\n$n$ parte da 0.",
   "sources": [
    {
     "title": "Branson, Quantum Physics, UC San Diego: oscillatore armonico",
@@ -1531,7 +1531,7 @@
   "kind": "FORMULA",
   "node": "formula:decadimento-in-una-barriera",
   "heading": "Formula: Decadimento in una barriera",
-  "body": "$$\\kappa = \\frac{\\sqrt{2m(V-E)}}{\\hbar}$$\nSimboli: $\\kappa$ decadimento nella barriera (m⁻¹); $m$ massa (kg); $V$ energia potenziale (J); $\\hbar$ costante di Planck ridotta (J · s); $E$ energia (J).",
+  "body": "$$\\kappa = \\frac{\\sqrt{2m(V-E)}}{\\hbar}$$\nSimboli: $\\kappa$ decadimento nella barriera (m⁻¹); $m$ massa (kg); $V$ energia potenziale (J); $\\hbar$ costante di Planck ridotta (J · s); $E$ energia (J).\nVale dove l’energia è minore del potenziale.",
   "sources": [
    {
     "title": "Branson, Quantum Physics, UC San Diego: barriera di potenziale",
@@ -1546,7 +1546,7 @@
   "kind": "FORMULA",
   "node": "formula:tunnel-attraverso-una-barriera-spessa",
   "heading": "Formula: Tunnel attraverso una barriera spessa",
-  "body": "$$P \\sim e^{-2\\kappa L}$$\nSimboli: $P$ probabilità (numero puro); $\\kappa$ decadimento nella barriera (m⁻¹); $L$ larghezza (m).",
+  "body": "$$P \\sim e^{-2\\kappa L}$$\nSimboli: $P$ probabilità (numero puro); $\\kappa$ decadimento nella barriera (m⁻¹); $L$ larghezza (m).\nDà l’andamento, non il valore: davanti manca un fattore. Vale quando $\\kappa L$ è molto maggiore di 1.",
   "sources": [
    {
     "title": "Branson, Quantum Physics, UC San Diego: barriera di potenziale",
@@ -1561,7 +1561,7 @@
   "kind": "FORMULA",
   "node": "formula:livelli-dell-idrogeno",
   "heading": "Formula: Livelli dell’idrogeno",
-  "body": "$$E_n = -\\frac{m e^4}{8\\varepsilon_0^2h^2n^2}$$\nSimboli: $E$ energia (J); $m$ massa (kg); $e$ carica elementare (C); $\\varepsilon_0$ costante dielettrica del vuoto (C² · N⁻¹ · m⁻²); $h$ costante di Planck (J · s); $n$ numero quantico intero (numero puro).",
+  "body": "$$E_n = -\\frac{m e^4}{8\\varepsilon_0^2h^2n^2}$$\nSimboli: $E$ energia (J); $m$ massa (kg); $e$ carica elementare (C); $\\varepsilon_0$ costante dielettrica del vuoto (C² · N⁻¹ · m⁻²); $h$ costante di Planck (J · s); $n$ numero quantico intero (numero puro).\nNucleo fermo. Con la massa vera del protone l’energia cambia di circa una parte su duemila.",
   "sources": [
    {
     "title": "Feynman, La fisica, vol. III, cap. 19: idrogeno e tavola periodica (in inglese)",
@@ -1576,7 +1576,7 @@
   "kind": "FORMULA",
   "node": "formula:raggio-di-bohr",
   "heading": "Formula: Raggio di Bohr",
-  "body": "$$a_0 = \\frac{4\\pi\\varepsilon_0\\hbar^2}{m e^2}$$\nSimboli: $a_0$ raggio di Bohr (m); $\\varepsilon_0$ costante dielettrica del vuoto (C² · N⁻¹ · m⁻²); $\\hbar$ costante di Planck ridotta (J · s); $m$ massa (kg); $e$ carica elementare (C).",
+  "body": "$$a_0 = \\frac{4\\pi\\varepsilon_0\\hbar^2}{m e^2}$$\nSimboli: $a_0$ raggio di Bohr (m); $\\varepsilon_0$ costante dielettrica del vuoto (C² · N⁻¹ · m⁻²); $\\hbar$ costante di Planck ridotta (J · s); $m$ massa (kg); $e$ carica elementare (C).\nNucleo fermo; $m$ è la massa dell’elettrone.",
   "sources": [
    {
     "title": "NIST, costanti CODATA 2022",
@@ -1591,7 +1591,7 @@
   "kind": "FORMULA",
   "node": "formula:righe-dell-idrogeno",
   "heading": "Formula: Righe dell’idrogeno",
-  "body": "$$\\frac1\\lambda = R_\\infty\\left(\\frac{1}{n_1^2}-\\frac{1}{n_2^2}\\right)$$\nSimboli: $\\lambda$ lunghezza d’onda (m); $R_\\infty$ costante di Rydberg (m⁻¹); $n$ numero quantico intero (numero puro).",
+  "body": "$$\\frac1\\lambda = R_\\infty\\left(\\frac{1}{n_1^2}-\\frac{1}{n_2^2}\\right)$$\nSimboli: $\\lambda$ lunghezza d’onda (m); $R_\\infty$ costante di Rydberg (m⁻¹); $n$ numero quantico intero (numero puro).\n$n_1$ è il livello di arrivo, $n_2$ quello di partenza, più alto. Nucleo fermo.",
   "sources": [
    {
     "title": "NIST, costanti CODATA 2022",
@@ -1621,7 +1621,7 @@
   "kind": "FORMULA",
   "node": "formula:equazione-di-dirac",
   "heading": "Formula: Equazione di Dirac",
-  "body": "$$i\\hbar\\frac{\\partial\\Psi}{\\partial t} = \\left(c\\,\\boldsymbol\\alpha\\cdot\\hat{\\mathbf p} + \\beta mc^2\\right)\\Psi$$\nSimboli: $\\hbar$ costante di Planck ridotta (J · s); $\\Psi$ funzione d’onda in tre dimensioni (m⁻³ᐟ²); $t$ tempo (s); $c$ velocità della luce (m · s⁻¹); $p$ impulso (kg · m · s⁻¹); $m$ massa (kg).",
+  "body": "$$i\\hbar\\frac{\\partial\\Psi}{\\partial t} = \\left(c\\,\\boldsymbol\\alpha\\cdot\\hat{\\mathbf p} + \\beta mc^2\\right)\\Psi$$\nSimboli: $\\hbar$ costante di Planck ridotta (J · s); $\\Psi$ funzione d’onda in tre dimensioni (m⁻³ᐟ²); $t$ tempo (s); $c$ velocità della luce (m · s⁻¹); $p$ impulso (kg · m · s⁻¹); $m$ massa (kg).\nParticella libera. $\\boldsymbol\\alpha$ e $\\beta$ sono matrici 4 × 4 e $\\Psi$ ha quattro componenti.",
   "sources": [
    {
     "title": "Branson, Quantum Physics, UC San Diego: equazione di Dirac",
@@ -1636,7 +1636,7 @@
   "kind": "FORMULA",
   "node": "formula:corrente-di-dirac",
   "heading": "Formula: Corrente di Dirac",
-  "body": "$$\\mathbf j = c\\,\\Psi^\\dagger\\boldsymbol\\alpha\\Psi$$\nSimboli: $\\mathbf j$ corrente di probabilità (m⁻² · s⁻¹); $c$ velocità della luce (m · s⁻¹); $\\Psi$ funzione d’onda in tre dimensioni (m⁻³ᐟ²).",
+  "body": "$$\\mathbf j = c\\,\\Psi^\\dagger\\boldsymbol\\alpha\\Psi$$\nSimboli: $\\mathbf j$ corrente di probabilità (m⁻² · s⁻¹); $c$ velocità della luce (m · s⁻¹); $\\Psi$ funzione d’onda in tre dimensioni (m⁻³ᐟ²).\n$\\boldsymbol\\alpha$ sono le tre matrici dell’equazione di Dirac.",
   "sources": [
    {
     "title": "Branson, Quantum Physics, UC San Diego: corrente di probabilità di Dirac",
@@ -1651,7 +1651,7 @@
   "kind": "FORMULA",
   "node": "formula:frequenza-dello-zitterbewegung",
   "heading": "Formula: Frequenza dello Zitterbewegung",
-  "body": "$$\\omega = \\frac{2mc^2}{\\hbar}$$\nSimboli: $\\omega$ pulsazione (s⁻¹); $m$ massa (kg); $c$ velocità della luce (m · s⁻¹); $\\hbar$ costante di Planck ridotta (J · s).",
+  "body": "$$\\omega = \\frac{2mc^2}{\\hbar}$$\nSimboli: $\\omega$ pulsazione (s⁻¹); $m$ massa (kg); $c$ velocità della luce (m · s⁻¹); $\\hbar$ costante di Planck ridotta (J · s).\nPer una particella con impulso vicino a zero.",
   "sources": [
    {
     "title": "Branson, Quantum Physics, UC San Diego: capitolo sull’equazione di Dirac",
@@ -1666,7 +1666,7 @@
   "kind": "FORMULA",
   "node": "formula:momento-magnetico-dell-elettrone",
   "heading": "Formula: Momento magnetico dell’elettrone",
-  "body": "$$\\boldsymbol\\mu = -g\\,\\frac{e}{2m}\\,\\mathbf S,\\quad g = 2$$\nSimboli: $\\mu$ momento magnetico (J · T⁻¹); $e$ carica elementare (C); $m$ massa (kg); $S$ spin (J · s).",
+  "body": "$$\\boldsymbol\\mu = -g\\,\\frac{e}{2m}\\,\\mathbf S,\\quad g = 2$$\nSimboli: $\\mu$ momento magnetico (J · T⁻¹); $e$ carica elementare (C); $m$ massa (kg); $S$ spin (J · s).\n$g$ è un numero puro. L’equazione di Dirac dà 2; il valore misurato è circa 2,00232, per effetti dell’elettrodinamica quantistica.",
   "sources": [
    {
     "title": "Branson, Quantum Physics, UC San Diego: limite non relativistico",
@@ -1696,7 +1696,7 @@
   "kind": "FORMULA",
   "node": "formula:idrogeno-secondo-dirac",
   "heading": "Formula: Idrogeno secondo Dirac",
-  "body": "$$E_{nj} = mc^2\\left[1+\\left(\\frac{Z\\alpha}{n-j-\\frac12+\\sqrt{(j+\\frac12)^2-Z^2\\alpha^2}}\\right)^2\\right]^{-1/2}$$\nSimboli: $E$ energia (J); $m$ massa (kg); $c$ velocità della luce (m · s⁻¹); $Z$ numero atomico (numero puro); $\\alpha$ costante di struttura fine (numero puro); $n$ numero quantico intero (numero puro).",
+  "body": "$$E_{nj} = mc^2\\left[1+\\left(\\frac{Z\\alpha}{n-j-\\frac12+\\sqrt{(j+\\frac12)^2-Z^2\\alpha^2}}\\right)^2\\right]^{-1/2}$$\nSimboli: $E$ energia (J); $m$ massa (kg); $c$ velocità della luce (m · s⁻¹); $Z$ numero atomico (numero puro); $\\alpha$ costante di struttura fine (numero puro); $n$ numero quantico intero (numero puro).\n$j$ è il numero quantico del momento angolare totale: 1/2, 3/2… fino a $n-\\frac12$. L’energia comprende quella a riposo. Nucleo fermo e puntiforme.",
   "sources": [
    {
     "title": "Branson, Quantum Physics, UC San Diego: Dirac per l’idrogeno",
@@ -1711,7 +1711,7 @@
   "kind": "FORMULA",
   "node": "formula:valore-medio-dell-energia",
   "heading": "Formula: Valore medio dell’energia",
-  "body": "$$\\langle E\\rangle = \\int\\psi^*\\hat H\\psi\\,dx$$\nSimboli: $E$ energia (J); $\\psi$ funzione d’onda in una dimensione (m⁻¹ᐟ²); $x$ posizione (m).",
+  "body": "$$\\langle E\\rangle = \\int\\psi^*\\hat H\\psi\\,dx$$\nSimboli: $E$ energia (J); $\\psi$ funzione d’onda in una dimensione (m⁻¹ᐟ²); $x$ posizione (m).\n$\\hat H$ è l’operatore dell’energia, o hamiltoniana. $\\psi$ è normalizzata.",
   "sources": [
    {
     "title": "Feynman, La fisica, vol. III, cap. 20: operatori (in inglese)",
@@ -1726,7 +1726,7 @@
   "kind": "FORMULA",
   "node": "formula:commutatore-di-posizione-e-impulso",
   "heading": "Formula: Commutatore di posizione e impulso",
-  "body": "$$[\\hat x,\\hat p] = i\\hbar$$\nSimboli: $x$ posizione (m); $p$ impulso (kg · m · s⁻¹); $\\hbar$ costante di Planck ridotta (J · s).",
+  "body": "$$[\\hat x,\\hat p] = i\\hbar$$\nSimboli: $x$ posizione (m); $p$ impulso (kg · m · s⁻¹); $\\hbar$ costante di Planck ridotta (J · s).\n$[\\hat x,\\hat p] = \\hat x\\hat p - \\hat p\\hat x$.",
   "sources": [
    {
     "title": "Feynman, La fisica, vol. III, cap. 20: operatori (in inglese)",
@@ -1741,7 +1741,7 @@
   "kind": "FORMULA",
   "node": "formula:evoluzione-nel-tempo",
   "heading": "Formula: Evoluzione nel tempo",
-  "body": "$$|\\psi(t)\\rangle = e^{-i\\hat Ht/\\hbar}\\,|\\psi(0)\\rangle$$\nSimboli: $\\psi$ funzione d’onda in una dimensione (m⁻¹ᐟ²); $E$ energia (J); $t$ tempo (s); $\\hbar$ costante di Planck ridotta (J · s).",
+  "body": "$$|\\psi(t)\\rangle = e^{-i\\hat Ht/\\hbar}\\,|\\psi(0)\\rangle$$\nSimboli: $\\psi$ funzione d’onda in una dimensione (m⁻¹ᐟ²); $E$ energia (J); $t$ tempo (s); $\\hbar$ costante di Planck ridotta (J · s).\n$\\hat H$ è l’operatore dell’energia, qui costante nel tempo.",
   "sources": [
    {
     "title": "Feynman, La fisica, vol. III, cap. 8: matrice hamiltoniana (in inglese)",
@@ -1756,7 +1756,7 @@
   "kind": "FORMULA",
   "node": "formula:variazione-di-un-valore-medio",
   "heading": "Formula: Variazione di un valore medio",
-  "body": "$$\\frac{d\\langle\\hat p\\rangle}{dt} = \\frac{i}{\\hbar}\\langle[\\hat H,\\hat p]\\rangle$$\nSimboli: $p$ impulso (kg · m · s⁻¹); $t$ tempo (s); $\\hbar$ costante di Planck ridotta (J · s); $E$ energia (J).",
+  "body": "$$\\frac{d\\langle\\hat p\\rangle}{dt} = \\frac{i}{\\hbar}\\langle[\\hat H,\\hat p]\\rangle$$\nSimboli: $p$ impulso (kg · m · s⁻¹); $t$ tempo (s); $\\hbar$ costante di Planck ridotta (J · s); $E$ energia (J).\n$\\hat H$ è l’operatore dell’energia. La stessa forma vale per ogni grandezza che non dipende dal tempo in modo esplicito.",
   "sources": [
    {
     "title": "Feynman, La fisica, vol. III, cap. 20: operatori (in inglese)",
@@ -1786,7 +1786,7 @@
   "kind": "FORMULA",
   "node": "formula:spin-un-mezzo",
   "heading": "Formula: Spin un mezzo",
-  "body": "$$\\hat{\\mathbf S} = \\frac\\hbar2\\,\\boldsymbol\\sigma$$\nSimboli: $S$ spin (J · s); $\\hbar$ costante di Planck ridotta (J · s).",
+  "body": "$$\\hat{\\mathbf S} = \\frac\\hbar2\\,\\boldsymbol\\sigma$$\nSimboli: $S$ spin (J · s); $\\hbar$ costante di Planck ridotta (J · s).\n$\\boldsymbol\\sigma$ sono le tre matrici di Pauli.",
   "sources": [
    {
     "title": "Feynman, La fisica, vol. III, cap. 11: matrici di Pauli (in inglese)",
@@ -1831,7 +1831,7 @@
   "kind": "FORMULA",
   "node": "formula:regola-di-born",
   "heading": "Formula: Regola di Born",
-  "body": "$$P(\\varphi) = |\\langle\\varphi|\\psi\\rangle|^2$$\nSimboli: $P$ probabilità (numero puro); $\\psi$ funzione d’onda in una dimensione (m⁻¹ᐟ²); $x$ posizione (m).",
+  "body": "$$P(\\varphi) = |\\langle\\varphi|\\psi\\rangle|^2$$\nSimboli: $P$ probabilità (numero puro); $\\psi$ funzione d’onda in una dimensione (m⁻¹ᐟ²); $x$ posizione (m).\n$|\\psi\\rangle$ è lo stato prima della misura, $|\\varphi\\rangle$ quello corrispondente al risultato. Entrambi hanno norma 1.",
   "sources": [
    {
     "title": "Feynman, La fisica, vol. III, cap. 3: ampiezze di probabilità (in inglese)",
@@ -1846,7 +1846,7 @@
   "kind": "FORMULA",
   "node": "formula:limite-di-bell-chsh",
   "heading": "Formula: Limite di Bell (CHSH)",
-  "body": "$$|S| \\leq 2,\\qquad |S|_{QM} \\leq 2\\sqrt2$$\nSimboli: $S$ combinazione di Bell (numero puro).",
+  "body": "$$|S| \\leq 2,\\qquad |S|_{QM} \\leq 2\\sqrt2$$\nSimboli: $S$ combinazione di Bell (numero puro).\n2 è il limite di ogni teoria locale con valori prefissati; $2\\sqrt2$ è il massimo della meccanica quantistica (QM).",
   "sources": [
    {
     "title": "Bertlmann, i premi Nobel 2022 e le disuguaglianze di Bell, arXiv 2302.03736",
@@ -1861,7 +1861,7 @@
   "kind": "FORMULA",
   "node": "formula:trasformata-di-fourier-quantistica",
   "heading": "Formula: Trasformata di Fourier quantistica",
-  "body": "$$|j\\rangle \\to \\frac{1}{\\sqrt N}\\sum_k e^{2\\pi i jk/N}|k\\rangle$$\nSimboli: .",
+  "body": "$$|j\\rangle \\to \\frac{1}{\\sqrt N}\\sum_k e^{2\\pi i jk/N}|k\\rangle$$\nSimboli: .\n$N = 2^n$ è il numero di stati di base di $n$ qubit; $j$ e $k$ vanno da 0 a $N-1$.",
   "sources": [
    {
     "title": "Shor, algoritmo di fattorizzazione, arXiv quant-ph/9508027",
@@ -1876,7 +1876,7 @@
   "kind": "FORMULA",
   "node": "formula:periodo-e-fattori",
   "heading": "Formula: Periodo e fattori",
-  "body": "$$a^r \\equiv 1 \\pmod N \\;\\Rightarrow\\; \\gcd(a^{r/2}\\pm1,\\,N)$$\nSimboli: .",
+  "body": "$$a^r \\equiv 1 \\pmod N \\;\\Rightarrow\\; \\gcd(a^{r/2}\\pm1,\\,N)$$\nSimboli: .\n$N$ è il numero da scomporre, $a$ un numero senza fattori comuni con $N$, $r$ il periodo delle potenze di $a$. Serve $r$ pari e $a^{r/2}$ diverso da $-1$ modulo $N$.",
   "sources": [
    {
     "title": "Shor, algoritmo di fattorizzazione, arXiv quant-ph/9508027",
@@ -1906,7 +1906,7 @@
   "kind": "FORMULA",
   "node": "formula:trasformazione-del-tempo",
   "heading": "Formula: Trasformazione del tempo",
-  "body": "$$t' = \\gamma\\left(t-\\frac{vx}{c^2}\\right)$$\nSimboli: $t$ tempo (s); $\\gamma$ fattore di Lorentz (numero puro); $v$ velocità (m · s⁻¹); $x$ posizione (m); $c$ velocità della luce (m · s⁻¹).",
+  "body": "$$t' = \\gamma\\left(t-\\frac{vx}{c^2}\\right)$$\nSimboli: $t$ tempo (s); $\\gamma$ fattore di Lorentz (numero puro); $v$ velocità (m · s⁻¹); $x$ posizione (m); $c$ velocità della luce (m · s⁻¹).\nIl secondo osservatore si muove a velocità $v$ lungo $x$.",
   "sources": [
    {
     "title": "Feynman, La fisica, vol. I, cap. 15: relatività ristretta (in inglese)",
@@ -1921,7 +1921,7 @@
   "kind": "FORMULA",
   "node": "formula:trasformazione-dello-spazio",
   "heading": "Formula: Trasformazione dello spazio",
-  "body": "$$x' = \\gamma\\,(x-vt)$$\nSimboli: $x$ posizione (m); $\\gamma$ fattore di Lorentz (numero puro); $v$ velocità (m · s⁻¹); $t$ tempo (s).",
+  "body": "$$x' = \\gamma\\,(x-vt)$$\nSimboli: $x$ posizione (m); $\\gamma$ fattore di Lorentz (numero puro); $v$ velocità (m · s⁻¹); $t$ tempo (s).\nIl secondo osservatore si muove a velocità $v$ lungo $x$.",
   "sources": [
    {
     "title": "Feynman, La fisica, vol. I, cap. 15: relatività ristretta (in inglese)",
@@ -1936,7 +1936,7 @@
   "kind": "FORMULA",
   "node": "formula:somma-delle-velocita",
   "heading": "Formula: Somma delle velocità",
-  "body": "$$w = \\frac{u+v}{1+uv/c^2}$$\nSimboli: $v$ velocità (m · s⁻¹); $c$ velocità della luce (m · s⁻¹).",
+  "body": "$$w = \\frac{u+v}{1+uv/c^2}$$\nSimboli: $v$ velocità (m · s⁻¹); $c$ velocità della luce (m · s⁻¹).\n$u$ è la velocità dell’oggetto nel sistema in moto, $v$ quella del sistema, $w$ quella vista da fermi. Tutte lungo la stessa retta.",
   "sources": [
    {
     "title": "Feynman, La fisica, vol. I, cap. 16: energia e impulso relativistici (in inglese)",
@@ -1951,7 +1951,7 @@
   "kind": "FORMULA",
   "node": "formula:intervallo",
   "heading": "Formula: Intervallo",
-  "body": "$$s^2 = c^2t^2 - x^2$$\nSimboli: $s$ intervallo (m); $c$ velocità della luce (m · s⁻¹); $t$ tempo (s); $x$ posizione (m).",
+  "body": "$$s^2 = c^2t^2 - x^2$$\nSimboli: $s$ intervallo (m); $c$ velocità della luce (m · s⁻¹); $t$ tempo (s); $x$ posizione (m).\nCon questa scelta di segno è positivo se tra i due eventi può passare un segnale più lento della luce.",
   "sources": [
    {
     "title": "Feynman, La fisica, vol. I, cap. 17: spazio-tempo (in inglese)",
@@ -1996,7 +1996,7 @@
   "kind": "FORMULA",
   "node": "formula:equazioni-di-einstein",
   "heading": "Formula: Equazioni di Einstein",
-  "body": "$$G_{\\mu\\nu} = \\frac{8\\pi G}{c^4}\\,T_{\\mu\\nu}$$\nSimboli: $G_{\\mu\\nu}$ tensore di Einstein (m⁻²); $G$ costante di gravitazione (N · m² · kg⁻²); $c$ velocità della luce (m · s⁻¹); $T_{\\mu\\nu}$ energia e impulso (Pa).",
+  "body": "$$G_{\\mu\\nu} = \\frac{8\\pi G}{c^4}\\,T_{\\mu\\nu}$$\nSimboli: $G_{\\mu\\nu}$ tensore di Einstein (m⁻²); $G$ costante di gravitazione (N · m² · kg⁻²); $c$ velocità della luce (m · s⁻¹); $T_{\\mu\\nu}$ energia e impulso (Pa).\nSenza costante cosmologica. Il segno dipende dalle convenzioni; qui sono quelle della fonte.",
   "sources": [
    {
     "title": "Carroll, Lecture Notes on General Relativity",
@@ -2011,7 +2011,7 @@
   "kind": "FORMULA",
   "node": "formula:orizzonte-di-un-buco-nero",
   "heading": "Formula: Orizzonte di un buco nero",
-  "body": "$$r_s = \\frac{2GM}{c^2}$$\nSimboli: $r_s$ raggio dell’orizzonte (m); $G$ costante di gravitazione (N · m² · kg⁻²); $M$ massa del corpo centrale (kg); $c$ velocità della luce (m · s⁻¹).",
+  "body": "$$r_s = \\frac{2GM}{c^2}$$\nSimboli: $r_s$ raggio dell’orizzonte (m); $G$ costante di gravitazione (N · m² · kg⁻²); $M$ massa del corpo centrale (kg); $c$ velocità della luce (m · s⁻¹).\nBuco nero senza rotazione né carica.",
   "sources": [
    {
     "title": "Carroll, Lecture Notes on General Relativity",
@@ -2026,7 +2026,7 @@
   "kind": "FORMULA",
   "node": "formula:tempo-in-un-campo-gravitazionale",
   "heading": "Formula: Tempo in un campo gravitazionale",
-  "body": "$$\\tau = t\\,\\sqrt{1-\\frac{2GM}{rc^2}}$$\nSimboli: $\\tau$ tempo proprio (s); $t$ tempo (s); $G$ costante di gravitazione (N · m² · kg⁻²); $M$ massa del corpo centrale (kg); $r$ distanza dal centro (m); $c$ velocità della luce (m · s⁻¹).",
+  "body": "$$\\tau = t\\,\\sqrt{1-\\frac{2GM}{rc^2}}$$\nSimboli: $\\tau$ tempo proprio (s); $t$ tempo (s); $G$ costante di gravitazione (N · m² · kg⁻²); $M$ massa del corpo centrale (kg); $r$ distanza dal centro (m); $c$ velocità della luce (m · s⁻¹).\nOrologio fermo fuori da una massa sferica che non ruota; $t$ è il tempo di un osservatore molto lontano.",
   "sources": [
    {
     "title": "Carroll, Lecture Notes on General Relativity",
@@ -2041,7 +2041,7 @@
   "kind": "FORMULA",
   "node": "formula:avanzamento-del-perielio",
   "heading": "Formula: Avanzamento del perielio",
-  "body": "$$\\theta = \\frac{6\\pi GM}{c^2a(1-e^2)}$$\nSimboli: $\\theta$ angolo (numero puro); $G$ costante di gravitazione (N · m² · kg⁻²); $M$ massa del corpo centrale (kg); $c$ velocità della luce (m · s⁻¹); $a$ semiasse maggiore (m); $e$ eccentricità (numero puro).",
+  "body": "$$\\theta = \\frac{6\\pi GM}{c^2a(1-e^2)}$$\nSimboli: $\\theta$ angolo (numero puro); $G$ costante di gravitazione (N · m² · kg⁻²); $M$ massa del corpo centrale (kg); $c$ velocità della luce (m · s⁻¹); $a$ semiasse maggiore (m); $e$ eccentricità (numero puro).\nIn radianti per orbita, con gravità debole.",
   "sources": [
    {
     "title": "Will, perielio di Mercurio, Physical Review Letters 2018",
@@ -2056,7 +2056,7 @@
   "kind": "FORMULA",
   "node": "formula:deviazione-della-luce",
   "heading": "Formula: Deviazione della luce",
-  "body": "$$\\theta = \\frac{4GM}{c^2R}$$\nSimboli: $\\theta$ angolo (numero puro); $G$ costante di gravitazione (N · m² · kg⁻²); $M$ massa del corpo centrale (kg); $c$ velocità della luce (m · s⁻¹); $R$ distanza (m).",
+  "body": "$$\\theta = \\frac{4GM}{c^2R}$$\nSimboli: $\\theta$ angolo (numero puro); $G$ costante di gravitazione (N · m² · kg⁻²); $M$ massa del corpo centrale (kg); $c$ velocità della luce (m · s⁻¹); $R$ distanza (m).\nIn radianti, con gravità debole; $R$ è la distanza minima dalla massa.",
   "sources": [
    {
     "title": "L’eclissi del 1919 e la deviazione della luce, arXiv 1503.00920",
@@ -2071,7 +2071,7 @@
   "kind": "FORMULA",
   "node": "formula:energia-di-coulomb",
   "heading": "Formula: Energia di Coulomb",
-  "body": "$$V = -\\frac{Ze^2}{4\\pi\\varepsilon_0r}$$\nSimboli: $V$ energia potenziale (J); $Z$ numero atomico (numero puro); $e$ carica elementare (C); $\\varepsilon_0$ costante dielettrica del vuoto (C² · N⁻¹ · m⁻²); $r$ distanza dal centro (m).",
+  "body": "$$V = -\\frac{Ze^2}{4\\pi\\varepsilon_0r}$$\nSimboli: $V$ energia potenziale (J); $Z$ numero atomico (numero puro); $e$ carica elementare (C); $\\varepsilon_0$ costante dielettrica del vuoto (C² · N⁻¹ · m⁻²); $r$ distanza dal centro (m).\nTra un nucleo di carica $Ze$ e un elettrone.",
   "sources": [
    {
     "title": "Feynman, La fisica, vol. III, cap. 19: idrogeno e tavola periodica (in inglese)",
@@ -2086,7 +2086,7 @@
   "kind": "FORMULA",
   "node": "formula:diffrazione-da-un-cristallo",
   "heading": "Formula: Diffrazione da un cristallo",
-  "body": "$$n\\lambda = 2d\\sin\\theta$$\nSimboli: $n$ numero quantico intero (numero puro); $\\lambda$ lunghezza d’onda (m); $d$ distanza (m); $\\theta$ angolo (numero puro).",
+  "body": "$$n\\lambda = 2d\\sin\\theta$$\nSimboli: $n$ numero quantico intero (numero puro); $\\lambda$ lunghezza d’onda (m); $d$ distanza (m); $\\theta$ angolo (numero puro).\n$\\theta$ si misura dal piano degli atomi, non dalla sua perpendicolare.",
   "sources": [
    {
     "title": "Feynman, La fisica, vol. III, cap. 2: onde e particelle (in inglese)",
@@ -2101,7 +2101,7 @@
   "kind": "FORMULA",
   "node": "formula:distanza-minima-dal-nucleo",
   "heading": "Formula: Distanza minima dal nucleo",
-  "body": "$$d = \\frac{2Ze^2}{4\\pi\\varepsilon_0E}$$\nSimboli: $d$ distanza (m); $Z$ numero atomico (numero puro); $e$ carica elementare (C); $\\varepsilon_0$ costante dielettrica del vuoto (C² · N⁻¹ · m⁻²); $E$ energia (J).",
+  "body": "$$d = \\frac{2Ze^2}{4\\pi\\varepsilon_0E}$$\nSimboli: $d$ distanza (m); $Z$ numero atomico (numero puro); $e$ carica elementare (C); $\\varepsilon_0$ costante dielettrica del vuoto (C² · N⁻¹ · m⁻²); $E$ energia (J).\nPer una particella alfa, che ha carica $2e$, in un urto frontale. $E$ è la sua energia; il nucleo resta fermo.",
   "sources": [
    {
     "title": "Fowler, Rutherford Scattering, University of Virginia",
@@ -2131,7 +2131,7 @@
   "kind": "FORMULA",
   "node": "formula:popolazione-di-due-livelli",
   "heading": "Formula: Popolazione di due livelli",
-  "body": "$$\\frac{n_2}{n_1} = e^{-h\\nu/kT}$$\nSimboli: $h$ costante di Planck (J · s); $\\nu$ frequenza (Hz); $k$ costante di Boltzmann (J · K⁻¹); $T$ temperatura (K).",
+  "body": "$$\\frac{n_2}{n_1} = e^{-h\\nu/kT}$$\nSimboli: $h$ costante di Planck (J · s); $\\nu$ frequenza (Hz); $k$ costante di Boltzmann (J · K⁻¹); $T$ temperatura (K).\n$n_1$ e $n_2$ sono gli atomi nel livello basso e in quello alto, all’equilibrio e con la stessa molteplicità.",
   "sources": [
    {
     "title": "Feynman, La fisica, vol. I, cap. 42: applicazioni della teoria cinetica (in inglese)",
@@ -2146,7 +2146,7 @@
   "kind": "FORMULA",
   "node": "formula:portatori-in-un-semiconduttore",
   "heading": "Formula: Portatori in un semiconduttore",
-  "body": "$$n_e n_h = N_cN_v\\,e^{-E_g/kT}$$\nSimboli: $n_e$ elettroni per volume (m⁻³); $n_h$ lacune per volume (m⁻³); $N_c$ stati disponibili in conduzione (m⁻³); $N_v$ stati disponibili in valenza (m⁻³); $E_g$ intervallo tra le bande (J); $k$ costante di Boltzmann (J · K⁻¹); $T$ temperatura (K).",
+  "body": "$$n_e n_h = N_cN_v\\,e^{-E_g/kT}$$\nSimboli: $n_e$ elettroni per volume (m⁻³); $n_h$ lacune per volume (m⁻³); $N_c$ stati disponibili in conduzione (m⁻³); $N_v$ stati disponibili in valenza (m⁻³); $E_g$ intervallo tra le bande (J); $k$ costante di Boltzmann (J · K⁻¹); $T$ temperatura (K).\nAll’equilibrio e con pochi portatori. In un cristallo puro $n_e = n_h$.",
   "sources": [
    {
     "title": "Feynman, La fisica, vol. III, cap. 14: semiconduttori (in inglese)",

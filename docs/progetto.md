@@ -46,4 +46,4 @@ Uno strumento di studio serio, non solo divulgativo: spiega le equazioni, le ris
 | F6 | Scienziati: 5 schede pilota, poi le altre; linea del tempo | il formato è approvato | fatta: 45 schede, ricerca per concetto, elenchi chiusi, linea del tempo |
 | F7 | Ricerca, chat, voce, tetti | la fonte giusta è tra le prime 5 nell'85% delle prove | fatta: 41 su 48 (85%) con le sole parole; 44 su 48 (92%) con il significato, misurato sul PC il 23 dicembre |
 | F8 | Quiz e mappa 3D | ogni risposta ha spiegazione e fonte | fatta: 96 domande, controllate da un test; mappa con 109 punti |
-| F9 | Verifica, demo, icona sul Desktop | il push è di Pietro | |
+| F9 | Verifica, demo, icona sul Desktop | il push è di Pietro | fatta: 58 formule confrontate con valori noti, demo controllata; icona da provare sul PC |

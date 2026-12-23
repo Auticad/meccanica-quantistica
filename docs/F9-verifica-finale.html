@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F9: verifica finale e icona sul Desktop</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+html, body { background: #fff; }
+body { margin: 0; color: #1c1c1c; font: 16px/1.62 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
+.page { max-width: 860px; margin: 0 auto; padding: 40px 28px 72px; }
+.cover { border-bottom: 3px solid #e6a817; padding-bottom: 20px; margin-bottom: 24px; }
+.kicker, .meta { font-size: 13px; color: #5f5f5f; margin: 0; }
+h1 { font-size: 36px; line-height: 1.15; margin: 10px 0; color: #e6a817; }
+.subtitle { font-size: 18px; margin: 0 0 8px; }
+h2 { font-size: 25px; line-height: 1.25; color: #e6a817; margin: 46px 0 14px; }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+li { margin: 4px 0; }
+a { color: #8a6200; }
+.summary, .toc { background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 20px; margin: 0 0 24px; }
+.summary p { margin: 0; }
+.toc ol { margin: 4px 0 0; padding-left: 22px; }
+.toc a { color: #1c1c1c; text-decoration: none; }
+code { font-family: "IBM Plex Mono", Consolas, monospace; font-size: .88em; background: #f0ede8; color: #8b4513; padding: 1px 5px; border-radius: 3px; }
+.label { display: inline-block; background: #f5edd8; color: #5c4a14; font: 12px "IBM Plex Mono", Consolas, monospace; padding: 3px 10px; border-left: 3px solid #e6a817; }
+pre { margin: 0 0 18px; background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 16px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; }
+pre code { background: none; color: #000; padding: 0; font-size: inherit; }
+pre .k { color: #b8860b; font-weight: 600; }
+pre .s { color: #2e7d32; }
+pre .v { color: #6a1b9a; font-style: italic; }
+pre .c { color: #6a6a6a; font-style: italic; }
+pre .f { color: #1565c0; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 14.5px; }
+thead th { background: #e6a817; color: #1c1c1c; text-align: left; padding: 8px 10px; }
+td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
+.warn { background: #fff8e1; border-left: 3px solid #e6a817; padding: 12px 16px; margin: 0 0 18px; }
+.ok { background: #e8f5e9; border-left: 3px solid #2e7d32; padding: 12px 16px; margin: 0 0 18px; }
+@media print {
+  @page { size: A4; margin: 14mm 0; }
+  body { font-size: 11pt; }
+  .page { max-width: none; padding: 0 12mm; }
+  pre { white-space: pre-wrap; }
+  pre, table, .warn, .ok, .summary, .toc { break-inside: avoid; }
+}
+p code, li code, td code { overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<div class="page">
+<header class="cover">
+<p class="kicker">Meccanica Quantistica</p>
+<h1>F9: verifica finale e icona sul Desktop</h1>
+<p class="subtitle">Formule ricontrollate, avvio con un clic, stato finale del progetto.</p>
+<p class="meta">23 dicembre 2026</p>
+</header>
+<div class="summary"><p><strong>In sintesi.</strong> Le 58 formule del formulario sono state calcolate e confrontate con valori noti: nessun errore. Mancavano però le spiegazioni di alcuni simboli, ora aggiunte. Un'icona sul Desktop accende tutto e lo spegne quando chiudi la finestra. La demo pubblica funziona.</p></div>
+<nav class="toc"><strong>Indice</strong><ol>
+<li><a href="#s1">Icona sul Desktop</a></li><li><a href="#s2">Formulario ricontrollato</a></li><li><a href="#s3">Che cosa è stato verificato</a></li><li><a href="#s4">Manutenzione</a></li><li><a href="#s5">Limiti</a></li></ol></nav>
+
+<h2 id="s1">1. Icona sul Desktop</h2>
+<ol>
+<li>In <code>C:\dev\meccanica-quantistica</code> fai doppio clic su <code>Crea icona sul Desktop.bat</code>. Basta una volta.</li>
+<li>Sul Desktop compare <strong>Meccanica Quantistica</strong>. Da ora in poi usa quella.</li>
+</ol>
+<table><thead><tr><th>Quando</th><th>Che cosa succede</th></tr></thead><tbody>
+<tr><td>Doppio clic</td><td>accende Docker Desktop se è spento, avvia l'app e apre una finestra senza barre</td></tr>
+<tr><td>Primo avvio, o dopo un aggiornamento</td><td>prepara la nuova versione: alcuni minuti</td></tr>
+<tr><td>Chiudi la finestra</td><td>i contenitori si fermano e liberano memoria; Docker Desktop resta acceso</td></tr>
+<tr><td>Qualcosa non va</td><td>un messaggio dice che cosa; i dettagli sono in <code>%LOCALAPPDATA%\MeccanicaQuantistica\avvio.log</code></td></tr>
+</tbody></table>
+<div class="warn"><p>La finestra ha un profilo separato dal tuo browser: la prima volta devi rifare l'accesso e, se usi la dettatura, dare di nuovo il permesso al microfono. <code>Meccanica-Quantistica.bat</code> continua a funzionare, ma non spegne nulla alla chiusura.</p></div>
+
+<h2 id="s2">2. Formulario ricontrollato</h2>
+<p>I test controllavano già le unità di misura. Le unità però non vedono un 2 o un π sbagliato. Ora una prova legge ogni formula <strong>com'è stampata</strong> e la confronta con un valore misurato, tabulato o ottenuto per un'altra via.</p>
+<table><thead><tr><th>Formula</th><th>Confronto</th></tr></thead><tbody>
+<tr><td>Spettro di Planck</td><td>sommato su tutte le lunghezze d'onda dà la legge di Stefan e Boltzmann</td></tr>
+<tr><td>Idrogeno secondo Dirac</td><td>primo livello a 13,605874 eV e struttura fine a 4,528 · 10⁻⁵ eV</td></tr>
+<tr><td>Avanzamento del perielio</td><td>Mercurio, 42,98 secondi d'arco al secolo</td></tr>
+<tr><td>Deviazione della luce</td><td>1,751 secondi d'arco al bordo del Sole</td></tr>
+<tr><td>Limite di Bell</td><td>massimo classico trovato provando tutti i casi; massimo quantistico agli angoli migliori</td></tr>
+<tr><td>Diffrazione da un cristallo</td><td>elettroni di Davisson e Germer a 54 eV, entro il 2%</td></tr>
+</tbody></table>
+<div class="ok"><p><strong>Il controllo è stato controllato.</strong> Ho cambiato di proposito, uno alla volta, ogni cifra e ogni segno delle formule: 179 errori inseriti, 179 scoperti.</p></div>
+<p>La verifica ha trovato una lacuna diversa: 12 formule usavano simboli non spiegati, per esempio la trasformata di Fourier quantistica. Ora 39 formule hanno una nota che spiega i simboli rimasti o dice quando la formula vale. Le note entrano anche nella ricerca e nella chat.</p>
+<p>Per rifare la prova:</p>
+<pre><code><span class="k">cd</span> <span class="s">C:\dev\meccanica-quantistica\frontend</span>
+<span class="k">npm</span> ci
+<span class="k">npm</span> test</code></pre>
+
+<h2 id="s3">3. Che cosa è stato verificato</h2>
+<table><thead><tr><th>Che cosa</th><th>Esito</th></tr></thead><tbody>
+<tr><td>Test del motore di calcolo e dei testi</td><td>50 su 50</td></tr>
+<tr><td>Test del backend con PostgreSQL</td><td>31 su 31</td></tr>
+<tr><td>Demo: 45 schede e tutte le pagine, a 1300 e 390 pixel</td><td>nessun errore, nessuna formula illeggibile, nessuna pagina più larga dello schermo</td></tr>
+<tr><td>Demo pubblica e controlli automatici su GitHub, commit F8</td><td>attiva, tutti riusciti</td></tr>
+<tr><td>Ricerca, sul PC con i servizi veri</td><td>44 su 48 (92%), obiettivo 85%</td></tr>
+<tr><td>Controllo di tema, sul PC</td><td>20 su 20, obiettivo 90%</td></tr>
+<tr><td>Nomi scritti male e nuova scheda, sul PC</td><td>riusciti</td></tr>
+<tr><td>Icona sul Desktop</td><td><strong>da provare sul PC</strong>: è lo stesso programma di Best Philosophers, adattato</td></tr>
+</tbody></table>
+
+<h2 id="s4">4. Manutenzione</h2>
+<h3>Entro l'8 gennaio 2027: passare a OpenAI</h3>
+<p>Nel file <code>.env</code> della cartella del progetto scrivi questa riga; se il file non c'è, crealo. Poi riapri l'app dall'icona.</p>
+<pre><code><span class="v">CHAT_PROVIDER</span>=<span class="s">openai</span></code></pre>
+<p>Dopo il cambio ripeti il controllo di tema in Stato: il modello è diverso.</p>
+<h3>Copia di sicurezza</h3>
+<p>Conversazioni, risultati dei quiz e schede create stanno solo nel database del PC. Con l'app aperta:</p>
+<pre><code><span class="k">cd</span> <span class="s">C:\dev\meccanica-quantistica</span>
+<span class="k">docker</span> compose exec postgres pg_dump <span class="f">-U</span> meccanicaquantistica <span class="f">-Fc</span> <span class="f">-f</span> <span class="s">/tmp/mq.dump</span> meccanicaquantistica
+<span class="k">docker</span> compose cp <span class="s">postgres:/tmp/mq.dump</span> <span class="s">..\mq.dump</span></code></pre>
+<p>Per ripristinarla, sostituendo i dati attuali:</p>
+<pre><code><span class="k">docker</span> compose cp <span class="s">..\mq.dump</span> <span class="s">postgres:/tmp/mq.dump</span>
+<span class="k">docker</span> compose exec postgres pg_restore <span class="f">-U</span> meccanicaquantistica <span class="f">-d</span> meccanicaquantistica <span class="f">--clean</span> <span class="f">--if-exists</span> <span class="s">/tmp/mq.dump</span></code></pre>
+<div class="warn"><p><code>docker compose down -v</code> cancella il database. Per spegnere usa la chiusura della finestra o <code>docker compose stop</code>.</p></div>
+
+<h2 id="s5">5. Limiti</h2>
+<ul>
+<li>I test provano formule e calcoli, non ogni frase dei testi. Schede e spiegazioni hanno le fonti: per un uso di studio vanno confrontate con quelle.</li>
+<li>Le schede create su richiesta sono riassunti dell'AI e vanno riviste.</li>
+<li>La demo pubblica non ha chat, ricerca per significato né schede create: servono il backend e le chiavi.</li>
+<li>Docker non era disponibile durante lo sviluppo: l'avvio e la copia di sicurezza si provano sul PC.</li>
+</ul>
+</div>
+</body>
+</html>
