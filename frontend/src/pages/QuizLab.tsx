@@ -5,7 +5,7 @@ import { api, DEMO } from '../api'
 import Spinner from '../components/Spinner'
 import type { QuizArea, QuizQuestion } from '../types'
 
-const AREAS: Record<QuizArea, string> = { ONDE: 'Onde e Schrödinger', DIRAC: 'Dirac e notazione', INFORMAZIONE: 'Entanglement e computer', RELATIVITA: 'Relatività', ATOMI: 'Atomi e materia', STORIA: 'Scienziati ed esperimenti', LASER: 'Laser' }
+const AREAS: Record<QuizArea, string> = { ONDE: 'Onde e Schrödinger', DIRAC: 'Dirac e notazione', INFORMAZIONE: 'Entanglement e computer', RELATIVITA: 'Relatività', ATOMI: 'Atomi e materia', STORIA: 'Scienziati ed esperimenti', LASER: 'Laser', BUCHI_NERI: 'Buchi neri' }
 const AREA_IDS = Object.keys(AREAS) as QuizArea[]
 
 interface Drawn { q: QuizQuestion; options: string[] }

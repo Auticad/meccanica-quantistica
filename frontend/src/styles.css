@@ -380,3 +380,7 @@ body { background: #f6f8fb; }
 .ch-lab .lab:has(.wide-svg) { grid-template-columns: minmax(0, 1fr); }
 .ch-lab .lab:has(.wide-svg) .lab-controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem 1.5rem; align-items: start; }
 @media (max-width: 767px) { .wide-svg > svg { min-width: 560px; } }
+
+/* Buchi neri: immagine calcolata dalla scheda grafica */
+.readouts + .reading-line, .chart + .chart, .reading-line + .chart { margin-top: 1rem; }
+.bh-image { display: block; width: 100%; aspect-ratio: 5 / 3; background: #000; border-radius: var(--tblr-card-border-radius) var(--tblr-card-border-radius) 0 0; }

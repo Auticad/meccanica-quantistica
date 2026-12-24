@@ -1,12 +1,13 @@
 import { lazy, type ComponentType } from 'react'
 import type { FigureKey, LabKey } from '../content/chapters/types'
+import { AreaLaw, DiskJet, LightCones, MassScale, PageCurve, ShadowRays, StarFates } from './BlackHoleFigures'
 import { Compton, Photoelectric, Scale, Ultraviolet } from './Figures'
 import { AtomSize, EnergyParts, MoDiagram, NeutronTurns, PhaseSpace, SingleSlit, SternGerlach, Zeeman } from './FoundationFigures'
 import { CavityScheme, CpaScheme, Eye, GaussianScheme, Harmonic, Levels, LineShape, OutputPower, Processes, TypesMap } from './LaserFigures'
 
-export const FIGURES: Record<FigureKey, ComponentType> = { Ultraviolet, Photoelectric, Compton, Scale, Processes, LineShape, Levels, OutputPower, CavityScheme, GaussianScheme, CpaScheme, TypesMap, Harmonic, Eye, SingleSlit, PhaseSpace, AtomSize, SternGerlach, NeutronTurns, Zeeman, EnergyParts, MoDiagram }
+export const FIGURES: Record<FigureKey, ComponentType> = { Ultraviolet, Photoelectric, Compton, Scale, Processes, LineShape, Levels, OutputPower, CavityScheme, GaussianScheme, CpaScheme, TypesMap, Harmonic, Eye, SingleSlit, PhaseSpace, AtomSize, SternGerlach, NeutronTurns, Zeeman, EnergyParts, MoDiagram, StarFates, LightCones, ShadowRays, DiskJet, AreaLaw, PageCurve, MassScale }
 
-const labs = () => import('../pages/LaserLabs'), basics = () => import('../pages/FoundationLabs')
+const labs = () => import('../pages/LaserLabs'), basics = () => import('../pages/FoundationLabs'), holes = () => import('../pages/BlackHoleLabs')
 export const LABS: Record<LabKey, ComponentType> = {
   amplificatore: lazy(() => labs().then((m) => ({ default: m.AmplifierLab }))),
   bilancio: lazy(() => labs().then((m) => ({ default: m.RateLab }))),
@@ -21,4 +22,9 @@ export const LABS: Record<LabKey, ComponentType> = {
   risonanza: lazy(() => basics().then((m) => ({ default: m.ResonanceLab }))),
   huckel: lazy(() => basics().then((m) => ({ default: m.HuckelLab }))),
   polare: lazy(() => basics().then((m) => ({ default: m.PolarLab }))),
+  immagine: lazy(() => holes().then((m) => ({ default: m.ImageLab }))),
+  caduta: lazy(() => holes().then((m) => ({ default: m.FallLab }))),
+  rotante: lazy(() => holes().then((m) => ({ default: m.SpinLab }))),
+  fusione: lazy(() => holes().then((m) => ({ default: m.MergerLab }))),
+  evaporazione: lazy(() => holes().then((m) => ({ default: m.EvaporationLab }))),
 }

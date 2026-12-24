@@ -10,7 +10,6 @@ import EntanglementPage from './pages/EntanglementPage'
 import FoundationsPage, { FoundationChapterPage } from './pages/FoundationsPage'
 import HomePage from './pages/HomePage'
 import InsightsPage from './pages/InsightsPage'
-import LaserPage, { LaserChapterPage } from './pages/LaserPage'
 import LoginPage from './pages/LoginPage'
 import NotationPage from './pages/NotationPage'
 import RelativityPage from './pages/RelativityPage'
@@ -18,6 +17,7 @@ import ScientistPage from './pages/ScientistPage'
 import SchrodingerPage from './pages/SchrodingerPage'
 import ScientistsPage from './pages/ScientistsPage'
 import SearchPage from './pages/SearchPage'
+import SeriesPage, { SeriesChapterPage } from './pages/SeriesPage'
 import StatusPage from './pages/StatusPage'
 import WavesPage from './pages/WavesPage'
 
@@ -38,8 +38,10 @@ export default function App() {
         <Route path="/relativita/:lab?" element={<RelativityPage />} />
         <Route path="/fondamenti/:lab?" element={<FoundationsPage />} />
         <Route path="/fondamenti/:lab/:chapter" element={<FoundationChapterPage />} />
-        <Route path="/laser" element={<LaserPage />} />
-        <Route path="/laser/:chapter" element={<LaserChapterPage />} />
+        <Route path="/buchi-neri" element={<SeriesPage of="buchi-neri" />} />
+        <Route path="/buchi-neri/:chapter" element={<SeriesChapterPage of="buchi-neri" />} />
+        <Route path="/laser" element={<SeriesPage of="laser" />} />
+        <Route path="/laser/:chapter" element={<SeriesChapterPage of="laser" />} />
         <Route path="/approfondimenti/:lab?" element={<InsightsPage />} />
         <Route path="/scienziati" element={<ScientistsPage />} />
         <Route path="/scienziati/:slug" element={<ScientistPage />} />

@@ -49,3 +49,4 @@ Uno strumento di studio serio, non solo divulgativo: spiega le equazioni, le ris
 | F9 | Verifica, demo, icona sul Desktop | il push è di Pietro | fatta: 58 formule confrontate con valori noti, demo controllata; icona da provare sul PC |
 | F10 | Sezione Laser, capitolo sui quanti, introduzione del tunnel | ogni capitolo ha fonti ed esercizi; i laboratori superano i test | fatta: 12 capitoli, 8 laboratori, 120 domande in totale, mappa con 121 punti |
 | F11 | Capitoli su indeterminazione, spin e legame chimico; introduzioni più ricche in tutti i laboratori | gli argomenti da scuola superiore restano brevi | fatta: 5 laboratori nuovi, 132 domande, 60 prove di ricerca |
+| F12 | Sezione Buchi neri, scheda di Hawking ampliata | ogni capitolo ha fonti; i laboratori superano i test | fatta: 9 capitoli, 5 laboratori, 150 domande, mappa con 130 punti, 70 prove di ricerca |

@@ -1,3 +1,5 @@
+import { HOLES_A } from './buchiNeriA.ts'
+import { HOLES_B } from './buchiNeriB.ts'
 import { INDETERMINAZIONE } from './indeterminazione.ts'
 import { LASER_A } from './laserA.ts'
 import { LASER_B } from './laserB.ts'
@@ -8,6 +10,7 @@ import type { Block, ChapterData } from './types.ts'
 export type { ChapterData } from './types.ts'
 
 export const LASER = [...LASER_A, ...LASER_B]
+export const BLACK_HOLES = [...HOLES_A, ...HOLES_B]
 /** Capitoli dei Fondamenti: scheda della pagina e argomento breve da cui si aprono. */
 export const FOUNDATION_CHAPTERS: Record<string, { page: string; chapter: ChapterData }> = {
   quanti: { page: 'fisica', chapter: QUANTI }, indeterminazione: { page: 'fisica', chapter: INDETERMINAZIONE }, spin: { page: 'fisica', chapter: SPIN }, legame: { page: 'chimica', chapter: LEGAME },

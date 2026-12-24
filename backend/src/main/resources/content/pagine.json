@@ -684,7 +684,7 @@
   "kind": "TEORIA",
   "node": "teoria:relativita/orbite",
   "heading": "Buco nero: intuizione (2 di 2)",
-  "body": "- **Abbassa il momento angolare** poco alla volta: l'orbita diventa una rosetta con sempre più petali, poi di colpo cade.\n- **Un raggio di luce** con mira vicina alla soglia di 5,196: fa quasi un giro completo prima di fuggire. Da lì nasce l'anello delle immagini vere.\n\n### L'equivoco più comune\n\nChi cade non si blocca sull'orizzonte. Lo vede così solo chi guarda da lontano, perché la luce impiega sempre di più a uscire. Per chi cade il tempo scorre normale e il passaggio non ha nulla di speciale.",
+  "body": "- **Abbassa il momento angolare** poco alla volta: l'orbita diventa una rosetta con sempre più petali, poi di colpo cade.\n- **Un raggio di luce** con mira vicina alla soglia di 5,196: fa quasi un giro completo prima di fuggire. Da lì nasce l'anello delle immagini vere.\n\n### L'equivoco più comune\n\nChi cade non si blocca sull'orizzonte. Lo vede così solo chi guarda da lontano, perché la luce impiega sempre di più a uscire. Per chi cade il tempo scorre normale e il passaggio non ha nulla di speciale.\n\nStoria, fotografie, fusioni e radiazione di Hawking sono nella sezione [Buchi neri](/buchi-neri).",
   "sources": [],
   "link": "/relativita/orbite",
   "lab": "/relativita/orbite"
@@ -3496,6 +3496,2165 @@
   "sources": [],
   "link": "/laser/problemi",
   "lab": "/laser/problemi"
+ },
+ {
+  "key": "buco_nero/capitolo/storia/1-michell-1783/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:storia",
+  "heading": "Buchi neri, una storia lunga due secoli: Le stelle oscure, Michell, 1783",
+  "body": "John Michell, ecclesiastico e scienziato, scrive a Henry Cavendish una lettera sulla massa delle stelle. Se la luce è fatta di corpuscoli, ragiona, una stella abbastanza grande la rallenterebbe fino a farla ricadere. Quella stella sarebbe invisibile, ma potremmo accorgerci di lei **dal moto di ciò che le gira attorno**. È il metodo che si usa ancora oggi.\n\nBasta porre la velocità di fuga di Newton uguale a $c$:\n\n$$\\frac12v^2 = \\frac{GM}{R} \\;\\Rightarrow\\; R = \\frac{2GM}{c^2}$$\n\nLa formula è quella giusta, ma per caso. Il ragionamento usa un'energia cinetica che per la luce non vale, e descrive un oggetto diverso: dalla stella di Michell la luce parte, sale e torna giù; dall'orizzonte di un buco nero non sale affatto.",
+  "sources": [
+   {
+    "title": "Royal Society, la lettera di Michell",
+    "url": "https://royalsociety.org/blog/2019/06/black-holes/"
+   },
+   {
+    "title": "Oppenheimer e Snyder, 1939",
+    "url": "https://doi.org/10.1103/PhysRev.56.455"
+   },
+   {
+    "title": "Nobel 2020",
+    "url": "https://www.nobelprize.org/prizes/physics/2020/popular-information/"
+   },
+   {
+    "title": "Science News, Cygnus X-1",
+    "url": "https://www.sciencenews.org/article/first-black-hole-discovery-cygnus-massive"
+   },
+   {
+    "title": "APS, le scommesse di Hawking",
+    "url": "https://www.aps.org/apsnews/2013/07/hawking-bet-black-hole"
+   },
+   {
+    "title": "EHT, 2019",
+    "url": "https://eventhorizontelescope.org/press-release-april-10-2019-astronomers-capture-first-image-black-hole"
+   }
+  ],
+  "link": "/buchi-neri/storia",
+  "lab": "/buchi-neri/storia"
+ },
+ {
+  "key": "buco_nero/capitolo/storia/1-schwarzschild-1915/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:storia",
+  "heading": "Buchi neri, una storia lunga due secoli: Le stelle oscure, Schwarzschild, 1915",
+  "body": "Poche settimane dopo la pubblicazione della relatività generale, [Schwarzschild](/scienziati/schwarzschild) trova la prima soluzione esatta: lo spazio-tempo attorno a una massa sferica. Nella formula compare una distanza, $2GM/c^2$, dove qualcosa sembra diventare infinito. Per quarant'anni quasi tutti la considerano un difetto senza significato, perché nessuna stella nota è così compatta.",
+  "sources": [
+   {
+    "title": "Royal Society, la lettera di Michell",
+    "url": "https://royalsociety.org/blog/2019/06/black-holes/"
+   },
+   {
+    "title": "Oppenheimer e Snyder, 1939",
+    "url": "https://doi.org/10.1103/PhysRev.56.455"
+   },
+   {
+    "title": "Nobel 2020",
+    "url": "https://www.nobelprize.org/prizes/physics/2020/popular-information/"
+   },
+   {
+    "title": "Science News, Cygnus X-1",
+    "url": "https://www.sciencenews.org/article/first-black-hole-discovery-cygnus-massive"
+   },
+   {
+    "title": "APS, le scommesse di Hawking",
+    "url": "https://www.aps.org/apsnews/2013/07/hawking-bet-black-hole"
+   },
+   {
+    "title": "EHT, 2019",
+    "url": "https://eventhorizontelescope.org/press-release-april-10-2019-astronomers-capture-first-image-black-hole"
+   }
+  ],
+  "link": "/buchi-neri/storia",
+  "lab": "/buchi-neri/storia"
+ },
+ {
+  "key": "buco_nero/capitolo/storia/2-il-crollo-delle-stelle/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:storia",
+  "heading": "Buchi neri, una storia lunga due secoli: Da stranezza a oggetto, Il crollo delle stelle",
+  "body": "- **1931.** [Chandrasekhar](/scienziati/chandrasekhar) dimostra che una nana bianca non può superare circa 1,4 masse solari.\n- **1939.** Robert Oppenheimer e Hartland Snyder calcolano il collasso di una sfera di polvere: chi sta sulla superficie cade in un tempo finito, chi guarda da lontano la vede rallentare e spegnersi. Nello stesso anno Einstein pubblica un articolo per sostenere che oggetti simili non possono esistere.\n- **1958.** David Finkelstein chiarisce che la superficie a $2GM/c^2$ non è un muro ma una **membrana a senso unico**.\n- **1963.** Roy Kerr trova la soluzione per una massa che ruota. Nello stesso anno Maarten Schmidt capisce che i quasar sono lontanissimi, e quindi enormemente luminosi.\n- **1965.** [Penrose](/scienziati/penrose) dimostra che, superato un certo punto, la singolarità è inevitabile anche senza simmetria perfetta.\n- **1967.** John Wheeler rende popolare il nome **buco nero**.",
+  "sources": [
+   {
+    "title": "Royal Society, la lettera di Michell",
+    "url": "https://royalsociety.org/blog/2019/06/black-holes/"
+   },
+   {
+    "title": "Oppenheimer e Snyder, 1939",
+    "url": "https://doi.org/10.1103/PhysRev.56.455"
+   },
+   {
+    "title": "Nobel 2020",
+    "url": "https://www.nobelprize.org/prizes/physics/2020/popular-information/"
+   },
+   {
+    "title": "Science News, Cygnus X-1",
+    "url": "https://www.sciencenews.org/article/first-black-hole-discovery-cygnus-massive"
+   },
+   {
+    "title": "APS, le scommesse di Hawking",
+    "url": "https://www.aps.org/apsnews/2013/07/hawking-bet-black-hole"
+   },
+   {
+    "title": "EHT, 2019",
+    "url": "https://eventhorizontelescope.org/press-release-april-10-2019-astronomers-capture-first-image-black-hole"
+   }
+  ],
+  "link": "/buchi-neri/storia?par=2",
+  "lab": "/buchi-neri/storia?par=2"
+ },
+ {
+  "key": "buco_nero/capitolo/storia/2-le-prime-prove/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:storia",
+  "heading": "Buchi neri, una storia lunga due secoli: Da stranezza a oggetto, Le prime prove",
+  "body": "Nel 1971 si capisce che Cygnus X-1, una sorgente di raggi X nel Cigno, è una stella che gira attorno a un compagno invisibile troppo pesante per essere una stella di neutroni. La stima aggiornata è di **21 masse solari**.\n\n[Hawking](/scienziati/hawking), che ai buchi neri aveva dedicato la vita, scommise con Kip Thorne che Cygnus X-1 non lo fosse. La chiamava una polizza: se avesse avuto torto sulla fisica, almeno avrebbe vinto un abbonamento a una rivista. Si arrese nel 1990.",
+  "sources": [
+   {
+    "title": "Royal Society, la lettera di Michell",
+    "url": "https://royalsociety.org/blog/2019/06/black-holes/"
+   },
+   {
+    "title": "Oppenheimer e Snyder, 1939",
+    "url": "https://doi.org/10.1103/PhysRev.56.455"
+   },
+   {
+    "title": "Nobel 2020",
+    "url": "https://www.nobelprize.org/prizes/physics/2020/popular-information/"
+   },
+   {
+    "title": "Science News, Cygnus X-1",
+    "url": "https://www.sciencenews.org/article/first-black-hole-discovery-cygnus-massive"
+   },
+   {
+    "title": "APS, le scommesse di Hawking",
+    "url": "https://www.aps.org/apsnews/2013/07/hawking-bet-black-hole"
+   },
+   {
+    "title": "EHT, 2019",
+    "url": "https://eventhorizontelescope.org/press-release-april-10-2019-astronomers-capture-first-image-black-hole"
+   }
+  ],
+  "link": "/buchi-neri/storia?par=2",
+  "lab": "/buchi-neri/storia?par=2"
+ },
+ {
+  "key": "buco_nero/capitolo/storia/3-pesati-ascoltati-fotografati/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:storia",
+  "heading": "Buchi neri, una storia lunga due secoli: Il secolo delle conferme, Pesati, ascoltati, fotografati",
+  "body": "**Pesati.** Per trent’anni due gruppi, guidati da Reinhard Genzel e Andrea Ghez, seguono le stelle al centro della Via Lattea. Una, S2, compie un’orbita in 16 anni attorno a un punto buio di oltre 4 milioni di Soli.\n\n**Ascoltati.** Il 14 settembre 2015 i due rivelatori LIGO registrano per 0,2 secondi la fusione di due buchi neri a 1,3 miliardi di anni luce.\n\n**Fotografati.** Il 10 aprile 2019 otto radiotelescopi mostrano l’ombra di quello della galassia M87. Il 12 maggio 2022 tocca a Sagittarius A*, il nostro.\n\nFigura. M87*, la prima immagine di un buco nero. L’anello è luce radio di gas caldissimo; il buio al centro è l’ombra.\n\nIl Nobel per la fisica 2020 va per metà a [Penrose](/scienziati/penrose), per aver mostrato che i buchi neri sono una conseguenza solida della relatività generale, e per l'altra metà a Genzel e Ghez. Hawking era morto due anni prima, e il premio non si assegna alla memoria.",
+  "sources": [
+   {
+    "title": "Royal Society, la lettera di Michell",
+    "url": "https://royalsociety.org/blog/2019/06/black-holes/"
+   },
+   {
+    "title": "Oppenheimer e Snyder, 1939",
+    "url": "https://doi.org/10.1103/PhysRev.56.455"
+   },
+   {
+    "title": "Nobel 2020",
+    "url": "https://www.nobelprize.org/prizes/physics/2020/popular-information/"
+   },
+   {
+    "title": "Science News, Cygnus X-1",
+    "url": "https://www.sciencenews.org/article/first-black-hole-discovery-cygnus-massive"
+   },
+   {
+    "title": "APS, le scommesse di Hawking",
+    "url": "https://www.aps.org/apsnews/2013/07/hawking-bet-black-hole"
+   },
+   {
+    "title": "EHT, 2019",
+    "url": "https://eventhorizontelescope.org/press-release-april-10-2019-astronomers-capture-first-image-black-hole"
+   }
+  ],
+  "link": "/buchi-neri/storia?par=3",
+  "lab": "/buchi-neri/storia?par=3"
+ },
+ {
+  "key": "buco_nero/capitolo/nascita/1-pressione-quantistica/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:nascita",
+  "heading": "Buchi neri, come nascono: La resistenza della materia, Pressione quantistica",
+  "body": "Una stella accesa si regge sul calore della fusione. Spenta quella, resta la pressione di **degenerazione**: per il principio di esclusione di [Pauli](/scienziati/pauli), elettroni schiacciati in poco spazio devono occupare impulsi sempre più alti. Non serve temperatura, la pressione esiste anche a zero gradi assoluti.\n\nCon $N$ elettroni in una sfera di raggio $R$ l'impulso tipico è $p \\sim \\hbar N^{1/3}/R$. Se sono lenti, l'energia totale è\n\n$$E \\sim \\frac{\\hbar^2N^{5/3}}{m_eR^2}-\\frac{GM^2}{R}$$\n\nIl primo termine cresce più in fretta quando $R$ diminuisce, quindi esiste sempre un raggio di equilibrio.",
+  "sources": [
+   {
+    "title": "ESA, i buchi neri di Gaia",
+    "url": "https://www.cosmos.esa.int/web/gaia/dr4-black-holes"
+   },
+   {
+    "title": "Caltech, GW231123",
+    "url": "https://www.caltech.edu/about/news/ligo-detects-most-massive-black-hole-merger-to-date"
+   },
+   {
+    "title": "Max Planck, Omega Centauri",
+    "url": "https://www.mpg.de/22157737/astronomers-find-the-nearest-massive-black-hole"
+   },
+   {
+    "title": "Phys.org, il Ferro di cavallo cosmico",
+    "url": "https://phys.org/news/2025-08-billion-solar-masses-cosmic-horseshoe.html"
+   },
+   {
+    "title": "MIT, la stella con un buco nero",
+    "url": "https://news.mit.edu/2026/astronomers-discover-brand-new-type-astrophysical-object-black-hole-star-0812"
+   }
+  ],
+  "link": "/buchi-neri/nascita",
+  "lab": "/buchi-neri/nascita"
+ },
+ {
+  "key": "buco_nero/capitolo/nascita/1-il-limite-di-chandrasekhar/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:nascita",
+  "heading": "Buchi neri, come nascono: La resistenza della materia, Il limite di Chandrasekhar",
+  "body": "Aumentando la massa gli elettroni si avvicinano alla velocità della luce, e la loro energia diventa $pc$ invece di $p^2/2m_e$:\n\n$$E \\sim \\frac{\\hbar cN^{4/3}}{R}-\\frac{GN^2m_p^2}{R}$$\n\nOra i due termini dipendono da $R$ **nello stesso modo**. Restringersi non aiuta più: vince chi ha il coefficiente maggiore, e oltre un certo $N$ vince la gravità.\n\n$$N_{max} \\sim \\left(\\frac{\\hbar c}{Gm_p^2}\\right)^{3/2} \\simeq 2\\cdot10^{57}, \\qquad M_{Ch} \\simeq 1{,}4\\,M_\\odot$$\n\nIl peso massimo di una nana bianca dipende solo da $\\hbar$, $c$, $G$ e dalla massa del protone. È uno dei pochi risultati in cui quanti, relatività e gravità decidono insieme il destino di un oggetto che si vede con un telescopio.",
+  "sources": [
+   {
+    "title": "ESA, i buchi neri di Gaia",
+    "url": "https://www.cosmos.esa.int/web/gaia/dr4-black-holes"
+   },
+   {
+    "title": "Caltech, GW231123",
+    "url": "https://www.caltech.edu/about/news/ligo-detects-most-massive-black-hole-merger-to-date"
+   },
+   {
+    "title": "Max Planck, Omega Centauri",
+    "url": "https://www.mpg.de/22157737/astronomers-find-the-nearest-massive-black-hole"
+   },
+   {
+    "title": "Phys.org, il Ferro di cavallo cosmico",
+    "url": "https://phys.org/news/2025-08-billion-solar-masses-cosmic-horseshoe.html"
+   },
+   {
+    "title": "MIT, la stella con un buco nero",
+    "url": "https://news.mit.edu/2026/astronomers-discover-brand-new-type-astrophysical-object-black-hole-star-0812"
+   }
+  ],
+  "link": "/buchi-neri/nascita",
+  "lab": "/buchi-neri/nascita"
+ },
+ {
+  "key": "buco_nero/capitolo/nascita/1-le-stelle-di-neutroni/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:nascita",
+  "heading": "Buchi neri, come nascono: La resistenza della materia, Le stelle di neutroni",
+  "body": "Oltre quel limite gli elettroni vengono catturati dai protoni e restano neutroni, che resistono per lo stesso principio e per la repulsione nucleare. Una stella di neutroni concentra 1,4 Soli in una sfera di circa 12 km: un cucchiaino pesa come una montagna.\n\nAnche qui c'è un massimo, attorno a **2,2 masse solari**. Il valore esatto non è noto, perché dipende da come si comporta la materia a densità che in laboratorio non si raggiungono. Sopra non si conosce nulla che possa fermare il crollo.\n\nFigura. Che cosa resta di una stella. Le soglie sono indicative: contano anche la composizione, la rotazione e la presenza di una compagna.",
+  "sources": [
+   {
+    "title": "ESA, i buchi neri di Gaia",
+    "url": "https://www.cosmos.esa.int/web/gaia/dr4-black-holes"
+   },
+   {
+    "title": "Caltech, GW231123",
+    "url": "https://www.caltech.edu/about/news/ligo-detects-most-massive-black-hole-merger-to-date"
+   },
+   {
+    "title": "Max Planck, Omega Centauri",
+    "url": "https://www.mpg.de/22157737/astronomers-find-the-nearest-massive-black-hole"
+   },
+   {
+    "title": "Phys.org, il Ferro di cavallo cosmico",
+    "url": "https://phys.org/news/2025-08-billion-solar-masses-cosmic-horseshoe.html"
+   },
+   {
+    "title": "MIT, la stella con un buco nero",
+    "url": "https://news.mit.edu/2026/astronomers-discover-brand-new-type-astrophysical-object-black-hole-star-0812"
+   }
+  ],
+  "link": "/buchi-neri/nascita",
+  "lab": "/buchi-neri/nascita"
+ },
+ {
+  "key": "buco_nero/capitolo/nascita/2-la-supernova/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:nascita",
+  "heading": "Buchi neri, come nascono: Il collasso, La supernova",
+  "body": "Figura. La nebulosa del Granchio, ciò che resta di una stella vista esplodere nel 1054. Al centro c’è una stella di neutroni, non un buco nero: la stella non era abbastanza pesante.\n\nNel nucleo di una stella massiccia la fusione si ferma al ferro, che non libera più energia. Il centro crolla in meno di un secondo, a una frazione della velocità della luce. Spesso rimbalza e l'esterno esplode. Se il nucleo resta troppo pesante, o se parte del materiale ricade, si forma un buco nero.\n\nA volte non c'è nemmeno l'esplosione: la stella **sparisce**. La coppia VFTS 243, nella Grande Nube di Magellano, ha un'orbita quasi circolare: un'esplosione violenta l'avrebbe deformata.",
+  "sources": [
+   {
+    "title": "ESA, i buchi neri di Gaia",
+    "url": "https://www.cosmos.esa.int/web/gaia/dr4-black-holes"
+   },
+   {
+    "title": "Caltech, GW231123",
+    "url": "https://www.caltech.edu/about/news/ligo-detects-most-massive-black-hole-merger-to-date"
+   },
+   {
+    "title": "Max Planck, Omega Centauri",
+    "url": "https://www.mpg.de/22157737/astronomers-find-the-nearest-massive-black-hole"
+   },
+   {
+    "title": "Phys.org, il Ferro di cavallo cosmico",
+    "url": "https://phys.org/news/2025-08-billion-solar-masses-cosmic-horseshoe.html"
+   },
+   {
+    "title": "MIT, la stella con un buco nero",
+    "url": "https://news.mit.edu/2026/astronomers-discover-brand-new-type-astrophysical-object-black-hole-star-0812"
+   }
+  ],
+  "link": "/buchi-neri/nascita?par=2",
+  "lab": "/buchi-neri/nascita?par=2"
+ },
+ {
+  "key": "buco_nero/capitolo/nascita/2-il-vuoto-tra-le-masse/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:nascita",
+  "heading": "Buchi neri, come nascono: Il collasso, Il vuoto tra le masse",
+  "body": "Nelle stelle più grandi il nucleo diventa così caldo che i fotoni si trasformano in coppie di elettrone e positrone. La pressione cala, la stella si contrae, il combustibile esplode tutto insieme e **non resta nulla**. Per questo una stella singola non dovrebbe lasciare buchi neri tra circa 60 e 130 masse solari.\n\nEppure nel 2023 si è registrata la fusione di due oggetti da circa 100 e 140 Soli, GW231123. Entrambi ruotavano quasi al massimo consentito. Una spiegazione è che fossero a loro volta il risultato di fusioni precedenti.",
+  "sources": [
+   {
+    "title": "ESA, i buchi neri di Gaia",
+    "url": "https://www.cosmos.esa.int/web/gaia/dr4-black-holes"
+   },
+   {
+    "title": "Caltech, GW231123",
+    "url": "https://www.caltech.edu/about/news/ligo-detects-most-massive-black-hole-merger-to-date"
+   },
+   {
+    "title": "Max Planck, Omega Centauri",
+    "url": "https://www.mpg.de/22157737/astronomers-find-the-nearest-massive-black-hole"
+   },
+   {
+    "title": "Phys.org, il Ferro di cavallo cosmico",
+    "url": "https://phys.org/news/2025-08-billion-solar-masses-cosmic-horseshoe.html"
+   },
+   {
+    "title": "MIT, la stella con un buco nero",
+    "url": "https://news.mit.edu/2026/astronomers-discover-brand-new-type-astrophysical-object-black-hole-star-0812"
+   }
+  ],
+  "link": "/buchi-neri/nascita?par=2",
+  "lab": "/buchi-neri/nascita?par=2"
+ },
+ {
+  "key": "buco_nero/capitolo/nascita/3-quanto-pesano/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:nascita",
+  "heading": "Buchi neri, come nascono: Le famiglie, Quanto pesano",
+  "body": "Figura. Le masse coprono dieci ordini di grandezza. I due gruppi agli estremi sono numerosi, quello in mezzo quasi vuoto.\n\n- Stellari; Massa in Soli: da 3 a circa 200; Origine: collasso di stelle, fusioni; Esempi: Cygnus X-1, 21; GW150914, 62\n- Intermedi; Massa in Soli: da centinaia a 100.000; Origine: incerta: ammassi, resti dei primi buchi neri; Esempi: Omega Centauri, almeno 8200\n- Supermassicci; Massa in Soli: da 100.000 a decine di miliardi; Origine: crescita al centro delle galassie, seme ignoto; Esempi: Sagittarius A*, 4,3 milioni; M87*, 6,5 miliardi; Ferro di cavallo cosmico, 36 miliardi\n- Primordiali; Massa in Soli: qualsiasi; Origine: fluttuazioni dopo il big bang; Esempi: mai osservati",
+  "sources": [
+   {
+    "title": "ESA, i buchi neri di Gaia",
+    "url": "https://www.cosmos.esa.int/web/gaia/dr4-black-holes"
+   },
+   {
+    "title": "Caltech, GW231123",
+    "url": "https://www.caltech.edu/about/news/ligo-detects-most-massive-black-hole-merger-to-date"
+   },
+   {
+    "title": "Max Planck, Omega Centauri",
+    "url": "https://www.mpg.de/22157737/astronomers-find-the-nearest-massive-black-hole"
+   },
+   {
+    "title": "Phys.org, il Ferro di cavallo cosmico",
+    "url": "https://phys.org/news/2025-08-billion-solar-masses-cosmic-horseshoe.html"
+   },
+   {
+    "title": "MIT, la stella con un buco nero",
+    "url": "https://news.mit.edu/2026/astronomers-discover-brand-new-type-astrophysical-object-black-hole-star-0812"
+   }
+  ],
+  "link": "/buchi-neri/nascita?par=3",
+  "lab": "/buchi-neri/nascita?par=3"
+ },
+ {
+  "key": "buco_nero/capitolo/nascita/3-i-piu-vicini/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:nascita",
+  "heading": "Buchi neri, come nascono: Le famiglie, I più vicini",
+  "body": "La maggior parte non emette nulla: **dormono**, e si scoprono solo dal moto di una stella compagna, come voleva Michell. Con i dati pubblicati a dicembre 2026 il satellite Gaia ne ha trovati 23 nuovi.\n\n- **Gaia BH21**, il più vicino conosciuto: circa 650 anni luce, 10 masse solari, con una nana bianca come compagna.\n- **Gaia BH15**, il più pesante di origine stellare nella Via Lattea: 37 masse solari, a 9000 anni luce.\n\nNella Galassia se ne stimano decine di milioni. Nessuno è un pericolo: alla distanza a cui si trovano pesano su di noi meno di una stella qualsiasi.",
+  "sources": [
+   {
+    "title": "ESA, i buchi neri di Gaia",
+    "url": "https://www.cosmos.esa.int/web/gaia/dr4-black-holes"
+   },
+   {
+    "title": "Caltech, GW231123",
+    "url": "https://www.caltech.edu/about/news/ligo-detects-most-massive-black-hole-merger-to-date"
+   },
+   {
+    "title": "Max Planck, Omega Centauri",
+    "url": "https://www.mpg.de/22157737/astronomers-find-the-nearest-massive-black-hole"
+   },
+   {
+    "title": "Phys.org, il Ferro di cavallo cosmico",
+    "url": "https://phys.org/news/2025-08-billion-solar-masses-cosmic-horseshoe.html"
+   },
+   {
+    "title": "MIT, la stella con un buco nero",
+    "url": "https://news.mit.edu/2026/astronomers-discover-brand-new-type-astrophysical-object-black-hole-star-0812"
+   }
+  ],
+  "link": "/buchi-neri/nascita?par=3",
+  "lab": "/buchi-neri/nascita?par=3"
+ },
+ {
+  "key": "buco_nero/capitolo/nascita/3-il-problema-dei-giganti/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:nascita",
+  "heading": "Buchi neri, come nascono: Le famiglie, Il problema dei giganti",
+  "body": "Si vedono quasar con un miliardo di masse solari quando l'universo aveva meno di 800 milioni di anni. Un buco nero che cresce al ritmo massimo, spiegato nel capitolo sui [dischi](/buchi-neri/dischi), raddoppia ogni 35 milioni di anni: partendo da una stella il tempo non basta, o basta appena.\n\nIl telescopio James Webb ha aggiunto un indizio. Nell'agosto 2026 un gruppo del MIT ha descritto un punto rosso molto antico come una **stella con un buco nero al centro**: circa 100.000 Soli dentro un guscio di gas denso grande come il sistema solare. Se l'interpretazione regge, sarebbe una fase in cui i giganti crescono in fretta.",
+  "sources": [
+   {
+    "title": "ESA, i buchi neri di Gaia",
+    "url": "https://www.cosmos.esa.int/web/gaia/dr4-black-holes"
+   },
+   {
+    "title": "Caltech, GW231123",
+    "url": "https://www.caltech.edu/about/news/ligo-detects-most-massive-black-hole-merger-to-date"
+   },
+   {
+    "title": "Max Planck, Omega Centauri",
+    "url": "https://www.mpg.de/22157737/astronomers-find-the-nearest-massive-black-hole"
+   },
+   {
+    "title": "Phys.org, il Ferro di cavallo cosmico",
+    "url": "https://phys.org/news/2025-08-billion-solar-masses-cosmic-horseshoe.html"
+   },
+   {
+    "title": "MIT, la stella con un buco nero",
+    "url": "https://news.mit.edu/2026/astronomers-discover-brand-new-type-astrophysical-object-black-hole-star-0812"
+   }
+  ],
+  "link": "/buchi-neri/nascita?par=3",
+  "lab": "/buchi-neri/nascita?par=3"
+ },
+ {
+  "key": "buco_nero/capitolo/nascita/4-esercizi-e-fonti/esercizio-1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:nascita",
+  "heading": "Buchi neri, come nascono, esercizio svolto 1",
+  "body": "Quale raggio dovrebbe avere la Terra, $6\\cdot10^{24}$ kg, per diventare un buco nero?\n\nSoluzione. $R = 2GM/c^2 = 2\\cdot6{,}67\\cdot10^{-11}\\cdot6\\cdot10^{24}/9\\cdot10^{16} \\simeq 8{,}9$ mm: una biglia.",
+  "sources": [
+   {
+    "title": "ESA, i buchi neri di Gaia",
+    "url": "https://www.cosmos.esa.int/web/gaia/dr4-black-holes"
+   },
+   {
+    "title": "Caltech, GW231123",
+    "url": "https://www.caltech.edu/about/news/ligo-detects-most-massive-black-hole-merger-to-date"
+   },
+   {
+    "title": "Max Planck, Omega Centauri",
+    "url": "https://www.mpg.de/22157737/astronomers-find-the-nearest-massive-black-hole"
+   },
+   {
+    "title": "Phys.org, il Ferro di cavallo cosmico",
+    "url": "https://phys.org/news/2025-08-billion-solar-masses-cosmic-horseshoe.html"
+   },
+   {
+    "title": "MIT, la stella con un buco nero",
+    "url": "https://news.mit.edu/2026/astronomers-discover-brand-new-type-astrophysical-object-black-hole-star-0812"
+   }
+  ],
+  "link": "/buchi-neri/nascita?par=4",
+  "lab": "/buchi-neri/nascita?par=4"
+ },
+ {
+  "key": "buco_nero/capitolo/nascita/4-esercizi-e-fonti/esercizio-2",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:nascita",
+  "heading": "Buchi neri, come nascono, esercizio svolto 2",
+  "body": "Un buco nero di 100 Soli cresce raddoppiando ogni 35 milioni di anni. Quanto impiega a raggiungere un miliardo di Soli?\n\nSoluzione. Il rapporto è $10^7 = 2^{23{,}3}$. Servono $23{,}3\\cdot35 \\simeq 810$ milioni di anni, senza interruzioni. È più dell'età che aveva l'universo quando si vedono alcuni quasar.",
+  "sources": [
+   {
+    "title": "ESA, i buchi neri di Gaia",
+    "url": "https://www.cosmos.esa.int/web/gaia/dr4-black-holes"
+   },
+   {
+    "title": "Caltech, GW231123",
+    "url": "https://www.caltech.edu/about/news/ligo-detects-most-massive-black-hole-merger-to-date"
+   },
+   {
+    "title": "Max Planck, Omega Centauri",
+    "url": "https://www.mpg.de/22157737/astronomers-find-the-nearest-massive-black-hole"
+   },
+   {
+    "title": "Phys.org, il Ferro di cavallo cosmico",
+    "url": "https://phys.org/news/2025-08-billion-solar-masses-cosmic-horseshoe.html"
+   },
+   {
+    "title": "MIT, la stella con un buco nero",
+    "url": "https://news.mit.edu/2026/astronomers-discover-brand-new-type-astrophysical-object-black-hole-star-0812"
+   }
+  ],
+  "link": "/buchi-neri/nascita?par=4",
+  "lab": "/buchi-neri/nascita?par=4"
+ },
+ {
+  "key": "buco_nero/capitolo/nascita/4-esercizi-e-fonti/esercizio-3",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:nascita",
+  "heading": "Buchi neri, come nascono, esercizio svolto 3",
+  "body": "Ricava l'ordine di grandezza del limite di Chandrasekhar uguagliando i due termini relativistici e calcolalo.\n\nSoluzione. $\\hbar cN^{4/3} = GN^2m_p^2$ dà $N^{2/3} = \\hbar c/Gm_p^2 \\simeq 1{,}7\\cdot10^{38}$, quindi $N \\simeq 2{,}2\\cdot10^{57}$ e $M = Nm_p \\simeq 3{,}7\\cdot10^{30}$ kg, circa 1,9 Soli. Il calcolo completo, con la struttura della stella e due nucleoni per elettrone, dà 1,4.",
+  "sources": [
+   {
+    "title": "ESA, i buchi neri di Gaia",
+    "url": "https://www.cosmos.esa.int/web/gaia/dr4-black-holes"
+   },
+   {
+    "title": "Caltech, GW231123",
+    "url": "https://www.caltech.edu/about/news/ligo-detects-most-massive-black-hole-merger-to-date"
+   },
+   {
+    "title": "Max Planck, Omega Centauri",
+    "url": "https://www.mpg.de/22157737/astronomers-find-the-nearest-massive-black-hole"
+   },
+   {
+    "title": "Phys.org, il Ferro di cavallo cosmico",
+    "url": "https://phys.org/news/2025-08-billion-solar-masses-cosmic-horseshoe.html"
+   },
+   {
+    "title": "MIT, la stella con un buco nero",
+    "url": "https://news.mit.edu/2026/astronomers-discover-brand-new-type-astrophysical-object-black-hole-star-0812"
+   }
+  ],
+  "link": "/buchi-neri/nascita?par=4",
+  "lab": "/buchi-neri/nascita?par=4"
+ },
+ {
+  "key": "buco_nero/capitolo/orizzonte/1-la-metrica/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:orizzonte",
+  "heading": "Buchi neri, l’orizzonte e la caduta: Lo spazio-tempo di Schwarzschild, La metrica",
+  "body": "Fuori da una massa sferica che non ruota, la distanza tra due eventi vicini è\n\n$$ds^2 = -\\left(1-\\frac{r_s}{r}\\right)c^2dt^2+\\frac{dr^2}{1-r_s/r}+r^2d\\Omega^2, \\qquad r_s = \\frac{2GM}{c^2}$$\n\n- $t$ è il tempo di un orologio **lontanissimo**.\n- $r$ non è la distanza dal centro: è definita in modo che una sfera abbia area $4\\pi r^2$.\n- $r_s$ vale 2,95 km per ogni massa solare.\n\nUn orologio fermo a distanza $r$ segna $d\\tau = \\sqrt{1-r_s/r}\\,dt$. Vicino a $r_s$ rallenta senza limite, per chi guarda da fuori.",
+  "sources": [
+   {
+    "title": "Oppenheimer e Snyder, 1939",
+    "url": "https://doi.org/10.1103/PhysRev.56.455"
+   },
+   {
+    "title": "Nobel 2020",
+    "url": "https://www.nobelprize.org/prizes/physics/2020/popular-information/"
+   },
+   {
+    "title": "NASA, i tipi di buco nero",
+    "url": "https://science.nasa.gov/universe/black-holes/types/"
+   }
+  ],
+  "link": "/buchi-neri/orizzonte",
+  "lab": "/buchi-neri/orizzonte"
+ },
+ {
+  "key": "buco_nero/capitolo/orizzonte/1-due-infiniti-diversi/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:orizzonte",
+  "heading": "Buchi neri, l’orizzonte e la caduta: Lo spazio-tempo di Schwarzschild, Due infiniti diversi",
+  "body": "La formula ha un problema a $r = r_s$ e uno a $r = 0$. Per distinguerli si guarda una grandezza che non dipende dalle coordinate, la curvatura:\n\n$$R_{\\alpha\\beta\\gamma\\delta}R^{\\alpha\\beta\\gamma\\delta} = \\frac{48\\,G^2M^2}{c^4r^6}$$\n\nAll'orizzonte è **finita**, e per un buco nero grande è piccolissima. L'infinito viene dalle coordinate, come la longitudine che perde senso ai poli della Terra. A $r = 0$ diverge davvero: è la **singolarità**, dove la teoria smette di dare risposte.",
+  "sources": [
+   {
+    "title": "Oppenheimer e Snyder, 1939",
+    "url": "https://doi.org/10.1103/PhysRev.56.455"
+   },
+   {
+    "title": "Nobel 2020",
+    "url": "https://www.nobelprize.org/prizes/physics/2020/popular-information/"
+   },
+   {
+    "title": "NASA, i tipi di buco nero",
+    "url": "https://science.nasa.gov/universe/black-holes/types/"
+   }
+  ],
+  "link": "/buchi-neri/orizzonte",
+  "lab": "/buchi-neri/orizzonte"
+ },
+ {
+  "key": "buco_nero/capitolo/orizzonte/1-i-coni-di-luce/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:orizzonte",
+  "heading": "Buchi neri, l’orizzonte e la caduta: Lo spazio-tempo di Schwarzschild, I coni di luce",
+  "body": "Figura. Ogni cono racchiude tutte le direzioni possibili da quel punto, luce compresa. Più si va verso il centro, più si inclina. All’orizzonte il bordo esterno è verticale: anche la luce che punta fuori resta ferma.\n\nDentro l'orizzonte il segno di $dt^2$ e $dr^2$ si scambia. La coordinata $r$ diventa un tempo, e diminuire è l'unica cosa che può fare. Il centro **non è un luogo da evitare, è un momento del futuro**: accelerare per scappare serve solo ad arrivarci prima.",
+  "sources": [
+   {
+    "title": "Oppenheimer e Snyder, 1939",
+    "url": "https://doi.org/10.1103/PhysRev.56.455"
+   },
+   {
+    "title": "Nobel 2020",
+    "url": "https://www.nobelprize.org/prizes/physics/2020/popular-information/"
+   },
+   {
+    "title": "NASA, i tipi di buco nero",
+    "url": "https://science.nasa.gov/universe/black-holes/types/"
+   }
+  ],
+  "link": "/buchi-neri/orizzonte",
+  "lab": "/buchi-neri/orizzonte"
+ },
+ {
+  "key": "buco_nero/capitolo/orizzonte/2-due-racconti-dello-stesso-evento/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:orizzonte",
+  "heading": "Buchi neri, l’orizzonte e la caduta: Cadere, Due racconti dello stesso evento",
+  "body": "Chi si lascia cadere da fermo, da molto lontano, ha velocità $v = c\\sqrt{r_s/r}$, la stessa formula di Newton. Sul suo orologio il tempo che resta da $r$ al centro è finito:\n\n$$\\tau = \\frac{2}{3}\\,\\frac{r_s}{c}\\left(\\frac{r}{r_s}\\right)^{3/2}$$\n\nDall'orizzonte in poi restano 66 microsecondi per 10 Soli, 28 secondi per Sagittarius A*, 12 ore per M87*.\n\nDa lontano si vede altro. I segnali arrivano sempre più distanziati e più rossi, con frequenza ridotta di\n\n$$\\frac{\\nu_{ric}}{\\nu_{em}} = 1-\\sqrt{\\frac{r_s}{r}}$$\n\nL'immagine rallenta, sbiadisce e scompare senza mai mostrare l'attraversamento. Non è un'illusione né una contraddizione: chi cade passa, ma la notizia non può raggiungerci.\n\nQui si parla di chi cade dritto. Per le orbite e i raggi in 3D c'è il laboratorio della [Relatività](/relativita/orbite).",
+  "sources": [
+   {
+    "title": "Oppenheimer e Snyder, 1939",
+    "url": "https://doi.org/10.1103/PhysRev.56.455"
+   },
+   {
+    "title": "Nobel 2020",
+    "url": "https://www.nobelprize.org/prizes/physics/2020/popular-information/"
+   },
+   {
+    "title": "NASA, i tipi di buco nero",
+    "url": "https://science.nasa.gov/universe/black-holes/types/"
+   }
+  ],
+  "link": "/buchi-neri/orizzonte?par=2",
+  "lab": "/buchi-neri/orizzonte?par=2"
+ },
+ {
+  "key": "buco_nero/capitolo/orizzonte/2-lo-stiramento/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:orizzonte",
+  "heading": "Buchi neri, l’orizzonte e la caduta: Cadere, Lo stiramento",
+  "body": "Il pericolo non è la gravità, che in caduta libera non si sente, ma la sua **differenza** tra testa e piedi. Per un'altezza $h$:\n\n$$\\Delta a \\simeq \\frac{2GMh}{r^3} \\quad\\Rightarrow\\quad \\text{all'orizzonte} \\;\\propto\\; \\frac{1}{M^2}$$\n\nPiù il buco nero è grande, più l'ingresso è dolce. A 10 Soli lo stiramento all'orizzonte è 20 milioni di volte il peso. Per Sagittarius A* è un decimillesimo: si entra senza accorgersene, e il corpo resiste fin quasi alla fine.",
+  "sources": [
+   {
+    "title": "Oppenheimer e Snyder, 1939",
+    "url": "https://doi.org/10.1103/PhysRev.56.455"
+   },
+   {
+    "title": "Nobel 2020",
+    "url": "https://www.nobelprize.org/prizes/physics/2020/popular-information/"
+   },
+   {
+    "title": "NASA, i tipi di buco nero",
+    "url": "https://science.nasa.gov/universe/black-holes/types/"
+   }
+  ],
+  "link": "/buchi-neri/orizzonte?par=2",
+  "lab": "/buchi-neri/orizzonte?par=2"
+ },
+ {
+  "key": "buco_nero/capitolo/orizzonte/3-la-sorpresa-della-densita/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:orizzonte",
+  "heading": "Buchi neri, l’orizzonte e la caduta: Quanto è denso, La sorpresa della densità",
+  "body": "Il raggio cresce come la massa, il volume come il suo cubo. Se si divide la massa per il volume di una sfera grande quanto l'orizzonte, la densità **diminuisce** come $1/M^2$.\n\n- 10 Soli: $1{,}8\\cdot10^{17}$ kg/m³, come un nucleo atomico.\n- Sagittarius A*: $10^6$ kg/m³, mille volte l'acqua.\n- M87*: 0,44 kg/m³, **meno dell'aria**.\n\nPer fare un buco nero non serve materia compressa oltre ogni limite: ne basta tantissima. Questa densità è solo un confronto. L'interno non è una palla uniforme, e il suo volume non è nemmeno definito in modo unico.",
+  "sources": [
+   {
+    "title": "Oppenheimer e Snyder, 1939",
+    "url": "https://doi.org/10.1103/PhysRev.56.455"
+   },
+   {
+    "title": "Nobel 2020",
+    "url": "https://www.nobelprize.org/prizes/physics/2020/popular-information/"
+   },
+   {
+    "title": "NASA, i tipi di buco nero",
+    "url": "https://science.nasa.gov/universe/black-holes/types/"
+   }
+  ],
+  "link": "/buchi-neri/orizzonte?par=3",
+  "lab": "/buchi-neri/orizzonte?par=3"
+ },
+ {
+  "key": "buco_nero/capitolo/orizzonte/4-esercizi-e-fonti/esercizio-1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:orizzonte",
+  "heading": "Buchi neri, l’orizzonte e la caduta, esercizio svolto 1",
+  "body": "Quanto rallenta un orologio fermo a $r = 2r_s$?\n\nSoluzione. $\\sqrt{1-1/2} = 0{,}71$: per ogni ora lontana segna circa 42 minuti.",
+  "sources": [
+   {
+    "title": "Oppenheimer e Snyder, 1939",
+    "url": "https://doi.org/10.1103/PhysRev.56.455"
+   },
+   {
+    "title": "Nobel 2020",
+    "url": "https://www.nobelprize.org/prizes/physics/2020/popular-information/"
+   },
+   {
+    "title": "NASA, i tipi di buco nero",
+    "url": "https://science.nasa.gov/universe/black-holes/types/"
+   }
+  ],
+  "link": "/buchi-neri/orizzonte?par=4",
+  "lab": "/buchi-neri/orizzonte?par=4"
+ },
+ {
+  "key": "buco_nero/capitolo/orizzonte/4-esercizi-e-fonti/esercizio-2",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:orizzonte",
+  "heading": "Buchi neri, l’orizzonte e la caduta, esercizio svolto 2",
+  "body": "Da quale massa in su lo stiramento all'orizzonte, su 2 metri, è inferiore al peso normale?\n\nSoluzione. Con $r = 2GM/c^2$ si ha $\\Delta a = hc^6/4G^2M^2$. Ponendolo uguale a $g$: $M = \\dfrac{c^3}{2G}\\sqrt{h/g} \\simeq 9\\cdot10^{34}$ kg, circa 46.000 Soli.",
+  "sources": [
+   {
+    "title": "Oppenheimer e Snyder, 1939",
+    "url": "https://doi.org/10.1103/PhysRev.56.455"
+   },
+   {
+    "title": "Nobel 2020",
+    "url": "https://www.nobelprize.org/prizes/physics/2020/popular-information/"
+   },
+   {
+    "title": "NASA, i tipi di buco nero",
+    "url": "https://science.nasa.gov/universe/black-holes/types/"
+   }
+  ],
+  "link": "/buchi-neri/orizzonte?par=4",
+  "lab": "/buchi-neri/orizzonte?par=4"
+ },
+ {
+  "key": "buco_nero/capitolo/orizzonte/4-esercizi-e-fonti/esercizio-3",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:orizzonte",
+  "heading": "Buchi neri, l’orizzonte e la caduta, esercizio svolto 3",
+  "body": "Mostra che la luce radiale in uscita ha $dr/dt = 0$ all'orizzonte e che, passando a $T = t+\\frac{r_s}{c}\\ln|r/r_s-1|$, resta ferma anche in coordinate regolari.\n\nSoluzione. Per la luce $ds^2 = 0$: $dr/dt = \\pm c(1-r_s/r)$, che si annulla a $r_s$. Derivando $T$ si ha $c\\,dT = c\\,dt+\\dfrac{r_s/r}{1-r_s/r}dr$. Per il raggio uscente $c\\,dt = dr/(1-r_s/r)$, quindi $\\dfrac{dr}{c\\,dT} = \\dfrac{1-r_s/r}{1+r_s/r}$: ancora zero a $r_s$, negativo dentro. Per quello entrante si ottiene $-1$ ovunque. Sono le pendenze disegnate nella figura.",
+  "sources": [
+   {
+    "title": "Oppenheimer e Snyder, 1939",
+    "url": "https://doi.org/10.1103/PhysRev.56.455"
+   },
+   {
+    "title": "Nobel 2020",
+    "url": "https://www.nobelprize.org/prizes/physics/2020/popular-information/"
+   },
+   {
+    "title": "NASA, i tipi di buco nero",
+    "url": "https://science.nasa.gov/universe/black-holes/types/"
+   }
+  ],
+  "link": "/buchi-neri/orizzonte?par=4",
+  "lab": "/buchi-neri/orizzonte?par=4"
+ },
+ {
+  "key": "buco_nero/capitolo/rotazione/1-due-numeri-bastano/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:rotazione",
+  "heading": "Buchi neri, la rotazione: La soluzione di Kerr, Due numeri bastano",
+  "body": "Un buco nero isolato è descritto da **massa e momento angolare**, più una carica elettrica che in natura è trascurabile. Tutto il resto di ciò che lo ha formato, composizione, forma, colore, non lascia traccia all'esterno. Wheeler lo riassumeva dicendo che i buchi neri non hanno capelli.\n\nLa rotazione si misura con un numero puro tra 0 e 1:\n\n$$a = \\frac{cJ}{GM^2}, \\qquad r_+ = \\frac{GM}{c^2}\\left(1+\\sqrt{1-a^2}\\right)$$\n\nCon $a = 1$ l'orizzonte è grande la metà. Oltre sparirebbe, lasciando una **singolarità nuda**. Si pensa che la natura non lo permetta, ma non è dimostrato. Nella pratica la luce del disco, che frena la rotazione, ferma la crescita attorno a 0,998.",
+  "sources": [
+   {
+    "title": "Scholarpedia, entropia e rotazione",
+    "url": "https://www.scholarpedia.org/article/Bekenstein-Hawking_entropy"
+   },
+   {
+    "title": "la precessione del getto di M87",
+    "url": "https://arxiv.org/abs/2310.09015"
+   },
+   {
+    "title": "Shakura e Sunyaev, 1973",
+    "url": "https://scixplorer.org/abs/1973A%26A....24..337S/abstract"
+   }
+  ],
+  "link": "/buchi-neri/rotazione",
+  "lab": "/buchi-neri/rotazione"
+ },
+ {
+  "key": "buco_nero/capitolo/rotazione/1-lo-spazio-trascinato/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:rotazione",
+  "heading": "Buchi neri, la rotazione: La soluzione di Kerr, Lo spazio trascinato",
+  "body": "Attorno a una massa che ruota lo spazio stesso gira. L'effetto esiste anche per la Terra, dove è minuscolo: il satellite Gravity Probe B lo ha misurato nel 2011.\n\nVicino a un buco nero diventa totale. Dentro l'**ergosfera**, il cui bordo è\n\n$$r_E(\\theta) = \\frac{GM}{c^2}\\left(1+\\sqrt{1-a^2\\cos^2\\theta}\\right)$$\n\nnessuno può stare fermo, con qualunque motore. Però si può ancora uscire: l'ergosfera sta fuori dall'orizzonte.",
+  "sources": [
+   {
+    "title": "Scholarpedia, entropia e rotazione",
+    "url": "https://www.scholarpedia.org/article/Bekenstein-Hawking_entropy"
+   },
+   {
+    "title": "la precessione del getto di M87",
+    "url": "https://arxiv.org/abs/2310.09015"
+   },
+   {
+    "title": "Shakura e Sunyaev, 1973",
+    "url": "https://scixplorer.org/abs/1973A%26A....24..337S/abstract"
+   }
+  ],
+  "link": "/buchi-neri/rotazione",
+  "lab": "/buchi-neri/rotazione"
+ },
+ {
+  "key": "buco_nero/capitolo/rotazione/2-l-ultima-orbita-stabile/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:rotazione",
+  "heading": "Buchi neri, la rotazione: Un motore, L’ultima orbita stabile",
+  "body": "Con Newton esistono orbite circolari a qualunque distanza. Qui no: sotto l'**ultima orbita stabile** la materia cade a spirale. Senza rotazione è a $6\\,GM/c^2$; con $a = 1$, nel verso della rotazione, scende fino a $1\\,GM/c^2$.\n\nPrima di arrivarci, il gas deve cedere energia. La quota liberata è\n\n$$\\eta = 1-\\sqrt{1-\\frac{2GM}{3c^2\\,r_{ISCO}}}$$\n\n- senza rotazione: **5,7%** della massa;\n- $a = 0{,}9$: 15,6%;\n- al massimo teorico: **42%**.\n\nLa fusione dell'idrogeno libera lo 0,7%. Far cadere materia è il modo più efficiente di produrre energia dopo l'annichilazione.",
+  "sources": [
+   {
+    "title": "Scholarpedia, entropia e rotazione",
+    "url": "https://www.scholarpedia.org/article/Bekenstein-Hawking_entropy"
+   },
+   {
+    "title": "la precessione del getto di M87",
+    "url": "https://arxiv.org/abs/2310.09015"
+   },
+   {
+    "title": "Shakura e Sunyaev, 1973",
+    "url": "https://scixplorer.org/abs/1973A%26A....24..337S/abstract"
+   }
+  ],
+  "link": "/buchi-neri/rotazione?par=2",
+  "lab": "/buchi-neri/rotazione?par=2"
+ },
+ {
+  "key": "buco_nero/capitolo/rotazione/2-rubare-energia/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:rotazione",
+  "heading": "Buchi neri, la rotazione: Un motore, Rubare energia",
+  "body": "Nell'ergosfera una particella può avere, vista da lontano, **energia negativa**. Penrose nel 1969 immagina un oggetto che entra e si spezza: una parte con energia negativa cade, l'altra esce con più energia di quella iniziale. Il conto lo paga la rotazione.\n\nSe ne può estrarre al massimo il 29% della massa. Resta sempre una **massa irriducibile**:\n\n$$M_{irr}^2 = \\frac{M^2}{2}\\left(1+\\sqrt{1-a^2}\\right)$$\n\nDato che è proporzionale all'area dell'orizzonte, dire che non può diminuire equivale al teorema di Hawking sull'[area](/buchi-neri/fusioni). In natura il lavoro lo fanno probabilmente i campi magnetici, con il meccanismo proposto da Blandford e Znajek nel 1977: è la spiegazione più accettata dei [getti](/buchi-neri/dischi).",
+  "sources": [
+   {
+    "title": "Scholarpedia, entropia e rotazione",
+    "url": "https://www.scholarpedia.org/article/Bekenstein-Hawking_entropy"
+   },
+   {
+    "title": "la precessione del getto di M87",
+    "url": "https://arxiv.org/abs/2310.09015"
+   },
+   {
+    "title": "Shakura e Sunyaev, 1973",
+    "url": "https://scixplorer.org/abs/1973A%26A....24..337S/abstract"
+   }
+  ],
+  "link": "/buchi-neri/rotazione?par=2",
+  "lab": "/buchi-neri/rotazione?par=2"
+ },
+ {
+  "key": "buco_nero/capitolo/rotazione/3-tre-metodi/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:rotazione",
+  "heading": "Buchi neri, la rotazione: Come si misura, Tre metodi",
+  "body": "**Raggi X.** Più l’ultima orbita è vicina, più la riga del ferro emessa dal disco è allargata verso il rosso, e più il bordo interno è caldo.\n\n**Onde gravitazionali.** La rotazione di ciascun buco nero cambia l’ultima parte del segnale. Quella del buco nero finale si legge dalla sua vibrazione.\n\n**Oscillazione del getto.** In 22 anni di osservazioni radio il getto di M87 cambia direzione con un periodo di circa 11 anni. Lo si spiega con un disco inclinato, trascinato da un buco nero che ruota.",
+  "sources": [
+   {
+    "title": "Scholarpedia, entropia e rotazione",
+    "url": "https://www.scholarpedia.org/article/Bekenstein-Hawking_entropy"
+   },
+   {
+    "title": "la precessione del getto di M87",
+    "url": "https://arxiv.org/abs/2310.09015"
+   },
+   {
+    "title": "Shakura e Sunyaev, 1973",
+    "url": "https://scixplorer.org/abs/1973A%26A....24..337S/abstract"
+   }
+  ],
+  "link": "/buchi-neri/rotazione?par=3",
+  "lab": "/buchi-neri/rotazione?par=3"
+ },
+ {
+  "key": "buco_nero/capitolo/rotazione/4-esercizi-e-fonti/esercizio-1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:rotazione",
+  "heading": "Buchi neri, la rotazione, esercizio svolto 1",
+  "body": "Quanta energia libera un chilogrammo di gas che scende fino all'ultima orbita stabile di un buco nero fermo?\n\nSoluzione. $0{,}057\\cdot9\\cdot10^{16} \\simeq 5\\cdot10^{15}$ J, poco più di una bomba da un megatone.",
+  "sources": [
+   {
+    "title": "Scholarpedia, entropia e rotazione",
+    "url": "https://www.scholarpedia.org/article/Bekenstein-Hawking_entropy"
+   },
+   {
+    "title": "la precessione del getto di M87",
+    "url": "https://arxiv.org/abs/2310.09015"
+   },
+   {
+    "title": "Shakura e Sunyaev, 1973",
+    "url": "https://scixplorer.org/abs/1973A%26A....24..337S/abstract"
+   }
+  ],
+  "link": "/buchi-neri/rotazione?par=4",
+  "lab": "/buchi-neri/rotazione?par=4"
+ },
+ {
+  "key": "buco_nero/capitolo/rotazione/4-esercizi-e-fonti/esercizio-2",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:rotazione",
+  "heading": "Buchi neri, la rotazione, esercizio svolto 2",
+  "body": "Calcola il periodo sull'ultima orbita stabile di Sagittarius A*, senza rotazione.\n\nSoluzione. Per un orologio lontano $T = 2\\pi\\sqrt{r^3/GM}$ vale anche qui. Con $r = 6GM/c^2$: $T = 2\\pi\\,6^{3/2}\\,GM/c^3 \\simeq 33$ minuti. Bagliori con periodi di questo ordine si osservano davvero.",
+  "sources": [
+   {
+    "title": "Scholarpedia, entropia e rotazione",
+    "url": "https://www.scholarpedia.org/article/Bekenstein-Hawking_entropy"
+   },
+   {
+    "title": "la precessione del getto di M87",
+    "url": "https://arxiv.org/abs/2310.09015"
+   },
+   {
+    "title": "Shakura e Sunyaev, 1973",
+    "url": "https://scixplorer.org/abs/1973A%26A....24..337S/abstract"
+   }
+  ],
+  "link": "/buchi-neri/rotazione?par=4",
+  "lab": "/buchi-neri/rotazione?par=4"
+ },
+ {
+  "key": "buco_nero/capitolo/rotazione/4-esercizi-e-fonti/esercizio-3",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:rotazione",
+  "heading": "Buchi neri, la rotazione, esercizio svolto 3",
+  "body": "Dimostra che l'energia di rotazione massima è $1-1/\\sqrt2$ della massa.\n\nSoluzione. Con $a = 1$, $M_{irr}^2 = M^2/2$. L'energia estraibile è $M-M_{irr} = M(1-1/\\sqrt2) = 0{,}293\\,M$.",
+  "sources": [
+   {
+    "title": "Scholarpedia, entropia e rotazione",
+    "url": "https://www.scholarpedia.org/article/Bekenstein-Hawking_entropy"
+   },
+   {
+    "title": "la precessione del getto di M87",
+    "url": "https://arxiv.org/abs/2310.09015"
+   },
+   {
+    "title": "Shakura e Sunyaev, 1973",
+    "url": "https://scixplorer.org/abs/1973A%26A....24..337S/abstract"
+   }
+  ],
+  "link": "/buchi-neri/rotazione?par=4",
+  "lab": "/buchi-neri/rotazione?par=4"
+ },
+ {
+  "key": "buco_nero/capitolo/immagine/1-la-deviazione/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:immagine",
+  "heading": "Buchi neri, che aspetto hanno: Come si piega la luce, La deviazione",
+  "body": "Un raggio che passa a distanza $b$ da una massa viene deviato di\n\n$$\\alpha \\simeq \\frac{4GM}{c^2b}$$\n\nil doppio di quanto prevede Newton. Per il Sole è 1,75 secondi d'arco, e la [misura del 1919](/relativita/verifiche) rese famoso Einstein. La traiettoria esatta segue un'equazione semplice, con $u = GM/c^2r$:\n\n$$\\frac{d^2u}{d\\varphi^2}+u = 3u^2$$\n\nSenza il termine a destra la soluzione è una retta. Con quello, a $r = 3GM/c^2$ la luce può girare **in cerchio**. L'orbita è instabile: il minimo disturbo la fa cadere o fuggire.",
+  "sources": [
+   {
+    "title": "EHT, M87* nel 2019",
+    "url": "https://eventhorizontelescope.org/press-release-april-10-2019-astronomers-capture-first-image-black-hole"
+   },
+   {
+    "title": "ESO, Sagittarius A* nel 2022",
+    "url": "https://www.eso.org/public/news/eso2208-eht-mw/"
+   }
+  ],
+  "link": "/buchi-neri/immagine",
+  "lab": "/buchi-neri/immagine"
+ },
+ {
+  "key": "buco_nero/capitolo/immagine/1-l-ombra/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:immagine",
+  "heading": "Buchi neri, che aspetto hanno: Come si piega la luce, L’ombra",
+  "body": "Figura. Raggi paralleli calcolati con l’equazione esatta. Quelli diretti entro 5,2 volte GM/c² dal centro cadono, anche se l’orizzonte è molto più piccolo.\n\nLa soglia è $b_c = 3\\sqrt3\\,GM/c^2 \\simeq 5{,}2\\,GM/c^2$. Per questo l'**ombra** è larga 2,6 volte l'orizzonte. Appena fuori si accumula la luce che ha fatto mezzo giro, un giro, due giri: è l'**anello di fotoni**, una serie di cerchi sempre più sottili.",
+  "sources": [
+   {
+    "title": "EHT, M87* nel 2019",
+    "url": "https://eventhorizontelescope.org/press-release-april-10-2019-astronomers-capture-first-image-black-hole"
+   },
+   {
+    "title": "ESO, Sagittarius A* nel 2022",
+    "url": "https://www.eso.org/public/news/eso2208-eht-mw/"
+   }
+  ],
+  "link": "/buchi-neri/immagine",
+  "lab": "/buchi-neri/immagine"
+ },
+ {
+  "key": "buco_nero/capitolo/immagine/2-l-immagine-calcolata/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:immagine",
+  "heading": "Buchi neri, che aspetto hanno: Il disco, L’immagine calcolata",
+  "body": "Un buco nero circondato da un disco sottile di gas mostra tre effetti insieme.\n\n1. **Il retro si vede sopra e sotto.** La luce del disco dietro il buco nero lo scavalca e arriva a noi.\n2. **Un lato è più luminoso.** Il gas gira a metà della velocità della luce; dalla parte che ci viene incontro la luce è più intensa e più blu.\n3. **Un anello sottile** segna il bordo dell'ombra.\n\nIl primo a disegnarlo fu Jean-Pierre Luminet, nel 1979, trasferendo a mano su carta i risultati di un calcolatore a schede perforate.\n\nLa frequenza che riceviamo da un gas in orbita a distanza $r$ (in unità $GM/c^2$) cambia di un fattore $g$, e l'intensità di $g^4$:\n\n$$g = \\frac{\\sqrt{1-3/r}}{1-b_z\\,r^{-3/2}}$$\n\ndove $b_z$ è il momento angolare del raggio rispetto all'asse. Il numeratore unisce due rallentamenti, quello della gravità e quello del moto.\n\n**Che cosa provare.** Togli la piegatura della luce: resta un anello di Saturno con una palla nera. Poi rimettila e abbassa l'angolo a 17°, quello di M87*. L'arco sparisce e compare un anello, come nella foto.",
+  "sources": [
+   {
+    "title": "EHT, M87* nel 2019",
+    "url": "https://eventhorizontelescope.org/press-release-april-10-2019-astronomers-capture-first-image-black-hole"
+   },
+   {
+    "title": "ESO, Sagittarius A* nel 2022",
+    "url": "https://www.eso.org/public/news/eso2208-eht-mw/"
+   }
+  ],
+  "link": "/buchi-neri/immagine?par=2",
+  "lab": "/buchi-neri/immagine?par=2"
+ },
+ {
+  "key": "buco_nero/capitolo/immagine/3-un-telescopio-grande-come-la-terra/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:immagine",
+  "heading": "Buchi neri, che aspetto hanno: Le fotografie vere, Un telescopio grande come la Terra",
+  "body": "L'ombra di M87* è larga 40 microsecondi d'arco: come un'arancia sulla Luna. Il dettaglio che uno strumento distingue è circa $\\lambda/D$. A 1,3 mm di lunghezza d'onda serve un diametro pari a quello della Terra:\n\n$$\\frac{1{,}3\\cdot10^{-3}}{1{,}27\\cdot10^7} = 1{,}0\\cdot10^{-10}\\ \\text{rad} \\simeq 21\\ \\mu\\text{as}$$\n\nL'Event Horizon Telescope collega antenne in più continenti, ognuna con un orologio atomico. Registra le onde, poi le fa interferire al calcolatore. Mancando gran parte dello specchio, l'immagine va **ricostruita**: gruppi indipendenti con metodi diversi hanno ottenuto lo stesso anello.",
+  "sources": [
+   {
+    "title": "EHT, M87* nel 2019",
+    "url": "https://eventhorizontelescope.org/press-release-april-10-2019-astronomers-capture-first-image-black-hole"
+   },
+   {
+    "title": "ESO, Sagittarius A* nel 2022",
+    "url": "https://www.eso.org/public/news/eso2208-eht-mw/"
+   }
+  ],
+  "link": "/buchi-neri/immagine?par=3",
+  "lab": "/buchi-neri/immagine?par=3"
+ },
+ {
+  "key": "buco_nero/capitolo/immagine/3-due-buchi-neri-a-confronto/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:immagine",
+  "heading": "Buchi neri, che aspetto hanno: Le fotografie vere, Due buchi neri a confronto",
+  "body": "Figura. M87*: 6,5 miliardi di Soli a 55 milioni di anni luce. Il lato in basso è più luminoso perché il gas ci viene incontro.\n\nFigura. Sagittarius A*, al centro della Via Lattea: 1500 volte più piccolo ma 2000 volte più vicino, quindi quasi della stessa dimensione apparente.\n\nFotografare il nostro è stato più difficile. Il gas gli gira attorno in minuti, invece che in giorni, e il soggetto cambiava durante la posa. L'immagine del 2022 è una media.\n\nIn entrambi i casi il diametro dell'anello coincide con quello previsto dalla relatività generale, nonostante masse diverse di oltre mille volte. I colori sono scelti per comodità: sono onde radio.",
+  "sources": [
+   {
+    "title": "EHT, M87* nel 2019",
+    "url": "https://eventhorizontelescope.org/press-release-april-10-2019-astronomers-capture-first-image-black-hole"
+   },
+   {
+    "title": "ESO, Sagittarius A* nel 2022",
+    "url": "https://www.eso.org/public/news/eso2208-eht-mw/"
+   }
+  ],
+  "link": "/buchi-neri/immagine?par=3",
+  "lab": "/buchi-neri/immagine?par=3"
+ },
+ {
+  "key": "buco_nero/capitolo/immagine/4-esercizi-e-fonti/esercizio-1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:immagine",
+  "heading": "Buchi neri, che aspetto hanno, esercizio svolto 1",
+  "body": "Perché l'ombra è più grande dell'orizzonte?\n\nSoluzione. Perché cade anche la luce che passa fuori dall'orizzonte ma troppo vicina. Il raggio dell'ombra è $3\\sqrt3\\,GM/c^2$, quello dell'orizzonte $2\\,GM/c^2$: il rapporto è 2,6.",
+  "sources": [
+   {
+    "title": "EHT, M87* nel 2019",
+    "url": "https://eventhorizontelescope.org/press-release-april-10-2019-astronomers-capture-first-image-black-hole"
+   },
+   {
+    "title": "ESO, Sagittarius A* nel 2022",
+    "url": "https://www.eso.org/public/news/eso2208-eht-mw/"
+   }
+  ],
+  "link": "/buchi-neri/immagine?par=4",
+  "lab": "/buchi-neri/immagine?par=4"
+ },
+ {
+  "key": "buco_nero/capitolo/immagine/4-esercizi-e-fonti/esercizio-2",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:immagine",
+  "heading": "Buchi neri, che aspetto hanno, esercizio svolto 2",
+  "body": "Calcola il diametro apparente dell'ombra di Sagittarius A*: 4,3 milioni di Soli a 26.700 anni luce.\n\nSoluzione. $2b_c = 2\\cdot5{,}196\\cdot GM/c^2$, con $GM/c^2 = 6{,}35\\cdot10^9$ m, dà $6{,}6\\cdot10^{10}$ m. Diviso per $2{,}53\\cdot10^{20}$ m: $2{,}6\\cdot10^{-10}$ rad, cioè 54 microsecondi d'arco. Quella misurata è circa 50.",
+  "sources": [
+   {
+    "title": "EHT, M87* nel 2019",
+    "url": "https://eventhorizontelescope.org/press-release-april-10-2019-astronomers-capture-first-image-black-hole"
+   },
+   {
+    "title": "ESO, Sagittarius A* nel 2022",
+    "url": "https://www.eso.org/public/news/eso2208-eht-mw/"
+   }
+  ],
+  "link": "/buchi-neri/immagine?par=4",
+  "lab": "/buchi-neri/immagine?par=4"
+ },
+ {
+  "key": "buco_nero/capitolo/immagine/4-esercizi-e-fonti/esercizio-3",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:immagine",
+  "heading": "Buchi neri, che aspetto hanno, esercizio svolto 3",
+  "body": "Ricava il raggio dell'orbita circolare della luce e la soglia di cattura dall'equazione della traiettoria.\n\nSoluzione. Un cerchio ha $u$ costante: $u = 3u^2$, quindi $u = 1/3$ e $r = 3\\,GM/c^2$. Moltiplicando per $u'$ e integrando, $u'^2+u^2-2u^3 = 1/b^2$. Sul cerchio $u' = 0$: $1/b^2 = 1/9-2/27 = 1/27$, da cui $b = 3\\sqrt3$.",
+  "sources": [
+   {
+    "title": "EHT, M87* nel 2019",
+    "url": "https://eventhorizontelescope.org/press-release-april-10-2019-astronomers-capture-first-image-black-hole"
+   },
+   {
+    "title": "ESO, Sagittarius A* nel 2022",
+    "url": "https://www.eso.org/public/news/eso2208-eht-mw/"
+   }
+  ],
+  "link": "/buchi-neri/immagine?par=4",
+  "lab": "/buchi-neri/immagine?par=4"
+ },
+ {
+  "key": "buco_nero/capitolo/dischi/1-perche-la-materia-non-cade-dritta/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:dischi",
+  "heading": "Buchi neri, dischi, getti e quasar: Il disco di accrescimento, Perché la materia non cade dritta",
+  "body": "Il gas ha quasi sempre un momento angolare, quindi gira invece di cadere. Per scendere deve cederlo. Nel disco gli strati interni corrono più di quelli esterni e l'attrito, in realtà **turbolenza magnetica**, porta il momento verso l'esterno e la materia verso l'interno. Il modello che si usa ancora è di Nikolaj Shakura e Rashid Sunyaev, 1973.\n\nL'energia persa diventa calore:\n\n$$L = \\eta\\,\\dot Mc^2, \\qquad \\eta \\simeq 0{,}06\\text{–}0{,}4$$\n\nPer una massa stellare il bordo interno arriva a dieci milioni di gradi e brilla nei **raggi X**. Per i supermassicci è più freddo, circa centomila gradi, e brilla nell'ultravioletto.\n\nFigura. Le parti di un buco nero attivo. Le proporzioni non sono in scala: i getti possono essere miliardi di volte più lunghi dell’orizzonte.",
+  "sources": [
+   {
+    "title": "Shakura e Sunyaev, 1973",
+    "url": "https://scixplorer.org/abs/1973A%26A....24..337S/abstract"
+   },
+   {
+    "title": "EHT, la base del getto, 2026",
+    "url": "https://eventhorizontelescope.org/news/2026/01/probing-jet-base-m87s-supermassive-black-hole-0"
+   },
+   {
+    "title": "NASA, distruzione mareale",
+    "url": "https://science.nasa.gov/asset/hubble/black-hole-tidal-disruption-event/"
+   }
+  ],
+  "link": "/buchi-neri/dischi",
+  "lab": "/buchi-neri/dischi"
+ },
+ {
+  "key": "buco_nero/capitolo/dischi/1-il-limite-di-eddington/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:dischi",
+  "heading": "Buchi neri, dischi, getti e quasar: Il disco di accrescimento, Il limite di Eddington",
+  "body": "La luce spinge. Se è troppa, respinge il gas che la produce. L'equilibrio tra spinta sugli elettroni e peso dei protoni dà una luminosità massima:\n\n$$L_{Edd} = \\frac{4\\pi GMm_pc}{\\sigma_T} \\simeq 1{,}3\\cdot10^{31}\\,\\frac{M}{M_\\odot}\\ \\text{W}$$\n\nNe segue un ritmo massimo di crescita. Con $\\eta = 0{,}1$ la massa cresce di un fattore $e$ ogni **50 milioni di anni**, cioè raddoppia ogni 35. Il limite vale per un afflusso sferico: con un disco si può superare, e serve forse proprio questo per spiegare i primi giganti.",
+  "sources": [
+   {
+    "title": "Shakura e Sunyaev, 1973",
+    "url": "https://scixplorer.org/abs/1973A%26A....24..337S/abstract"
+   },
+   {
+    "title": "EHT, la base del getto, 2026",
+    "url": "https://eventhorizontelescope.org/news/2026/01/probing-jet-base-m87s-supermassive-black-hole-0"
+   },
+   {
+    "title": "NASA, distruzione mareale",
+    "url": "https://science.nasa.gov/asset/hubble/black-hole-tidal-disruption-event/"
+   }
+  ],
+  "link": "/buchi-neri/dischi",
+  "lab": "/buchi-neri/dischi"
+ },
+ {
+  "key": "buco_nero/capitolo/dischi/2-quasar/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:dischi",
+  "heading": "Buchi neri, dischi, getti e quasar: Galassie attive, Quasar",
+  "body": "Quando un supermassiccio riceve abbastanza gas, il suo disco supera in luce l'intera galassia. Un quasar da un miliardo di Soli al limite di Eddington emette $10^{40}$ W, come trentamila miliardi di stelle, da una regione poco più grande del sistema solare. Inghiotte circa **20 Soli all'anno**.\n\nOggi sono rari. Il loro massimo fu circa dieci miliardi di anni fa; la maggior parte delle galassie, compresa la nostra, ospita un buco nero a digiuno.",
+  "sources": [
+   {
+    "title": "Shakura e Sunyaev, 1973",
+    "url": "https://scixplorer.org/abs/1973A%26A....24..337S/abstract"
+   },
+   {
+    "title": "EHT, la base del getto, 2026",
+    "url": "https://eventhorizontelescope.org/news/2026/01/probing-jet-base-m87s-supermassive-black-hole-0"
+   },
+   {
+    "title": "NASA, distruzione mareale",
+    "url": "https://science.nasa.gov/asset/hubble/black-hole-tidal-disruption-event/"
+   }
+  ],
+  "link": "/buchi-neri/dischi?par=2",
+  "lab": "/buchi-neri/dischi?par=2"
+ },
+ {
+  "key": "buco_nero/capitolo/dischi/2-i-getti/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:dischi",
+  "heading": "Buchi neri, dischi, getti e quasar: Galassie attive, I getti",
+  "body": "Figura. Il getto di M87 visto dal telescopio Hubble: plasma quasi alla velocità della luce, per migliaia di anni luce.\n\nParte del gas non cade: viene lanciata lungo l'asse in due fasci sottili. L'energia viene probabilmente dalla rotazione del buco nero, attraverso i campi magnetici che lo attraversano. Nel gennaio 2026 l'Event Horizon Telescope ha indicato la probabile **base del getto** di M87, a distanze confrontabili con la dimensione del buco nero.\n\nFigura. Centaurus A, la galassia attiva più vicina, in luce visibile, microonde (arancione) e raggi X (blu). I getti si estendono ben oltre le stelle.\n\nI getti scaldano il gas attorno alla galassia e gli impediscono di raffreddarsi e formare stelle. È una delle ragioni per cui la massa del buco nero e quella della galassia sono legate, pur essendo la prima circa un millesimo della seconda.",
+  "sources": [
+   {
+    "title": "Shakura e Sunyaev, 1973",
+    "url": "https://scixplorer.org/abs/1973A%26A....24..337S/abstract"
+   },
+   {
+    "title": "EHT, la base del getto, 2026",
+    "url": "https://eventhorizontelescope.org/news/2026/01/probing-jet-base-m87s-supermassive-black-hole-0"
+   },
+   {
+    "title": "NASA, distruzione mareale",
+    "url": "https://science.nasa.gov/asset/hubble/black-hole-tidal-disruption-event/"
+   }
+  ],
+  "link": "/buchi-neri/dischi?par=2",
+  "lab": "/buchi-neri/dischi?par=2"
+ },
+ {
+  "key": "buco_nero/capitolo/dischi/3-eventi-di-distruzione-mareale/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:dischi",
+  "heading": "Buchi neri, dischi, getti e quasar: Una stella fatta a pezzi, Eventi di distruzione mareale",
+  "body": "Una stella che passa troppo vicino viene stirata finché si rompe. Accade alla distanza\n\n$$r_t \\simeq R_\\star\\left(\\frac{M}{M_\\star}\\right)^{1/3}$$\n\nCirca metà del gas ricade e per mesi il buco nero, prima invisibile, diventa brillante. La luminosità cala come $t^{-5/3}$, una firma che si riconosce.\n\nIl raggio $r_t$ cresce come $M^{1/3}$, l'orizzonte come $M$. Oltre circa **cento milioni di Soli** l'orizzonte arriva prima: una stella come il nostro Sole entra intera, senza lampo.",
+  "sources": [
+   {
+    "title": "Shakura e Sunyaev, 1973",
+    "url": "https://scixplorer.org/abs/1973A%26A....24..337S/abstract"
+   },
+   {
+    "title": "EHT, la base del getto, 2026",
+    "url": "https://eventhorizontelescope.org/news/2026/01/probing-jet-base-m87s-supermassive-black-hole-0"
+   },
+   {
+    "title": "NASA, distruzione mareale",
+    "url": "https://science.nasa.gov/asset/hubble/black-hole-tidal-disruption-event/"
+   }
+  ],
+  "link": "/buchi-neri/dischi?par=3",
+  "lab": "/buchi-neri/dischi?par=3"
+ },
+ {
+  "key": "buco_nero/capitolo/dischi/4-esercizi-e-fonti/esercizio-1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:dischi",
+  "heading": "Buchi neri, dischi, getti e quasar, esercizio svolto 1",
+  "body": "Trova la luminosità di Eddington di Sagittarius A*. Quella vera è circa $10^{29}$ W: che cosa significa?\n\nSoluzione. $1{,}26\\cdot10^{31}\\cdot4{,}3\\cdot10^6 \\simeq 5\\cdot10^{37}$ W. Il nostro buco nero lavora a pochi miliardesimi del massimo: quasi non mangia.",
+  "sources": [
+   {
+    "title": "Shakura e Sunyaev, 1973",
+    "url": "https://scixplorer.org/abs/1973A%26A....24..337S/abstract"
+   },
+   {
+    "title": "EHT, la base del getto, 2026",
+    "url": "https://eventhorizontelescope.org/news/2026/01/probing-jet-base-m87s-supermassive-black-hole-0"
+   },
+   {
+    "title": "NASA, distruzione mareale",
+    "url": "https://science.nasa.gov/asset/hubble/black-hole-tidal-disruption-event/"
+   }
+  ],
+  "link": "/buchi-neri/dischi?par=4",
+  "lab": "/buchi-neri/dischi?par=4"
+ },
+ {
+  "key": "buco_nero/capitolo/dischi/4-esercizi-e-fonti/esercizio-2",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:dischi",
+  "heading": "Buchi neri, dischi, getti e quasar, esercizio svolto 2",
+  "body": "Quanta massa inghiotte in un anno un quasar da $10^{40}$ W con efficienza 0,1?\n\nSoluzione. $\\dot M = L/\\eta c^2 = 10^{40}/(0{,}1\\cdot9\\cdot10^{16}) = 1{,}1\\cdot10^{24}$ kg/s, cioè $3{,}5\\cdot10^{31}$ kg all'anno: circa 18 Soli.",
+  "sources": [
+   {
+    "title": "Shakura e Sunyaev, 1973",
+    "url": "https://scixplorer.org/abs/1973A%26A....24..337S/abstract"
+   },
+   {
+    "title": "EHT, la base del getto, 2026",
+    "url": "https://eventhorizontelescope.org/news/2026/01/probing-jet-base-m87s-supermassive-black-hole-0"
+   },
+   {
+    "title": "NASA, distruzione mareale",
+    "url": "https://science.nasa.gov/asset/hubble/black-hole-tidal-disruption-event/"
+   }
+  ],
+  "link": "/buchi-neri/dischi?par=4",
+  "lab": "/buchi-neri/dischi?par=4"
+ },
+ {
+  "key": "buco_nero/capitolo/dischi/4-esercizi-e-fonti/esercizio-3",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:dischi",
+  "heading": "Buchi neri, dischi, getti e quasar, esercizio svolto 3",
+  "body": "Stima la massa oltre cui una stella come il Sole cade intera.\n\nSoluzione. Si pone $R_\\star(M/M_\\star)^{1/3} = 2GM/c^2$. Risolvendo, $\\dfrac{M}{M_\\star} = \\left(\\dfrac{c^2R_\\star}{2GM_\\star}\\right)^{3/2} = (6{,}96\\cdot10^5/2{,}95)^{3/2} \\simeq 1{,}1\\cdot10^8$.",
+  "sources": [
+   {
+    "title": "Shakura e Sunyaev, 1973",
+    "url": "https://scixplorer.org/abs/1973A%26A....24..337S/abstract"
+   },
+   {
+    "title": "EHT, la base del getto, 2026",
+    "url": "https://eventhorizontelescope.org/news/2026/01/probing-jet-base-m87s-supermassive-black-hole-0"
+   },
+   {
+    "title": "NASA, distruzione mareale",
+    "url": "https://science.nasa.gov/asset/hubble/black-hole-tidal-disruption-event/"
+   }
+  ],
+  "link": "/buchi-neri/dischi?par=4",
+  "lab": "/buchi-neri/dischi?par=4"
+ },
+ {
+  "key": "buco_nero/capitolo/fusioni/1-tre-fasi/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:fusioni",
+  "heading": "Buchi neri, fusioni e onde gravitazionali: Il segnale, Tre fasi",
+  "body": "Due masse che orbitano perdono energia in onde gravitazionali, quindi si avvicinano, quindi girano più in fretta e ne emettono di più.\n\n1. **Avvicinamento.** Dura milioni o miliardi di anni; dalla Terra si sente solo l'ultima frazione di secondo.\n2. **Fusione.** Gli orizzonti diventano uno. Servono simulazioni della relatività completa, riuscite solo dal 2005.\n3. **Vibrazione finale.** Il buco nero deformato si assesta in pochi millesimi di secondo, come una campana molto smorzata.",
+  "sources": [
+   {
+    "title": "Istituto Max Planck, il catalogo GWTC-6",
+    "url": "https://www.aei.mpg.de/1537519/490-signals-in-total-new-ligo-virgo-kagra-gravitational-wave-catalog-completes-analysis-of-fourth-observing-run"
+   },
+   {
+    "title": "LIGO e Virgo, GW150914",
+    "url": "https://arxiv.org/abs/1602.03837"
+   },
+   {
+    "title": "Caltech, GW231123",
+    "url": "https://www.caltech.edu/about/news/ligo-detects-most-massive-black-hole-merger-to-date"
+   },
+   {
+    "title": "Università di Barcellona, GW250114",
+    "url": "https://icc.ub.edu/news/ten-years-after-discovery-gravitational-waves-verify-stephen-hawkings-black-hole-area-theorem"
+   }
+  ],
+  "link": "/buchi-neri/fusioni",
+  "lab": "/buchi-neri/fusioni"
+ },
+ {
+  "key": "buco_nero/capitolo/fusioni/1-la-massa-di-chirp/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:fusioni",
+  "heading": "Buchi neri, fusioni e onde gravitazionali: Il segnale, La massa di chirp",
+  "body": "Nella prima fase la frequenza dell'onda sale secondo\n\n$$\\dot f = \\frac{96}{5}\\,\\pi^{8/3}\\left(\\frac{G\\mathcal M}{c^3}\\right)^{5/3}f^{11/3}, \\qquad \\mathcal M = \\frac{(m_1m_2)^{3/5}}{(m_1+m_2)^{1/5}}$$\n\nBasta misurare quanto in fretta sale la nota per ricavare $\\mathcal M$, senza conoscere la distanza. L'ampiezza dipende da $\\mathcal M$, $f$ e distanza: note le prime due, **il segnale dice da solo quanto è lontano**. È un modo di misurare l'espansione dell'universo indipendente da tutti gli altri.",
+  "sources": [
+   {
+    "title": "Istituto Max Planck, il catalogo GWTC-6",
+    "url": "https://www.aei.mpg.de/1537519/490-signals-in-total-new-ligo-virgo-kagra-gravitational-wave-catalog-completes-analysis-of-fourth-observing-run"
+   },
+   {
+    "title": "LIGO e Virgo, GW150914",
+    "url": "https://arxiv.org/abs/1602.03837"
+   },
+   {
+    "title": "Caltech, GW231123",
+    "url": "https://www.caltech.edu/about/news/ligo-detects-most-massive-black-hole-merger-to-date"
+   },
+   {
+    "title": "Università di Barcellona, GW250114",
+    "url": "https://icc.ub.edu/news/ten-years-after-discovery-gravitational-waves-verify-stephen-hawkings-black-hole-area-theorem"
+   }
+  ],
+  "link": "/buchi-neri/fusioni",
+  "lab": "/buchi-neri/fusioni"
+ },
+ {
+  "key": "buco_nero/capitolo/fusioni/1-come-si-misura/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:fusioni",
+  "heading": "Buchi neri, fusioni e onde gravitazionali: Il segnale, Come si misura",
+  "body": "Figura. LIGO a Hanford, nello stato di Washington. Un laser confronta la lunghezza dei due bracci di 4 km.\n\nLa deformazione arriva a $10^{-21}$: un braccio di 4 km cambia di $4\\cdot10^{-18}$ m, meno di un centesimo del diametro di un protone. Lo strumento è un [interferometro laser](/laser/applicazioni) con specchi sospesi e luce compressa, uno stato quantistico che riduce il rumore. Il segnale vero deve comparire in rivelatori a migliaia di chilometri, con il ritardo giusto.",
+  "sources": [
+   {
+    "title": "Istituto Max Planck, il catalogo GWTC-6",
+    "url": "https://www.aei.mpg.de/1537519/490-signals-in-total-new-ligo-virgo-kagra-gravitational-wave-catalog-completes-analysis-of-fourth-observing-run"
+   },
+   {
+    "title": "LIGO e Virgo, GW150914",
+    "url": "https://arxiv.org/abs/1602.03837"
+   },
+   {
+    "title": "Caltech, GW231123",
+    "url": "https://www.caltech.edu/about/news/ligo-detects-most-massive-black-hole-merger-to-date"
+   },
+   {
+    "title": "Università di Barcellona, GW250114",
+    "url": "https://icc.ub.edu/news/ten-years-after-discovery-gravitational-waves-verify-stephen-hawkings-black-hole-area-theorem"
+   }
+  ],
+  "link": "/buchi-neri/fusioni",
+  "lab": "/buchi-neri/fusioni"
+ },
+ {
+  "key": "buco_nero/capitolo/fusioni/2-gw150914/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:fusioni",
+  "heading": "Buchi neri, fusioni e onde gravitazionali: Che cosa si è trovato, GW150914",
+  "body": "Il primo segnale: 36 e 29 Soli, un buco nero finale di 62. I **3 Soli** che mancano sono diventati onde in circa due centesimi di secondo. Al culmine la potenza era $3{,}6\\cdot10^{49}$ W, più di tutte le stelle dell'universo osservabile messe insieme. Eppure a chi si fosse trovato a un miliardo di anni luce non avrebbe spostato un atomo.",
+  "sources": [
+   {
+    "title": "Istituto Max Planck, il catalogo GWTC-6",
+    "url": "https://www.aei.mpg.de/1537519/490-signals-in-total-new-ligo-virgo-kagra-gravitational-wave-catalog-completes-analysis-of-fourth-observing-run"
+   },
+   {
+    "title": "LIGO e Virgo, GW150914",
+    "url": "https://arxiv.org/abs/1602.03837"
+   },
+   {
+    "title": "Caltech, GW231123",
+    "url": "https://www.caltech.edu/about/news/ligo-detects-most-massive-black-hole-merger-to-date"
+   },
+   {
+    "title": "Università di Barcellona, GW250114",
+    "url": "https://icc.ub.edu/news/ten-years-after-discovery-gravitational-waves-verify-stephen-hawkings-black-hole-area-theorem"
+   }
+  ],
+  "link": "/buchi-neri/fusioni?par=2",
+  "lab": "/buchi-neri/fusioni?par=2"
+ },
+ {
+  "key": "buco_nero/capitolo/fusioni/2-dieci-anni-dopo/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:fusioni",
+  "heading": "Buchi neri, fusioni e onde gravitazionali: Che cosa si è trovato, Dieci anni dopo",
+  "body": "Il catalogo pubblicato il 16 dicembre 2026, GWTC-6, porta il totale a **490 segnali** raccolti tra settembre 2015 e novembre 2025.\n\n- **GW170817**, 2017: due stelle di neutroni, visto anche con i telescopi. Mostrò dove si forma parte dell'oro.\n- **GW231123**, 2023: la fusione più pesante, con un risultato di circa 225 Soli.\n- **GW250114**, 2025: il più nitido, usato per verificare il teorema dell'area.\n- **GW250207**, 2025: il secondo più intenso, 35 e 30 Soli.\n- **GW250813 e GW250818**, 2025: rotazioni opposte all'orbita. È improbabile per due stelle nate insieme: suggerisce buchi neri che si sono incontrati dopo.",
+  "sources": [
+   {
+    "title": "Istituto Max Planck, il catalogo GWTC-6",
+    "url": "https://www.aei.mpg.de/1537519/490-signals-in-total-new-ligo-virgo-kagra-gravitational-wave-catalog-completes-analysis-of-fourth-observing-run"
+   },
+   {
+    "title": "LIGO e Virgo, GW150914",
+    "url": "https://arxiv.org/abs/1602.03837"
+   },
+   {
+    "title": "Caltech, GW231123",
+    "url": "https://www.caltech.edu/about/news/ligo-detects-most-massive-black-hole-merger-to-date"
+   },
+   {
+    "title": "Università di Barcellona, GW250114",
+    "url": "https://icc.ub.edu/news/ten-years-after-discovery-gravitational-waves-verify-stephen-hawkings-black-hole-area-theorem"
+   }
+  ],
+  "link": "/buchi-neri/fusioni?par=2",
+  "lab": "/buchi-neri/fusioni?par=2"
+ },
+ {
+  "key": "buco_nero/capitolo/fusioni/3-hawking-1971/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:fusioni",
+  "heading": "Buchi neri, fusioni e onde gravitazionali: Il teorema dell’area, Hawking, 1971",
+  "body": "Hawking dimostra che, in relatività generale classica, l'area totale degli orizzonti **non può diminuire**:\n\n$$A = 8\\pi\\left(\\frac{GM}{c^2}\\right)^2\\left(1+\\sqrt{1-a^2}\\right), \\qquad A_{fin} \\geq A_1+A_2$$\n\nFigura. GW150914: la massa diminuisce di 3 Soli, l’area cresce di oltre metà. I raggi disegnati sono proporzionali alla radice dell’area.\n\nPone anche un tetto all'energia emessa: due buchi neri uguali e fermi non possono perdere più del 29% della massa. In realtà ne perdono circa il 5%.\n\nCon GW250114 l'area iniziale si ricava dall'avvicinamento e quella finale dalla vibrazione, in modo indipendente: la seconda è maggiore, con alta confidenza. Una grandezza che può solo crescere ricorda l'**entropia**. All'inizio sembrava solo un'analogia, e il [capitolo seguente](/buchi-neri/hawking) racconta come si scoprì che non lo era.",
+  "sources": [
+   {
+    "title": "Istituto Max Planck, il catalogo GWTC-6",
+    "url": "https://www.aei.mpg.de/1537519/490-signals-in-total-new-ligo-virgo-kagra-gravitational-wave-catalog-completes-analysis-of-fourth-observing-run"
+   },
+   {
+    "title": "LIGO e Virgo, GW150914",
+    "url": "https://arxiv.org/abs/1602.03837"
+   },
+   {
+    "title": "Caltech, GW231123",
+    "url": "https://www.caltech.edu/about/news/ligo-detects-most-massive-black-hole-merger-to-date"
+   },
+   {
+    "title": "Università di Barcellona, GW250114",
+    "url": "https://icc.ub.edu/news/ten-years-after-discovery-gravitational-waves-verify-stephen-hawkings-black-hole-area-theorem"
+   }
+  ],
+  "link": "/buchi-neri/fusioni?par=3",
+  "lab": "/buchi-neri/fusioni?par=3"
+ },
+ {
+  "key": "buco_nero/capitolo/fusioni/4-esercizi-e-fonti/esercizio-1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:fusioni",
+  "heading": "Buchi neri, fusioni e onde gravitazionali, esercizio svolto 1",
+  "body": "Quanta energia corrisponde a 3 masse solari?\n\nSoluzione. $3\\cdot2\\cdot10^{30}\\cdot9\\cdot10^{16} = 5{,}4\\cdot10^{47}$ J. Il Sole, al ritmo attuale, impiegherebbe 45.000 miliardi di anni.",
+  "sources": [
+   {
+    "title": "Istituto Max Planck, il catalogo GWTC-6",
+    "url": "https://www.aei.mpg.de/1537519/490-signals-in-total-new-ligo-virgo-kagra-gravitational-wave-catalog-completes-analysis-of-fourth-observing-run"
+   },
+   {
+    "title": "LIGO e Virgo, GW150914",
+    "url": "https://arxiv.org/abs/1602.03837"
+   },
+   {
+    "title": "Caltech, GW231123",
+    "url": "https://www.caltech.edu/about/news/ligo-detects-most-massive-black-hole-merger-to-date"
+   },
+   {
+    "title": "Università di Barcellona, GW250114",
+    "url": "https://icc.ub.edu/news/ten-years-after-discovery-gravitational-waves-verify-stephen-hawkings-black-hole-area-theorem"
+   }
+  ],
+  "link": "/buchi-neri/fusioni?par=4",
+  "lab": "/buchi-neri/fusioni?par=4"
+ },
+ {
+  "key": "buco_nero/capitolo/fusioni/4-esercizi-e-fonti/esercizio-2",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:fusioni",
+  "heading": "Buchi neri, fusioni e onde gravitazionali, esercizio svolto 2",
+  "body": "Calcola la massa di chirp di GW150914 e quanto manca alla fusione quando l'onda è a 35 Hz.\n\nSoluzione. $\\mathcal M = (36\\cdot29)^{0{,}6}/65^{0{,}2} = 28$ Soli. $\\tau = \\dfrac{5}{256}(\\pi f)^{-8/3}(G\\mathcal M/c^3)^{-5/3} \\simeq 0{,}19$ s: la durata osservata.",
+  "sources": [
+   {
+    "title": "Istituto Max Planck, il catalogo GWTC-6",
+    "url": "https://www.aei.mpg.de/1537519/490-signals-in-total-new-ligo-virgo-kagra-gravitational-wave-catalog-completes-analysis-of-fourth-observing-run"
+   },
+   {
+    "title": "LIGO e Virgo, GW150914",
+    "url": "https://arxiv.org/abs/1602.03837"
+   },
+   {
+    "title": "Caltech, GW231123",
+    "url": "https://www.caltech.edu/about/news/ligo-detects-most-massive-black-hole-merger-to-date"
+   },
+   {
+    "title": "Università di Barcellona, GW250114",
+    "url": "https://icc.ub.edu/news/ten-years-after-discovery-gravitational-waves-verify-stephen-hawkings-black-hole-area-theorem"
+   }
+  ],
+  "link": "/buchi-neri/fusioni?par=4",
+  "lab": "/buchi-neri/fusioni?par=4"
+ },
+ {
+  "key": "buco_nero/capitolo/fusioni/4-esercizi-e-fonti/esercizio-3",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:fusioni",
+  "heading": "Buchi neri, fusioni e onde gravitazionali, esercizio svolto 3",
+  "body": "Ricava il limite del 29% per due buchi neri uguali senza rotazione.\n\nSoluzione. L'area va come $M^2$ per $a = 0$. $M_{fin}^2 \\geq 2m^2$, quindi $M_{fin} \\geq \\sqrt2\\,m$. L'energia persa è al massimo $2m-\\sqrt2\\,m$, cioè $1-1/\\sqrt2 = 29{,}3\\%$ di $2m$.",
+  "sources": [
+   {
+    "title": "Istituto Max Planck, il catalogo GWTC-6",
+    "url": "https://www.aei.mpg.de/1537519/490-signals-in-total-new-ligo-virgo-kagra-gravitational-wave-catalog-completes-analysis-of-fourth-observing-run"
+   },
+   {
+    "title": "LIGO e Virgo, GW150914",
+    "url": "https://arxiv.org/abs/1602.03837"
+   },
+   {
+    "title": "Caltech, GW231123",
+    "url": "https://www.caltech.edu/about/news/ligo-detects-most-massive-black-hole-merger-to-date"
+   },
+   {
+    "title": "Università di Barcellona, GW250114",
+    "url": "https://icc.ub.edu/news/ten-years-after-discovery-gravitational-waves-verify-stephen-hawkings-black-hole-area-theorem"
+   }
+  ],
+  "link": "/buchi-neri/fusioni?par=4",
+  "lab": "/buchi-neri/fusioni?par=4"
+ },
+ {
+  "key": "buco_nero/capitolo/hawking/1-la-provocazione-di-bekenstein/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:hawking",
+  "heading": "Buchi neri, Hawking e l’evaporazione: Dall’area al calore, La provocazione di Bekenstein",
+  "body": "Se getto una tazza di tè caldo in un buco nero, l'entropia dell'universo diminuisce? La seconda legge della termodinamica sembrerebbe violata. Nel 1972 Jacob Bekenstein, dottorando, propone che il buco nero abbia un'entropia proporzionale all'**area** dell'orizzonte.\n\nHawking lo ritiene un errore: chi ha un'entropia ha una temperatura, chi ha una temperatura emette, e da un buco nero non esce nulla. Si mette a fare i conti per dimostrarlo.",
+  "sources": [
+   {
+    "title": "Hawking, Nature 1974",
+    "url": "https://www.nature.com/articles/248030a0"
+   },
+   {
+    "title": "Scholarpedia, entropia di Bekenstein e Hawking",
+    "url": "https://www.scholarpedia.org/article/Bekenstein-Hawking_entropy"
+   },
+   {
+    "title": "Page, 1993",
+    "url": "https://arxiv.org/abs/hep-th/9306083"
+   },
+   {
+    "title": "L’entropia della radiazione, rassegna",
+    "url": "https://arxiv.org/abs/2006.06872"
+   },
+   {
+    "title": "Preskill sulla scommessa",
+    "url": "https://www.preskill.caltech.edu/jp_24jul04.html"
+   },
+   {
+    "title": "Science News, il buco nero sonoro",
+    "url": "https://www.sciencenews.org/article/first-scientists-took-temperature-sonic-black-hole"
+   },
+   {
+    "title": "Phys.org, il neutrino di KM3NeT",
+    "url": "https://phys.org/news/2026-02-high-energy-neutrino-event-primordial.html"
+   },
+   {
+    "title": "Abbazia di Westminster",
+    "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/stephen-hawking/"
+   }
+  ],
+  "link": "/buchi-neri/hawking",
+  "lab": "/buchi-neri/hawking"
+ },
+ {
+  "key": "buco_nero/capitolo/hawking/1-quattro-leggi/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:hawking",
+  "heading": "Buchi neri, Hawking e l’evaporazione: Dall’area al calore, Quattro leggi",
+  "body": "- Zero; Termodinamica: $T$ è uniforme in equilibrio; Buchi neri: la gravità di superficie $\\kappa$ è uniforme sull’orizzonte\n- Prima; Termodinamica: $dE = T\\,dS$; Buchi neri: $dM\\,c^2 = \\dfrac{\\kappa c^2}{8\\pi G}\\,dA$, più la rotazione\n- Seconda; Termodinamica: l’entropia non diminuisce; Buchi neri: l’area non diminuisce\n- Terza; Termodinamica: lo zero assoluto non si raggiunge; Buchi neri: $\\kappa = 0$, cioè $a = 1$, non si raggiunge\n\nPer un buco nero senza rotazione $\\kappa = c^4/4GM$. La corrispondenza era nota nel 1973, ma considerata un’analogia.",
+  "sources": [
+   {
+    "title": "Hawking, Nature 1974",
+    "url": "https://www.nature.com/articles/248030a0"
+   },
+   {
+    "title": "Scholarpedia, entropia di Bekenstein e Hawking",
+    "url": "https://www.scholarpedia.org/article/Bekenstein-Hawking_entropy"
+   },
+   {
+    "title": "Page, 1993",
+    "url": "https://arxiv.org/abs/hep-th/9306083"
+   },
+   {
+    "title": "L’entropia della radiazione, rassegna",
+    "url": "https://arxiv.org/abs/2006.06872"
+   },
+   {
+    "title": "Preskill sulla scommessa",
+    "url": "https://www.preskill.caltech.edu/jp_24jul04.html"
+   },
+   {
+    "title": "Science News, il buco nero sonoro",
+    "url": "https://www.sciencenews.org/article/first-scientists-took-temperature-sonic-black-hole"
+   },
+   {
+    "title": "Phys.org, il neutrino di KM3NeT",
+    "url": "https://phys.org/news/2026-02-high-energy-neutrino-event-primordial.html"
+   },
+   {
+    "title": "Abbazia di Westminster",
+    "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/stephen-hawking/"
+   }
+  ],
+  "link": "/buchi-neri/hawking",
+  "lab": "/buchi-neri/hawking"
+ },
+ {
+  "key": "buco_nero/capitolo/hawking/2-il-risultato/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:hawking",
+  "heading": "Buchi neri, Hawking e l’evaporazione: La radiazione, Il risultato",
+  "body": "Alla fine del 1973 Hawking tratta i campi quantistici nello spazio-tempo di una stella che collassa. Trova un flusso di particelle in uscita, con lo spettro di un corpo caldo:\n\n$$T = \\frac{\\hbar\\kappa}{2\\pi ck} = \\frac{\\hbar c^3}{8\\pi GMk} \\simeq 6{,}2\\cdot10^{-8}\\,\\frac{M_\\odot}{M}\\ \\text{K}$$\n\nÈ la prima formula che contiene insieme $\\hbar$, $c$, $G$ e $k$. Bekenstein aveva ragione, e l'entropia ha un valore preciso:\n\n$$S = \\frac{kc^3A}{4G\\hbar}$$",
+  "sources": [
+   {
+    "title": "Hawking, Nature 1974",
+    "url": "https://www.nature.com/articles/248030a0"
+   },
+   {
+    "title": "Scholarpedia, entropia di Bekenstein e Hawking",
+    "url": "https://www.scholarpedia.org/article/Bekenstein-Hawking_entropy"
+   },
+   {
+    "title": "Page, 1993",
+    "url": "https://arxiv.org/abs/hep-th/9306083"
+   },
+   {
+    "title": "L’entropia della radiazione, rassegna",
+    "url": "https://arxiv.org/abs/2006.06872"
+   },
+   {
+    "title": "Preskill sulla scommessa",
+    "url": "https://www.preskill.caltech.edu/jp_24jul04.html"
+   },
+   {
+    "title": "Science News, il buco nero sonoro",
+    "url": "https://www.sciencenews.org/article/first-scientists-took-temperature-sonic-black-hole"
+   },
+   {
+    "title": "Phys.org, il neutrino di KM3NeT",
+    "url": "https://phys.org/news/2026-02-high-energy-neutrino-event-primordial.html"
+   },
+   {
+    "title": "Abbazia di Westminster",
+    "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/stephen-hawking/"
+   }
+  ],
+  "link": "/buchi-neri/hawking?par=2",
+  "lab": "/buchi-neri/hawking?par=2"
+ },
+ {
+  "key": "buco_nero/capitolo/hawking/2-da-dove-viene/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:hawking",
+  "heading": "Buchi neri, Hawking e l’evaporazione: La radiazione, Da dove viene",
+  "body": "**L'idea.** In uno spazio-tempo curvo che cambia non c'è un solo vuoto. Ciò che è vuoto per i modi del campo prima del collasso contiene particelle per chi osserva da lontano dopo. È un effetto di **campi quantistici e tempo**, come nell'effetto Unruh, dove chi accelera vede caldo un vuoto freddo.\n\nL'immagine della coppia di particelle, una che cade e una che fugge, è di Hawking stesso, che la presentava solo come illustrazione. La radiazione non nasce in un punto dell'orizzonte: la lunghezza d'onda tipica è circa **sedici volte** il raggio.\n\n**Un calcolo breve.** Vicino all'orizzonte si pone $\\rho$ come distanza e la metrica diventa\n\n$$ds^2 \\simeq -\\left(\\frac{\\kappa\\rho}{c}\\right)^2dt^2+d\\rho^2$$\n\nCon un tempo immaginario, $t = -i\\tau$, è il piano in coordinate polari, con angolo $\\kappa\\tau/c$. Perché l'origine non sia una punta, l'angolo deve avere periodo $2\\pi$, quindi $\\tau$ ha periodo $2\\pi c/\\kappa$. In meccanica statistica un periodo $\\hbar/kT$ nel tempo immaginario **è** una temperatura:\n\n$$\\frac{\\hbar}{kT} = \\frac{2\\pi c}{\\kappa} \\;\\Rightarrow\\; T = \\frac{\\hbar\\kappa}{2\\pi ck}$$",
+  "sources": [
+   {
+    "title": "Hawking, Nature 1974",
+    "url": "https://www.nature.com/articles/248030a0"
+   },
+   {
+    "title": "Scholarpedia, entropia di Bekenstein e Hawking",
+    "url": "https://www.scholarpedia.org/article/Bekenstein-Hawking_entropy"
+   },
+   {
+    "title": "Page, 1993",
+    "url": "https://arxiv.org/abs/hep-th/9306083"
+   },
+   {
+    "title": "L’entropia della radiazione, rassegna",
+    "url": "https://arxiv.org/abs/2006.06872"
+   },
+   {
+    "title": "Preskill sulla scommessa",
+    "url": "https://www.preskill.caltech.edu/jp_24jul04.html"
+   },
+   {
+    "title": "Science News, il buco nero sonoro",
+    "url": "https://www.sciencenews.org/article/first-scientists-took-temperature-sonic-black-hole"
+   },
+   {
+    "title": "Phys.org, il neutrino di KM3NeT",
+    "url": "https://phys.org/news/2026-02-high-energy-neutrino-event-primordial.html"
+   },
+   {
+    "title": "Abbazia di Westminster",
+    "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/stephen-hawking/"
+   }
+  ],
+  "link": "/buchi-neri/hawking?par=2",
+  "lab": "/buchi-neri/hawking?par=2"
+ },
+ {
+  "key": "buco_nero/capitolo/hawking/3-quanto-dura/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:hawking",
+  "heading": "Buchi neri, Hawking e l’evaporazione: L’evaporazione, Quanto dura",
+  "body": "Se emette, perde massa. Con la legge di Stefan e Boltzmann sull'area dell'orizzonte:\n\n$$P = \\frac{\\hbar c^6}{15360\\,\\pi G^2M^2}, \\qquad t = \\frac{5120\\,\\pi G^2M^3}{\\hbar c^4}$$\n\nPerdendo massa **si scalda**, quindi accelera: ha capacità termica negativa. Negli ultimi istanti è un'esplosione. Un buco nero di massa solare impiegherebbe $2\\cdot10^{67}$ anni, e oggi non comincia nemmeno: è più freddo del fondo cosmico a 2,7 K e assorbe più di quanto emetta. L'equilibrio sarebbe a $4{,}5\\cdot10^{22}$ kg, poco più di metà della Luna.",
+  "sources": [
+   {
+    "title": "Hawking, Nature 1974",
+    "url": "https://www.nature.com/articles/248030a0"
+   },
+   {
+    "title": "Scholarpedia, entropia di Bekenstein e Hawking",
+    "url": "https://www.scholarpedia.org/article/Bekenstein-Hawking_entropy"
+   },
+   {
+    "title": "Page, 1993",
+    "url": "https://arxiv.org/abs/hep-th/9306083"
+   },
+   {
+    "title": "L’entropia della radiazione, rassegna",
+    "url": "https://arxiv.org/abs/2006.06872"
+   },
+   {
+    "title": "Preskill sulla scommessa",
+    "url": "https://www.preskill.caltech.edu/jp_24jul04.html"
+   },
+   {
+    "title": "Science News, il buco nero sonoro",
+    "url": "https://www.sciencenews.org/article/first-scientists-took-temperature-sonic-black-hole"
+   },
+   {
+    "title": "Phys.org, il neutrino di KM3NeT",
+    "url": "https://phys.org/news/2026-02-high-energy-neutrino-event-primordial.html"
+   },
+   {
+    "title": "Abbazia di Westminster",
+    "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/stephen-hawking/"
+   }
+  ],
+  "link": "/buchi-neri/hawking?par=3",
+  "lab": "/buchi-neri/hawking?par=3"
+ },
+ {
+  "key": "buco_nero/capitolo/hawking/3-si-puo-osservare/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:hawking",
+  "heading": "Buchi neri, Hawking e l’evaporazione: L’evaporazione, Si può osservare?",
+  "body": "**Nei buchi neri veri, no.** La radiazione di uno da 10 Soli è $10^{-30}$ W, coperta da tutto il resto.\n\n**In quelli primordiali, forse.** Se dopo il big bang se ne fossero formati di circa $10^{11}$ kg, starebbero esplodendo ora in raggi gamma. Si cercano dagli anni Settanta senza risultato. Nel 2026 si è discusso se il neutrino da 220 PeV captato nel Mediterraneo da KM3NeT venisse da un'esplosione simile: secondo un'analisi, molto improbabile, perché altri strumenti avrebbero visto i raggi gamma.\n\n**Nei modelli di laboratorio, sì.** In un gas di atomi freddissimi che scorre più veloce del suono, le onde sonore non possono risalire: è un orizzonte per il suono. Nel 2019 il gruppo di Jeff Steinhauer ha misurato la radiazione corrispondente, con lo spettro termico e la temperatura attesi. Conferma il **meccanismo**, non che i buchi neri veri facciano lo stesso.",
+  "sources": [
+   {
+    "title": "Hawking, Nature 1974",
+    "url": "https://www.nature.com/articles/248030a0"
+   },
+   {
+    "title": "Scholarpedia, entropia di Bekenstein e Hawking",
+    "url": "https://www.scholarpedia.org/article/Bekenstein-Hawking_entropy"
+   },
+   {
+    "title": "Page, 1993",
+    "url": "https://arxiv.org/abs/hep-th/9306083"
+   },
+   {
+    "title": "L’entropia della radiazione, rassegna",
+    "url": "https://arxiv.org/abs/2006.06872"
+   },
+   {
+    "title": "Preskill sulla scommessa",
+    "url": "https://www.preskill.caltech.edu/jp_24jul04.html"
+   },
+   {
+    "title": "Science News, il buco nero sonoro",
+    "url": "https://www.sciencenews.org/article/first-scientists-took-temperature-sonic-black-hole"
+   },
+   {
+    "title": "Phys.org, il neutrino di KM3NeT",
+    "url": "https://phys.org/news/2026-02-high-energy-neutrino-event-primordial.html"
+   },
+   {
+    "title": "Abbazia di Westminster",
+    "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/stephen-hawking/"
+   }
+  ],
+  "link": "/buchi-neri/hawking?par=3",
+  "lab": "/buchi-neri/hawking?par=3"
+ },
+ {
+  "key": "buco_nero/capitolo/hawking/4-il-problema/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:hawking",
+  "heading": "Buchi neri, Hawking e l’evaporazione: Il paradosso dell’informazione, Il problema",
+  "body": "In meccanica quantistica l'evoluzione è [unitaria](/fondamenti/matematica): dallo stato finale si può, in linea di principio, risalire a quello iniziale. Brucio due libri diversi e il fumo, analizzato alla perfezione, è diverso.\n\nLa radiazione di Hawking invece dipende solo dalla massa. Se il buco nero evapora del tutto, due libri diversi danno **lo stesso** risultato. Uno stato puro diventerebbe una miscela, e questo la teoria lo vieta. Hawking nel 1976 conclude che l'informazione si perde.",
+  "sources": [
+   {
+    "title": "Hawking, Nature 1974",
+    "url": "https://www.nature.com/articles/248030a0"
+   },
+   {
+    "title": "Scholarpedia, entropia di Bekenstein e Hawking",
+    "url": "https://www.scholarpedia.org/article/Bekenstein-Hawking_entropy"
+   },
+   {
+    "title": "Page, 1993",
+    "url": "https://arxiv.org/abs/hep-th/9306083"
+   },
+   {
+    "title": "L’entropia della radiazione, rassegna",
+    "url": "https://arxiv.org/abs/2006.06872"
+   },
+   {
+    "title": "Preskill sulla scommessa",
+    "url": "https://www.preskill.caltech.edu/jp_24jul04.html"
+   },
+   {
+    "title": "Science News, il buco nero sonoro",
+    "url": "https://www.sciencenews.org/article/first-scientists-took-temperature-sonic-black-hole"
+   },
+   {
+    "title": "Phys.org, il neutrino di KM3NeT",
+    "url": "https://phys.org/news/2026-02-high-energy-neutrino-event-primordial.html"
+   },
+   {
+    "title": "Abbazia di Westminster",
+    "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/stephen-hawking/"
+   }
+  ],
+  "link": "/buchi-neri/hawking?par=4",
+  "lab": "/buchi-neri/hawking?par=4"
+ },
+ {
+  "key": "buco_nero/capitolo/hawking/4-la-curva-di-page/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:hawking",
+  "heading": "Buchi neri, Hawking e l’evaporazione: Il paradosso dell’informazione, La curva di Page",
+  "body": "Figura. Quanto è entangled la radiazione con il buco nero. Se l’informazione si conserva, l’entropia deve tornare a zero. Curve con normalizzazione semplificata.\n\nNel 1993 Don Page nota che, se tutto è unitario, l'[entanglement](/entanglement/correlazioni) tra radiazione e buco nero deve crescere fino a circa metà dell'evaporazione, poi scendere. L'effetto deve comparire quando il buco nero è ancora **grande**, dove la gravità quantistica non dovrebbe servire. Il calcolo di Hawking invece sale sempre.",
+  "sources": [
+   {
+    "title": "Hawking, Nature 1974",
+    "url": "https://www.nature.com/articles/248030a0"
+   },
+   {
+    "title": "Scholarpedia, entropia di Bekenstein e Hawking",
+    "url": "https://www.scholarpedia.org/article/Bekenstein-Hawking_entropy"
+   },
+   {
+    "title": "Page, 1993",
+    "url": "https://arxiv.org/abs/hep-th/9306083"
+   },
+   {
+    "title": "L’entropia della radiazione, rassegna",
+    "url": "https://arxiv.org/abs/2006.06872"
+   },
+   {
+    "title": "Preskill sulla scommessa",
+    "url": "https://www.preskill.caltech.edu/jp_24jul04.html"
+   },
+   {
+    "title": "Science News, il buco nero sonoro",
+    "url": "https://www.sciencenews.org/article/first-scientists-took-temperature-sonic-black-hole"
+   },
+   {
+    "title": "Phys.org, il neutrino di KM3NeT",
+    "url": "https://phys.org/news/2026-02-high-energy-neutrino-event-primordial.html"
+   },
+   {
+    "title": "Abbazia di Westminster",
+    "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/stephen-hawking/"
+   }
+  ],
+  "link": "/buchi-neri/hawking?par=4",
+  "lab": "/buchi-neri/hawking?par=4"
+ },
+ {
+  "key": "buco_nero/capitolo/hawking/4-chi-ha-vinto-la-scommessa/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:hawking",
+  "heading": "Buchi neri, Hawking e l’evaporazione: Il paradosso dell’informazione, Chi ha vinto la scommessa",
+  "body": "Nel 1997 Hawking e Thorne scommettono con John Preskill che l'informazione va persa. Il 21 luglio 2004, a Dublino, Hawking si arrende e consegna il premio, un'enciclopedia del baseball. Thorne in quel momento non lo segue, e Preskill ammette di non aver capito l'argomento.\n\nLe ragioni più forti sono venute da altri.\n\n- **1996.** Strominger e Vafa contano gli stati microscopici di certi buchi neri nella teoria delle stringhe e ritrovano l'area divisa per quattro.\n- **1997.** La corrispondenza di Maldacena descrive un buco nero con una teoria quantistica ordinaria su una superficie, dove l'informazione non può perdersi.\n- **2012.** L'argomento del **muro di fuoco**: unitarietà, orizzonte tranquillo e fisica normale all'esterno non possono valere tutti insieme.\n- **2019 e 2020.** Più gruppi ottengono la curva di Page con la sola gravità, includendo regioni interne, le **isole**, che vanno contate come parte della radiazione.\n\nLa maggioranza dei fisici oggi pensa che l'informazione si conservi. **Come esca** non lo sa nessuno.",
+  "sources": [
+   {
+    "title": "Hawking, Nature 1974",
+    "url": "https://www.nature.com/articles/248030a0"
+   },
+   {
+    "title": "Scholarpedia, entropia di Bekenstein e Hawking",
+    "url": "https://www.scholarpedia.org/article/Bekenstein-Hawking_entropy"
+   },
+   {
+    "title": "Page, 1993",
+    "url": "https://arxiv.org/abs/hep-th/9306083"
+   },
+   {
+    "title": "L’entropia della radiazione, rassegna",
+    "url": "https://arxiv.org/abs/2006.06872"
+   },
+   {
+    "title": "Preskill sulla scommessa",
+    "url": "https://www.preskill.caltech.edu/jp_24jul04.html"
+   },
+   {
+    "title": "Science News, il buco nero sonoro",
+    "url": "https://www.sciencenews.org/article/first-scientists-took-temperature-sonic-black-hole"
+   },
+   {
+    "title": "Phys.org, il neutrino di KM3NeT",
+    "url": "https://phys.org/news/2026-02-high-energy-neutrino-event-primordial.html"
+   },
+   {
+    "title": "Abbazia di Westminster",
+    "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/stephen-hawking/"
+   }
+  ],
+  "link": "/buchi-neri/hawking?par=4",
+  "lab": "/buchi-neri/hawking?par=4"
+ },
+ {
+  "key": "buco_nero/capitolo/hawking/5-il-suo-posto-nella-fisica/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:hawking",
+  "heading": "Buchi neri, Hawking e l’evaporazione: Chi era Hawking, Il suo posto nella fisica",
+  "body": "Stephen Hawking nasce a Oxford l'8 gennaio 1942. Nel 1963, a ventuno anni, gli viene diagnosticata una malattia dei motoneuroni con una previsione di pochi anni. Lavora per altri cinquantacinque: dal 1979 è professore lucasiano a Cambridge, la cattedra di Newton. Perso l'uso delle mani, faceva i calcoli a mente, per immagini geometriche.\n\nQuattro risultati restano:\n\n1. con Penrose, i **teoremi sulle singolarità**, anche per l'inizio dell'universo;\n2. il **teorema dell'area**, 1971;\n3. la **radiazione**, 1974;\n4. con James Hartle, nel 1983, la proposta di un universo **senza bordo** nel tempo.\n\nÈ stato tra i massimi esperti di buchi neri, e quello che più di tutti li ha legati ai quanti. Non fu il solo: Penrose, Bekenstein, Kerr, Wheeler, Thorne e Carter hanno costruito la stessa teoria. Il Nobel non arrivò perché la radiazione non è mai stata osservata.\n\nDal 15 giugno 2018 le sue ceneri sono nell'Abbazia di Westminster, tra Newton e Darwin. Sulla lapide è incisa la formula della temperatura. La sua [scheda](/scienziati/hawking) raccoglie opere e legami.",
+  "sources": [
+   {
+    "title": "Hawking, Nature 1974",
+    "url": "https://www.nature.com/articles/248030a0"
+   },
+   {
+    "title": "Scholarpedia, entropia di Bekenstein e Hawking",
+    "url": "https://www.scholarpedia.org/article/Bekenstein-Hawking_entropy"
+   },
+   {
+    "title": "Page, 1993",
+    "url": "https://arxiv.org/abs/hep-th/9306083"
+   },
+   {
+    "title": "L’entropia della radiazione, rassegna",
+    "url": "https://arxiv.org/abs/2006.06872"
+   },
+   {
+    "title": "Preskill sulla scommessa",
+    "url": "https://www.preskill.caltech.edu/jp_24jul04.html"
+   },
+   {
+    "title": "Science News, il buco nero sonoro",
+    "url": "https://www.sciencenews.org/article/first-scientists-took-temperature-sonic-black-hole"
+   },
+   {
+    "title": "Phys.org, il neutrino di KM3NeT",
+    "url": "https://phys.org/news/2026-02-high-energy-neutrino-event-primordial.html"
+   },
+   {
+    "title": "Abbazia di Westminster",
+    "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/stephen-hawking/"
+   }
+  ],
+  "link": "/buchi-neri/hawking?par=5",
+  "lab": "/buchi-neri/hawking?par=5"
+ },
+ {
+  "key": "buco_nero/capitolo/hawking/6-esercizi-e-fonti/esercizio-1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:hawking",
+  "heading": "Buchi neri, Hawking e l’evaporazione, esercizio svolto 1",
+  "body": "Un buco nero raddoppia la massa. Come cambiano temperatura, durata ed entropia?\n\nSoluzione. $T \\propto 1/M$: si dimezza. $t \\propto M^3$: otto volte. $S \\propto M^2$: quattro volte.",
+  "sources": [
+   {
+    "title": "Hawking, Nature 1974",
+    "url": "https://www.nature.com/articles/248030a0"
+   },
+   {
+    "title": "Scholarpedia, entropia di Bekenstein e Hawking",
+    "url": "https://www.scholarpedia.org/article/Bekenstein-Hawking_entropy"
+   },
+   {
+    "title": "Page, 1993",
+    "url": "https://arxiv.org/abs/hep-th/9306083"
+   },
+   {
+    "title": "L’entropia della radiazione, rassegna",
+    "url": "https://arxiv.org/abs/2006.06872"
+   },
+   {
+    "title": "Preskill sulla scommessa",
+    "url": "https://www.preskill.caltech.edu/jp_24jul04.html"
+   },
+   {
+    "title": "Science News, il buco nero sonoro",
+    "url": "https://www.sciencenews.org/article/first-scientists-took-temperature-sonic-black-hole"
+   },
+   {
+    "title": "Phys.org, il neutrino di KM3NeT",
+    "url": "https://phys.org/news/2026-02-high-energy-neutrino-event-primordial.html"
+   },
+   {
+    "title": "Abbazia di Westminster",
+    "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/stephen-hawking/"
+   }
+  ],
+  "link": "/buchi-neri/hawking?par=6",
+  "lab": "/buchi-neri/hawking?par=6"
+ },
+ {
+  "key": "buco_nero/capitolo/hawking/6-esercizi-e-fonti/esercizio-2",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:hawking",
+  "heading": "Buchi neri, Hawking e l’evaporazione, esercizio svolto 2",
+  "body": "Quanta massa resta un secondo prima della fine, e quanta energia libera?\n\nSoluzione. $M = (\\hbar c^4t/5120\\pi G^2)^{1/3} \\simeq 2{,}3\\cdot10^5$ kg. L'energia è $Mc^2 \\simeq 2\\cdot10^{22}$ J, come cinque milioni di megatoni. Con tutte le specie di particelle il valore cambia, l'ordine di grandezza no.",
+  "sources": [
+   {
+    "title": "Hawking, Nature 1974",
+    "url": "https://www.nature.com/articles/248030a0"
+   },
+   {
+    "title": "Scholarpedia, entropia di Bekenstein e Hawking",
+    "url": "https://www.scholarpedia.org/article/Bekenstein-Hawking_entropy"
+   },
+   {
+    "title": "Page, 1993",
+    "url": "https://arxiv.org/abs/hep-th/9306083"
+   },
+   {
+    "title": "L’entropia della radiazione, rassegna",
+    "url": "https://arxiv.org/abs/2006.06872"
+   },
+   {
+    "title": "Preskill sulla scommessa",
+    "url": "https://www.preskill.caltech.edu/jp_24jul04.html"
+   },
+   {
+    "title": "Science News, il buco nero sonoro",
+    "url": "https://www.sciencenews.org/article/first-scientists-took-temperature-sonic-black-hole"
+   },
+   {
+    "title": "Phys.org, il neutrino di KM3NeT",
+    "url": "https://phys.org/news/2026-02-high-energy-neutrino-event-primordial.html"
+   },
+   {
+    "title": "Abbazia di Westminster",
+    "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/stephen-hawking/"
+   }
+  ],
+  "link": "/buchi-neri/hawking?par=6",
+  "lab": "/buchi-neri/hawking?par=6"
+ },
+ {
+  "key": "buco_nero/capitolo/hawking/6-esercizi-e-fonti/esercizio-3",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:hawking",
+  "heading": "Buchi neri, Hawking e l’evaporazione, esercizio svolto 3",
+  "body": "Ricava l'entropia dalla temperatura con la prima legge, e confronta un buco nero solare con il Sole, $S \\simeq 10^{58}\\,k$.\n\nSoluzione. $dS = c^2dM/T = \\dfrac{8\\pi GkM}{\\hbar c}dM$, quindi $S = \\dfrac{4\\pi GkM^2}{\\hbar c}$. Con $A = 16\\pi G^2M^2/c^4$ è proprio $kc^3A/4G\\hbar$. Per una massa solare vale $10^{77}\\,k$: dieci miliardi di miliardi di volte quella del Sole. Il collasso è il più grande aumento di entropia che si conosca.",
+  "sources": [
+   {
+    "title": "Hawking, Nature 1974",
+    "url": "https://www.nature.com/articles/248030a0"
+   },
+   {
+    "title": "Scholarpedia, entropia di Bekenstein e Hawking",
+    "url": "https://www.scholarpedia.org/article/Bekenstein-Hawking_entropy"
+   },
+   {
+    "title": "Page, 1993",
+    "url": "https://arxiv.org/abs/hep-th/9306083"
+   },
+   {
+    "title": "L’entropia della radiazione, rassegna",
+    "url": "https://arxiv.org/abs/2006.06872"
+   },
+   {
+    "title": "Preskill sulla scommessa",
+    "url": "https://www.preskill.caltech.edu/jp_24jul04.html"
+   },
+   {
+    "title": "Science News, il buco nero sonoro",
+    "url": "https://www.sciencenews.org/article/first-scientists-took-temperature-sonic-black-hole"
+   },
+   {
+    "title": "Phys.org, il neutrino di KM3NeT",
+    "url": "https://phys.org/news/2026-02-high-energy-neutrino-event-primordial.html"
+   },
+   {
+    "title": "Abbazia di Westminster",
+    "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/stephen-hawking/"
+   }
+  ],
+  "link": "/buchi-neri/hawking?par=6",
+  "lab": "/buchi-neri/hawking?par=6"
+ },
+ {
+  "key": "buco_nero/capitolo/domande/1-che-cosa-non-e-vero/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:domande",
+  "heading": "Buchi neri, equivoci e domande aperte: Equivoci, Che cosa non è vero",
+  "body": "**Risucchiano tutto.** A distanza un buco nero attira come qualunque corpo della stessa massa. Se il Sole lo diventasse, la Terra resterebbe in orbita, al buio.\n\n**Il centro della Galassia ci inghiottirà.** Sagittarius A* è circa lo 0,0004% della massa della Via Lattea. Il Sole gira attorno a tutta la Galassia, non a lui.\n\n**Chi cade resta sull’orizzonte.** Lo sembra da lontano. Chi cade passa in un tempo finito, senza notare nulla.\n\n**Sono densissimi.** Quelli piccoli. La densità media di M87* è inferiore a quella dell’aria.\n\n**Portano in un altro universo.** Le soluzioni ideali contengono ponti e altre regioni, ma si chiudono prima che qualcosa passi, e un collasso vero non le produce.\n\n**Al CERN se ne può creare uno pericoloso.** Raggi cosmici molto più energici colpiscono Terra e stelle da miliardi di anni senza effetti. Se uno minuscolo si formasse, evaporerebbe subito.\n\n**Hawking ha detto che non esistono.** Nel 2014 propose che l’orizzonte potesse essere solo apparente e temporaneo. È un’ipotesi sull’interno, non una smentita.",
+  "sources": [
+   {
+    "title": "ESA, i buchi neri di Gaia",
+    "url": "https://www.cosmos.esa.int/web/gaia/dr4-black-holes"
+   },
+   {
+    "title": "NASA, i tipi di buco nero",
+    "url": "https://science.nasa.gov/universe/black-holes/types/"
+   }
+  ],
+  "link": "/buchi-neri/domande",
+  "lab": "/buchi-neri/domande"
+ },
+ {
+  "key": "buco_nero/capitolo/domande/2-che-cosa-non-si-sa/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:domande",
+  "heading": "Buchi neri, equivoci e domande aperte: Domande aperte, Che cosa non si sa",
+  "body": "1. **Che cosa c'è al centro?** La singolarità segna il limite della relatività generale, non un oggetto. Serve una teoria quantistica della gravità.\n2. **Come esce l'informazione?** I calcoli recenti dicono che esce, non con quale meccanismo.\n3. **Che cosa conta l'entropia?** Per i buchi neri reali non si sa quali siano gli stati microscopici, né perché l'informazione stia su una superficie.\n4. **Da dove vengono i giganti?** Stelle, ammassi, o nubi crollate intere.\n5. **Esistono quelli primordiali?** Potrebbero essere parte della materia oscura, ma gran parte delle masse possibili è già esclusa.\n6. **La censura cosmica è vera?** Penrose ipotizzò che ogni singolarità sia nascosta da un orizzonte. Nessuno l'ha dimostrato.",
+  "sources": [
+   {
+    "title": "ESA, i buchi neri di Gaia",
+    "url": "https://www.cosmos.esa.int/web/gaia/dr4-black-holes"
+   },
+   {
+    "title": "NASA, i tipi di buco nero",
+    "url": "https://science.nasa.gov/universe/black-holes/types/"
+   }
+  ],
+  "link": "/buchi-neri/domande?par=2",
+  "lab": "/buchi-neri/domande?par=2"
+ },
+ {
+  "key": "buco_nero/capitolo/domande/2-i-prossimi-strumenti/1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:domande",
+  "heading": "Buchi neri, equivoci e domande aperte: Domande aperte, I prossimi strumenti",
+  "body": "**LISA.** Tre satelliti a 2,5 milioni di chilometri l’uno dall’altro, con lancio previsto a metà degli anni Trenta. Sentirà le fusioni dei supermassicci.\n\n**Einstein Telescope.** Un rivelatore europeo sotterraneo, con la Sardegna tra i siti candidati. Potrebbe registrare fusioni avvenute quando le prime stelle si accendevano.\n\n**Radiotelescopi nello spazio.** Con antenne più lontane del diametro della Terra si potrebbe vedere l’anello di fotoni e misurare la rotazione.",
+  "sources": [
+   {
+    "title": "ESA, i buchi neri di Gaia",
+    "url": "https://www.cosmos.esa.int/web/gaia/dr4-black-holes"
+   },
+   {
+    "title": "NASA, i tipi di buco nero",
+    "url": "https://science.nasa.gov/universe/black-holes/types/"
+   }
+  ],
+  "link": "/buchi-neri/domande?par=2",
+  "lab": "/buchi-neri/domande?par=2"
+ },
+ {
+  "key": "buco_nero/capitolo/domande/3-per-mettere-insieme/esercizio-1",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:domande",
+  "heading": "Buchi neri, equivoci e domande aperte, esercizio svolto 1",
+  "body": "Il Sole diventa di colpo un buco nero. Cambia la durata dell'anno?\n\nSoluzione. No. L'orbita dipende dalla massa e dalla distanza, che non cambiano. Le correzioni relativistiche a 150 milioni di km sono le stesse di oggi.",
+  "sources": [
+   {
+    "title": "ESA, i buchi neri di Gaia",
+    "url": "https://www.cosmos.esa.int/web/gaia/dr4-black-holes"
+   },
+   {
+    "title": "NASA, i tipi di buco nero",
+    "url": "https://science.nasa.gov/universe/black-holes/types/"
+   }
+  ],
+  "link": "/buchi-neri/domande?par=3",
+  "lab": "/buchi-neri/domande?par=3"
+ },
+ {
+  "key": "buco_nero/capitolo/domande/3-per-mettere-insieme/esercizio-2",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:domande",
+  "heading": "Buchi neri, equivoci e domande aperte, esercizio svolto 2",
+  "body": "Quale buco nero ha una densità media uguale a quella dell'acqua?\n\nSoluzione. $\\rho = \\dfrac{3c^6}{32\\pi G^3M^2}$. Per 1 Sole vale $1{,}84\\cdot10^{19}$ kg/m³, quindi $M = \\sqrt{1{,}84\\cdot10^{19}/10^3} \\simeq 1{,}4\\cdot10^8$ Soli. Il raggio è 400 milioni di km: ci starebbe l'orbita di Marte.",
+  "sources": [
+   {
+    "title": "ESA, i buchi neri di Gaia",
+    "url": "https://www.cosmos.esa.int/web/gaia/dr4-black-holes"
+   },
+   {
+    "title": "NASA, i tipi di buco nero",
+    "url": "https://science.nasa.gov/universe/black-holes/types/"
+   }
+  ],
+  "link": "/buchi-neri/domande?par=3",
+  "lab": "/buchi-neri/domande?par=3"
+ },
+ {
+  "key": "buco_nero/capitolo/domande/3-per-mettere-insieme/esercizio-3",
+  "kind": "BUCO_NERO",
+  "node": "buco_nero:domande",
+  "heading": "Buchi neri, equivoci e domande aperte, esercizio svolto 3",
+  "body": "Ricava la lunghezza d'onda di picco della radiazione di Hawking in raggi dell'orizzonte. Che cosa dice dell'idea di particelle che nascono in un punto dell'orizzonte?\n\nSoluzione. Con la legge di Wien $\\lambda_{max} = \\dfrac{hc}{4{,}965\\,kT}$ e $kT = \\hbar c/4\\pi r_s$: $\\lambda_{max} = \\dfrac{8\\pi^2}{4{,}965}\\,r_s \\simeq 16\\,r_s$. Un'onda più grande dell'oggetto non può essere localizzata su un suo punto: l'emissione riguarda tutta la regione attorno.",
+  "sources": [
+   {
+    "title": "ESA, i buchi neri di Gaia",
+    "url": "https://www.cosmos.esa.int/web/gaia/dr4-black-holes"
+   },
+   {
+    "title": "NASA, i tipi di buco nero",
+    "url": "https://science.nasa.gov/universe/black-holes/types/"
+   }
+  ],
+  "link": "/buchi-neri/domande?par=3",
+  "lab": "/buchi-neri/domande?par=3"
  },
  {
   "key": "fondamenti/capitolo/quanti/1-che-cosa-si-misurava/1",

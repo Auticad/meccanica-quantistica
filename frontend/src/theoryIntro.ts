@@ -463,7 +463,9 @@ Un buco nero non è un aspirapolvere. Se il Sole diventasse di colpo un buco ner
 
 ### L'equivoco più comune
 
-Chi cade non si blocca sull'orizzonte. Lo vede così solo chi guarda da lontano, perché la luce impiega sempre di più a uscire. Per chi cade il tempo scorre normale e il passaggio non ha nulla di speciale.`,
+Chi cade non si blocca sull'orizzonte. Lo vede così solo chi guarda da lontano, perché la luce impiega sempre di più a uscire. Per chi cade il tempo scorre normale e il passaggio non ha nulla di speciale.
+
+Storia, fotografie, fusioni e radiazione di Hawking sono nella sezione [Buchi neri](/buchi-neri).`,
   today: {
     uses: [
       { name: 'Fotografare un buco nero', text: r`Nel 2019 otto radiotelescopi collegati, l'Event Horizon Telescope, hanno mostrato l'ombra di quello al centro della galassia M87: 6,5 miliardi di volte il Sole, a 55 milioni di anni luce.` },

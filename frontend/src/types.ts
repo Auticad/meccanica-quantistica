@@ -65,7 +65,7 @@ export interface Card {
 /** card è vuota finché la scheda non è scritta. */
 export interface ScientistDetail { scientist: Scientist; card: Card | null; cited: Source[] }
 
-export type QuizArea = 'ONDE' | 'DIRAC' | 'INFORMAZIONE' | 'RELATIVITA' | 'ATOMI' | 'STORIA' | 'LASER'
+export type QuizArea = 'ONDE' | 'DIRAC' | 'INFORMAZIONE' | 'RELATIVITA' | 'ATOMI' | 'STORIA' | 'LASER' | 'BUCHI_NERI'
 /** options: la prima è quella giusta. last: ultimo esito, null se mai vista. */
 export interface QuizQuestion { id: string; area: QuizArea; question: string; options: string[]; explanation: string; lab: string | null; link: string; sources: { title: string; author: string; url: string }[]; last: boolean | null }
 

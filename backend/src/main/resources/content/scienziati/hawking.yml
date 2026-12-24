@@ -1,7 +1,7 @@
 slug: hawking
 year: 1974
 event: "I buchi neri emettono radiazione"
-concepts: ["buco nero", "radiazione di Hawking", "entropia", "informazione", "singolarità", "cosmologia"]
+concepts: ["buco nero", "radiazione di Hawking", "evaporazione", "entropia", "teorema dell’area", "informazione", "singolarità", "cosmologia"]
 born: "8 gennaio 1942, Oxford"
 death: "14 marzo 2018, Cambridge"
 places: "Oxford, Cambridge"
@@ -10,35 +10,87 @@ sections:
   - kind: VITA
     title: "Una diagnosi e cinquant’anni di lavoro"
     body: |-
-      Poco dopo i vent’anni gli viene diagnosticata una malattia dei motoneuroni, con pochi anni di vita previsti. Ne vive altri cinquantacinque. Dal 1979 tiene a Cambridge la cattedra che era stata di Newton e di Dirac. I suoi libri portano la cosmologia a milioni di lettori.
+      Studia a Oxford senza sforzarsi troppo, poi passa a Cambridge per la cosmologia. All’inizio del 1963, a ventuno anni, gli viene diagnosticata una malattia dei motoneuroni, con pochi anni di vita previsti. Ne vive altri cinquantacinque.
+
+      Dal 1979 al 2009 tiene a Cambridge la cattedra lucasiana, che era stata di Newton e di Dirac. Nel 1985, durante un viaggio al CERN, una polmonite gli toglie la voce: da allora parla con un sintetizzatore.
     sources: [mt-hawking]
+  - kind: VITA
+    title: "Tra Newton e Darwin"
+    body: |-
+      Non potendo scrivere, impara a ragionare per immagini geometriche e tiene a mente calcoli di pagine intere. I suoi libri portano la cosmologia a milioni di lettori.
+
+      Dal 15 giugno 2018 le sue ceneri sono nell’Abbazia di Westminster, vicino a Newton e Darwin. Sulla lapide è incisa la formula della temperatura di un buco nero.
+    sources: [mt-hawking, westminster-hawking]
+  - kind: CONTRIBUTO
+    title: "Le singolarità sono inevitabili"
+    body: |-
+      Penrose aveva dimostrato nel 1965 che una stella che collassa oltre un certo punto finisce in una singolarità. Hawking rovescia il tempo: un universo in espansione, visto all’indietro, è un collasso. Con ipotesi ragionevoli sulla materia, anche il **passato** deve contenere una singolarità.
+
+      Tra il 1965 e il 1970 i due arrivano a un teorema comune. Non dice che cosa ci sia nella singolarità: dice che la relatività generale, da sola, prevede il proprio limite.
+    sources: [mt-hawking]
+    lab: /buchi-neri/storia
+  - kind: CONTRIBUTO
+    title: "L’area non diminuisce"
+    body: |-
+      Nel 1971 dimostra che, in relatività classica, la superficie totale degli orizzonti può solo crescere:
+
+      $$A_{fin} \geq A_1+A_2$$
+
+      Ne segue quanta energia può uscire al massimo da una fusione. Nel 2025 il segnale GW250114 è abbastanza nitido da verificarlo: l’area finale è maggiore di quella iniziale.
+    sources: [icc-area]
+    lab: /buchi-neri/fusioni
   - kind: CONTRIBUTO
     title: "I buchi neri non sono neri"
     body: |-
-      Applica la teoria quantistica dei campi vicino all’orizzonte e trova che il buco nero emette come un corpo caldo:
+      Applica la teoria quantistica dei campi allo spazio-tempo di una stella che collassa e trova che il buco nero emette come un corpo caldo:
 
       $$T = \frac{\hbar c^3}{8\pi GMk}$$
 
-      In una sola formula ci sono quanti, relatività, gravità e termodinamica. Emettendo, il buco nero perde massa e alla fine evapora.
-    sources: [mt-hawking]
+      In una sola formula ci sono quanti, relatività, gravità e termodinamica. Emettendo, il buco nero perde massa, si scalda e alla fine evapora. L’annuncio esce su Nature nel 1974.
+    sources: [hawking-1974, mt-hawking]
+    lab: /buchi-neri/hawking
   - kind: CONTRIBUTO
     title: "L’entropia è una superficie"
     body: |-
-      L’entropia di un buco nero è proporzionale all’**area** dell’orizzonte, non al volume. L’idea era di Bekenstein e Hawking all’inizio la contestava: il suo stesso calcolo gli diede torto.
-    sources: [mt-hawking]
+      L’entropia di un buco nero è proporzionale all’**area** dell’orizzonte, non al volume:
+
+      $$S = \frac{kc^3A}{4G\hbar}$$
+
+      L’idea era di Jacob Bekenstein, e Hawking all’inizio la contestava: il suo stesso calcolo gli diede torto e fissò il fattore un quarto.
+    sources: [bh-entropia]
+    lab: /buchi-neri/hawking
+  - kind: CONTRIBUTO
+    title: "Un universo senza bordo"
+    body: |-
+      Nel 1983, con James Hartle, propone una funzione d’onda per l’intero universo. Si somma su geometrie chiuse, che nel tempo immaginario non hanno un punto iniziale, come la Terra non ha un bordo al polo sud. Chiedere che cosa c’era prima non avrebbe senso.
+
+      È una **proposta**, non un risultato verificato, e si discute ancora su come definire bene il calcolo.
+    sources: [hartle-hawking]
   - kind: DISCUSSIONE
     title: "L’informazione si perde?"
     body: |-
-      Se la radiazione è puramente termica, ciò che cade sparisce per sempre, e questo contraddice la meccanica quantistica. Hawking lo sostenne per trent’anni, poi nel 2004 cambiò idea. Il problema è ancora aperto.
+      Se la radiazione è puramente termica, ciò che cade sparisce per sempre, e questo contraddice la meccanica quantistica. Hawking lo sostenne per quasi trent’anni. Nel 1997 ci scommise, con Kip Thorne, contro John Preskill. Il 21 luglio 2004 si arrese in pubblico, a Dublino.
 
-      **Mai osservata.** Per i buchi neri noti la radiazione è troppo debole. È forse il motivo per cui non ebbe il Nobel.
-    sources: [mt-hawking]
+      Preskill scrisse di non capire perché il nuovo argomento lo avesse convinto. Oggi la maggior parte dei fisici pensa che l’informazione si conservi, ma il meccanismo non è noto.
+    sources: [aps-hawking, preskill-hawking]
+  - kind: DISCUSSIONE
+    title: "Il più grande esperto?"
+    body: |-
+      È stato tra i massimi, e quello che ha legato i buchi neri alla meccanica quantistica. La teoria però ha più autori: Penrose per le singolarità, Kerr per la rotazione, Bekenstein per l’entropia, Wheeler e Thorne per l’astrofisica.
+
+      **Perché niente Nobel.** La radiazione non è mai stata osservata: per i buchi neri noti è troppo debole. Il premio del 2020 è andato a Penrose, Genzel e Ghez, due anni dopo la sua morte, e non si assegna alla memoria.
+    sources: [nobel-2020, mt-hawking]
 works:
   - title: "Esplosioni di buchi neri?"
     originalTitle: "Black hole explosions?"
     dating: "1974, Nature"
     summary: "L’annuncio della radiazione, con il punto interrogativo nel titolo."
-    sources: [mt-hawking]
+    sources: [hawking-1974]
+  - title: "La funzione d’onda dell’universo"
+    originalTitle: "Wave function of the Universe"
+    dating: "1983, con James Hartle"
+    summary: "La proposta di un universo senza bordo nel tempo."
+    sources: [hartle-hawking]
   - title: "Dal big bang ai buchi neri"
     originalTitle: "A Brief History of Time"
     dating: "1988"
@@ -53,14 +105,30 @@ relations:
     kind: RIPRENDE
     description: "Lo spettro emesso è quello di corpo nero."
     sources: [mt-hawking]
+  - to: schwarzschild
+    kind: RIPRENDE
+    description: "La temperatura dipende dalla gravità sull’orizzonte della sua soluzione."
+    sources: [bh-entropia]
+  - to: boltzmann
+    kind: RIPRENDE
+    description: "Dà ai buchi neri un’entropia, senza sapere quali stati conti."
+    sources: [bh-entropia]
 exercises:
   - title: "Quanto è freddo"
     question: |-
       Calcola $T$ per un buco nero di massa solare e confrontala con la radiazione cosmica, 2,7 K.
     answer: |-
       Circa $6\cdot10^{-8}$ K. È molto più freddo dello spazio che lo circonda: oggi assorbe più di quanto emetta, quindi cresce.
+    lab: /buchi-neri/hawking
   - title: "Un buco nero che finisce ora"
     question: |-
       Il tempo di evaporazione è $t = 5120\,\pi G^2M^3/\hbar c^4$. Quale massa iniziale sarebbe evaporata in 13,8 miliardi di anni?
     answer: |-
       $M = (\hbar c^4t/5120\pi G^2)^{1/3} \simeq 1{,}7\cdot10^{11}$ kg, come una montagna, in uno spazio più piccolo di un protone. Si cercano le tracce di questi oggetti, finora senza successo.
+    lab: /buchi-neri/hawking
+  - title: "Quanto può uscire da una fusione"
+    question: |-
+      Due buchi neri uguali, senza rotazione, si uniscono. Usa il teorema dell’area per trovare la massa minima di quello finale.
+    answer: |-
+      Per $a = 0$ l’area va come $M^2$, quindi $M^2 \geq 2m^2$ e $M \geq 1{,}41\,m$. Può uscire al massimo il 29% dell’energia; nelle fusioni osservate ne esce circa il 5%.
+    lab: /buchi-neri/fusioni

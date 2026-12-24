@@ -9,7 +9,7 @@ import { useActiveInView } from './useActiveInView'
 // senza voce per la home: ci porta il nome dell'app
 const PAGES = [
   ['/onde', 'Onde'], ['/schrodinger', 'Schrödinger'], ['/dirac', 'Dirac'], ['/notazione', 'Notazione'], ['/entanglement', 'Entanglement'], ['/computer', 'Computer'],
-  ['/relativita', 'Relatività'], ['/laser', 'Laser'], ['/fondamenti', 'Fondamenti'], ['/approfondimenti', 'Approfondimenti'], ['/scienziati', 'Scienziati'],
+  ['/relativita', 'Relatività'], ['/buchi-neri', 'Buchi neri'], ['/laser', 'Laser'], ['/fondamenti', 'Fondamenti'], ['/approfondimenti', 'Approfondimenti'], ['/scienziati', 'Scienziati'],
 ]
 
 export default function Layout({ children }: { children: ReactNode }) {

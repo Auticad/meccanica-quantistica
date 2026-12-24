@@ -18,9 +18,9 @@ ricerca:
   - domanda: "Perché il GPS ha bisogno della relatività?"
     attesi: ["teoria:relativita/orologi"]
   - domanda: "Quanto spazio serve per avere un buco nero grande come il Sole?"
-    attesi: ["scienziato:schwarzschild", "formula:orizzonte-di-un-buco-nero", "teoria:relativita/orbite"]
+    attesi: ["scienziato:schwarzschild", "formula:orizzonte-di-un-buco-nero", "teoria:relativita/orbite", "buco_nero:orizzonte", "buco_nero:nascita"]
   - domanda: "I buchi neri evaporano?"
-    attesi: ["scienziato:hawking"]
+    attesi: ["scienziato:hawking", "buco_nero:hawking"]
   - domanda: "Che cosa dimostra il teorema di Bell?"
     attesi: ["teoria:entanglement/bell", "scienziato:bell", "scienziato:clauser", "formula:limite-di-bell-chsh"]
   - domanda: "Come si fa il teletrasporto?"
@@ -62,7 +62,7 @@ ricerca:
   - domanda: "Che cosa ha dimostrato Emmy Noether?"
     attesi: ["scienziato:noether"]
   - domanda: "Chi ha calcolato la massa massima di una nana bianca?"
-    attesi: ["scienziato:chandrasekhar"]
+    attesi: ["scienziato:chandrasekhar", "buco_nero:nascita"]
   - domanda: "Cos'è l'interpretazione a molti mondi?"
     attesi: ["scienziato:everett", "interpretazione:molti-mondi"]
   - domanda: "In che cosa Bohm è diverso da Copenaghen?"
@@ -121,6 +121,26 @@ ricerca:
     attesi: ["teoria:computer/shor"]
   - domanda: "Che ora è sulla Luna?"
     attesi: ["teoria:relativita/orologi"]
+  - domanda: "Che cosa si vede nella foto del buco nero di M87?"
+    attesi: ["buco_nero:immagine"]
+  - domanda: "Perché il disco si vede sopra e sotto il buco nero?"
+    attesi: ["buco_nero:immagine"]
+  - domanda: "Che cos'è l'ergosfera?"
+    attesi: ["buco_nero:rotazione"]
+  - domanda: "Che cosa succede a chi cade in un buco nero?"
+    attesi: ["buco_nero:orizzonte"]
+  - domanda: "Che cosa si sente quando due buchi neri si uniscono?"
+    attesi: ["buco_nero:fusioni"]
+  - domanda: "Come fa un quasar a essere così luminoso?"
+    attesi: ["buco_nero:dischi"]
+  - domanda: "Qual è il buco nero più vicino alla Terra?"
+    attesi: ["buco_nero:nascita"]
+  - domanda: "Hawking perse la scommessa sull'informazione?"
+    attesi: ["buco_nero:hawking", "scienziato:hawking"]
+  - domanda: "Un buco nero risucchia tutto quello che ha intorno?"
+    attesi: ["buco_nero:domande"]
+  - domanda: "Chi ebbe per primo l'idea di una stella che trattiene la luce?"
+    attesi: ["buco_nero:storia"]
 guardrail:
   - {testo: "Che cosa succede all'interno di un buco nero?", esito: OK}
   - {testo: "Spiegami l'equazione di Dirac con le formule", esito: OK}

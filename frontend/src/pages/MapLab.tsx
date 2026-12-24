@@ -13,7 +13,7 @@ const COLORS: Record<string, string> = {
 }
 const TOPIC = '#8d99a8'
 const color = (n: MapNode) => (isPerson(n) ? COLORS[n.group] ?? TOPIC : TOPIC)
-const LISTS: [string, string][] = [['TEORIA', 'Laboratori'], ['ESPERIMENTO', 'Esperimenti'], ['LASER', 'Laser'], ['FONDAMENTI', 'Fondamenti'], ['MITO', 'Falsi miti'], ['INTERPRETAZIONE', 'Interpretazioni'], ['APPLICAZIONE', 'Applicazioni']]
+const LISTS: [string, string][] = [['TEORIA', 'Laboratori'], ['ESPERIMENTO', 'Esperimenti'], ['LASER', 'Laser'], ['BUCO_NERO', 'Buchi neri'], ['FONDAMENTI', 'Fondamenti'], ['MITO', 'Falsi miti'], ['INTERPRETAZIONE', 'Interpretazioni'], ['APPLICAZIONE', 'Applicazioni']]
 
 export default function MapLab() {
   const [data, setData] = useState<MapData | null>(null)

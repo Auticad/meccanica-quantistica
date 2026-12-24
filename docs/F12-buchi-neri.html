@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F12: Buchi neri</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+html, body { background: #fff; }
+body { margin: 0; color: #1c1c1c; font: 16px/1.62 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
+.page { max-width: 860px; margin: 0 auto; padding: 40px 28px 72px; }
+.cover { border-bottom: 3px solid #e6a817; padding-bottom: 20px; margin-bottom: 24px; }
+.kicker, .meta { font-size: 13px; color: #5f5f5f; margin: 0; }
+h1 { font-size: 36px; line-height: 1.15; margin: 10px 0; color: #e6a817; }
+.subtitle { font-size: 18px; margin: 0 0 8px; }
+h2 { font-size: 25px; line-height: 1.25; color: #e6a817; margin: 46px 0 14px; }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+li { margin: 4px 0; }
+a { color: #8a6200; }
+.summary, .toc { background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 20px; margin: 0 0 24px; }
+.summary p { margin: 0; }
+.toc ol { margin: 4px 0 0; padding-left: 22px; }
+.toc a { color: #1c1c1c; text-decoration: none; }
+code { font-family: "IBM Plex Mono", Consolas, monospace; font-size: .88em; background: #f0ede8; color: #8b4513; padding: 1px 5px; border-radius: 3px; }
+.label { display: inline-block; background: #f5edd8; color: #5c4a14; font: 12px "IBM Plex Mono", Consolas, monospace; padding: 3px 10px; border-left: 3px solid #e6a817; }
+pre { margin: 0 0 18px; background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 16px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; }
+pre code { background: none; color: #000; padding: 0; font-size: inherit; }
+pre .k { color: #b8860b; font-weight: 600; }
+pre .s { color: #2e7d32; }
+pre .v { color: #6a1b9a; font-style: italic; }
+pre .c { color: #6a6a6a; font-style: italic; }
+pre .f { color: #1565c0; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 14.5px; }
+thead th { background: #e6a817; color: #1c1c1c; text-align: left; padding: 8px 10px; }
+td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
+.warn { background: #fff8e1; border-left: 3px solid #e6a817; padding: 12px 16px; margin: 0 0 18px; }
+.ok { background: #e8f5e9; border-left: 3px solid #2e7d32; padding: 12px 16px; margin: 0 0 18px; }
+@media print {
+  @page { size: A4; margin: 14mm 0; }
+  body { font-size: 11pt; }
+  .page { max-width: none; padding: 0 12mm; }
+  pre { white-space: pre-wrap; }
+  pre, table, .warn, .ok, .summary, .toc { break-inside: avoid; }
+}
+p code, li code, td code { overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<div class="page">
+<header class="cover">
+<p class="kicker">Meccanica Quantistica</p>
+<h1>F12: Buchi neri</h1>
+<p class="subtitle">Nove capitoli, cinque laboratori, le fotografie vere e la scheda di Hawking ampliata.</p>
+<p class="meta">25 dicembre 2026</p>
+</header>
+<div class="summary"><p><strong>In sintesi.</strong> La sezione «Buchi neri» ha una voce propria nel menu. Va dalle stelle oscure di Michell ai dati pubblicati a dicembre 2026, con formule, foto ed esercizi. Stephen Hawking era già tra gli scienziati, ma con una scheda breve: ora è ampliata e ha anche un capitolo dedicato.</p></div>
+<nav class="toc"><strong>Indice</strong><ol>
+<li><a href="#s1">I nove capitoli</a></li><li><a href="#s2">I cinque laboratori</a></li><li><a href="#s3">Le foto</a></li><li><a href="#s4">Hawking</a></li><li><a href="#s5">Che cosa provare sul PC</a></li><li><a href="#s6">Verifiche e limiti</a></li></ol></nav>
+
+<h2 id="s1">1. I nove capitoli</h2>
+<table><thead><tr><th>Capitolo</th><th>Che cosa contiene</th></tr></thead><tbody>
+<tr><td>Una storia lunga due secoli</td><td>Michell, Schwarzschild, Oppenheimer, Cygnus X-1, Nobel 2020</td></tr>
+<tr><td>Come nascono</td><td>limite di Chandrasekhar, supernovae, famiglie e masse, i buchi neri di Gaia</td></tr>
+<tr><td>L'orizzonte e la caduta</td><td>metrica di Schwarzschild, coni di luce, i due orologi, stiramento, densità</td></tr>
+<tr><td>La rotazione</td><td>soluzione di Kerr, ergosfera, ultima orbita stabile, processo di Penrose</td></tr>
+<tr><td>Che aspetto hanno</td><td>deviazione della luce, ombra, disco, come si fotografa</td></tr>
+<tr><td>Dischi, getti e quasar</td><td>accrescimento, limite di Eddington, getti, stelle fatte a pezzi</td></tr>
+<tr><td>Fusioni e onde gravitazionali</td><td>massa di chirp, catalogo con 490 segnali, teorema dell'area</td></tr>
+<tr><td>Hawking e l'evaporazione</td><td>quattro leggi, temperatura con una derivazione breve, informazione, curva di Page</td></tr>
+<tr><td>Equivoci e domande aperte</td><td>sette frasi sbagliate, sei problemi irrisolti, i prossimi strumenti</td></tr>
+</tbody></table>
+<p>Gli esercizi svolti sono 24. Il quiz ha 18 domande nuove, 150 in tutto. I capitoli entrano anche nella ricerca, nella chat e nella mappa 3D.</p>
+
+<h2 id="s2">2. I cinque laboratori</h2>
+<table><thead><tr><th>Laboratorio</th><th>Che cosa mostra</th></tr></thead><tbody>
+<tr><td>Disegna un buco nero</td><td>il disco di gas con la luce piegata, da ogni angolo; si può spegnere la piegatura per capire che cosa cambia</td></tr>
+<tr><td>Chi cade e chi guarda</td><td>lo stesso evento su due orologi, con lo stiramento per ogni massa</td></tr>
+<tr><td>Orizzonte, ergosfera e orbite</td><td>un buco nero rotante in 3D e lo spazio che trascina</td></tr>
+<tr><td>Due buchi neri che si uniscono</td><td>l'onda gravitazionale, da vedere e da <strong>ascoltare</strong></td></tr>
+<tr><td>Temperatura e durata</td><td>l'evaporazione, da una montagna a Sagittarius A*</td></tr>
+</tbody></table>
+
+<h2 id="s3">3. Le foto</h2>
+<p>Sono sei, tutte con licenza libera e autore indicato: M87* e Sagittarius A* dell'Event Horizon Telescope, il getto di M87, Centaurus A, la nebulosa del Granchio e LIGO. Si caricano da Wikimedia Commons, quindi serve la connessione. Senza rete resta la didascalia.</p>
+
+<h2 id="s4">4. Hawking</h2>
+<p>La scheda passa da quattro a nove paragrafi: teoremi sulle singolarità, teorema dell'area, radiazione, entropia, universo senza bordo, scommesse. Un paragrafo risponde alla domanda se sia stato il massimo esperto: è stato tra i massimi, insieme ad altri che hanno costruito la stessa teoria.</p>
+<p>Non c'è una sua fotografia, come per gli altri scienziati dell'app.</p>
+
+<h2 id="s5">5. Che cosa provare sul PC</h2>
+<ol>
+<li>Apri l'app dall'icona sul Desktop: la prima volta prepara la nuova versione, in alcuni minuti.</li>
+<li>Buchi neri, «Che aspetto hanno», paragrafo 2: porta l'angolo a 85° e a 17°, poi togli la piegatura della luce.</li>
+<li>«Fusioni», paragrafo 1: premi «Ascolta», meglio con le cuffie.</li>
+<li>«L'orizzonte», paragrafo 2: confronta un resto di stella con M87*.</li>
+<li>Apri la scheda di Stephen Hawking da Scienziati.</li>
+<li>In Stato ripeti la misura della ricerca: ora ha 70 domande.</li>
+</ol>
+<h3>Commit</h3>
+<pre><code><span class="k">cd</span> <span class="s">C:\dev\meccanica-quantistica</span>
+<span class="k">git</span> add <span class="f">-A</span>
+<span class="k">git</span> commit <span class="f">-m</span> <span class="s">"F12: sezione buchi neri, cinque laboratori, scheda di Hawking ampliata"</span>
+<span class="k">git</span> push</code></pre>
+
+<h2 id="s6">6. Verifiche e limiti</h2>
+<table><thead><tr><th>Che cosa</th><th>Esito</th></tr></thead><tbody>
+<tr><td>Test del motore di calcolo e dei testi</td><td>67 su 67, cinque nuovi</td></tr>
+<tr><td>Test del backend con PostgreSQL</td><td>31 su 31</td></tr>
+<tr><td>Pagine a 1300 e 390 pixel</td><td>nessuna formula illeggibile, nessuna pagina più larga dello schermo</td></tr>
+<tr><td>Laboratori portati ai valori estremi</td><td>nessun risultato non valido</td></tr>
+<tr><td>Ricerca con le sole parole</td><td>63 su 70</td></tr>
+<tr><td>Ricerca per significato e chat</td><td><strong>da misurare sul PC</strong>, con le chiavi vere</td></tr>
+</tbody></table>
+<div class="ok"><p>I calcoli sono confrontati con valori noti: soglia di cattura della luce 5,196, orbite di Kerr per rotazione zero e massima, 62 masse solari finali per GW150914, durata dell'evaporazione ricavata anche per integrazione.</p></div>
+<ul>
+<li>L'onda della fusione è un modello semplificato: il raccordo tra le due fasi è disegnato. Per uno studio vero servono simulazioni numeriche.</li>
+<li>L'immagine è per un buco nero che non ruota, con un disco sottile. I colori indicano l'intensità, non sono reali.</li>
+<li>L'evaporazione usa la formula di corpo nero, senza le specie di particelle: i tempi possono cambiare di qualche volta.</li>
+<li>Le dieci domande nuove della ricerca le ho scritte io. Per tre domande vecchie è accettato anche il capitolo nuovo che contiene la risposta: il confronto con le misure precedenti non è alla pari.</li>
+<li>I risultati più recenti, come la «stella con un buco nero», sono interpretazioni di un singolo gruppo e possono cambiare.</li>
+<li>I testi sono scritti con l'AI e non rivisti da uno specialista.</li>
+</ul>
+</div>
+</body>
+</html>
