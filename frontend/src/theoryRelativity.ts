@@ -81,6 +81,61 @@ Il grafico mostra $(d\tau/d\tau_0 - 1)$ per un giorno. I due effetti si annullan
 **Limiti.** La Terra è trattata come una sfera e l'orbita come circolare. Il sistema reale corregge anche l'eccentricità e l'effetto Sagnac.`,
 }
 
+export const NET: Theory = {
+  intuition: r`
+Ogni massa incurva lo spazio-tempo, e la curvatura dice agli altri corpi come muoversi. Nella rete una conca più profonda indica una gravità più intensa. I pianeti non sono tirati da un filo: a ogni istante proseguono per la via più dritta che trovano.
+
+### Che cosa provare
+
+- **Togli il Sole**, massa 0. I pianeti non cadono e non si fermano: vanno dritti. Ciò che li teneva in orbita era solo la deviazione continua.
+- **Dimezza la massa.** Sotto la metà un'orbita quasi circolare si apre e il pianeta non torna più. Non è un caso: la velocità di fuga è $\sqrt2$ volte quella di un'orbita circolare, e la velocità va come la radice della massa.
+- **Metti un buco nero** di massa uguale. L'imbuto si approfondisce al centro, i pianeti non se ne accorgono.
+- **Accendi le masse vere.** Le conche dei pianeti spariscono: tutti insieme pesano lo 0,13% del Sole.
+- **Inquadra Giove o Saturno** e gira attorno alla scena trascinando di lato.
+
+### Che cosa la rete non dice
+
+È l'immagine più usata e anche la più criticata. Sembra che i corpi scivolino giù per una buca, ma per scivolare servirebbe un'altra gravità sotto la rete. Mostra solo lo spazio, mentre a muovere i pianeti è quasi soltanto la curvatura del **tempo**: gli orologi vicini a una massa vanno più piano.
+
+Ed è molto esagerata. La vera superficie dello spazio, dal bordo del Sole alla Terra, si abbassa di circa 39.000 km su 150 milioni: su un telo largo un metro sarebbero 0,3 millimetri.`,
+  derivation: r`
+**Il moto.** Per corpi lenti in un campo debole la relatività si riduce a Newton. L'app integra, per ogni pianeta,
+
+$$\ddot{\vec r} = -\frac{GM}{r^3}\,\vec r$$
+
+con il metodo di Verlet, che non accumula errori di energia. Le posizioni iniziali vengono dagli elementi orbitali della NASA per la data di oggi. Si trascurano l'attrazione tra pianeti e l'inclinazione delle orbite.
+
+**La forma della rete.** Ogni corpo aggiunge una conca
+
+$$z(d) = -\frac{D\,w}{\sqrt{d^2+w^2}}$$
+
+che lontano va come $1/d$, cioè come il potenziale di Newton. $D$ è la profondità scelta con il cursore, $w$ la larghezza. Per i pianeti la profondità cresce come $M^{0{,}2}$, altrimenti non si vedrebbero.
+
+**Perché conta il tempo.** In campo debole, con $\Phi = -GM/r$:
+
+$$ds^2 = -\left(1+\frac{2\Phi}{c^2}\right)c^2dt^2+\left(1-\frac{2\Phi}{c^2}\right)(dx^2+dy^2+dz^2)$$
+
+In un secondo un pianeta percorre $v\,dt$ nello spazio e $c\,dt$ nel tempo. Il termine spaziale conta quindi $v^2/c^2$ volte quello temporale: per la Terra **un centomilionesimo**. Per la luce, che ha $v = c$, i due contano uguale, e la deviazione è doppia rispetto a Newton.
+
+**La superficie vera.** Lo spazio attorno al Sole ha la geometria del paraboloide $z = 2\sqrt{r_s(r-r_s)}$. Con $r_s = 2{,}95$ km:
+
+$$\Delta z = 2\sqrt{r_s}\left(\sqrt{r_{Terra}}-\sqrt{R_{Sole}}\right) \simeq 39.000\ \text{km}$$
+
+**L'orologio.** In superficie il ritmo è $\sqrt{1-2GM/Rc^2}$: sulla Terra si perdono 22 millisecondi all'anno, sul Sole 67 secondi.`,
+  today: {
+    uses: [
+      { name: 'Navigazione satellitare', text: r`Gli orologi dei satelliti corrono più in fretta di quelli a terra, perché sono più in alto nella conca. Senza correzione il GPS sbaglierebbe di chilometri al giorno: i conti sono nel laboratorio [Orologi](/relativita/orologi).` },
+      { name: 'Lenti gravitazionali', text: r`Gli ammassi di galassie piegano la luce di ciò che sta dietro. Dalle immagini deformate si ricava quanta massa c'è, anche quella che non emette luce.` },
+    ],
+    facts: [
+      { name: 'Otto minuti di ritardo', text: r`Se il Sole sparisse, la Terra continuerebbe a girare per altri 8 minuti: la curvatura si aggiorna alla velocità della luce. Il simulatore trascura il ritardo.` },
+      { name: 'Un Sole che dimagrisce', text: r`Brillando perde 4 milioni di tonnellate al secondo. L'orbita della Terra si allarga per questo di circa un centimetro all'anno.` },
+      { name: 'Quante lune', text: r`Nella tabella della NASA Saturno ne ha 274 e Giove 95. Quasi tutte sono piccole; nel simulatore ne sono disegnate solo alcune.` },
+    ],
+    sources: r`Fonti: [JPL, elementi orbitali](https://ssd.jpl.nasa.gov/planets/approx_pos.html), [NASA, tabella dei pianeti](https://nssdc.gsfc.nasa.gov/planetary/factsheet/), [Lo spazio curvo non spiega le orbite](https://arxiv.org/abs/1803.08346), [Il telo elastico a scuola, pregi e limiti](https://doi.org/10.1007/s11191-018-9997-4)`,
+  },
+}
+
 export const ORBITS_THEORY: Theory = {
   intuition: r`
 Per Newton la gravità è una forza. Per Einstein **non c'è forza**: la massa curva lo spazio-tempo e i corpi seguono la via più dritta possibile. In uno spazio curvo, la via più dritta può chiudersi in un'orbita.

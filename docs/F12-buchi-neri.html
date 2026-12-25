@@ -45,6 +45,18 @@ td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
   pre, table, .warn, .ok, .summary, .toc { break-inside: avoid; }
 }
 p code, li code, td code { overflow-wrap: anywhere; }
+.sim { border: 1px solid #e7e2d6; margin: 0 0 18px; }
+.sim canvas { display: block; width: 100%; height: min(520px, 110vw); background: #05060f; touch-action: pan-y; cursor: grab; }
+.sim-body { padding: 14px 16px; }
+.sim-row { display: flex; flex-wrap: wrap; gap: 12px 22px; align-items: center; margin-bottom: 14px; }
+.sim-r { flex: 1 1 220px; display: flex; flex-wrap: wrap; justify-content: space-between; font-size: 14px; }
+.sim-r input { width: 100%; accent-color: #b98300; }
+.sim-c { font-size: 14px; } .sim-c input { accent-color: #b98300; }
+.sim button, .sim select { font: inherit; font-size: 14px; padding: 7px 14px; border: 1px solid #c9c2b2; background: #fff; color: #1c1c1c; border-radius: 3px; cursor: pointer; }
+.sim #r-avvia { background: #e6a817; border-color: #e6a817; font-weight: 600; min-width: 80px; }
+.sim :focus-visible { outline: 2px solid #1565c0; outline-offset: 2px; }
+#r-data { margin: 0 0 12px; font-variant-numeric: tabular-nums; }
+@media print { .sim-row { display: none; } .sim { break-inside: avoid; } }
 </style>
 </head>
 <body>
@@ -57,7 +69,7 @@ p code, li code, td code { overflow-wrap: anywhere; }
 </header>
 <div class="summary"><p><strong>In sintesi.</strong> La sezione «Buchi neri» ha una voce propria nel menu. Va dalle stelle oscure di Michell ai dati pubblicati a dicembre 2026, con formule, foto ed esercizi. Stephen Hawking era già tra gli scienziati, ma con una scheda breve: ora è ampliata e ha anche un capitolo dedicato.</p></div>
 <nav class="toc"><strong>Indice</strong><ol>
-<li><a href="#s1">I nove capitoli</a></li><li><a href="#s2">I cinque laboratori</a></li><li><a href="#s3">Le foto</a></li><li><a href="#s4">Hawking</a></li><li><a href="#s5">Che cosa provare sul PC</a></li><li><a href="#s6">Verifiche e limiti</a></li></ol></nav>
+<li><a href="#s1">I nove capitoli</a></li><li><a href="#s2">I cinque laboratori</a></li><li><a href="#s3">Le foto</a></li><li><a href="#s4">Hawking</a></li><li><a href="#s5">Che cosa provare sul PC</a></li><li><a href="#s6">La rete della gravità, simulatore</a></li><li><a href="#s7">Verifiche e limiti</a></li></ol></nav>
 
 <h2 id="s1">1. I nove capitoli</h2>
 <table><thead><tr><th>Capitolo</th><th>Che cosa contiene</th></tr></thead><tbody>
@@ -96,21 +108,40 @@ p code, li code, td code { overflow-wrap: anywhere; }
 <li>«Fusioni», paragrafo 1: premi «Ascolta», meglio con le cuffie.</li>
 <li>«L'orizzonte», paragrafo 2: confronta un resto di stella con M87*.</li>
 <li>Apri la scheda di Stephen Hawking da Scienziati.</li>
-<li>In Stato ripeti la misura della ricerca: ora ha 70 domande.</li>
+<li>In Stato ripeti la misura della ricerca: ora ha 72 domande.</li>
 </ol>
 <h3>Commit</h3>
 <pre><code><span class="k">cd</span> <span class="s">C:\dev\meccanica-quantistica</span>
 <span class="k">git</span> add <span class="f">-A</span>
-<span class="k">git</span> commit <span class="f">-m</span> <span class="s">"F12: sezione buchi neri, cinque laboratori, scheda di Hawking ampliata"</span>
+<span class="k">git</span> commit <span class="f">-m</span> <span class="s">"F12: simulatore della rete della gravità in app e guida"</span>
 <span class="k">git</span> push</code></pre>
 
-<h2 id="s6">6. Verifiche e limiti</h2>
+<h2 id="s6">6. La rete della gravità</h2>
+<p>Il Sole e i pianeti su una rete che si incurva, come nel video che hai segnalato. Gira qui, senza connessione, e nell'app: Relatività, «La rete della gravità». Trascina di lato per girare attorno.</p>
+<div class="sim">
+<canvas id="rete" role="img" aria-label="Il Sole e gli otto pianeti su una rete che si incurva sotto di loro"></canvas>
+<div class="sim-body">
+<p id="r-data"></p>
+<div class="sim-row"><button type="button" id="r-avvia">Pausa</button><button type="button" id="r-capo">Da capo</button><label class="sim-c">Inquadra <select id="r-corpo"></select></label></div>
+<div class="sim-row"><label class="sim-r" for="r-massa"><span>Massa del Sole</span><output id="r-massa-v"></output><input id="r-massa" type="range" min="0" max="3" step="0.05"></label><label class="sim-r" for="r-vel"><span>Velocità</span><output id="r-vel-v"></output><input id="r-vel" type="range" min="1" max="400" step="1"></label><label class="sim-r" for="r-prof"><span>Profondità della rete</span><output id="r-prof-v"></output><input id="r-prof" type="range" min="0" max="2.5" step="0.05"></label><label class="sim-r" for="r-alt"><span>Altezza dello sguardo</span><output id="r-alt-v"></output><input id="r-alt" type="range" min="5" max="90" step="1"></label><label class="sim-r" for="r-zoom"><span>Ingrandimento</span><output id="r-zoom-v"></output><input id="r-zoom" type="range" min="0.6" max="6" step="0.1"></label></div>
+<div class="sim-row" style="margin:0"><label class="sim-c"><input id="r-buco" type="checkbox"> Sole sostituito da un buco nero</label><label class="sim-c"><input id="r-vere" type="checkbox"> Conche in proporzione alle masse vere</label><label class="sim-c"><input id="r-dist" type="checkbox"> Distanze in proporzione</label></div>
+</div></div>
+<h3>Che cosa provare</h3>
+<ul>
+<li><strong>Massa 0:</strong> i pianeti vanno dritti, con la velocità che avevano.</li>
+<li><strong>Massa sotto 0,5:</strong> quasi tutti sfuggono, perché la velocità di fuga è √2 volte quella orbitale.</li>
+<li><strong>Buco nero:</strong> l'imbuto si approfondisce, le orbite non cambiano.</li>
+<li><strong>Masse vere:</strong> le conche dei pianeti spariscono. Tutti insieme pesano lo 0,13% del Sole.</li>
+</ul>
+<div class="warn"><p><strong>La rete è un'immagine, non una misura.</strong> A muovere i pianeti è quasi solo la curvatura del tempo, che qui non si vede. Lo spazio vero, dal bordo del Sole alla Terra, si abbassa di circa 39.000 km su 150 milioni: su un telo largo un metro, 0,3 millimetri.</p></div>
+
+<h2 id="s7">7. Verifiche e limiti</h2>
 <table><thead><tr><th>Che cosa</th><th>Esito</th></tr></thead><tbody>
-<tr><td>Test del motore di calcolo e dei testi</td><td>67 su 67, cinque nuovi</td></tr>
+<tr><td>Test del motore di calcolo e dei testi</td><td>71 su 71, nove nuovi</td></tr>
 <tr><td>Test del backend con PostgreSQL</td><td>31 su 31</td></tr>
 <tr><td>Pagine a 1300 e 390 pixel</td><td>nessuna formula illeggibile, nessuna pagina più larga dello schermo</td></tr>
 <tr><td>Laboratori portati ai valori estremi</td><td>nessun risultato non valido</td></tr>
-<tr><td>Ricerca con le sole parole</td><td>63 su 70</td></tr>
+<tr><td>Ricerca con le sole parole</td><td>65 su 72</td></tr>
 <tr><td>Ricerca per significato e chat</td><td><strong>da misurare sul PC</strong>, con le chiavi vere</td></tr>
 </tbody></table>
 <div class="ok"><p>I calcoli sono confrontati con valori noti: soglia di cattura della luce 5,196, orbite di Kerr per rotazione zero e massima, 62 masse solari finali per GW150914, durata dell'evaporazione ricavata anche per integrazione.</p></div>
@@ -118,10 +149,13 @@ p code, li code, td code { overflow-wrap: anywhere; }
 <li>L'onda della fusione è un modello semplificato: il raccordo tra le due fasi è disegnato. Per uno studio vero servono simulazioni numeriche.</li>
 <li>L'immagine è per un buco nero che non ruota, con un disco sottile. I colori indicano l'intensità, non sono reali.</li>
 <li>L'evaporazione usa la formula di corpo nero, senza le specie di particelle: i tempi possono cambiare di qualche volta.</li>
-<li>Le dieci domande nuove della ricerca le ho scritte io. Per tre domande vecchie è accettato anche il capitolo nuovo che contiene la risposta: il confronto con le misure precedenti non è alla pari.</li>
+<li>Le dodici domande nuove della ricerca le ho scritte io. Per tre domande vecchie è accettato anche il capitolo nuovo che contiene la risposta: il confronto con le misure precedenti non è alla pari.</li>
+<li>Nella rete i moti sono calcolati con Newton dalle posizioni reali di oggi, senza attrazione tra pianeti e con le orbite sullo stesso piano. Grandezze, profondità e lune non sono in scala.</li>
 <li>I risultati più recenti, come la «stella con un buco nero», sono interpretazioni di un singolo gruppo e possono cambiare.</li>
 <li>I testi sono scritti con l'AI e non rivisti da uno specialista.</li>
 </ul>
 </div>
+<script>(()=>{var{PI:Q,sqrt:Y,sin:L,cos:N,atan2:_e}=Math;var qe=198841e25,Fe=149597870700,Te=4*Q*Q,w=(e,a,u,t,s,d,P,z,D,C,A,R,g=[])=>({id:e,name:a,mass:u*1e24,radius:t/2,moons:s,color:d,size:P,a:z,e:D,L:C,peri:A,rate:R,satellites:g}),U=w("sole","Sole",1988410,1391400,0,["#fff3b0","#f59f00"],.4,0,0,0,0,0),y=[w("mercurio","Mercurio",.33,4879,0,["#e9ecef","#868e96"],.06,.38709927,.20563593,252.2503235,77.45779628,149472.67411175),w("venere","Venere",4.87,12104,0,["#fff3bf","#e8a200"],.085,.72333566,.00677672,181.9790995,131.60246718,58517.81538729),w("terra","Terra",5.97,12756,1,["#a5d8ff","#1864ab"],.09,1.00000261,.01671123,100.46457166,102.93768193,35999.37244981,[1]),w("marte","Marte",.642,6792,2,["#ffc9b5","#c92a2a"],.07,1.52371034,.0933941,-4.55343205,-23.94362959,19140.30268499,[.6,1]),w("giove","Giove",1898,142984,95,["#fff0dc","#b9713a"],.2,5.202887,.04838624,34.39644051,14.72847983,3034.74612775,[.55,.72,.95,1.3]),w("saturno","Saturno",568,120536,274,["#fff4cf","#c29a4b"],.17,9.53667594,.05386179,49.95424423,92.59887831,1222.49362201,[1.1,1.45]),w("urano","Urano",86.8,51118,28,["#e3fafc","#3bb3c3"],.13,19.18916464,.04725744,313.23810451,170.9542763,428.48202785,[.8,1.15]),w("nettuno","Nettuno",102,49528,16,["#bac8ff","#3047c5"],.13,30.06992276,.00859048,-55.12002969,44.96476227,218.45945325,[.9])];function Ne(e,a){let u=Q/180,t=e.peri*u,s=((e.L+e.rate*a)*u-t)%(2*Q),d=s;for(let g=0;g<30;g++)d-=(d-e.e*L(d)-s)/(1-e.e*N(d));let P=Y(1-e.e**2),z=e.a*(N(d)-e.e),D=e.a*P*L(d),C=Y(Te/e.a)/(1-e.e*N(d)),A=-C*L(d),R=C*P*N(d);return{x:z*N(t)-D*L(t),y:z*L(t)+D*N(t),vx:A*N(t)-R*L(t),vy:A*L(t)+R*N(t)}}function we(e,a,u){let t=()=>{let s=e.x*e.x+e.y*e.y+1e-6,d=-Te*a/(s*Y(s));e.vx+=d*e.x*u/2,e.vy+=d*e.y*u/2};t(),e.x+=e.vx*u,e.y+=e.vy*u,t()}var Pe=Fe/1e3/31557600,ze=5.2,He=(e,a)=>a?e*4.6/30.4:4.6*(e/30.4)**.45;function oe(e,a){let u=Y(e.x*e.x+e.y*e.y),t=He(u,a),s=_e(e.y,e.x);return[t*N(s),t*L(s)]}var Xe=(e,a,u)=>-e.depth*e.width/Y((a-e.x)**2+(u-e.y)**2+e.width**2),G=(e,a,u)=>{let t=0;for(let s of e)t+=Xe(s,a,u);return t},De=(e,a)=>{let u=e.mass/qe;return a?u:u**.2};var ae={running:!0,days:20,mass:1,depth:2,hole:!1,realMass:!1,realDistance:!1,labels:!0,target:"sole",tilt:34,zoom:1},O=78;function Ae(e,a,u){let t=e.getContext("2d"),s=a,d=1.35,P=Date.now(),z=0,D=0,C=0,A=!0,R=0,g=!0,j=[],ee=[],se=0,q=[0,0,0],ie=()=>{P=Date.now(),z=0;let c=(P-Date.UTC(2e3,0,1,12))/315576e7;j=y.map(M=>Ne(M,c)),ee=y.map(()=>[]),g=!0};ie();function Ce(c){let M=Math.max(1,Math.ceil(c/4e-4));j.forEach((v,b)=>{let k=Math.max(1,Math.ceil(M/[1,1,2,2,8,8,8,8][b]));for(let X=0;X<k;X++)we(v,s.mass,c/k);let S=ee[b],I=[v.x,v.y],H=S.at(-1);(!H||Math.hypot(I[0]-H[0],I[1]-H[1])>.03*Math.max(.3,Math.hypot(...I)))&&(S.push(I),S.length>210&&S.shift())}),z+=c,se+=c*9}function Re(){let c=Math.min(2,devicePixelRatio||1),M=e.clientWidth,v=e.clientHeight;if(!M||!v)return;(e.width!==Math.round(M*c)||e.height!==Math.round(v*c))&&(e.width=Math.round(M*c),e.height=Math.round(v*c)),t.setTransform(c,0,0,c,0,0),t.fillStyle="#05060f",t.fillRect(0,0,M,v);let b=s.realDistance?.32:1,k=j.map(o=>oe(o,s.realDistance)),S=[{x:0,y:0,depth:0,width:1}],I=U.size*.8*b,H=s.depth*s.mass,X=s.hole?I*.45:I;S[0]={x:0,y:0,depth:H*I/X,width:X},k.forEach(([o,r],n)=>S.push({x:o,y:r,depth:s.depth*De(y[n],s.realMass)*.75,width:y[n].size*1.5*b}));let fe=s.tilt*Math.PI/180,de=Math.cos(fe),te=Math.sin(fe),be=Math.cos(d),he=Math.sin(d),K=Math.min(M*1.35,v*1.75)*s.zoom,Ue=11,T=(o,r,n)=>{let i=o-q[0],h=r-q[1],l=n-q[2],m=i*be-h*he,p=i*he+h*be,E=Ue+p*de-l*te,$=K/Math.max(.3,E);return[M/2+m*$,v*.5-(p*te+l*de)*$,E]},V=y.findIndex(o=>o.id===s.target),pe=V<0?[0,0,(s.hole?-.95:-.2)*s.depth*Math.min(1.5,s.mass)]:[k[V][0],k[V][1],G(S,...k[V])];q=q.map((o,r)=>{let n=o+(pe[r]-o)*.12;return Math.abs(pe[r]-n)>.001&&(g=!0),n});let ge=Array.from({length:O+1},(o,r)=>{let n=2*r/O-1;return Math.sign(n)*Math.abs(n)**1.35*ze}),Z=ge.map(o=>ge.map(r=>T(o,r,G(S,o,r)))),ne=T(0,0,0)[2],ye=o=>{t.beginPath();let r=(n,i)=>{n[2]<.4||i[2]<.4||(n[2]+i[2])/2<ne!==o||(t.moveTo(n[0],n[1]),t.lineTo(i[0],i[1]))};for(let n=0;n<=O;n++)for(let i=0;i<=O;i++)i<O&&r(Z[n][i],Z[n][i+1]),n<O&&r(Z[n][i],Z[n+1][i]);t.strokeStyle="rgba(205,215,235,.42)",t.lineWidth=.75,t.stroke()},Ge=o=>{let r=ee[o];if(r.length<2)return;t.lineWidth=1.6,t.strokeStyle=y[o].color[0],t.globalAlpha=.65,t.beginPath();let n=!1;for(let[i,h]of r){let[l,m]=oe({x:i,y:h,vx:0,vy:0},s.realDistance),p=T(l,m,G(S.slice(0,1),l,m)+.02);if(p[2]<.5){n=!1;continue}n?t.lineTo(p[0],p[1]):t.moveTo(p[0],p[1]),n=!0}t.stroke(),t.globalAlpha=1},xe=(o,r,n,[i,h],l,m)=>{let p=Math.hypot(l,m)||1,E=t.createRadialGradient(o+l/p*n*.45,r+m/p*n*.45,n*.08,o,r,n);E.addColorStop(0,i),E.addColorStop(1,h),t.fillStyle=E,t.beginPath(),t.arc(o,r,n,0,7),t.fill()},Me=[],re=(o,r,n,i=!1)=>{if(!s.labels)return;t.font=`600 ${i?15:13}px system-ui, "Segoe UI", Arial, sans-serif`;let h=t.measureText(o).width/2+2;for(let l=0;l<16&&Me.some(([m,p,E])=>Math.abs(m-r)<E+h&&Math.abs(p-n)<15);l++)n-=5;Me.push([r,n,h]),t.textAlign="center",t.lineWidth=3.5,t.strokeStyle="#05060f",t.strokeText(o,r,n),t.fillStyle=i?"#ffe066":"#fff",t.fillText(o,r,n)},ve=T(0,0,0),Se=o=>{let r=y[o],[n,i]=k[o],h=G(S,n,i)+r.size*b,l=T(n,i,h);if(l[2]<.6)return;let m=Math.max(2,K*r.size*b/l[2]),p=r.satellites.map((B,W)=>{let J=se/(.6+B)**1.5+W*2.1,Ee=r.size*b*(1.3+B);return{q:T(n+Ee*Math.cos(J),i+Ee*Math.sin(J),h),r:Math.max(1.1,m*.13)}}),E=B=>p.forEach(({q:W,r:J})=>{W[2]>l[2]===B&&(t.fillStyle="#e9ecef",t.beginPath(),t.arc(W[0],W[1],J,0,7),t.fill())}),$=(B,W)=>{t.strokeStyle="rgba(232,210,160,.8)",t.lineWidth=m*.34,t.beginPath(),t.ellipse(l[0],l[1],m*1.75,m*1.75*te,0,B,W),t.stroke()};E(!0),r.id==="saturno"&&$(Math.PI,2*Math.PI),xe(l[0],l[1],m,r.color,ve[0]-l[0],ve[1]-l[1]),r.id==="saturno"&&$(0,Math.PI),E(!1),re(r.name,l[0],l[1]-m*(r.id==="saturno"?1.25:1)-7)},Oe=()=>{if(s.mass===0)return;let o=G(S,0,0),r=U.size*b*Math.cbrt(s.mass);if(s.hole){let l=T(0,0,o),m=Math.max(3,K*.05*b/l[2]);t.fillStyle="#000",t.strokeStyle="#ffa94d",t.lineWidth=2,t.beginPath(),t.arc(l[0],l[1],m,0,7),t.fill(),t.stroke(),re("Buco nero, stessa massa",l[0],l[1]+m+18,!0);return}let n=T(0,0,o+r*1.9),i=K*r/n[2],h=t.createRadialGradient(n[0],n[1],i*.8,n[0],n[1],i*1.9);h.addColorStop(0,"rgba(255,190,40,.55)"),h.addColorStop(1,"rgba(255,190,40,0)"),t.fillStyle=h,t.beginPath(),t.arc(n[0],n[1],i*1.9,0,7),t.fill(),xe(n[0],n[1],i,U.color,0,0),re("Sole",n[0],n[1]-i-8,!0)},ke=y.map((o,r)=>({i:r,d:T(...k[r],0)[2]})).sort((o,r)=>r.d-o.d);ye(!1),y.forEach((o,r)=>Ge(r)),ke.filter(o=>o.d>=ne).forEach(o=>Se(o.i)),Oe(),ye(!0),ke.filter(o=>o.d<ne).forEach(o=>Se(o.i))}function le(c){let M=Math.min(.05,(c-C)/1e3);if(C=c,A&&s.running&&(Ce(M*s.days/365.25),g=!0),A&&g&&(g=!1,Re()),c-R>200){R=c;let v=y.findIndex(k=>k.id===s.target),b=j[v];u({date:new Date(P+z*315576e5),distance:b?Math.hypot(b.x,b.y):0,speed:b?Math.hypot(b.vx,b.vy)*Pe:0})}D=requestAnimationFrame(le)}D=requestAnimationFrame(le);let F=null,We=c=>{F=c.clientX,e.setPointerCapture(c.pointerId)},Be=c=>{F!==null&&(d+=(c.clientX-F)*.008,F=c.clientX,g=!0)},ue=()=>{F=null};e.addEventListener("pointerdown",We),e.addEventListener("pointermove",Be),e.addEventListener("pointerup",ue),e.addEventListener("pointercancel",ue);let ce=new ResizeObserver(()=>{g=!0});ce.observe(e);let me=new IntersectionObserver(([c])=>{A=c.isIntersecting,g=!0});return me.observe(e),{set(c){s=c,g=!0},restart:ie,destroy(){cancelAnimationFrame(D),ce.disconnect(),me.disconnect()}}}var x=e=>document.getElementById(e),f={...ae,running:!matchMedia("(prefers-reduced-motion: reduce)").matches},Ie=(e,a=0)=>e.toLocaleString("it-IT",{minimumFractionDigits:a,maximumFractionDigits:a}),Le=Ae(x("rete"),f,e=>{let a=y.find(u=>u.id===f.target);x("r-data").textContent=e.date.toLocaleDateString("it-IT",{day:"numeric",month:"long",year:"numeric"})+(a?`. ${a.name}: ${Ie(e.distance*149.598)} milioni di km dal Sole, ${Ie(e.speed,1)} km/s.`:".")}),_=()=>{Le.set(f),x("r-avvia").textContent=f.running?"Pausa":"Avvia";for(let[e,a,u]of[["r-massa","mass"," volte la vera"],["r-vel","days"," giorni al secondo"],["r-prof","depth",""],["r-alt","tilt","°"],["r-zoom","zoom",""]])x(e).value=f[a],x(e+"-v").textContent=f[a].toLocaleString("it-IT")+u;for(let[e,a]of[["r-buco","hole"],["r-vere","realMass"],["r-dist","realDistance"]])x(e).checked=f[a];x("r-corpo").value=f.target};for(let e of[U,...y]){let a=document.createElement("option");a.value=e.id,a.textContent=e.name,x("r-corpo").append(a)}for(let[e,a]of[["r-massa","mass"],["r-vel","days"],["r-prof","depth"],["r-alt","tilt"],["r-zoom","zoom"]])x(e).oninput=u=>{f={...f,[a]:Number(u.target.value)},_()};for(let[e,a]of[["r-buco","hole"],["r-vere","realMass"],["r-dist","realDistance"]])x(e).onchange=u=>{f={...f,[a]:u.target.checked},_()};x("r-corpo").onchange=e=>{f={...f,target:e.target.value,zoom:e.target.value==="sole"?1:2.4},_()};x("r-avvia").onclick=()=>{f={...f,running:!f.running},_()};x("r-capo").onclick=()=>{f={...ae,running:f.running},Le.restart(),_()};_();})();
+</script>
 </body>
 </html>

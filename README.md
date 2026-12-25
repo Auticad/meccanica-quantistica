@@ -12,6 +12,7 @@ Laboratori che risolvono le equazioni della fisica quantistica e confrontano il 
 - **Entanglement:** correlazioni in 3D tra due qubit e test di Bell (CHSH) contro un modello a variabili nascoste.
 - **Computer quantistico:** circuiti fino a 4 qubit (Bell, GHZ, teletrasporto, Grover, QFT) e algoritmo di Shor per numeri fino a 35.
 - **Relatività:** diagramma di Minkowski, orologi (gemelli, muoni, GPS), orbite e luce attorno a un buco nero in 3D, perielio di Mercurio e deviazione della luce.
+- **La rete della gravità:** Sole e pianeti su una rete che si incurva, con moti calcolati dalle posizioni reali; massa regolabile, anche nella guida `docs/F12-buchi-neri.html`.
 - **Buchi neri:** nove capitoli a livello universitario, cinque laboratori (immagine calcolata, caduta, rotazione in 3D, fusione da ascoltare, evaporazione), foto con licenza libera, 24 problemi risolti.
 - **Laser:** dodici capitoli a livello universitario, otto laboratori (cavità in 3D, impulsi, fascio gaussiano, coerenza), 36 problemi risolti.
 - **Fondamenti** di matematica, fisica e chimica: 21 argomenti con esercizi svolti, quattro con un capitolo completo e laboratori propri (quanti, indeterminazione, spin, legame chimico), serie di Fourier, corpo nero, legame di H₂⁺, tavola periodica.

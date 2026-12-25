@@ -670,6 +670,36 @@
   "lab": "/relativita/orologi"
  },
  {
+  "key": "teoria/relativita/rete/intuizione/1",
+  "kind": "TEORIA",
+  "node": "teoria:relativita/rete",
+  "heading": "La rete della gravità: intuizione",
+  "body": "Ogni massa incurva lo spazio-tempo, e la curvatura dice agli altri corpi come muoversi. Nella rete una conca più profonda indica una gravità più intensa. I pianeti non sono tirati da un filo: a ogni istante proseguono per la via più dritta che trovano.\n\n### Che cosa provare\n\n- **Togli il Sole**, massa 0. I pianeti non cadono e non si fermano: vanno dritti. Ciò che li teneva in orbita era solo la deviazione continua.\n- **Dimezza la massa.** Sotto la metà un'orbita quasi circolare si apre e il pianeta non torna più. Non è un caso: la velocità di fuga è $\\sqrt2$ volte quella di un'orbita circolare, e la velocità va come la radice della massa.\n- **Metti un buco nero** di massa uguale. L'imbuto si approfondisce al centro, i pianeti non se ne accorgono.\n- **Accendi le masse vere.** Le conche dei pianeti spariscono: tutti insieme pesano lo 0,13% del Sole.\n- **Inquadra Giove o Saturno** e gira attorno alla scena trascinando di lato.\n\n### Che cosa la rete non dice\n\nÈ l'immagine più usata e anche la più criticata. Sembra che i corpi scivolino giù per una buca, ma per scivolare servirebbe un'altra gravità sotto la rete. Mostra solo lo spazio, mentre a muovere i pianeti è quasi soltanto la curvatura del **tempo**: gli orologi vicini a una massa vanno più piano.\n\nEd è molto esagerata. La vera superficie dello spazio, dal bordo del Sole alla Terra, si abbassa di circa 39.000 km su 150 milioni: su un telo largo un metro sarebbero 0,3 millimetri.",
+  "sources": [],
+  "link": "/relativita/rete",
+  "lab": "/relativita/rete"
+ },
+ {
+  "key": "teoria/relativita/rete/oggi/1",
+  "kind": "TEORIA",
+  "node": "teoria:relativita/rete",
+  "heading": "La rete della gravità: usi attuali e curiosità",
+  "body": "**Navigazione satellitare.** Gli orologi dei satelliti corrono più in fretta di quelli a terra, perché sono più in alto nella conca. Senza correzione il GPS sbaglierebbe di chilometri al giorno: i conti sono nel laboratorio [Orologi](/relativita/orologi).\n\n**Lenti gravitazionali.** Gli ammassi di galassie piegano la luce di ciò che sta dietro. Dalle immagini deformate si ricava quanta massa c'è, anche quella che non emette luce.\n\n**Otto minuti di ritardo.** Se il Sole sparisse, la Terra continuerebbe a girare per altri 8 minuti: la curvatura si aggiorna alla velocità della luce. Il simulatore trascura il ritardo.\n\n**Un Sole che dimagrisce.** Brillando perde 4 milioni di tonnellate al secondo. L'orbita della Terra si allarga per questo di circa un centimetro all'anno.\n\n**Quante lune.** Nella tabella della NASA Saturno ne ha 274 e Giove 95. Quasi tutte sono piccole; nel simulatore ne sono disegnate solo alcune.",
+  "sources": [],
+  "link": "/relativita/rete",
+  "lab": "/relativita/rete"
+ },
+ {
+  "key": "teoria/relativita/rete/derivazione/1",
+  "kind": "TEORIA",
+  "node": "teoria:relativita/rete",
+  "heading": "La rete della gravità: derivazione",
+  "body": "**Il moto.** Per corpi lenti in un campo debole la relatività si riduce a Newton. L'app integra, per ogni pianeta,\n\n$$\\ddot{\\vec r} = -\\frac{GM}{r^3}\\,\\vec r$$\n\ncon il metodo di Verlet, che non accumula errori di energia. Le posizioni iniziali vengono dagli elementi orbitali della NASA per la data di oggi. Si trascurano l'attrazione tra pianeti e l'inclinazione delle orbite.\n\n**La forma della rete.** Ogni corpo aggiunge una conca\n\n$$z(d) = -\\frac{D\\,w}{\\sqrt{d^2+w^2}}$$\n\nche lontano va come $1/d$, cioè come il potenziale di Newton. $D$ è la profondità scelta con il cursore, $w$ la larghezza. Per i pianeti la profondità cresce come $M^{0{,}2}$, altrimenti non si vedrebbero.\n\n**Perché conta il tempo.** In campo debole, con $\\Phi = -GM/r$:\n\n$$ds^2 = -\\left(1+\\frac{2\\Phi}{c^2}\\right)c^2dt^2+\\left(1-\\frac{2\\Phi}{c^2}\\right)(dx^2+dy^2+dz^2)$$\n\nIn un secondo un pianeta percorre $v\\,dt$ nello spazio e $c\\,dt$ nel tempo. Il termine spaziale conta quindi $v^2/c^2$ volte quello temporale: per la Terra **un centomilionesimo**. Per la luce, che ha $v = c$, i due contano uguale, e la deviazione è doppia rispetto a Newton.\n\n**La superficie vera.** Lo spazio attorno al Sole ha la geometria del paraboloide $z = 2\\sqrt{r_s(r-r_s)}$. Con $r_s = 2{,}95$ km:\n\n$$\\Delta z = 2\\sqrt{r_s}\\left(\\sqrt{r_{Terra}}-\\sqrt{R_{Sole}}\\right) \\simeq 39.000\\ \\text{km}$$\n\n**L'orologio.** In superficie il ritmo è $\\sqrt{1-2GM/Rc^2}$: sulla Terra si perdono 22 millisecondi all'anno, sul Sole 67 secondi.",
+  "sources": [],
+  "link": "/relativita/rete",
+  "lab": "/relativita/rete"
+ },
+ {
   "key": "teoria/relativita/orbite/intuizione/1",
   "kind": "TEORIA",
   "node": "teoria:relativita/orbite",
@@ -5547,7 +5577,7 @@
   "kind": "BUCO_NERO",
   "node": "buco_nero:domande",
   "heading": "Buchi neri, equivoci e domande aperte: Equivoci, Che cosa non è vero",
-  "body": "**Risucchiano tutto.** A distanza un buco nero attira come qualunque corpo della stessa massa. Se il Sole lo diventasse, la Terra resterebbe in orbita, al buio.\n\n**Il centro della Galassia ci inghiottirà.** Sagittarius A* è circa lo 0,0004% della massa della Via Lattea. Il Sole gira attorno a tutta la Galassia, non a lui.\n\n**Chi cade resta sull’orizzonte.** Lo sembra da lontano. Chi cade passa in un tempo finito, senza notare nulla.\n\n**Sono densissimi.** Quelli piccoli. La densità media di M87* è inferiore a quella dell’aria.\n\n**Portano in un altro universo.** Le soluzioni ideali contengono ponti e altre regioni, ma si chiudono prima che qualcosa passi, e un collasso vero non le produce.\n\n**Al CERN se ne può creare uno pericoloso.** Raggi cosmici molto più energici colpiscono Terra e stelle da miliardi di anni senza effetti. Se uno minuscolo si formasse, evaporerebbe subito.\n\n**Hawking ha detto che non esistono.** Nel 2014 propose che l’orizzonte potesse essere solo apparente e temporaneo. È un’ipotesi sull’interno, non una smentita.",
+  "body": "**Risucchiano tutto.** A distanza un buco nero attira come qualunque corpo della stessa massa. Se il Sole lo diventasse, la Terra resterebbe in orbita, al buio. Si può provare con la [rete della gravità](/relativita/rete).\n\n**Il centro della Galassia ci inghiottirà.** Sagittarius A* è circa lo 0,0004% della massa della Via Lattea. Il Sole gira attorno a tutta la Galassia, non a lui.\n\n**Chi cade resta sull’orizzonte.** Lo sembra da lontano. Chi cade passa in un tempo finito, senza notare nulla.\n\n**Sono densissimi.** Quelli piccoli. La densità media di M87* è inferiore a quella dell’aria.\n\n**Portano in un altro universo.** Le soluzioni ideali contengono ponti e altre regioni, ma si chiudono prima che qualcosa passi, e un collasso vero non le produce.\n\n**Al CERN se ne può creare uno pericoloso.** Raggi cosmici molto più energici colpiscono Terra e stelle da miliardi di anni senza effetti. Se uno minuscolo si formasse, evaporerebbe subito.\n\n**Hawking ha detto che non esistono.** Nel 2014 propose che l’orizzonte potesse essere solo apparente e temporaneo. È un’ipotesi sull’interno, non una smentita.",
   "sources": [
    {
     "title": "ESA, i buchi neri di Gaia",
@@ -9409,7 +9439,7 @@
    }
   ],
   "link": "/approfondimenti/miti?apri=la-gravita-e-come-un-telo-elastico-con-una-buca",
-  "lab": "/relativita/orbite"
+  "lab": "/relativita/rete"
  },
  {
   "key": "interpretazione/copenaghen/1",

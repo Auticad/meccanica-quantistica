@@ -140,7 +140,7 @@ class AiIntegrationTest {
     void indiceCompletoERicalcolaSoloCioCheCambia() {
         assertThat(jdbc.sql("SELECT count(*) FROM passage WHERE embedding IS NULL").query(Integer.class).single()).isZero();
         assertThat(jdbc.sql("SELECT count(DISTINCT node) FROM passage WHERE node LIKE 'scienziato:%'").query(Integer.class).single()).isEqualTo(45);
-        assertThat(jdbc.sql("SELECT count(DISTINCT node) FROM passage WHERE node LIKE 'teoria:%'").query(Integer.class).single()).isEqualTo(18);
+        assertThat(jdbc.sql("SELECT count(DISTINCT node) FROM passage WHERE node LIKE 'teoria:%'").query(Integer.class).single()).isEqualTo(19);
         assertThat(jdbc.sql("SELECT count(*) FROM passage WHERE kind = 'FORMULA'").query(Integer.class).single()).isEqualTo(58);
         assertThat(jdbc.sql("SELECT count(*) FROM passage WHERE tsv::text LIKE '%frac%' OR tsv::text LIKE '%hbar%'").query(Integer.class).single())
                 .as("il LaTeX non entra tra le parole").isZero();
@@ -401,7 +401,7 @@ class AiIntegrationTest {
         assertThat(m.get("semantic").asBoolean()).isTrue();
         var ids = new java.util.HashSet<String>();
         m.get("nodes").forEach(n -> ids.add(n.get("id").asString()));
-        assertThat(ids).hasSize(130).contains("laser:cavita", "scienziato:pauli", "teoria:schrodinger/tunnel", "esperimento:young");
+        assertThat(ids).hasSize(131).contains("laser:cavita", "scienziato:pauli", "teoria:schrodinger/tunnel", "esperimento:young");
         assertThat(m.get("nodes").toString()).contains("\"Effetto tunnel\"").doesNotContain("intuizione").doesNotContain("esercizio svolto");
         m.get("links").forEach(l -> assertThat(ids).contains(l.get("from").asString(), l.get("to").asString()));
         m.get("similar").forEach(l -> assertThat(ids).contains(l.get("a").asString(), l.get("b").asString()));

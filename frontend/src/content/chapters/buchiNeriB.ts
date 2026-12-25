@@ -215,7 +215,7 @@ Fonti: [Hawking, Nature 1974](https://www.nature.com/articles/248030a0), [Schola
 
   { id: 'domande', title: 'Equivoci e domande aperte', minutes: 8, summary: 'Che cosa non è vero di ciò che si racconta, e che cosa nessuno sa ancora.', sections: [
     { title: 'Equivoci', parts: [{ title: 'Che cosa non è vero', blocks: [{ cards: [
-      { name: 'Risucchiano tutto', text: r`A distanza un buco nero attira come qualunque corpo della stessa massa. Se il Sole lo diventasse, la Terra resterebbe in orbita, al buio.` },
+      { name: 'Risucchiano tutto', text: r`A distanza un buco nero attira come qualunque corpo della stessa massa. Se il Sole lo diventasse, la Terra resterebbe in orbita, al buio. Si può provare con la [rete della gravità](/relativita/rete).` },
       { name: 'Il centro della Galassia ci inghiottirà', text: r`Sagittarius A* è circa lo 0,0004% della massa della Via Lattea. Il Sole gira attorno a tutta la Galassia, non a lui.` },
       { name: 'Chi cade resta sull’orizzonte', text: r`Lo sembra da lontano. Chi cade passa in un tempo finito, senza notare nulla.` },
       { name: 'Sono densissimi', text: r`Quelli piccoli. La densità media di M87* è inferiore a quella dell’aria.` },

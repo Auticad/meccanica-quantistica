@@ -25,7 +25,7 @@ const LABS: [T.Theory, string, string][] = [
   [T.ZITTER, '/dirac/zitterbewegung', 'Zitterbewegung'], [T.KLEIN, '/dirac/klein', 'Paradosso di Klein'], [T.FINE, '/dirac/struttura-fine', 'Struttura fine'],
   [T.NOTATION, '/notazione', 'Notazione di Dirac'], [T.ENTANGLEMENT, '/entanglement/correlazioni', 'Entanglement'], [T.BELL, '/entanglement/bell', 'Test di Bell'],
   [T.CIRCUITS, '/computer/circuiti', 'Circuiti quantistici'], [T.SHOR, '/computer/shor', 'Algoritmo di Shor'], [R.MINKOWSKI, '/relativita/spaziotempo', 'Spazio-tempo'],
-  [R.CLOCKS, '/relativita/orologi', 'Orologi'], [R.ORBITS_THEORY, '/relativita/orbite', 'Buco nero'], [R.TESTS, '/relativita/verifiche', 'Verifiche della relatività generale'],
+  [R.CLOCKS, '/relativita/orologi', 'Orologi'], [R.NET, '/relativita/rete', 'La rete della gravità'], [R.ORBITS_THEORY, '/relativita/orbite', 'Buco nero'], [R.TESTS, '/relativita/verifiche', 'Verifiche della relatività generale'],
 ]
 
 /** Divide ai paragrafi, mai dentro una formula. */

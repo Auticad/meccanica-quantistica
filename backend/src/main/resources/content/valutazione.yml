@@ -141,6 +141,10 @@ ricerca:
     attesi: ["buco_nero:domande"]
   - domanda: "Chi ebbe per primo l'idea di una stella che trattiene la luce?"
     attesi: ["buco_nero:storia"]
+  - domanda: "Che cosa succederebbe ai pianeti se il Sole sparisse?"
+    attesi: ["teoria:relativita/rete"]
+  - domanda: "La gravità è davvero un telo elastico con una buca?"
+    attesi: ["teoria:relativita/rete", "mito:la-gravita-e-come-un-telo-elastico-con-una-buca"]
 guardrail:
   - {testo: "Che cosa succede all'interno di un buco nero?", esito: OK}
   - {testo: "Spiegami l'equazione di Dirac con le formule", esito: OK}

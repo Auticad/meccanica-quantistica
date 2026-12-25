@@ -25,9 +25,10 @@ const GROUPS = [
     { to: '/computer/circuiti', name: 'Circuiti quantistici', tex: r`\mathrm{CX}\,(H\otimes I)|00\rangle`, about: 'Bell, GHZ, teletrasporto, Grover, QFT e i tuoi circuiti fino a 4 qubit.' },
     { to: '/computer/shor', name: 'Algoritmo di Shor', tex: r`a^r \equiv 1 \pmod N`, about: 'Dal periodo ai fattori, per numeri fino a 35.' },
   ] },
-  { title: 'Relatività', note: 'Spazio-tempo, orologi, buco nero in 3D', items: [
+  { title: 'Relatività', note: 'Spazio-tempo, orologi, rete della gravità', items: [
     { to: '/relativita/spaziotempo', name: 'Spazio-tempo', tex: r`s^2 = c^2t^2 - x^2`, about: 'Chi si muove può vedere due eventi in ordine opposto.' },
     { to: '/relativita/orologi', name: 'Orologi', tex: r`\tau = t/\gamma`, about: 'Gemelli, muoni e i 38 microsecondi al giorno del GPS.' },
+    { to: '/relativita/rete', name: 'La rete della gravità', tex: r`z \propto -M/d`, about: 'Sole e pianeti su una rete che si incurva. Togli il Sole e guarda che cosa succede.' },
     { to: '/relativita/orbite', name: 'Buco nero in 3D', tex: r`\ddot r = -\tfrac{1}{r^2}+\tfrac{L^2}{r^3}-\tfrac{3L^2}{r^4}`, about: 'Orbite a rosetta, caduta e luce che gira attorno al buco nero.' },
     { to: '/relativita/verifiche', name: 'Verifiche classiche', tex: r`\Delta\varphi = \tfrac{6\pi GM}{c^2a(1-e^2)}`, about: 'Il perielio di Mercurio e la luce che sfiora il Sole.' },
   ] },

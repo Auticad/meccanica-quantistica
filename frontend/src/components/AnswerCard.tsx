@@ -47,7 +47,7 @@ export default function AnswerCard({ id, title, body, note, refs, actions, perso
   )
 }
 
-const NAMES: Record<string, string> = { livelli: 'Livelli di energia', tunnel: 'Effetto tunnel', fenditure: 'Doppia fenditura', idrogeno: 'Atomo di idrogeno', energie: 'Energie di Dirac', klein: 'Paradosso di Klein', 'struttura-fine': 'Struttura fine', correlazioni: 'Entanglement in 3D', bell: 'Test di Bell', circuiti: 'Circuiti quantistici', shor: 'Algoritmo di Shor', spaziotempo: 'Spazio-tempo', orologi: 'Orologi', orbite: 'Buco nero in 3D', verifiche: 'Verifiche classiche' }
+const NAMES: Record<string, string> = { livelli: 'Livelli di energia', tunnel: 'Effetto tunnel', fenditure: 'Doppia fenditura', idrogeno: 'Atomo di idrogeno', energie: 'Energie di Dirac', klein: 'Paradosso di Klein', 'struttura-fine': 'Struttura fine', correlazioni: 'Entanglement in 3D', bell: 'Test di Bell', circuiti: 'Circuiti quantistici', shor: 'Algoritmo di Shor', spaziotempo: 'Spazio-tempo', orologi: 'Orologi', rete: 'La rete della gravità', orbite: 'Buco nero in 3D', verifiche: 'Verifiche classiche' }
 const labName = (path: string) => {
   const last = path.split('/').at(-1)!
   return NAMES[last] ?? last[0].toUpperCase() + last.slice(1)
