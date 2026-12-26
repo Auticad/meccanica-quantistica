@@ -25,9 +25,10 @@ const GROUPS = [
     { to: '/computer/circuiti', name: 'Circuiti quantistici', tex: r`\mathrm{CX}\,(H\otimes I)|00\rangle`, about: 'Bell, GHZ, teletrasporto, Grover, QFT e i tuoi circuiti fino a 4 qubit.' },
     { to: '/computer/shor', name: 'Algoritmo di Shor', tex: r`a^r \equiv 1 \pmod N`, about: 'Dal periodo ai fattori, per numeri fino a 35.' },
   ] },
-  { title: 'Relatività', note: 'Spazio-tempo, orologi, rete della gravità', items: [
+  { title: 'Relatività', note: 'Spazio-tempo, orologi in montagna, rete della gravità', items: [
     { to: '/relativita/spaziotempo', name: 'Spazio-tempo', tex: r`s^2 = c^2t^2 - x^2`, about: 'Chi si muove può vedere due eventi in ordine opposto.' },
     { to: '/relativita/orologi', name: 'Orologi', tex: r`\tau = t/\gamma`, about: 'Gemelli, muoni e i 38 microsecondi al giorno del GPS.' },
+    { to: '/relativita/quota', name: 'Il tempo in montagna', tex: r`\tfrac{\Delta t}{t} = \tfrac{gh}{c^2}`, about: 'Perché in alto gli orologi corrono, con i conti svolti e l’esperimento di Plateau Rosa.' },
     { to: '/relativita/rete', name: 'La rete della gravità', tex: r`z \propto -M/d`, about: 'Sole e pianeti su una rete che si incurva. Togli il Sole e guarda che cosa succede.' },
     { to: '/relativita/orbite', name: 'Buco nero in 3D', tex: r`\ddot r = -\tfrac{1}{r^2}+\tfrac{L^2}{r^3}-\tfrac{3L^2}{r^4}`, about: 'Orbite a rosetta, caduta e luce che gira attorno al buco nero.' },
     { to: '/relativita/verifiche', name: 'Verifiche classiche', tex: r`\Delta\varphi = \tfrac{6\pi GM}{c^2a(1-e^2)}`, about: 'Il perielio di Mercurio e la luce che sfiora il Sole.' },
@@ -40,7 +41,7 @@ const GROUPS = [
     { to: '/buchi-neri/fusioni', name: 'Due buchi neri che si uniscono', tex: r`A_{fin} \geq A_1+A_2`, about: 'L’onda gravitazionale, da vedere e da ascoltare.' },
     { to: '/buchi-neri/hawking?par=3', name: 'Evaporazione', tex: r`T = \tfrac{\hbar c^3}{8\pi GMk}`, about: 'Temperatura, durata ed entropia per ogni massa.' },
   ] },
-  { title: 'Laser', note: 'Dodici capitoli, sei laboratori, due calcolatori', items: [
+  { title: 'Laser', note: 'Tredici capitoli, sette laboratori, due calcolatori', items: [
     { to: '/laser', name: 'Tutti i capitoli', tex: '', about: 'Dalla storia alle applicazioni, con fonti ed esercizi.' },
     { to: '/laser/luce-e-atomi?par=4', name: 'Amplificare la luce', tex: r`I = I_0\,e^{gz}`, about: 'Un fascio attraversa gli atomi, un fotone alla volta.' },
     { to: '/laser/inversione?par=4', name: 'Accensione e impulsi giganti', tex: r`\dot q = (x-1)\,q/\tau_c`, about: 'La soglia, le oscillazioni e il Q-switch.' },
@@ -48,12 +49,21 @@ const GROUPS = [
     { to: '/laser/fascio?par=3', name: 'Fascio e lente', tex: r`w_f \simeq \lambda f/\pi w`, about: 'Quanto si può stringere un raggio laser.' },
     { to: '/laser/coerenza?par=2', name: 'Interferometro', tex: r`l_c \simeq 0{,}66\,c/\Delta\nu`, about: 'Fin dove la luce ricorda la propria fase.' },
     { to: '/laser/impulsi?par=2', name: 'Impulsi ultracorti', tex: r`\Delta t \simeq T/N`, about: 'Mettere d’accordo i modi fino al femtosecondo.' },
+    { to: '/laser/raffreddamento', name: 'Raffreddare gli atomi', tex: r`k_BT_D = \hbar\Gamma/2`, about: 'Come la luce ferma un gas, fino all’antimateria del CERN.' },
+  ] },
+  { title: 'CERN', note: 'Otto capitoli, tre laboratori, la situazione a fine 2026', items: [
+    { to: '/cern', name: 'Tutti i capitoli', tex: '', about: 'Storia, struttura, macchine, scoperte, antimateria e progetti.' },
+    { to: '/cern/lhc', name: 'Progetta un acceleratore', tex: r`p = 0{,}3\,BR`, about: 'Scegli anello, magneti e particelle, e guarda quale energia si raggiunge.' },
+    { to: '/cern/scoperte?par=2', name: 'Conta i neutrini', tex: r`N_\nu = 2{,}984`, about: 'La forma di un picco dice quante famiglie di particelle esistono.' },
+    { to: '/cern/scoperte?par=3', name: 'Scoperta o fluttuazione?', tex: r`5\,\sigma`, about: 'Raccogli dati e decidi se la particella c’è davvero.' },
+    { to: '/cern/antimateria', name: 'La fabbrica di antimateria', tex: r`\bar p + e^+ \to \bar H`, about: 'Come si crea, si frena e si raffredda con il laser.' },
+    { to: '/cern/oggi', name: 'I progetti attuali', tex: '', about: 'L’LHC è fermo fino al 2030: che cosa si costruisce e che cosa si discute.' },
   ] },
   { title: 'Per capire meglio', note: 'Fondamenti, quiz, mappa 3D, linea del tempo', items: [
     { to: '/fondamenti/matematica', name: 'Matematica', tex: r`\sum_k b_k\sin kx`, about: 'Otto argomenti con esercizi svolti e le serie di Fourier.' },
     { to: '/fondamenti/fisica', name: 'Fisica', tex: r`E = h\nu`, about: 'Sette argomenti e lo spettro che fece nascere i quanti.' },
     { to: '/fondamenti/chimica', name: 'Chimica', tex: r`\psi_A \pm \psi_B`, about: 'Il legame più semplice, la tavola periodica e sei argomenti.' },
-    { to: '/approfondimenti/quiz', name: 'Quiz', tex: '', about: 'Centocinquanta domande con spiegazione, fonte e ripasso degli errori.' },
+    { to: '/approfondimenti/quiz', name: 'Quiz', tex: '', about: 'Centosettanta domande con spiegazione, fonte e ripasso degli errori.' },
     { to: '/approfondimenti/mappa', name: 'Mappa 3D', tex: '', about: 'Chi ha ispirato chi, e quali laboratori riguardano ciascuno.' },
     { to: '/approfondimenti/tempo', name: 'Linea del tempo', tex: '', about: 'Due secoli di idee ed esperimenti, dal 1801 al 1997.' },
     { to: '/approfondimenti/esperimenti', name: 'Esperimenti storici', tex: '', about: 'Otto esperimenti da Young ad Aspect, con i numeri da provare.' },

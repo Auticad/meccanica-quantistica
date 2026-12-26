@@ -151,7 +151,7 @@ Sembra un controsenso, ma un laser può raffreddare. Si sceglie una frequenza ap
 
 $$k\,T_D = \frac{\hbar\Gamma}{2}$$
 
-con $\Gamma$ larghezza della transizione. Per il rubidio sono 146 milionesimi di grado sopra lo zero assoluto. Altre tecniche scendono sotto il milionesimo, fino ai condensati di [Bose](/scienziati/bose) ed Einstein.`] },
+con $\Gamma$ larghezza della transizione. Per il rubidio sono 146 milionesimi di grado sopra lo zero assoluto. Altre tecniche scendono sotto il milionesimo, fino ai condensati di [Bose](/scienziati/bose) ed Einstein. Il capitolo [Raffreddare gli atomi](/laser/raffreddamento) lo spiega passo per passo, con una simulazione.`] },
       { title: 'La fusione', blocks: [{ photo: 'nif', caption: 'Preamplificatori della National Ignition Facility, in California.' }, r`
 192 fasci entrano in un cilindretto d'oro grande come una gomma da matita. Le pareti emettono raggi X, che comprimono una pallina di deuterio e trizio. Il 5 dicembre 2022 per la prima volta la fusione ha reso più energia di quella portata dalla luce: 3,15 MJ contro 2,05. Il 7 aprile 2025 si è arrivati a **8,6 MJ con 2,08**, quattro volte tanto.
 

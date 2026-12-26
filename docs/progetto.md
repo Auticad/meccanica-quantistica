@@ -50,3 +50,4 @@ Uno strumento di studio serio, non solo divulgativo: spiega le equazioni, le ris
 | F10 | Sezione Laser, capitolo sui quanti, introduzione del tunnel | ogni capitolo ha fonti ed esercizi; i laboratori superano i test | fatta: 12 capitoli, 8 laboratori, 120 domande in totale, mappa con 121 punti |
 | F11 | Capitoli su indeterminazione, spin e legame chimico; introduzioni più ricche in tutti i laboratori | gli argomenti da scuola superiore restano brevi | fatta: 5 laboratori nuovi, 132 domande, 60 prove di ricerca |
 | F12 | Sezione Buchi neri, scheda di Hawking ampliata | ogni capitolo ha fonti; i laboratori superano i test | fatta: 9 capitoli, 5 laboratori, 150 domande, simulatore della rete della gravità, mappa con 131 punti, 72 prove di ricerca |
+| F13 | Tempo in montagna, raffreddamento laser, sezione CERN | ogni capitolo ha fonti; i laboratori superano i test | fatta: 10 capitoli, 5 laboratori, 170 domande, mappa con 141 punti, 84 prove di ricerca |

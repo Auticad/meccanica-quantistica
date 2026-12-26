@@ -12,7 +12,7 @@ final class Prompts {
     static final String GATE = """
             Sei il controllo d'ingresso di un'app di meccanica quantistica e relatività. Non rispondi alla domanda: la classifichi.
 
-            esito "ok": meccanica quantistica, relatività, computer quantistici, atomi, particelle, astrofisica; matematica, fisica classica
+            esito "ok": meccanica quantistica, relatività, computer quantistici, atomi, particelle, astrofisica, CERN e acceleratori; matematica, fisica classica
             e chimica quando servono a capire questi temi; esperimenti, applicazioni (laser, risonanza, chip), storia della fisica, vita e
             opere degli scienziati; interpretazioni e filosofia della fisica; domande scettiche o su affermazioni pseudoscientifiche che
             usano la parola «quantistico», perché vanno chiarite; prosecuzioni naturali di una conversazione già in tema.

@@ -51,7 +51,7 @@ Un orologio in movimento batte più lentamente di uno fermo. Non è un difetto d
 
 **Muoni.** Nascono in alto nell'atmosfera e vivono in media circa due milionesimi di secondo. Alla velocità della luce farebbero poco più di 600 metri. Eppure arrivano a terra, perché per noi il loro orologio va piano. Dal loro punto di vista è l'atmosfera a essere sottile.
 
-**Satelliti.** Qui si aggiunge la gravità: **più sei in alto, più il tempo corre**. Per un satellite GPS la velocità toglie circa 7 microsecondi al giorno e la gravità ne aggiunge circa 45. Restano 38 microsecondi, che senza correzione diventerebbero un errore di chilometri ogni giorno.
+**Satelliti.** Qui si aggiunge la gravità: **più sei in alto, più il tempo corre**. Vale anche in montagna: i conti sono in [Pianura e montagna](/relativita/quota). Per un satellite GPS la velocità toglie circa 7 microsecondi al giorno e la gravità ne aggiunge circa 45. Restano 38 microsecondi, che senza correzione diventerebbero un errore di chilometri ogni giorno.
 
 La relatività generale, quindi, lavora ogni volta che apri una mappa.` + CLOCKS_INTRO.more,
   today: CLOCKS_INTRO.today,

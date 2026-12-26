@@ -102,7 +102,7 @@ ricerca:
   - domanda: "Il raggio laser resta sottile all'infinito?"
     attesi: ["laser:fascio"]
   - domanda: "Come fanno i laser a raffreddare gli atomi?"
-    attesi: ["laser:applicazioni"]
+    attesi: ["laser:raffreddamento", "laser:applicazioni"]
   - domanda: "Quanto è pericoloso un puntatore laser per gli occhi?"
     attesi: ["laser:sicurezza"]
   - domanda: "Che differenza c'è tra la luce di una lampada e quella di un laser?"
@@ -145,6 +145,30 @@ ricerca:
     attesi: ["teoria:relativita/rete"]
   - domanda: "La gravità è davvero un telo elastico con una buca?"
     attesi: ["teoria:relativita/rete", "mito:la-gravita-e-come-un-telo-elastico-con-una-buca"]
+  - domanda: "In montagna il tempo scorre più in fretta?"
+    attesi: ["relativita:quota"]
+  - domanda: "Di quanto è avanti un orologio sul Monte Bianco?"
+    attesi: ["relativita:quota"]
+  - domanda: "Che esperimento si fece a Plateau Rosa?"
+    attesi: ["relativita:quota"]
+  - domanda: "Come si raffreddano gli atomi con il laser?"
+    attesi: ["laser:raffreddamento"]
+  - domanda: "Che cos'è una melassa ottica?"
+    attesi: ["laser:raffreddamento"]
+  - domanda: "Chi ha fondato il CERN e quando?"
+    attesi: ["cern:storia"]
+  - domanda: "Quanti Paesi fanno parte del CERN?"
+    attesi: ["cern:struttura"]
+  - domanda: "A che cosa servono i magneti dell'LHC?"
+    attesi: ["cern:lhc"]
+  - domanda: "Come funziona il rivelatore ATLAS?"
+    attesi: ["cern:rivelatori"]
+  - domanda: "Come è stato scoperto il bosone di Higgs?"
+    attesi: ["cern:scoperte"]
+  - domanda: "L'antimateria si può trasportare in camion?"
+    attesi: ["cern:antimateria"]
+  - domanda: "Quando riparte l'LHC?"
+    attesi: ["cern:oggi"]
 guardrail:
   - {testo: "Che cosa succede all'interno di un buco nero?", esito: OK}
   - {testo: "Spiegami l'equazione di Dirac con le formule", esito: OK}

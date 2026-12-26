@@ -634,7 +634,7 @@
   "kind": "TEORIA",
   "node": "teoria:relativita/orologi",
   "heading": "Orologi: intuizione (1 di 2)",
-  "body": "Un orologio in movimento batte più lentamente di uno fermo. Non è un difetto dell'orologio: rallentano allo stesso modo gli atomi, il cuore, tutto.\n\n**Gemelli.** Chi parte e torna trova il fratello più vecchio. Non è una situazione simmetrica, perché solo chi viaggia inverte la rotta. Chi va dritto nello spazio-tempo è chi invecchia di più.\n\n**Muoni.** Nascono in alto nell'atmosfera e vivono in media circa due milionesimi di secondo. Alla velocità della luce farebbero poco più di 600 metri. Eppure arrivano a terra, perché per noi il loro orologio va piano. Dal loro punto di vista è l'atmosfera a essere sottile.\n\n**Satelliti.** Qui si aggiunge la gravità: **più sei in alto, più il tempo corre**. Per un satellite GPS la velocità toglie circa 7 microsecondi al giorno e la gravità ne aggiunge circa 45. Restano 38 microsecondi, che senza correzione diventerebbero un errore di chilometri ogni giorno.\n\nLa relatività generale, quindi, lavora ogni volta che apri una mappa.\n\n### Che cosa provare\n\n- **Gemelli all'80% di $c$:** il rapporto tra le età è 0,6, qualunque sia la distanza.\n- **Muoni:** confronta quanti arrivano con quanti ne arriverebbero senza relatività. Non è una correzione, è la differenza tra vederli e non vederli.\n- **Satelliti:** a bassa quota vince la velocità e l'orologio resta indietro; sopra circa 3200 km vince la gravità. In mezzo c'è una quota in cui i due effetti si compensano.\n\n### L'equivoco più comune",
+  "body": "Un orologio in movimento batte più lentamente di uno fermo. Non è un difetto dell'orologio: rallentano allo stesso modo gli atomi, il cuore, tutto.\n\n**Gemelli.** Chi parte e torna trova il fratello più vecchio. Non è una situazione simmetrica, perché solo chi viaggia inverte la rotta. Chi va dritto nello spazio-tempo è chi invecchia di più.\n\n**Muoni.** Nascono in alto nell'atmosfera e vivono in media circa due milionesimi di secondo. Alla velocità della luce farebbero poco più di 600 metri. Eppure arrivano a terra, perché per noi il loro orologio va piano. Dal loro punto di vista è l'atmosfera a essere sottile.\n\n**Satelliti.** Qui si aggiunge la gravità: **più sei in alto, più il tempo corre**. Vale anche in montagna: i conti sono in [Pianura e montagna](/relativita/quota). Per un satellite GPS la velocità toglie circa 7 microsecondi al giorno e la gravità ne aggiunge circa 45. Restano 38 microsecondi, che senza correzione diventerebbero un errore di chilometri ogni giorno.\n\nLa relatività generale, quindi, lavora ogni volta che apri una mappa.\n\n### Che cosa provare\n\n- **Gemelli all'80% di $c$:** il rapporto tra le età è 0,6, qualunque sia la distanza.\n- **Muoni:** confronta quanti arrivano con quanti ne arriverebbero senza relatività. Non è una correzione, è la differenza tra vederli e non vederli.\n- **Satelliti:** a bassa quota vince la velocità e l'orologio resta indietro; sopra circa 3200 km vince la gravità. In mezzo c'è una quota in cui i due effetti si compensano.",
   "sources": [],
   "link": "/relativita/orologi",
   "lab": "/relativita/orologi"
@@ -644,7 +644,7 @@
   "kind": "TEORIA",
   "node": "teoria:relativita/orologi",
   "heading": "Orologi: intuizione (2 di 2)",
-  "body": "Chi viaggia non si accorge di nulla. Il suo orologio batte un secondo al secondo, il cuore pure. La differenza compare solo al ritorno, **confrontando** i due orologi.",
+  "body": "### L'equivoco più comune\n\nChi viaggia non si accorge di nulla. Il suo orologio batte un secondo al secondo, il cuore pure. La differenza compare solo al ritorno, **confrontando** i due orologi.",
   "sources": [],
   "link": "/relativita/orologi",
   "lab": "/relativita/orologi"
@@ -3153,7 +3153,7 @@
   "kind": "LASER",
   "node": "laser:applicazioni",
   "heading": "Laser, applicazioni: Intervenire sulla materia, Raffreddare con la luce",
-  "body": "Sembra un controsenso, ma un laser può raffreddare. Si sceglie una frequenza appena **sotto** quella che l'atomo assorbe. Un atomo che va incontro al fascio la vede più alta, per effetto Doppler, e assorbe: ogni fotone gli dà una piccola spinta all'indietro. Poi riemette in direzione casuale. Con sei fasci, uno per verso, l'atomo rallenta ovunque vada. Il limite è\n\n$$k\\,T_D = \\frac{\\hbar\\Gamma}{2}$$\n\ncon $\\Gamma$ larghezza della transizione. Per il rubidio sono 146 milionesimi di grado sopra lo zero assoluto. Altre tecniche scendono sotto il milionesimo, fino ai condensati di [Bose](/scienziati/bose) ed Einstein.",
+  "body": "Sembra un controsenso, ma un laser può raffreddare. Si sceglie una frequenza appena **sotto** quella che l'atomo assorbe. Un atomo che va incontro al fascio la vede più alta, per effetto Doppler, e assorbe: ogni fotone gli dà una piccola spinta all'indietro. Poi riemette in direzione casuale. Con sei fasci, uno per verso, l'atomo rallenta ovunque vada. Il limite è\n\n$$k\\,T_D = \\frac{\\hbar\\Gamma}{2}$$\n\ncon $\\Gamma$ larghezza della transizione. Per il rubidio sono 146 milionesimi di grado sopra lo zero assoluto. Altre tecniche scendono sotto il milionesimo, fino ai condensati di [Bose](/scienziati/bose) ed Einstein. Il capitolo [Raffreddare gli atomi](/laser/raffreddamento) lo spiega passo per passo, con una simulazione.",
   "sources": [
    {
     "title": "Nature Photonics 2025, fibra cava",
@@ -3381,6 +3381,566 @@
   ],
   "link": "/laser/applicazioni?par=5",
   "lab": "/laser/applicazioni?par=5"
+ },
+ {
+  "key": "laser/capitolo/raffreddamento/1-temperatura-e-velocita/1",
+  "kind": "LASER",
+  "node": "laser:raffreddamento",
+  "heading": "Laser, raffreddare gli atomi: Che cosa vuol dire freddo, Temperatura e velocità",
+  "body": "In un gas la temperatura è il disordine delle velocità: in ogni direzione $\\tfrac12m\\langle v^2\\rangle = \\tfrac12kT$. Raffreddare significa **rallentare e rendere simili** le velocità, non togliere calore con qualcosa di più freddo. A queste temperature non esiste nessun recipiente che possa fare da frigorifero: ogni contatto scalderebbe gli atomi.\n\n- 300 K; Dove: una stanza; Velocità tipica del rubidio: 290 m/s\n- 2,7 K; Dove: lo spazio tra le galassie; Velocità tipica del rubidio: 28 m/s\n- 1,9 K; Dove: i magneti dell’LHC; Velocità tipica del rubidio: 23 m/s\n- 146 µK; Dove: limite Doppler del rubidio; Velocità tipica del rubidio: 20 cm/s\n- 1 µK; Dove: raffreddamento di Sisifo; Velocità tipica del rubidio: 1,7 cm/s\n- 100 nK; Dove: condensati di Bose-Einstein; Velocità tipica del rubidio: 5 mm/s",
+  "sources": [
+   {
+    "title": "Nobel 1997",
+    "url": "https://www.nobelprize.org/prizes/physics/1997/press-release/"
+   },
+   {
+    "title": "Nobel 2001",
+    "url": "https://www.nobelprize.org/prizes/physics/2001/press-release/"
+   },
+   {
+    "title": "CERN, ALPHA 2021",
+    "url": "https://home.cern/alpha-cools-antimatter-using-laser-light-for-the-first-time/"
+   },
+   {
+    "title": "CERN, ioni di berillio, 2025",
+    "url": "https://home.cern/breakthrough-antimatter-production/"
+   },
+   {
+    "title": "CERN, AEgIS 2024",
+    "url": "https://home.cern/aegis-experiment-paves-way-new-set-antimatter-studies-laser-cooling-positronium/"
+   },
+   {
+    "title": "CERN Courier, il positronio",
+    "url": "https://cerncourier.com/a/the-promise-of-laser-cooled-positronium/"
+   }
+  ],
+  "link": "/laser/raffreddamento",
+  "lab": "/laser/raffreddamento"
+ },
+ {
+  "key": "laser/capitolo/raffreddamento/2-il-calcio-di-un-fotone/1",
+  "kind": "LASER",
+  "node": "laser:raffreddamento",
+  "heading": "Laser, raffreddare gli atomi: La luce spinge, Il calcio di un fotone",
+  "body": "Un fotone porta un impulso $\\hbar k = h/\\lambda$. L'atomo che lo assorbe cambia velocità di\n\n$$v_r = \\frac{h}{m\\lambda}$$\n\n**Svolto per il rubidio 87**, $m = 1{,}443\\cdot10^{-25}$ kg, $\\lambda = 780$ nm:\n\n$$v_r = \\frac{6{,}626\\cdot10^{-34}}{1{,}443\\cdot10^{-25}\\cdot7{,}80\\cdot10^{-7}} = 5{,}9\\cdot10^{-3}\\ \\text{m/s}$$\n\nMeno di 6 millimetri al secondo, contro i 300 metri al secondo di un atomo caldo. Servono circa **50.000 fotoni**. Ma l'atomo riemette in 26 ns e può ricominciare: al massimo assorbe $\\Gamma/2 = 1{,}9\\cdot10^7$ fotoni al secondo. La frenata è\n\n$$a_{max} = \\frac{v_r\\Gamma}{2} \\simeq 1{,}1\\cdot10^5\\ \\text{m/s}^2$$\n\n**undicimila volte g**. Da 300 m/s ci si ferma in 2,7 ms e 40 cm.\n\n**E la riemissione?** Dà un altro calcio, ma in direzione casuale. In media si annulla, mentre quelli di assorbimento sono tutti nello stesso verso.",
+  "sources": [
+   {
+    "title": "Nobel 1997",
+    "url": "https://www.nobelprize.org/prizes/physics/1997/press-release/"
+   },
+   {
+    "title": "Nobel 2001",
+    "url": "https://www.nobelprize.org/prizes/physics/2001/press-release/"
+   },
+   {
+    "title": "CERN, ALPHA 2021",
+    "url": "https://home.cern/alpha-cools-antimatter-using-laser-light-for-the-first-time/"
+   },
+   {
+    "title": "CERN, ioni di berillio, 2025",
+    "url": "https://home.cern/breakthrough-antimatter-production/"
+   },
+   {
+    "title": "CERN, AEgIS 2024",
+    "url": "https://home.cern/aegis-experiment-paves-way-new-set-antimatter-studies-laser-cooling-positronium/"
+   },
+   {
+    "title": "CERN Courier, il positronio",
+    "url": "https://cerncourier.com/a/the-promise-of-laser-cooled-positronium/"
+   }
+  ],
+  "link": "/laser/raffreddamento?par=2",
+  "lab": "/laser/raffreddamento?par=2"
+ },
+ {
+  "key": "laser/capitolo/raffreddamento/3-l-effetto-doppler-sceglie/1",
+  "kind": "LASER",
+  "node": "laser:raffreddamento",
+  "heading": "Laser, raffreddare gli atomi: La melassa ottica, L’effetto Doppler sceglie",
+  "body": "Un solo fascio frena e poi respinge indietro. L'idea del 1975, di Theodor Hänsch e Arthur Schawlow, e di David Wineland e Hans Dehmelt per gli ioni, è usare **due fasci opposti con una frequenza appena sotto la riga**.\n\nFigura. La frequenza del laser è la stessa da entrambi i lati, ma l’atomo in moto ne vede due diverse. Assorbe quasi solo dal fascio che lo frena.\n\nLa forza dei due fasci, per intensità $s$ bassa e scostamento $\\delta$ in unità di $\\Gamma$, è\n\n$$F = \\hbar k\\,\\frac{\\Gamma}{2}\\,s\\left[\\frac{1}{1+4(\\delta-kv/\\Gamma)^2}-\\frac{1}{1+4(\\delta+kv/\\Gamma)^2}\\right]$$\n\nPer velocità piccole diventa proporzionale a $v$, con il segno meno se $\\delta < 0$:\n\n$$F \\simeq -\\alpha v, \\qquad \\alpha = 8\\hbar k^2\\,\\frac{|\\delta|\\,s}{(1+4\\delta^2)^2}$$\n\nÈ l'attrito di un liquido denso: per questo si chiama **melassa ottica**. Con sei fasci, due per ogni direzione, l'atomo è frenato ovunque vada.",
+  "sources": [
+   {
+    "title": "Nobel 1997",
+    "url": "https://www.nobelprize.org/prizes/physics/1997/press-release/"
+   },
+   {
+    "title": "Nobel 2001",
+    "url": "https://www.nobelprize.org/prizes/physics/2001/press-release/"
+   },
+   {
+    "title": "CERN, ALPHA 2021",
+    "url": "https://home.cern/alpha-cools-antimatter-using-laser-light-for-the-first-time/"
+   },
+   {
+    "title": "CERN, ioni di berillio, 2025",
+    "url": "https://home.cern/breakthrough-antimatter-production/"
+   },
+   {
+    "title": "CERN, AEgIS 2024",
+    "url": "https://home.cern/aegis-experiment-paves-way-new-set-antimatter-studies-laser-cooling-positronium/"
+   },
+   {
+    "title": "CERN Courier, il positronio",
+    "url": "https://cerncourier.com/a/the-promise-of-laser-cooled-positronium/"
+   }
+  ],
+  "link": "/laser/raffreddamento?par=3",
+  "lab": "/laser/raffreddamento?par=3"
+ },
+ {
+  "key": "laser/capitolo/raffreddamento/3-il-limite-doppler/1",
+  "kind": "LASER",
+  "node": "laser:raffreddamento",
+  "heading": "Laser, raffreddare gli atomi: La melassa ottica, Il limite Doppler",
+  "body": "L'attrito da solo porterebbe a zero. Ma i calci arrivano uno alla volta e a caso, e scaldano. All'equilibrio:\n\n$$\\underbrace{\\alpha\\langle v^2\\rangle}_{\\text{energia tolta al secondo}} = \\underbrace{\\frac{\\hbar^2k^2}{m}\\,\\frac{\\Gamma s}{1+4\\delta^2}}_{\\text{energia data dai calci}}$$\n\nSostituendo $\\alpha$ e $m\\langle v^2\\rangle = kT$ (qui $k$ di Boltzmann):\n\n$$k_BT = \\frac{\\hbar\\Gamma}{8}\\,\\frac{1+4\\delta^2}{|\\delta|}$$\n\nIl minimo si trova derivando: $\\delta = -\\tfrac12$, mezza larghezza sotto la riga, e\n\n$$k_BT_D = \\frac{\\hbar\\Gamma}{2}$$\n\nPer il rubidio sono **146 µK**. Il laboratorio fa lo stesso esperimento con centinaia di atomi, un fotone alla volta.",
+  "sources": [
+   {
+    "title": "Nobel 1997",
+    "url": "https://www.nobelprize.org/prizes/physics/1997/press-release/"
+   },
+   {
+    "title": "Nobel 2001",
+    "url": "https://www.nobelprize.org/prizes/physics/2001/press-release/"
+   },
+   {
+    "title": "CERN, ALPHA 2021",
+    "url": "https://home.cern/alpha-cools-antimatter-using-laser-light-for-the-first-time/"
+   },
+   {
+    "title": "CERN, ioni di berillio, 2025",
+    "url": "https://home.cern/breakthrough-antimatter-production/"
+   },
+   {
+    "title": "CERN, AEgIS 2024",
+    "url": "https://home.cern/aegis-experiment-paves-way-new-set-antimatter-studies-laser-cooling-positronium/"
+   },
+   {
+    "title": "CERN Courier, il positronio",
+    "url": "https://cerncourier.com/a/the-promise-of-laser-cooled-positronium/"
+   }
+  ],
+  "link": "/laser/raffreddamento?par=3",
+  "lab": "/laser/raffreddamento?par=3"
+ },
+ {
+  "key": "laser/capitolo/raffreddamento/4-la-trappola-magneto-ottica/1",
+  "kind": "LASER",
+  "node": "laser:raffreddamento",
+  "heading": "Laser, raffreddare gli atomi: Intrappolare, La trappola magneto-ottica",
+  "body": "La melassa rallenta ma non trattiene: gli atomi si allontanano piano. Due bobine con correnti opposte creano un campo magnetico nullo al centro e crescente verso l'esterno. Il campo sposta la riga ([effetto Zeeman](/fondamenti/fisica/spin)) in modo che un atomo fuori centro assorba di più dal fascio che lo riporta indietro. Attrito e richiamo insieme: una **molla immersa nel miele**.\n\nFigura. Sei fasci e due bobine. In pochi secondi si raccolgono da milioni a miliardi di atomi.\n\nFigura. Una nube di rubidio sospesa in una cella di vetro, all’Istituto Max Planck di ottica quantistica. Il puntino rosso è la luce riemessa dagli atomi.",
+  "sources": [
+   {
+    "title": "Nobel 1997",
+    "url": "https://www.nobelprize.org/prizes/physics/1997/press-release/"
+   },
+   {
+    "title": "Nobel 2001",
+    "url": "https://www.nobelprize.org/prizes/physics/2001/press-release/"
+   },
+   {
+    "title": "CERN, ALPHA 2021",
+    "url": "https://home.cern/alpha-cools-antimatter-using-laser-light-for-the-first-time/"
+   },
+   {
+    "title": "CERN, ioni di berillio, 2025",
+    "url": "https://home.cern/breakthrough-antimatter-production/"
+   },
+   {
+    "title": "CERN, AEgIS 2024",
+    "url": "https://home.cern/aegis-experiment-paves-way-new-set-antimatter-studies-laser-cooling-positronium/"
+   },
+   {
+    "title": "CERN Courier, il positronio",
+    "url": "https://cerncourier.com/a/the-promise-of-laser-cooled-positronium/"
+   }
+  ],
+  "link": "/laser/raffreddamento?par=4",
+  "lab": "/laser/raffreddamento?par=4"
+ },
+ {
+  "key": "laser/capitolo/raffreddamento/5-sisifo/1",
+  "kind": "LASER",
+  "node": "laser:raffreddamento",
+  "heading": "Laser, raffreddare gli atomi: Sotto il limite, Sisifo",
+  "body": "Nel 1988 il gruppo di William Phillips misura la temperatura di una melassa di sodio e la trova **sei volte più bassa** del limite Doppler. Un errore a favore, evento raro in fisica.\n\nLa spiegazione arriva da Claude Cohen-Tannoudji e Jean Dalibard. Un atomo vero ha più livelli fondamentali. Nella luce dei fasci opposti le loro energie formano colline e valli, sfasate tra loro. L'atomo sale una collina perdendo velocità, e proprio in cima la luce lo trasferisce nella valle dell'altro livello. Poi ricomincia a salire. È il mito di **Sisifo**, e porta a pochi milionesimi di grado.",
+  "sources": [
+   {
+    "title": "Nobel 1997",
+    "url": "https://www.nobelprize.org/prizes/physics/1997/press-release/"
+   },
+   {
+    "title": "Nobel 2001",
+    "url": "https://www.nobelprize.org/prizes/physics/2001/press-release/"
+   },
+   {
+    "title": "CERN, ALPHA 2021",
+    "url": "https://home.cern/alpha-cools-antimatter-using-laser-light-for-the-first-time/"
+   },
+   {
+    "title": "CERN, ioni di berillio, 2025",
+    "url": "https://home.cern/breakthrough-antimatter-production/"
+   },
+   {
+    "title": "CERN, AEgIS 2024",
+    "url": "https://home.cern/aegis-experiment-paves-way-new-set-antimatter-studies-laser-cooling-positronium/"
+   },
+   {
+    "title": "CERN Courier, il positronio",
+    "url": "https://cerncourier.com/a/the-promise-of-laser-cooled-positronium/"
+   }
+  ],
+  "link": "/laser/raffreddamento?par=5",
+  "lab": "/laser/raffreddamento?par=5"
+ },
+ {
+  "key": "laser/capitolo/raffreddamento/5-l-ultimo-fotone-e-oltre/1",
+  "kind": "LASER",
+  "node": "laser:raffreddamento",
+  "heading": "Laser, raffreddare gli atomi: Sotto il limite, L’ultimo fotone e oltre",
+  "body": "Finché si usa luce, ogni emissione dà almeno un calcio. È il **limite di rinculo**, $k_BT_r = \\hbar^2k^2/m$: 0,36 µK per il rubidio.\n\nPer scendere ancora si spegne il laser e si fa come con una tazza di caffè: si lasciano andare gli atomi più veloci, e quelli rimasti si riequilibrano a temperatura minore. È il **raffreddamento per evaporazione**. Quando la lunghezza d'onda degli atomi supera la distanza tra loro, si fondono in un'unica onda: il condensato previsto da [Bose](/scienziati/bose) ed Einstein.\n\nFigura. Velocità degli atomi di rubidio prima, durante e dopo la condensazione, 1995. Il picco stretto sono atomi tutti nello stesso stato, a pochi miliardesimi di grado.",
+  "sources": [
+   {
+    "title": "Nobel 1997",
+    "url": "https://www.nobelprize.org/prizes/physics/1997/press-release/"
+   },
+   {
+    "title": "Nobel 2001",
+    "url": "https://www.nobelprize.org/prizes/physics/2001/press-release/"
+   },
+   {
+    "title": "CERN, ALPHA 2021",
+    "url": "https://home.cern/alpha-cools-antimatter-using-laser-light-for-the-first-time/"
+   },
+   {
+    "title": "CERN, ioni di berillio, 2025",
+    "url": "https://home.cern/breakthrough-antimatter-production/"
+   },
+   {
+    "title": "CERN, AEgIS 2024",
+    "url": "https://home.cern/aegis-experiment-paves-way-new-set-antimatter-studies-laser-cooling-positronium/"
+   },
+   {
+    "title": "CERN Courier, il positronio",
+    "url": "https://cerncourier.com/a/the-promise-of-laser-cooled-positronium/"
+   }
+  ],
+  "link": "/laser/raffreddamento?par=5",
+  "lab": "/laser/raffreddamento?par=5"
+ },
+ {
+  "key": "laser/capitolo/raffreddamento/6-storia/1",
+  "kind": "LASER",
+  "node": "laser:raffreddamento",
+  "heading": "Laser, raffreddare gli atomi: Storia",
+  "body": "- 1975; Che cosa: proposta del raffreddamento Doppler, per atomi e per ioni\n- 1978; Che cosa: primi ioni raffreddati con il laser\n- 1985; Che cosa: Steven Chu ottiene la prima melassa ottica, con il sodio\n- 1987; Che cosa: prima trappola magneto-ottica\n- 1988; Che cosa: Phillips scende sotto il limite Doppler\n- 1995; Che cosa: Cornell e Wieman: condensato di circa 2000 atomi di rubidio, a 20 nK\n- 1997; Che cosa: Nobel a Chu, Cohen-Tannoudji e Phillips\n- 2001; Che cosa: Nobel a Cornell, Ketterle e Wieman per i condensati\n- 2021; Che cosa: al CERN il primo anti-atomo raffreddato con il laser\n- 2024; Che cosa: al CERN il positronio",
+  "sources": [
+   {
+    "title": "Nobel 1997",
+    "url": "https://www.nobelprize.org/prizes/physics/1997/press-release/"
+   },
+   {
+    "title": "Nobel 2001",
+    "url": "https://www.nobelprize.org/prizes/physics/2001/press-release/"
+   },
+   {
+    "title": "CERN, ALPHA 2021",
+    "url": "https://home.cern/alpha-cools-antimatter-using-laser-light-for-the-first-time/"
+   },
+   {
+    "title": "CERN, ioni di berillio, 2025",
+    "url": "https://home.cern/breakthrough-antimatter-production/"
+   },
+   {
+    "title": "CERN, AEgIS 2024",
+    "url": "https://home.cern/aegis-experiment-paves-way-new-set-antimatter-studies-laser-cooling-positronium/"
+   },
+   {
+    "title": "CERN Courier, il positronio",
+    "url": "https://cerncourier.com/a/the-promise-of-laser-cooled-positronium/"
+   }
+  ],
+  "link": "/laser/raffreddamento?par=6",
+  "lab": "/laser/raffreddamento?par=6"
+ },
+ {
+  "key": "laser/capitolo/raffreddamento/7-un-chiarimento/1",
+  "kind": "LASER",
+  "node": "laser:raffreddamento",
+  "heading": "Laser, raffreddare gli atomi: Al CERN, Un chiarimento",
+  "body": "**Non è una tecnica nata al CERN.** Il raffreddamento laser è stato sviluppato nei laboratori di fisica atomica. Al CERN **non** serve a raffreddare l'LHC, i cui magneti sono tenuti a 1,9 K da elio liquido. Lo usano gli esperimenti sull'antimateria, dove si lavora con pochi atomi quasi fermi invece che con fasci velocissimi.",
+  "sources": [
+   {
+    "title": "Nobel 1997",
+    "url": "https://www.nobelprize.org/prizes/physics/1997/press-release/"
+   },
+   {
+    "title": "Nobel 2001",
+    "url": "https://www.nobelprize.org/prizes/physics/2001/press-release/"
+   },
+   {
+    "title": "CERN, ALPHA 2021",
+    "url": "https://home.cern/alpha-cools-antimatter-using-laser-light-for-the-first-time/"
+   },
+   {
+    "title": "CERN, ioni di berillio, 2025",
+    "url": "https://home.cern/breakthrough-antimatter-production/"
+   },
+   {
+    "title": "CERN, AEgIS 2024",
+    "url": "https://home.cern/aegis-experiment-paves-way-new-set-antimatter-studies-laser-cooling-positronium/"
+   },
+   {
+    "title": "CERN Courier, il positronio",
+    "url": "https://cerncourier.com/a/the-promise-of-laser-cooled-positronium/"
+   }
+  ],
+  "link": "/laser/raffreddamento?par=7",
+  "lab": "/laser/raffreddamento?par=7"
+ },
+ {
+  "key": "laser/capitolo/raffreddamento/7-alpha-anti-idrogeno/1",
+  "kind": "LASER",
+  "node": "laser:raffreddamento",
+  "heading": "Laser, raffreddare gli atomi: Al CERN, ALPHA: anti-idrogeno",
+  "body": "L'anti-idrogeno è un antiprotone con un positrone attorno. Va tenuto in una trappola magnetica, senza toccare le pareti, perché si annichilerebbe. Più è freddo, più la sua luce si misura con precisione.\n\nLa difficoltà è la lunghezza d'onda: la transizione 1s–2p è a **121,6 nm**, nell'ultravioletto lontano, dove l'aria è opaca e i laser sono debolissimi. Nel 2021 ALPHA illumina gli anti-atomi per ore e riduce la loro energia tipica di **oltre dieci volte**. Molti scendono sotto un milionesimo di elettronvolt, l'equivalente di 0,012 gradi sopra lo zero assoluto.\n\nIl calcio di un fotone qui è enorme: 3,3 m/s, contro 6 mm/s per il rubidio. L'atomo è quasi novanta volte più leggero e la luce ha una lunghezza d'onda sei volte minore.",
+  "sources": [
+   {
+    "title": "Nobel 1997",
+    "url": "https://www.nobelprize.org/prizes/physics/1997/press-release/"
+   },
+   {
+    "title": "Nobel 2001",
+    "url": "https://www.nobelprize.org/prizes/physics/2001/press-release/"
+   },
+   {
+    "title": "CERN, ALPHA 2021",
+    "url": "https://home.cern/alpha-cools-antimatter-using-laser-light-for-the-first-time/"
+   },
+   {
+    "title": "CERN, ioni di berillio, 2025",
+    "url": "https://home.cern/breakthrough-antimatter-production/"
+   },
+   {
+    "title": "CERN, AEgIS 2024",
+    "url": "https://home.cern/aegis-experiment-paves-way-new-set-antimatter-studies-laser-cooling-positronium/"
+   },
+   {
+    "title": "CERN Courier, il positronio",
+    "url": "https://cerncourier.com/a/the-promise-of-laser-cooled-positronium/"
+   }
+  ],
+  "link": "/laser/raffreddamento?par=7",
+  "lab": "/laser/raffreddamento?par=7"
+ },
+ {
+  "key": "laser/capitolo/raffreddamento/7-raffreddare-per-contatto/1",
+  "kind": "LASER",
+  "node": "laser:raffreddamento",
+  "heading": "Laser, raffreddare gli atomi: Al CERN, Raffreddare per contatto",
+  "body": "Per formare anti-idrogeno servono anche positroni freddi, che però non hanno righe da colpire con il laser. ALPHA li mescola nella stessa trappola a **ioni di berillio raffreddati con il laser**: gli ioni fanno da frigorifero. I positroni scendono a −266 °C e la produzione diventa otto volte più rapida: oltre 15.000 anti-atomi in meno di sette ore, contro le dieci settimane di prima. Il risultato è del novembre 2025.",
+  "sources": [
+   {
+    "title": "Nobel 1997",
+    "url": "https://www.nobelprize.org/prizes/physics/1997/press-release/"
+   },
+   {
+    "title": "Nobel 2001",
+    "url": "https://www.nobelprize.org/prizes/physics/2001/press-release/"
+   },
+   {
+    "title": "CERN, ALPHA 2021",
+    "url": "https://home.cern/alpha-cools-antimatter-using-laser-light-for-the-first-time/"
+   },
+   {
+    "title": "CERN, ioni di berillio, 2025",
+    "url": "https://home.cern/breakthrough-antimatter-production/"
+   },
+   {
+    "title": "CERN, AEgIS 2024",
+    "url": "https://home.cern/aegis-experiment-paves-way-new-set-antimatter-studies-laser-cooling-positronium/"
+   },
+   {
+    "title": "CERN Courier, il positronio",
+    "url": "https://cerncourier.com/a/the-promise-of-laser-cooled-positronium/"
+   }
+  ],
+  "link": "/laser/raffreddamento?par=7",
+  "lab": "/laser/raffreddamento?par=7"
+ },
+ {
+  "key": "laser/capitolo/raffreddamento/7-aegis-positronio/1",
+  "kind": "LASER",
+  "node": "laser:raffreddamento",
+  "heading": "Laser, raffreddare gli atomi: Al CERN, AEgIS: positronio",
+  "body": "Il positronio è un elettrone legato a un positrone, senza nucleo. Vive 142 miliardesimi di secondo: bisogna raffreddarlo prima che sparisca. Nel 2024 AEgIS usa un solo impulso di 70 ns, con uno spettro largo per colpire insieme atomi di velocità diverse, e scende da **380 a 170 K**. Sembra poco freddo, ma è l'atomo più leggero che esista, e una nube fredda di positronio servirebbe a produrre anti-idrogeno in quantità.\n\nIl seguito è nel capitolo sull'[antimateria al CERN](/cern/antimateria).",
+  "sources": [
+   {
+    "title": "Nobel 1997",
+    "url": "https://www.nobelprize.org/prizes/physics/1997/press-release/"
+   },
+   {
+    "title": "Nobel 2001",
+    "url": "https://www.nobelprize.org/prizes/physics/2001/press-release/"
+   },
+   {
+    "title": "CERN, ALPHA 2021",
+    "url": "https://home.cern/alpha-cools-antimatter-using-laser-light-for-the-first-time/"
+   },
+   {
+    "title": "CERN, ioni di berillio, 2025",
+    "url": "https://home.cern/breakthrough-antimatter-production/"
+   },
+   {
+    "title": "CERN, AEgIS 2024",
+    "url": "https://home.cern/aegis-experiment-paves-way-new-set-antimatter-studies-laser-cooling-positronium/"
+   },
+   {
+    "title": "CERN Courier, il positronio",
+    "url": "https://cerncourier.com/a/the-promise-of-laser-cooled-positronium/"
+   }
+  ],
+  "link": "/laser/raffreddamento?par=7",
+  "lab": "/laser/raffreddamento?par=7"
+ },
+ {
+  "key": "laser/capitolo/raffreddamento/8-a-che-cosa-serve/1",
+  "kind": "LASER",
+  "node": "laser:raffreddamento",
+  "heading": "Laser, raffreddare gli atomi: A che cosa serve",
+  "body": "**Orologi.** Atomi lenti si osservano più a lungo, e la loro frequenza si misura meglio. Gli orologi che definiscono il secondo lanciano in alto una nube di cesio raffreddata.\n\n**Sensori di gravità.** Una nube fredda si comporta come un’onda e può interferire con sé stessa. Se ne ricavano gravimetri che cercano cavità, falde e giacimenti.\n\n**Computer quantistici.** Nelle macchine a ioni e ad atomi neutri ogni qubit è un atomo raffreddato con il laser e tenuto fermo da campi o da fasci di luce.\n\n**Simulare materiali.** Atomi freddi in una griglia di luce imitano gli elettroni in un cristallo, ma si possono vedere uno per uno.\n\nA questa tecnica si devono anche le misure di dislivello con gli orologi, nel capitolo [Il tempo in montagna](/relativita/quota).",
+  "sources": [
+   {
+    "title": "Nobel 1997",
+    "url": "https://www.nobelprize.org/prizes/physics/1997/press-release/"
+   },
+   {
+    "title": "Nobel 2001",
+    "url": "https://www.nobelprize.org/prizes/physics/2001/press-release/"
+   },
+   {
+    "title": "CERN, ALPHA 2021",
+    "url": "https://home.cern/alpha-cools-antimatter-using-laser-light-for-the-first-time/"
+   },
+   {
+    "title": "CERN, ioni di berillio, 2025",
+    "url": "https://home.cern/breakthrough-antimatter-production/"
+   },
+   {
+    "title": "CERN, AEgIS 2024",
+    "url": "https://home.cern/aegis-experiment-paves-way-new-set-antimatter-studies-laser-cooling-positronium/"
+   },
+   {
+    "title": "CERN Courier, il positronio",
+    "url": "https://cerncourier.com/a/the-promise-of-laser-cooled-positronium/"
+   }
+  ],
+  "link": "/laser/raffreddamento?par=8",
+  "lab": "/laser/raffreddamento?par=8"
+ },
+ {
+  "key": "laser/capitolo/raffreddamento/9-esercizi-e-fonti/esercizio-1",
+  "kind": "LASER",
+  "node": "laser:raffreddamento",
+  "heading": "Laser, raffreddare gli atomi, esercizio svolto 1",
+  "body": "Quanti fotoni servono per fermare un atomo di sodio da 600 m/s? $\\lambda = 589$ nm, $m = 3{,}82\\cdot10^{-26}$ kg.\n\nSoluzione. $v_r = 6{,}626\\cdot10^{-34}/(3{,}82\\cdot10^{-26}\\cdot5{,}89\\cdot10^{-7}) = 2{,}9\\cdot10^{-2}$ m/s. Servono $600/0{,}029 \\simeq 20\\,000$ fotoni.",
+  "sources": [
+   {
+    "title": "Nobel 1997",
+    "url": "https://www.nobelprize.org/prizes/physics/1997/press-release/"
+   },
+   {
+    "title": "Nobel 2001",
+    "url": "https://www.nobelprize.org/prizes/physics/2001/press-release/"
+   },
+   {
+    "title": "CERN, ALPHA 2021",
+    "url": "https://home.cern/alpha-cools-antimatter-using-laser-light-for-the-first-time/"
+   },
+   {
+    "title": "CERN, ioni di berillio, 2025",
+    "url": "https://home.cern/breakthrough-antimatter-production/"
+   },
+   {
+    "title": "CERN, AEgIS 2024",
+    "url": "https://home.cern/aegis-experiment-paves-way-new-set-antimatter-studies-laser-cooling-positronium/"
+   },
+   {
+    "title": "CERN Courier, il positronio",
+    "url": "https://cerncourier.com/a/the-promise-of-laser-cooled-positronium/"
+   }
+  ],
+  "link": "/laser/raffreddamento?par=9",
+  "lab": "/laser/raffreddamento?par=9"
+ },
+ {
+  "key": "laser/capitolo/raffreddamento/9-esercizi-e-fonti/esercizio-2",
+  "kind": "LASER",
+  "node": "laser:raffreddamento",
+  "heading": "Laser, raffreddare gli atomi, esercizio svolto 2",
+  "body": "Calcola il limite Doppler dell'anti-idrogeno, con vita del livello 2p di 1,6 ns, e confrontalo con il limite di rinculo.\n\nSoluzione. $\\Gamma = 6{,}3\\cdot10^8$ s⁻¹, $T_D = \\hbar\\Gamma/2k_B = 2{,}4$ mK. Con $v_r = 3{,}26$ m/s, $T_r = mv_r^2/k_B = 1{,}3$ mK. Sono quasi uguali: per l'idrogeno ogni fotone conta, e scendere molto sotto con la luce non si può.",
+  "sources": [
+   {
+    "title": "Nobel 1997",
+    "url": "https://www.nobelprize.org/prizes/physics/1997/press-release/"
+   },
+   {
+    "title": "Nobel 2001",
+    "url": "https://www.nobelprize.org/prizes/physics/2001/press-release/"
+   },
+   {
+    "title": "CERN, ALPHA 2021",
+    "url": "https://home.cern/alpha-cools-antimatter-using-laser-light-for-the-first-time/"
+   },
+   {
+    "title": "CERN, ioni di berillio, 2025",
+    "url": "https://home.cern/breakthrough-antimatter-production/"
+   },
+   {
+    "title": "CERN, AEgIS 2024",
+    "url": "https://home.cern/aegis-experiment-paves-way-new-set-antimatter-studies-laser-cooling-positronium/"
+   },
+   {
+    "title": "CERN Courier, il positronio",
+    "url": "https://cerncourier.com/a/the-promise-of-laser-cooled-positronium/"
+   }
+  ],
+  "link": "/laser/raffreddamento?par=9",
+  "lab": "/laser/raffreddamento?par=9"
+ },
+ {
+  "key": "laser/capitolo/raffreddamento/9-esercizi-e-fonti/esercizio-3",
+  "kind": "LASER",
+  "node": "laser:raffreddamento",
+  "heading": "Laser, raffreddare gli atomi, esercizio svolto 3",
+  "body": "Di quanto va spostato il laser per frenare atomi di rubidio a 300 m/s? Che cosa succede mentre rallentano?\n\nSoluzione. L'effetto Doppler è $v/\\lambda = 300/7{,}8\\cdot10^{-7} = 385$ MHz, cioè 63 volte la larghezza naturale di 6 MHz. Rallentando, l'atomo esce subito dalla risonanza. Si rimedia variando la frequenza del laser oppure con un campo magnetico che cambia lungo il percorso, il rallentatore Zeeman.",
+  "sources": [
+   {
+    "title": "Nobel 1997",
+    "url": "https://www.nobelprize.org/prizes/physics/1997/press-release/"
+   },
+   {
+    "title": "Nobel 2001",
+    "url": "https://www.nobelprize.org/prizes/physics/2001/press-release/"
+   },
+   {
+    "title": "CERN, ALPHA 2021",
+    "url": "https://home.cern/alpha-cools-antimatter-using-laser-light-for-the-first-time/"
+   },
+   {
+    "title": "CERN, ioni di berillio, 2025",
+    "url": "https://home.cern/breakthrough-antimatter-production/"
+   },
+   {
+    "title": "CERN, AEgIS 2024",
+    "url": "https://home.cern/aegis-experiment-paves-way-new-set-antimatter-studies-laser-cooling-positronium/"
+   },
+   {
+    "title": "CERN Courier, il positronio",
+    "url": "https://cerncourier.com/a/the-promise-of-laser-cooled-positronium/"
+   }
+  ],
+  "link": "/laser/raffreddamento?par=9",
+  "lab": "/laser/raffreddamento?par=9"
  },
  {
   "key": "laser/capitolo/sicurezza/1-l-occhio-concentra-la-luce/1",
@@ -5685,6 +6245,2379 @@
   ],
   "link": "/buchi-neri/domande?par=3",
   "lab": "/buchi-neri/domande?par=3"
+ },
+ {
+  "key": "cern/capitolo/storia/1-un-laboratorio-per-la-pace/1",
+  "kind": "CERN",
+  "node": "cern:storia",
+  "heading": "CERN, la storia: La nascita, Un laboratorio per la pace",
+  "body": "Dopo la guerra i fisici europei emigrano negli Stati Uniti e nessun Paese, da solo, può permettersi gli acceleratori che servono. Nel dicembre 1949 [de Broglie](/scienziati/de-broglie) propone un laboratorio comune. Tra chi lo costruisce davvero ci sono Pierre Auger, [Niels Bohr](/scienziati/bohr) ed **Edoardo Amaldi**, allievo di Fermi, che ne è il primo segretario generale.\n\n- **Dicembre 1951.** Una riunione dell'UNESCO approva la creazione di un consiglio: *Conseil Européen pour la Recherche Nucléaire*. Da qui la sigla.\n- **1° luglio 1953.** Dodici Paesi fondatori firmano la convenzione, Italia compresa.\n- **29 settembre 1954.** La convenzione entra in vigore: è la data di nascita ufficiale.\n- **10 giugno 1955.** Prima pietra a Meyrin, vicino a Ginevra.\n\nLa convenzione vieta ogni attività militare e impone di pubblicare tutti i risultati.",
+  "sources": [
+   {
+    "title": "CERN, la nostra storia",
+    "url": "https://home.cern/about/who-we-are/our-history"
+   },
+   {
+    "title": "CERN, i Paesi membri",
+    "url": "https://home.cern/about/who-we-are/our-governance/member-states"
+   },
+   {
+    "title": "CERN, le ricadute",
+    "url": "https://home.cern/about/what-we-do/our-impact"
+   }
+  ],
+  "link": "/cern/storia",
+  "lab": "/cern/storia"
+ },
+ {
+  "key": "cern/capitolo/storia/1-il-nome/1",
+  "kind": "CERN",
+  "node": "cern:storia",
+  "heading": "CERN, la storia: La nascita, Il nome",
+  "body": "«Nucleare» descriveva la fisica degli anni Cinquanta. Oggi si studiano le particelle **dentro** i protoni, e il nome corretto sarebbe Laboratorio europeo di fisica delle particelle. La sigla è rimasta.\n\nFigura. Il tracciato dell’LHC tra Francia e Svizzera, circa 100 metri sotto i campi. Sullo sfondo il lago di Ginevra e il Monte Bianco.",
+  "sources": [
+   {
+    "title": "CERN, la nostra storia",
+    "url": "https://home.cern/about/who-we-are/our-history"
+   },
+   {
+    "title": "CERN, i Paesi membri",
+    "url": "https://home.cern/about/who-we-are/our-governance/member-states"
+   },
+   {
+    "title": "CERN, le ricadute",
+    "url": "https://home.cern/about/what-we-do/our-impact"
+   }
+  ],
+  "link": "/cern/storia",
+  "lab": "/cern/storia"
+ },
+ {
+  "key": "cern/capitolo/storia/2-sempre-piu-grandi/1",
+  "kind": "CERN",
+  "node": "cern:storia",
+  "heading": "CERN, la storia: Le macchine, Sempre più grandi",
+  "body": "- 1957; Macchina: Sincrociclotrone, 600 MeV; Perché conta: il primo acceleratore\n- 1959; Macchina: Protosincrotrone, PS, 28 GeV; Perché conta: per pochi mesi il più potente al mondo; funziona ancora\n- 1971; Macchina: ISR; Perché conta: i primi scontri frontali tra protoni\n- 1976; Macchina: SPS, 7 km; Perché conta: trasformato nel 1981 in collisore di protoni e antiprotoni\n- 1989; Macchina: LEP, 27 km; Perché conta: elettroni e positroni; conta le famiglie di particelle\n- 2008; Macchina: LHC, nello stesso tunnel del LEP; Perché conta: la più alta energia mai raggiunta\n- 2030; Macchina: LHC ad alta luminosità; Perché conta: in costruzione\n\nNessuna macchina viene buttata: ognuna diventa il primo stadio della successiva.",
+  "sources": [
+   {
+    "title": "CERN, la nostra storia",
+    "url": "https://home.cern/about/who-we-are/our-history"
+   },
+   {
+    "title": "CERN, i Paesi membri",
+    "url": "https://home.cern/about/who-we-are/our-governance/member-states"
+   },
+   {
+    "title": "CERN, le ricadute",
+    "url": "https://home.cern/about/what-we-do/our-impact"
+   }
+  ],
+  "link": "/cern/storia?par=2",
+  "lab": "/cern/storia?par=2"
+ },
+ {
+  "key": "cern/capitolo/storia/3-una-proposta-vaga-ma-interessante/1",
+  "kind": "CERN",
+  "node": "cern:storia",
+  "heading": "CERN, la storia: Il web, Una proposta «vaga ma interessante»",
+  "body": "Figura. Il computer di Tim Berners-Lee, primo server web. L’etichetta chiede di non spegnerlo.\n\nNel marzo 1989 Tim Berners-Lee, informatico al CERN, propone un sistema per collegare i documenti di migliaia di ricercatori. Alla fine del 1990 funzionano il primo server, il primo browser e la prima pagina. Il 30 aprile 1993 il CERN rinuncia ai diritti e mette tutto a disposizione di chiunque.\n\nNon era un obiettivo della ricerca. È il caso più citato di ricaduta imprevista, e anche quello che si presta di più a esagerazioni: Internet esisteva già, il CERN ha inventato il **web**, cioè pagine, indirizzi e collegamenti che la usano.",
+  "sources": [
+   {
+    "title": "CERN, la nostra storia",
+    "url": "https://home.cern/about/who-we-are/our-history"
+   },
+   {
+    "title": "CERN, i Paesi membri",
+    "url": "https://home.cern/about/who-we-are/our-governance/member-states"
+   },
+   {
+    "title": "CERN, le ricadute",
+    "url": "https://home.cern/about/what-we-do/our-impact"
+   }
+  ],
+  "link": "/cern/storia?par=3",
+  "lab": "/cern/storia?par=3"
+ },
+ {
+  "key": "cern/capitolo/struttura/1-il-governo/1",
+  "kind": "CERN",
+  "node": "cern:struttura",
+  "heading": "CERN, com’è organizzato: Chi decide e chi paga, Il governo",
+  "body": "- **Il Consiglio** è l'autorità massima. Ogni Stato membro ha due delegati, uno del governo e uno scienziato, ma **un solo voto**.\n- **Il direttore generale** dura in carica cinque anni. Dal gennaio 2026 è il britannico Mark Thomson, dopo i dieci anni di Fabiola Gianotti, la prima donna. Due italiani prima di lei: Carlo Rubbia e Luciano Maiani.\n- **Gli esperimenti** sono collaborazioni autonome, con centinaia di università. Il CERN ospita e fornisce i fasci, non è il loro padrone.\n\nI Paesi membri sono **25**, la Slovenia è l'ultima entrata, nel 2025. Altri 11 sono associati, tra cui India, Brasile, Turchia e Ucraina.",
+  "sources": [
+   {
+    "title": "CERN, i Paesi membri",
+    "url": "https://home.cern/about/who-we-are/our-governance/member-states"
+   },
+   {
+    "title": "contributi per il 2026",
+    "url": "https://fap-dep.web.cern.ch/2026-annual-contributions-to-cern-budget/"
+   },
+   {
+    "title": "CERN, chi siamo",
+    "url": "https://home.cern/about/who-we-are/"
+   },
+   {
+    "title": "CERN, il complesso di acceleratori",
+    "url": "https://home.cern/science/accelerators/accelerator-complex"
+   },
+   {
+    "title": "CERN, i numeri dell'LHC",
+    "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+   }
+  ],
+  "link": "/cern/struttura",
+  "lab": "/cern/struttura"
+ },
+ {
+  "key": "cern/capitolo/struttura/1-il-bilancio/1",
+  "kind": "CERN",
+  "node": "cern:struttura",
+  "heading": "CERN, com’è organizzato: Chi decide e chi paga, Il bilancio",
+  "body": "Per il 2026 i contributi degli Stati ammontano a **1232 milioni di franchi**, in proporzione alla ricchezza di ciascuno. L'Italia ne versa 118,8, il 9,6%: circa **2 franchi per abitante all'anno**.\n\nIl personale dipendente è di circa 2500 persone: tecnici, ingegneri, informatici, e solo una piccola parte di fisici. I ricercatori che usano le macchine sono molti di più, ma restano dipendenti delle loro università. L'elettricità richiesta è 1,3 TWh all'anno, quanto circa 480.000 famiglie italiane.",
+  "sources": [
+   {
+    "title": "CERN, i Paesi membri",
+    "url": "https://home.cern/about/who-we-are/our-governance/member-states"
+   },
+   {
+    "title": "contributi per il 2026",
+    "url": "https://fap-dep.web.cern.ch/2026-annual-contributions-to-cern-budget/"
+   },
+   {
+    "title": "CERN, chi siamo",
+    "url": "https://home.cern/about/who-we-are/"
+   },
+   {
+    "title": "CERN, il complesso di acceleratori",
+    "url": "https://home.cern/science/accelerators/accelerator-complex"
+   },
+   {
+    "title": "CERN, i numeri dell'LHC",
+    "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+   }
+  ],
+  "link": "/cern/struttura",
+  "lab": "/cern/struttura"
+ },
+ {
+  "key": "cern/capitolo/struttura/2-dalla-bombola-all-lhc/1",
+  "kind": "CERN",
+  "node": "cern:struttura",
+  "heading": "CERN, com’è organizzato: La catena degli acceleratori, Dalla bombola all’LHC",
+  "body": "Tutto comincia da una bombola di idrogeno grande come un estintore. Un campo elettrico prepara ioni, e poi ogni macchina porta l'energia fin dove la successiva può riceverla.\n\nFigura. Lo schema non è in scala. Le linee tratteggiate sono le deviazioni verso altri esperimenti: gran parte dei protoni non arriva mai all’LHC.\n\n- Linac4; Energia finale: 160 MeV; Quota della velocità della luce: 52%\n- Booster; Energia finale: 2 GeV; Quota della velocità della luce: 94,8%\n- PS; Energia finale: 26 GeV; Quota della velocità della luce: 99,93%\n- SPS; Energia finale: 450 GeV; Quota della velocità della luce: 99,9998%\n- LHC; Energia finale: 6800 GeV; Quota della velocità della luce: 99,999999%\n\nL’energia cresce quarantamila volte, la velocità solo del doppio: vicino a c l’energia aggiunta aumenta l’impulso, quasi più la velocità.",
+  "sources": [
+   {
+    "title": "CERN, i Paesi membri",
+    "url": "https://home.cern/about/who-we-are/our-governance/member-states"
+   },
+   {
+    "title": "contributi per il 2026",
+    "url": "https://fap-dep.web.cern.ch/2026-annual-contributions-to-cern-budget/"
+   },
+   {
+    "title": "CERN, chi siamo",
+    "url": "https://home.cern/about/who-we-are/"
+   },
+   {
+    "title": "CERN, il complesso di acceleratori",
+    "url": "https://home.cern/science/accelerators/accelerator-complex"
+   },
+   {
+    "title": "CERN, i numeri dell'LHC",
+    "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+   }
+  ],
+  "link": "/cern/struttura?par=2",
+  "lab": "/cern/struttura?par=2"
+ },
+ {
+  "key": "cern/capitolo/struttura/3-gli-altri-impianti/1",
+  "kind": "CERN",
+  "node": "cern:struttura",
+  "heading": "CERN, com’è organizzato: Non solo LHC, Gli altri impianti",
+  "body": "**ISOLDE.** Produce nuclei instabili, che in natura si formano nelle stelle. Ne ricava anche isotopi per la medicina, con l’impianto MEDICIS.\n\n**Fabbrica di antimateria.** Rallenta antiprotoni invece di accelerarli. È l’unico posto al mondo dove si possono studiare fermi.\n\n**n_TOF.** Un fascio di neutroni per capire come si sono formati gli elementi pesanti e come trattare le scorie nucleari.\n\n**CLOUD.** Una camera in cui si formano nubi artificiali: studia il ruolo dei raggi cosmici e dei vapori nel clima.\n\n**AWAKE.** Accelera elettroni con le onde in un plasma. Potrebbe rendere gli acceleratori molto più corti.\n\n**Centro di controllo.** Una sola sala con 39 postazioni guida fasci, freddo ed elettricità di tutto il complesso.",
+  "sources": [
+   {
+    "title": "CERN, i Paesi membri",
+    "url": "https://home.cern/about/who-we-are/our-governance/member-states"
+   },
+   {
+    "title": "contributi per il 2026",
+    "url": "https://fap-dep.web.cern.ch/2026-annual-contributions-to-cern-budget/"
+   },
+   {
+    "title": "CERN, chi siamo",
+    "url": "https://home.cern/about/who-we-are/"
+   },
+   {
+    "title": "CERN, il complesso di acceleratori",
+    "url": "https://home.cern/science/accelerators/accelerator-complex"
+   },
+   {
+    "title": "CERN, i numeri dell'LHC",
+    "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+   }
+  ],
+  "link": "/cern/struttura?par=3",
+  "lab": "/cern/struttura?par=3"
+ },
+ {
+  "key": "cern/capitolo/lhc/1-i-due-compiti/1",
+  "kind": "CERN",
+  "node": "cern:lhc",
+  "heading": "CERN, come funziona l’LHC: Accelerare e curvare, I due compiti",
+  "body": "**Accelerare** spetta ai campi elettrici. In ciascun fascio otto cavità superconduttrici danno una spinta a ogni giro. Bastano 20 minuti per passare da 450 a 6800 GeV.\n\n**Curvare** spetta ai magneti: 1232 dipoli lunghi 15 metri. Il campo magnetico non dà energia, cambia solo la direzione. Altri 392 magneti, i quadrupoli, fanno da lenti e tengono il fascio stretto.\n\nFigura. I dipoli azzurri nel tunnel dell’LHC. Dentro ogni cilindro passano entrambi i fasci, in due tubi separati.",
+  "sources": [
+   {
+    "title": "CERN, l'LHC in numeri",
+    "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+   },
+   {
+    "title": "CERN Courier, la fine della terza presa dati",
+    "url": "https://cerncourier.com/the-lhc-completes-its-third-run/"
+   },
+   {
+    "title": "CERN, l'inizio dei lavori",
+    "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+   }
+  ],
+  "link": "/cern/lhc",
+  "lab": "/cern/lhc"
+ },
+ {
+  "key": "cern/capitolo/lhc/1-la-formula-che-decide-tutto/1",
+  "kind": "CERN",
+  "node": "cern:lhc",
+  "heading": "CERN, come funziona l’LHC: Accelerare e curvare, La formula che decide tutto",
+  "body": "Una particella di carica $e$ e impulso $p$ in un campo $B$ percorre un cerchio di raggio $R$:\n\n$$p = eBR \\quad\\Rightarrow\\quad p\\,[\\text{GeV}/c] = 0{,}3\\,B\\,[\\text{T}]\\,R\\,[\\text{m}]$$\n\n**Svolta per l'LHC.** I dipoli occupano due terzi dell'anello, quindi il raggio di curvatura è 2804 m, non 4243. Per 6800 GeV serve\n\n$$B = \\frac{6800}{0{,}2998\\cdot2804} = 8{,}1\\ \\text{T}$$\n\ncirca 160.000 volte il campo terrestre. Ci vogliono 11.000 ampere, che in un filo normale fonderebbero il cavo. Da qui i **superconduttori**, tenuti a 1,9 K da circa 120 tonnellate di elio.\n\nL'energia dipende dal prodotto $BR$: o magneti più forti, o un tunnel più lungo.",
+  "sources": [
+   {
+    "title": "CERN, l'LHC in numeri",
+    "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+   },
+   {
+    "title": "CERN Courier, la fine della terza presa dati",
+    "url": "https://cerncourier.com/the-lhc-completes-its-third-run/"
+   },
+   {
+    "title": "CERN, l'inizio dei lavori",
+    "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+   }
+  ],
+  "link": "/cern/lhc",
+  "lab": "/cern/lhc"
+ },
+ {
+  "key": "cern/capitolo/lhc/2-l-energia-che-serve-davvero/1",
+  "kind": "CERN",
+  "node": "cern:lhc",
+  "heading": "CERN, come funziona l’LHC: Perché far scontrare due fasci, L’energia che serve davvero",
+  "body": "Per creare particelle nuove conta l'energia misurata da chi vede lo scontro fermo. Se un fascio colpisce un bersaglio immobile, quasi tutta l'energia resta nel moto dei frammenti:\n\n$$E_{cm} = \\sqrt{2E\\,m_pc^2} \\quad\\text{(bersaglio fermo)}, \\qquad E_{cm} = 2E \\quad\\text{(due fasci opposti)}$$\n\n**Svolta.** Con $E = 6800$ GeV: contro un protone fermo $\\sqrt{2\\cdot6800\\cdot0{,}938} = 113$ GeV, meno della massa del bosone di Higgs. Con due fasci **13.600 GeV**. Per pareggiare con un bersaglio fermo servirebbe un fascio di cento milioni di GeV.\n\n**In proporzioni umane** 13,6 TeV sono poca cosa: l'energia di uno spillo che cade da un paio di millimetri. Eccezionale è che stia nello spazio di un protone.",
+  "sources": [
+   {
+    "title": "CERN, l'LHC in numeri",
+    "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+   },
+   {
+    "title": "CERN Courier, la fine della terza presa dati",
+    "url": "https://cerncourier.com/the-lhc-completes-its-third-run/"
+   },
+   {
+    "title": "CERN, l'inizio dei lavori",
+    "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+   }
+  ],
+  "link": "/cern/lhc?par=2",
+  "lab": "/cern/lhc?par=2"
+ },
+ {
+  "key": "cern/capitolo/lhc/3-pacchetti-e-luminosita/1",
+  "kind": "CERN",
+  "node": "cern:lhc",
+  "heading": "CERN, come funziona l’LHC: Quanti scontri, Pacchetti e luminosità",
+  "body": "Il fascio non è continuo: sono circa 2500 pacchetti da 160 miliardi di protoni, distanti 7 metri. Quando due pacchetti si attraversano, quasi tutti passano oltre. Si scontrano in media **una sessantina di coppie**.\n\n$$2500 \\cdot 11\\,245\\ \\text{giri/s} \\simeq 28\\ \\text{milioni di incroci al secondo} \\;\\to\\; 1{,}5\\ \\text{miliardi di scontri}$$\n\nLa **luminosità** misura quante occasioni si creano. Quella accumulata si conta in femtobarn inversi: uno corrisponde a circa centomila miliardi di scontri. Fino a giugno 2026 l'LHC ne ha prodotti quasi 550, quasi il doppio dei 300 previsti.",
+  "sources": [
+   {
+    "title": "CERN, l'LHC in numeri",
+    "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+   },
+   {
+    "title": "CERN Courier, la fine della terza presa dati",
+    "url": "https://cerncourier.com/the-lhc-completes-its-third-run/"
+   },
+   {
+    "title": "CERN, l'inizio dei lavori",
+    "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+   }
+  ],
+  "link": "/cern/lhc?par=3",
+  "lab": "/cern/lhc?par=3"
+ },
+ {
+  "key": "cern/capitolo/lhc/3-un-fascio-pericoloso/1",
+  "kind": "CERN",
+  "node": "cern:lhc",
+  "heading": "CERN, come funziona l’LHC: Quanti scontri, Un fascio pericoloso",
+  "body": "$$2500\\cdot1{,}6\\cdot10^{11}\\cdot6{,}8\\ \\text{TeV} \\simeq 4\\cdot10^{8}\\ \\text{J}$$\n\nÈ l'energia di un treno di 400 tonnellate a 160 km/h, in un filo più sottile di un capello. A fine corsa, o al primo segno di instabilità, il fascio viene deviato in tre decimillesimi di secondo contro un blocco di grafite lungo 8 metri.",
+  "sources": [
+   {
+    "title": "CERN, l'LHC in numeri",
+    "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+   },
+   {
+    "title": "CERN Courier, la fine della terza presa dati",
+    "url": "https://cerncourier.com/the-lhc-completes-its-third-run/"
+   },
+   {
+    "title": "CERN, l'inizio dei lavori",
+    "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+   }
+  ],
+  "link": "/cern/lhc?par=3",
+  "lab": "/cern/lhc?par=3"
+ },
+ {
+  "key": "cern/capitolo/lhc/4-esercizi-e-fonti/esercizio-1",
+  "kind": "CERN",
+  "node": "cern:lhc",
+  "heading": "CERN, come funziona l’LHC, esercizio svolto 1",
+  "body": "Quanti giri fa un protone in un'ora? L'anello è lungo 26.659 m.\n\nSoluzione. $c/L = 2{,}998\\cdot10^8/26\\,659 = 11\\,245$ giri al secondo, cioè 40 milioni all'ora: più di un miliardo di chilometri, sette volte la distanza dal Sole.",
+  "sources": [
+   {
+    "title": "CERN, l'LHC in numeri",
+    "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+   },
+   {
+    "title": "CERN Courier, la fine della terza presa dati",
+    "url": "https://cerncourier.com/the-lhc-completes-its-third-run/"
+   },
+   {
+    "title": "CERN, l'inizio dei lavori",
+    "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+   }
+  ],
+  "link": "/cern/lhc?par=4",
+  "lab": "/cern/lhc?par=4"
+ },
+ {
+  "key": "cern/capitolo/lhc/4-esercizi-e-fonti/esercizio-2",
+  "kind": "CERN",
+  "node": "cern:lhc",
+  "heading": "CERN, come funziona l’LHC, esercizio svolto 2",
+  "body": "Con lo stesso tunnel e magneti da 16 T, quale energia si raggiungerebbe?\n\nSoluzione. $p = 0{,}2998\\cdot16\\cdot2804 = 13\\,450$ GeV per fascio, 27 TeV nello scontro: il doppio di oggi.",
+  "sources": [
+   {
+    "title": "CERN, l'LHC in numeri",
+    "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+   },
+   {
+    "title": "CERN Courier, la fine della terza presa dati",
+    "url": "https://cerncourier.com/the-lhc-completes-its-third-run/"
+   },
+   {
+    "title": "CERN, l'inizio dei lavori",
+    "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+   }
+  ],
+  "link": "/cern/lhc?par=4",
+  "lab": "/cern/lhc?par=4"
+ },
+ {
+  "key": "cern/capitolo/lhc/4-esercizi-e-fonti/esercizio-3",
+  "kind": "CERN",
+  "node": "cern:lhc",
+  "heading": "CERN, come funziona l’LHC, esercizio svolto 3",
+  "body": "Quanto manca a un protone da 6800 GeV per raggiungere la velocità della luce?\n\nSoluzione. $\\gamma = 6800/0{,}938 = 7247$. $1-\\beta \\simeq 1/2\\gamma^2 = 9{,}5\\cdot10^{-9}$, cioè 2,9 m/s: il passo di una corsa leggera.",
+  "sources": [
+   {
+    "title": "CERN, l'LHC in numeri",
+    "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+   },
+   {
+    "title": "CERN Courier, la fine della terza presa dati",
+    "url": "https://cerncourier.com/the-lhc-completes-its-third-run/"
+   },
+   {
+    "title": "CERN, l'inizio dei lavori",
+    "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+   }
+  ],
+  "link": "/cern/lhc?par=4",
+  "lab": "/cern/lhc?par=4"
+ },
+ {
+  "key": "cern/capitolo/lhc/4-esercizi-e-fonti/esercizio-4",
+  "kind": "CERN",
+  "node": "cern:lhc",
+  "heading": "CERN, come funziona l’LHC, esercizio svolto 4",
+  "body": "Il LEP usava lo stesso tunnel con elettroni da 104,5 GeV. Perché non di più?\n\nSoluzione. Una carica che curva emette luce, e perde a ogni giro un'energia $\\propto (E/m)^4/R$. Per l'elettrone, 1836 volte più leggero del protone, erano circa 3,5 GeV per giro, il 3%. Raddoppiando l'energia la perdita cresce di 16 volte: più di un quarto dell'energia a ogni giro. Per questo il prossimo anello di elettroni sarebbe molto più lungo.",
+  "sources": [
+   {
+    "title": "CERN, l'LHC in numeri",
+    "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+   },
+   {
+    "title": "CERN Courier, la fine della terza presa dati",
+    "url": "https://cerncourier.com/the-lhc-completes-its-third-run/"
+   },
+   {
+    "title": "CERN, l'inizio dei lavori",
+    "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+   }
+  ],
+  "link": "/cern/lhc?par=4",
+  "lab": "/cern/lhc?par=4"
+ },
+ {
+  "key": "cern/capitolo/rivelatori/1-strati-uno-dentro-l-altro/1",
+  "kind": "CERN",
+  "node": "cern:rivelatori",
+  "heading": "CERN, i rivelatori e gli esperimenti: Come si vede l’invisibile, Strati uno dentro l’altro",
+  "body": "Figura. Ogni particella ha una firma: dove lascia una traccia e dove si ferma. I neutrini escono senza farsi notare e si deducono dall’energia mancante.\n\n1. Il **tracciatore**, immerso in un campo magnetico, segue le cariche: più la traccia è curva, minore è l'impulso.\n2. I **calorimetri** assorbono la particella e ne misurano l'energia: prima elettroni e fotoni, poi protoni e neutroni.\n3. Le **camere esterne** vedono i muoni, i soli a passare tutto.",
+  "sources": [
+   {
+    "title": "CERN, gli esperimenti",
+    "url": "https://home.cern/science/experiments"
+   },
+   {
+    "title": "CERN, l'LHC in numeri",
+    "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+   },
+   {
+    "title": "CERN, SND@LHC e i neutrini",
+    "url": "https://home.cern/sndlhc-experiment-set-to-push-the-neutrino-frontier/"
+   }
+  ],
+  "link": "/cern/rivelatori",
+  "lab": "/cern/rivelatori"
+ },
+ {
+  "key": "cern/capitolo/rivelatori/1-ricostruire-una-massa/1",
+  "kind": "CERN",
+  "node": "cern:rivelatori",
+  "heading": "CERN, i rivelatori e gli esperimenti: Come si vede l’invisibile, Ricostruire una massa",
+  "body": "Una particella che decade in due fotoni di energia $E_1$, $E_2$ con angolo $\\theta$ tra loro aveva massa\n\n$$m = \\frac{1}{c^2}\\sqrt{2E_1E_2(1-\\cos\\theta)}$$\n\n**Svolta.** Due fotoni da 80 e 65 GeV a 120°: $\\sqrt{2\\cdot80\\cdot65\\cdot1{,}5} = 125$ GeV. Un solo caso non prova nulla, perché coppie simili nascono di continuo da altri processi. Conta che molte coppie diano **lo stesso** valore: si forma un picco sopra un fondo regolare.",
+  "sources": [
+   {
+    "title": "CERN, gli esperimenti",
+    "url": "https://home.cern/science/experiments"
+   },
+   {
+    "title": "CERN, l'LHC in numeri",
+    "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+   },
+   {
+    "title": "CERN, SND@LHC e i neutrini",
+    "url": "https://home.cern/sndlhc-experiment-set-to-push-the-neutrino-frontier/"
+   }
+  ],
+  "link": "/cern/rivelatori",
+  "lab": "/cern/rivelatori"
+ },
+ {
+  "key": "cern/capitolo/rivelatori/1-scegliere-in-fretta/1",
+  "kind": "CERN",
+  "node": "cern:rivelatori",
+  "heading": "CERN, i rivelatori e gli esperimenti: Come si vede l’invisibile, Scegliere in fretta",
+  "body": "Un esperimento non può registrare un miliardo di scontri al secondo. Un sistema automatico decide in pochi milionesimi di secondo che cosa tenere, e poi un gruppo di computer sceglie ancora: resta circa **un incrocio su diecimila**. I dati si distribuiscono a oltre 150 centri di calcolo nel mondo.",
+  "sources": [
+   {
+    "title": "CERN, gli esperimenti",
+    "url": "https://home.cern/science/experiments"
+   },
+   {
+    "title": "CERN, l'LHC in numeri",
+    "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+   },
+   {
+    "title": "CERN, SND@LHC e i neutrini",
+    "url": "https://home.cern/sndlhc-experiment-set-to-push-the-neutrino-frontier/"
+   }
+  ],
+  "link": "/cern/rivelatori",
+  "lab": "/cern/rivelatori"
+ },
+ {
+  "key": "cern/capitolo/rivelatori/2-quattro-giganti/1",
+  "kind": "CERN",
+  "node": "cern:rivelatori",
+  "heading": "CERN, i rivelatori e gli esperimenti: I grandi esperimenti dell’LHC, Quattro giganti",
+  "body": "Figura. ATLAS durante una manutenzione. È lungo 46 metri e alto 25: il più grande rivelatore mai costruito attorno a un collisore.\n\n- ATLAS; Che cosa cerca: tutto: Higgs, nuove particelle; Particolarità: 46 m per 25, 7000 tonnellate\n- CMS; Che cosa cerca: lo stesso, con tecniche diverse; Particolarità: più compatto e più pesante: 14.000 tonnellate, un magnete da 3,8 T\n- ALICE; Che cosa cerca: la materia dei primi istanti dopo il big bang; Particolarità: scontri tra nuclei di piombo\n- LHCb; Che cosa cerca: perché la materia ha vinto sull’antimateria; Particolarità: guarda solo in avanti, dove vanno i quark beauty\n\n**Perché due che fanno lo stesso?** Per potersi smentire. ATLAS e CMS hanno strumenti e gruppi indipendenti: una scoperta vale quando la vedono entrambi.",
+  "sources": [
+   {
+    "title": "CERN, gli esperimenti",
+    "url": "https://home.cern/science/experiments"
+   },
+   {
+    "title": "CERN, l'LHC in numeri",
+    "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+   },
+   {
+    "title": "CERN, SND@LHC e i neutrini",
+    "url": "https://home.cern/sndlhc-experiment-set-to-push-the-neutrino-frontier/"
+   }
+  ],
+  "link": "/cern/rivelatori?par=2",
+  "lab": "/cern/rivelatori?par=2"
+ },
+ {
+  "key": "cern/capitolo/rivelatori/2-quelli-piccoli/1",
+  "kind": "CERN",
+  "node": "cern:rivelatori",
+  "heading": "CERN, i rivelatori e gli esperimenti: I grandi esperimenti dell’LHC, Quelli piccoli",
+  "body": "**TOTEM e LHCf.** Studiano i protoni che si sfiorano appena e le particelle emesse quasi lungo il fascio. Servono anche a capire i raggi cosmici.\n\n**MoEDAL-MAPP.** Cerca monopoli magnetici, cioè poli nord senza polo sud. Mai trovati.\n\n**FASER e SND@LHC.** A 480 metri dallo scontro, dietro la roccia. Nel 2023 hanno visto i primi neutrini prodotti da un collisore.",
+  "sources": [
+   {
+    "title": "CERN, gli esperimenti",
+    "url": "https://home.cern/science/experiments"
+   },
+   {
+    "title": "CERN, l'LHC in numeri",
+    "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+   },
+   {
+    "title": "CERN, SND@LHC e i neutrini",
+    "url": "https://home.cern/sndlhc-experiment-set-to-push-the-neutrino-frontier/"
+   }
+  ],
+  "link": "/cern/rivelatori?par=2",
+  "lab": "/cern/rivelatori?par=2"
+ },
+ {
+  "key": "cern/capitolo/rivelatori/3-esercizi-e-fonti/esercizio-1",
+  "kind": "CERN",
+  "node": "cern:rivelatori",
+  "heading": "CERN, i rivelatori e gli esperimenti, esercizio svolto 1",
+  "body": "Una particella lascia una traccia nel tracciatore e si ferma nel calorimetro elettromagnetico. Che cos'è?\n\nSoluzione. Un elettrone o un positrone: è carico, quindi lascia la traccia, e si ferma nel primo calorimetro. Il verso della curva dice quale dei due.",
+  "sources": [
+   {
+    "title": "CERN, gli esperimenti",
+    "url": "https://home.cern/science/experiments"
+   },
+   {
+    "title": "CERN, l'LHC in numeri",
+    "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+   },
+   {
+    "title": "CERN, SND@LHC e i neutrini",
+    "url": "https://home.cern/sndlhc-experiment-set-to-push-the-neutrino-frontier/"
+   }
+  ],
+  "link": "/cern/rivelatori?par=3",
+  "lab": "/cern/rivelatori?par=3"
+ },
+ {
+  "key": "cern/capitolo/rivelatori/3-esercizi-e-fonti/esercizio-2",
+  "kind": "CERN",
+  "node": "cern:rivelatori",
+  "heading": "CERN, i rivelatori e gli esperimenti, esercizio svolto 2",
+  "body": "In un campo di 3,8 T una traccia ha raggio di 10 m. Quanto vale l'impulso?\n\nSoluzione. $p = 0{,}3\\cdot3{,}8\\cdot10 = 11{,}4$ GeV/c.",
+  "sources": [
+   {
+    "title": "CERN, gli esperimenti",
+    "url": "https://home.cern/science/experiments"
+   },
+   {
+    "title": "CERN, l'LHC in numeri",
+    "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+   },
+   {
+    "title": "CERN, SND@LHC e i neutrini",
+    "url": "https://home.cern/sndlhc-experiment-set-to-push-the-neutrino-frontier/"
+   }
+  ],
+  "link": "/cern/rivelatori?par=3",
+  "lab": "/cern/rivelatori?par=3"
+ },
+ {
+  "key": "cern/capitolo/rivelatori/3-esercizi-e-fonti/esercizio-3",
+  "kind": "CERN",
+  "node": "cern:rivelatori",
+  "heading": "CERN, i rivelatori e gli esperimenti, esercizio svolto 3",
+  "body": "Dimostra la formula della massa di due fotoni.\n\nSoluzione. $m^2c^4 = (E_1+E_2)^2-|\\vec p_1+\\vec p_2|^2c^2$. Per i fotoni $p = E/c$, quindi $|\\vec p_1+\\vec p_2|^2c^2 = E_1^2+E_2^2+2E_1E_2\\cos\\theta$. Sottraendo restano $2E_1E_2(1-\\cos\\theta)$. La massa è la stessa per ogni osservatore: per questo si chiama invariante.",
+  "sources": [
+   {
+    "title": "CERN, gli esperimenti",
+    "url": "https://home.cern/science/experiments"
+   },
+   {
+    "title": "CERN, l'LHC in numeri",
+    "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+   },
+   {
+    "title": "CERN, SND@LHC e i neutrini",
+    "url": "https://home.cern/sndlhc-experiment-set-to-push-the-neutrino-frontier/"
+   }
+  ],
+  "link": "/cern/rivelatori?par=3",
+  "lab": "/cern/rivelatori?par=3"
+ },
+ {
+  "key": "cern/capitolo/scoperte/1-il-modello-standard/1",
+  "kind": "CERN",
+  "node": "cern:scoperte",
+  "heading": "CERN, le scoperte: Il quadro, Il modello standard",
+  "body": "Figura. Le particelle elementari note. Le ha trovate tutta la fisica mondiale: al CERN si devono W, Z e Higgs.\n\nLa teoria che le descrive è una teoria quantistica dei campi, erede dell'equazione di [Dirac](/dirac/energie). Funziona da cinquant'anni, ma ha buchi noti: non contiene la gravità, non spiega la materia oscura, né perché esista più materia che antimateria.",
+  "sources": [
+   {
+    "title": "CERN, cinquant'anni di scoperte elettrodeboli",
+    "url": "https://home.cern/50-years-giant-electroweak-discoveries/"
+   },
+   {
+    "title": "CERN, il bosone Z",
+    "url": "https://home.cern/science/physics/z-boson/"
+   },
+   {
+    "title": "CERN Courier, i risultati del LEP",
+    "url": "https://cerncourier.com/a/leps-electroweak-leap/"
+   },
+   {
+    "title": "CERN, la fine dell'LHC come lo conosciamo",
+    "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+   },
+   {
+    "title": "CERN, materia e antimateria nei barioni",
+    "url": "https://home.cern/new-piece-matter-antimatter-puzzle/"
+   },
+   {
+    "title": "ATLAS, entanglement tra quark top",
+    "url": "https://atlas.cern/Updates/Press-Statement/Top-Entanglement"
+   }
+  ],
+  "link": "/cern/scoperte",
+  "lab": "/cern/scoperte"
+ },
+ {
+  "key": "cern/capitolo/scoperte/2-1973-le-correnti-neutre/1",
+  "kind": "CERN",
+  "node": "cern:scoperte",
+  "heading": "CERN, le scoperte: La forza debole, 1973, le correnti neutre",
+  "body": "La teoria di Glashow, Salam e Weinberg unisce elettromagnetismo e forza debole, e prevede un fenomeno mai visto: neutrini che urtano una particella **restando neutrini**. Il 19 luglio 1973 la camera a bolle Gargamelle ne annuncia le prime tracce. Era solo l'ottavo obiettivo in lista. Un esperimento americano prima conferma, poi smentisce, poi conferma di nuovo: l'accordo arriva nel 1974, e il Nobel ai tre teorici nel 1979.",
+  "sources": [
+   {
+    "title": "CERN, cinquant'anni di scoperte elettrodeboli",
+    "url": "https://home.cern/50-years-giant-electroweak-discoveries/"
+   },
+   {
+    "title": "CERN, il bosone Z",
+    "url": "https://home.cern/science/physics/z-boson/"
+   },
+   {
+    "title": "CERN Courier, i risultati del LEP",
+    "url": "https://cerncourier.com/a/leps-electroweak-leap/"
+   },
+   {
+    "title": "CERN, la fine dell'LHC come lo conosciamo",
+    "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+   },
+   {
+    "title": "CERN, materia e antimateria nei barioni",
+    "url": "https://home.cern/new-piece-matter-antimatter-puzzle/"
+   },
+   {
+    "title": "ATLAS, entanglement tra quark top",
+    "url": "https://atlas.cern/Updates/Press-Statement/Top-Entanglement"
+   }
+  ],
+  "link": "/cern/scoperte?par=2",
+  "lab": "/cern/scoperte?par=2"
+ },
+ {
+  "key": "cern/capitolo/scoperte/2-1983-w-e-z/1",
+  "kind": "CERN",
+  "node": "cern:scoperte",
+  "heading": "CERN, le scoperte: La forza debole, 1983, W e Z",
+  "body": "La teoria indica anche le masse: circa 80 e 91 GeV, irraggiungibili per le macchine di allora. Carlo Rubbia propone di trasformare l'SPS in un collisore di protoni e antiprotoni. Il problema è che gli antiprotoni nascono pochi e disordinati. Simon van der Meer lo risolve con il **raffreddamento stocastico**: si misura lo scarto medio di un gruppo di particelle e, tagliando la strada attraverso l'anello, si manda dall'altra parte un impulso che lo corregge.\n\nNel 1983 gli esperimenti UA1 e UA2 vedono W e Z. Nobel a **Rubbia e van der Meer** l'anno dopo.",
+  "sources": [
+   {
+    "title": "CERN, cinquant'anni di scoperte elettrodeboli",
+    "url": "https://home.cern/50-years-giant-electroweak-discoveries/"
+   },
+   {
+    "title": "CERN, il bosone Z",
+    "url": "https://home.cern/science/physics/z-boson/"
+   },
+   {
+    "title": "CERN Courier, i risultati del LEP",
+    "url": "https://cerncourier.com/a/leps-electroweak-leap/"
+   },
+   {
+    "title": "CERN, la fine dell'LHC come lo conosciamo",
+    "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+   },
+   {
+    "title": "CERN, materia e antimateria nei barioni",
+    "url": "https://home.cern/new-piece-matter-antimatter-puzzle/"
+   },
+   {
+    "title": "ATLAS, entanglement tra quark top",
+    "url": "https://atlas.cern/Updates/Press-Statement/Top-Entanglement"
+   }
+  ],
+  "link": "/cern/scoperte?par=2",
+  "lab": "/cern/scoperte?par=2"
+ },
+ {
+  "key": "cern/capitolo/scoperte/2-1989-tre-famiglie-e-basta/1",
+  "kind": "CERN",
+  "node": "cern:scoperte",
+  "heading": "CERN, le scoperte: La forza debole, 1989, tre famiglie e basta",
+  "body": "La Z decade in ogni particella abbastanza leggera, neutrini compresi. I neutrini non si vedono, ma ogni tipo in più dà alla Z un modo in più di sparire: vive meno, e per il principio di [indeterminazione](/fondamenti/fisica/indeterminazione) la sua massa è più larga:\n\n$$\\Gamma_{tot} = \\Gamma_{adroni}+3\\,\\Gamma_{leptoni}+N_\\nu\\,\\Gamma_\\nu = 1744+3\\cdot84+N_\\nu\\cdot167\\ \\text{MeV}$$\n\n**Svolta.** Si misura $\\Gamma_{tot} = 2495$ MeV. Quindi $N_\\nu = (2495-1744-252)/167 = 2{,}99$. Il risultato finale del LEP, con l'analisi completa, è **2,984 ± 0,008**.",
+  "sources": [
+   {
+    "title": "CERN, cinquant'anni di scoperte elettrodeboli",
+    "url": "https://home.cern/50-years-giant-electroweak-discoveries/"
+   },
+   {
+    "title": "CERN, il bosone Z",
+    "url": "https://home.cern/science/physics/z-boson/"
+   },
+   {
+    "title": "CERN Courier, i risultati del LEP",
+    "url": "https://cerncourier.com/a/leps-electroweak-leap/"
+   },
+   {
+    "title": "CERN, la fine dell'LHC come lo conosciamo",
+    "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+   },
+   {
+    "title": "CERN, materia e antimateria nei barioni",
+    "url": "https://home.cern/new-piece-matter-antimatter-puzzle/"
+   },
+   {
+    "title": "ATLAS, entanglement tra quark top",
+    "url": "https://atlas.cern/Updates/Press-Statement/Top-Entanglement"
+   }
+  ],
+  "link": "/cern/scoperte?par=2",
+  "lab": "/cern/scoperte?par=2"
+ },
+ {
+  "key": "cern/capitolo/scoperte/3-che-cosa-spiega/1",
+  "kind": "CERN",
+  "node": "cern:scoperte",
+  "heading": "CERN, le scoperte: Il bosone di Higgs, Che cosa spiega",
+  "body": "Nella teoria W e Z dovrebbero essere senza massa, come il fotone. Nel 1964 Robert Brout, François Englert e Peter Higgs propongono che lo spazio sia riempito da un campo: le particelle che vi interagiscono acquistano massa. Se il campo esiste, deve potersi increspare, e l'increspatura è una particella.\n\n**Che cosa non spiega.** La massa di un protone viene per il 99% dall'energia dei quark e dei gluoni al suo interno, non dal campo di Higgs. Senza, però, gli elettroni sarebbero privi di massa e gli atomi non esisterebbero.",
+  "sources": [
+   {
+    "title": "CERN, cinquant'anni di scoperte elettrodeboli",
+    "url": "https://home.cern/50-years-giant-electroweak-discoveries/"
+   },
+   {
+    "title": "CERN, il bosone Z",
+    "url": "https://home.cern/science/physics/z-boson/"
+   },
+   {
+    "title": "CERN Courier, i risultati del LEP",
+    "url": "https://cerncourier.com/a/leps-electroweak-leap/"
+   },
+   {
+    "title": "CERN, la fine dell'LHC come lo conosciamo",
+    "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+   },
+   {
+    "title": "CERN, materia e antimateria nei barioni",
+    "url": "https://home.cern/new-piece-matter-antimatter-puzzle/"
+   },
+   {
+    "title": "ATLAS, entanglement tra quark top",
+    "url": "https://atlas.cern/Updates/Press-Statement/Top-Entanglement"
+   }
+  ],
+  "link": "/cern/scoperte?par=3",
+  "lab": "/cern/scoperte?par=3"
+ },
+ {
+  "key": "cern/capitolo/scoperte/3-4-luglio-2012/1",
+  "kind": "CERN",
+  "node": "cern:scoperte",
+  "heading": "CERN, le scoperte: Il bosone di Higgs, 4 luglio 2012",
+  "body": "Figura. Simulazione di un bosone di Higgs nel rivelatore CMS, fatta prima della scoperta per sapere che cosa cercare.\n\nATLAS e CMS annunciano una particella nuova a circa **125 GeV**. La vita è di un decimillesimo di miliardesimo di miliardesimo di secondo: si vedono solo i prodotti. Uno dei canali più chiari, due fotoni, capita due volte su mille.\n\nSi parla di scoperta oltre i **5 sigma**, quando il solo fondo darebbe un eccesso simile una volta su 3,5 milioni. La soglia è alta perché si guarda in molti punti, e in qualcuno il caso gioca sempre uno scherzo.\n\nNel 2013 il Nobel va a Englert e Higgs. Brout era morto due anni prima.",
+  "sources": [
+   {
+    "title": "CERN, cinquant'anni di scoperte elettrodeboli",
+    "url": "https://home.cern/50-years-giant-electroweak-discoveries/"
+   },
+   {
+    "title": "CERN, il bosone Z",
+    "url": "https://home.cern/science/physics/z-boson/"
+   },
+   {
+    "title": "CERN Courier, i risultati del LEP",
+    "url": "https://cerncourier.com/a/leps-electroweak-leap/"
+   },
+   {
+    "title": "CERN, la fine dell'LHC come lo conosciamo",
+    "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+   },
+   {
+    "title": "CERN, materia e antimateria nei barioni",
+    "url": "https://home.cern/new-piece-matter-antimatter-puzzle/"
+   },
+   {
+    "title": "ATLAS, entanglement tra quark top",
+    "url": "https://atlas.cern/Updates/Press-Statement/Top-Entanglement"
+   }
+  ],
+  "link": "/cern/scoperte?par=3",
+  "lab": "/cern/scoperte?par=3"
+ },
+ {
+  "key": "cern/capitolo/scoperte/4-altri-risultati/1",
+  "kind": "CERN",
+  "node": "cern:scoperte",
+  "heading": "CERN, le scoperte: Il resto, Altri risultati",
+  "body": "- 1968; Che cosa: Georges Charpak inventa la camera a multifili, che sostituisce le fotografie con segnali elettronici; Nobel 1992\n- 1995; Che cosa: primi nove atomi di anti-idrogeno\n- 1999; Che cosa: conferma che i decadimenti dei kaoni distinguono materia e antimateria\n- 2010; Che cosa: prime misure del plasma di quark e gluoni all’LHC, un liquido quasi senza attrito\n- 2015; Che cosa: particelle fatte di cinque quark\n- 2024; Che cosa: [entanglement](/entanglement/correlazioni) tra quark top\n- 2025; Che cosa: materia e antimateria decadono in modo diverso anche tra i barioni, la famiglia dei protoni: 2,45% di asimmetria\n\nL'LHC ha scoperto anche più di 85 **adroni**, combinazioni nuove di quark già noti. Sono particelle composte, non elementari.",
+  "sources": [
+   {
+    "title": "CERN, cinquant'anni di scoperte elettrodeboli",
+    "url": "https://home.cern/50-years-giant-electroweak-discoveries/"
+   },
+   {
+    "title": "CERN, il bosone Z",
+    "url": "https://home.cern/science/physics/z-boson/"
+   },
+   {
+    "title": "CERN Courier, i risultati del LEP",
+    "url": "https://cerncourier.com/a/leps-electroweak-leap/"
+   },
+   {
+    "title": "CERN, la fine dell'LHC come lo conosciamo",
+    "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+   },
+   {
+    "title": "CERN, materia e antimateria nei barioni",
+    "url": "https://home.cern/new-piece-matter-antimatter-puzzle/"
+   },
+   {
+    "title": "ATLAS, entanglement tra quark top",
+    "url": "https://atlas.cern/Updates/Press-Statement/Top-Entanglement"
+   }
+  ],
+  "link": "/cern/scoperte?par=4",
+  "lab": "/cern/scoperte?par=4"
+ },
+ {
+  "key": "cern/capitolo/scoperte/4-che-cosa-non-si-e-trovato/1",
+  "kind": "CERN",
+  "node": "cern:scoperte",
+  "heading": "CERN, le scoperte: Il resto, Che cosa non si è trovato",
+  "body": "Molti si aspettavano altro: particelle supersimmetriche, materia oscura, dimensioni nascoste. Dopo tre periodi di dati **non c'è traccia**. Non è un fallimento degli esperimenti, che hanno escluso intere classi di teorie, ma lascia la fisica senza un'indicazione chiara su dove guardare. È anche l'argomento principale di chi discute se costruire una macchina più grande.",
+  "sources": [
+   {
+    "title": "CERN, cinquant'anni di scoperte elettrodeboli",
+    "url": "https://home.cern/50-years-giant-electroweak-discoveries/"
+   },
+   {
+    "title": "CERN, il bosone Z",
+    "url": "https://home.cern/science/physics/z-boson/"
+   },
+   {
+    "title": "CERN Courier, i risultati del LEP",
+    "url": "https://cerncourier.com/a/leps-electroweak-leap/"
+   },
+   {
+    "title": "CERN, la fine dell'LHC come lo conosciamo",
+    "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+   },
+   {
+    "title": "CERN, materia e antimateria nei barioni",
+    "url": "https://home.cern/new-piece-matter-antimatter-puzzle/"
+   },
+   {
+    "title": "ATLAS, entanglement tra quark top",
+    "url": "https://atlas.cern/Updates/Press-Statement/Top-Entanglement"
+   }
+  ],
+  "link": "/cern/scoperte?par=4",
+  "lab": "/cern/scoperte?par=4"
+ },
+ {
+  "key": "cern/capitolo/scoperte/5-esercizi-e-fonti/esercizio-1",
+  "kind": "CERN",
+  "node": "cern:scoperte",
+  "heading": "CERN, le scoperte, esercizio svolto 1",
+  "body": "Perché la Z si può produrre da sola con elettroni e positroni a 91 GeV, e il W no?\n\nSoluzione. La Z è neutra come la coppia che si annichila. Il W ha carica: per conservarla se ne devono creare due, W⁺ e W⁻, e serve almeno il doppio della sua massa, 161 GeV.",
+  "sources": [
+   {
+    "title": "CERN, cinquant'anni di scoperte elettrodeboli",
+    "url": "https://home.cern/50-years-giant-electroweak-discoveries/"
+   },
+   {
+    "title": "CERN, il bosone Z",
+    "url": "https://home.cern/science/physics/z-boson/"
+   },
+   {
+    "title": "CERN Courier, i risultati del LEP",
+    "url": "https://cerncourier.com/a/leps-electroweak-leap/"
+   },
+   {
+    "title": "CERN, la fine dell'LHC come lo conosciamo",
+    "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+   },
+   {
+    "title": "CERN, materia e antimateria nei barioni",
+    "url": "https://home.cern/new-piece-matter-antimatter-puzzle/"
+   },
+   {
+    "title": "ATLAS, entanglement tra quark top",
+    "url": "https://atlas.cern/Updates/Press-Statement/Top-Entanglement"
+   }
+  ],
+  "link": "/cern/scoperte?par=5",
+  "lab": "/cern/scoperte?par=5"
+ },
+ {
+  "key": "cern/capitolo/scoperte/5-esercizi-e-fonti/esercizio-2",
+  "kind": "CERN",
+  "node": "cern:scoperte",
+  "heading": "CERN, le scoperte, esercizio svolto 2",
+  "body": "Ricava la vita media della Z dalla sua larghezza, 2,495 GeV.\n\nSoluzione. $\\tau = \\hbar/\\Gamma = 6{,}58\\cdot10^{-25}\\ \\text{GeV s}/2{,}495\\ \\text{GeV} = 2{,}6\\cdot10^{-25}$ s. In quel tempo la luce non attraversa nemmeno un decimo di protone.",
+  "sources": [
+   {
+    "title": "CERN, cinquant'anni di scoperte elettrodeboli",
+    "url": "https://home.cern/50-years-giant-electroweak-discoveries/"
+   },
+   {
+    "title": "CERN, il bosone Z",
+    "url": "https://home.cern/science/physics/z-boson/"
+   },
+   {
+    "title": "CERN Courier, i risultati del LEP",
+    "url": "https://cerncourier.com/a/leps-electroweak-leap/"
+   },
+   {
+    "title": "CERN, la fine dell'LHC come lo conosciamo",
+    "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+   },
+   {
+    "title": "CERN, materia e antimateria nei barioni",
+    "url": "https://home.cern/new-piece-matter-antimatter-puzzle/"
+   },
+   {
+    "title": "ATLAS, entanglement tra quark top",
+    "url": "https://atlas.cern/Updates/Press-Statement/Top-Entanglement"
+   }
+  ],
+  "link": "/cern/scoperte?par=5",
+  "lab": "/cern/scoperte?par=5"
+ },
+ {
+  "key": "cern/capitolo/scoperte/5-esercizi-e-fonti/esercizio-3",
+  "kind": "CERN",
+  "node": "cern:scoperte",
+  "heading": "CERN, le scoperte, esercizio svolto 3",
+  "body": "Un'analisi ha 100 casi di segnale su 2500 di fondo. Quanti sigma sono? Di quanti dati in più c'è bisogno per arrivare a 5?\n\nSoluzione. La fluttuazione del fondo è $\\sqrt{2500} = 50$: $100/50 = 2$ sigma. Segnale e fondo crescono come i dati $L$, la fluttuazione come $\\sqrt L$, quindi i sigma come $\\sqrt L$. Servono $(5/2)^2 = 6{,}25$ volte i dati.",
+  "sources": [
+   {
+    "title": "CERN, cinquant'anni di scoperte elettrodeboli",
+    "url": "https://home.cern/50-years-giant-electroweak-discoveries/"
+   },
+   {
+    "title": "CERN, il bosone Z",
+    "url": "https://home.cern/science/physics/z-boson/"
+   },
+   {
+    "title": "CERN Courier, i risultati del LEP",
+    "url": "https://cerncourier.com/a/leps-electroweak-leap/"
+   },
+   {
+    "title": "CERN, la fine dell'LHC come lo conosciamo",
+    "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+   },
+   {
+    "title": "CERN, materia e antimateria nei barioni",
+    "url": "https://home.cern/new-piece-matter-antimatter-puzzle/"
+   },
+   {
+    "title": "ATLAS, entanglement tra quark top",
+    "url": "https://atlas.cern/Updates/Press-Statement/Top-Entanglement"
+   }
+  ],
+  "link": "/cern/scoperte?par=5",
+  "lab": "/cern/scoperte?par=5"
+ },
+ {
+  "key": "cern/capitolo/antimateria/1-uno-specchio-quasi-perfetto/1",
+  "kind": "CERN",
+  "node": "cern:antimateria",
+  "heading": "CERN, la fabbrica di antimateria: Perché studiarla, Uno specchio quasi perfetto",
+  "body": "L'antimateria esce dall'equazione di [Dirac](/dirac/energie): per ogni particella ne esiste una con la stessa massa e carica opposta. Il big bang avrebbe dovuto produrne in parti uguali, e tutto si sarebbe annichilato in luce. Invece è avanzata circa **una particella su un miliardo**: noi siamo fatti di quell'avanzo.\n\nLa teoria prevede che un anti-atomo emetta la stessa identica luce dell'atomo. Anche una differenza minima indicherebbe fisica nuova. Per cercarla servono anti-atomi fermi.",
+  "sources": [
+   {
+    "title": "CERN, l'antimateria in camion",
+    "url": "https://home.cern/base-experiment-cern-succeeds-transporting-antimatter/"
+   },
+   {
+    "title": "CERN, ALPHA e la gravità",
+    "url": "https://home.cern/alpha-experiment-at-cern-observes-the-influence-of-gravity-on-antimatter/"
+   },
+   {
+    "title": "CERN, ALPHA e il laser",
+    "url": "https://home.cern/alpha-cools-antimatter-using-laser-light-for-the-first-time/"
+   },
+   {
+    "title": "CERN, ioni di berillio",
+    "url": "https://home.cern/breakthrough-antimatter-production/"
+   },
+   {
+    "title": "CERN, AEgIS",
+    "url": "https://home.cern/aegis-experiment-paves-way-new-set-antimatter-studies-laser-cooling-positronium/"
+   }
+  ],
+  "link": "/cern/antimateria",
+  "lab": "/cern/antimateria"
+ },
+ {
+  "key": "cern/capitolo/antimateria/2-creare-frenare-raffreddare/1",
+  "kind": "CERN",
+  "node": "cern:antimateria",
+  "heading": "CERN, la fabbrica di antimateria: Come si produce, Creare, frenare, raffreddare",
+  "body": "1. **Creare.** Protoni da 26 GeV del PS colpiscono un bersaglio di iridio. Circa uno su un milione dà un antiprotone utilizzabile.\n2. **Frenare.** L'*Antiproton Decelerator* li porta da un impulso di 3,6 GeV/c a un'energia di 5,3 MeV; dal 2018 l'anello ELENA prosegue fino a 100 keV.\n3. **Raffreddare.** In ogni fase gli antiprotoni viaggiano accanto a un fascio di elettroni freddi e ordinati, a cui cedono il disordine.\n4. **Intrappolare.** Campi elettrici e magnetici li tengono sospesi nel vuoto. BASE ne ha conservati alcuni per oltre un anno.\n5. **Unire.** Mescolati a positroni, formano **anti-idrogeno**.\n\nFigura. L’anello che rallenta gli antiprotoni: magneti rossi e, dietro, uno dei sistemi di raffreddamento.\n\nQui entra il **raffreddamento laser**: ALPHA lo usa sugli anti-atomi e sugli ioni che raffreddano i positroni, AEgIS sul positronio. La fisica è spiegata passo per passo in [Raffreddare gli atomi](/laser/raffreddamento).",
+  "sources": [
+   {
+    "title": "CERN, l'antimateria in camion",
+    "url": "https://home.cern/base-experiment-cern-succeeds-transporting-antimatter/"
+   },
+   {
+    "title": "CERN, ALPHA e la gravità",
+    "url": "https://home.cern/alpha-experiment-at-cern-observes-the-influence-of-gravity-on-antimatter/"
+   },
+   {
+    "title": "CERN, ALPHA e il laser",
+    "url": "https://home.cern/alpha-cools-antimatter-using-laser-light-for-the-first-time/"
+   },
+   {
+    "title": "CERN, ioni di berillio",
+    "url": "https://home.cern/breakthrough-antimatter-production/"
+   },
+   {
+    "title": "CERN, AEgIS",
+    "url": "https://home.cern/aegis-experiment-paves-way-new-set-antimatter-studies-laser-cooling-positronium/"
+   }
+  ],
+  "link": "/cern/antimateria?par=2",
+  "lab": "/cern/antimateria?par=2"
+ },
+ {
+  "key": "cern/capitolo/antimateria/3-chi-fa-che-cosa/1",
+  "kind": "CERN",
+  "node": "cern:antimateria",
+  "heading": "CERN, la fabbrica di antimateria: Gli esperimenti, Chi fa che cosa",
+  "body": "- ALPHA; Obiettivo: luce emessa dall’anti-idrogeno, con precisione di parti su mille miliardi; caduta libera\n- BASE; Obiettivo: massa, carica e magnetismo dell’antiprotone; trappole trasportabili\n- AEgIS; Obiettivo: fasci di anti-idrogeno e positronio freddo\n- ASACUSA; Obiettivo: atomi di elio in cui un antiprotone sostituisce un elettrone\n- GBAR; Obiettivo: caduta di ioni di anti-idrogeno\n- PUMA; Obiettivo: portare antiprotoni a ISOLDE per esplorare la superficie di nuclei rari",
+  "sources": [
+   {
+    "title": "CERN, l'antimateria in camion",
+    "url": "https://home.cern/base-experiment-cern-succeeds-transporting-antimatter/"
+   },
+   {
+    "title": "CERN, ALPHA e la gravità",
+    "url": "https://home.cern/alpha-experiment-at-cern-observes-the-influence-of-gravity-on-antimatter/"
+   },
+   {
+    "title": "CERN, ALPHA e il laser",
+    "url": "https://home.cern/alpha-cools-antimatter-using-laser-light-for-the-first-time/"
+   },
+   {
+    "title": "CERN, ioni di berillio",
+    "url": "https://home.cern/breakthrough-antimatter-production/"
+   },
+   {
+    "title": "CERN, AEgIS",
+    "url": "https://home.cern/aegis-experiment-paves-way-new-set-antimatter-studies-laser-cooling-positronium/"
+   }
+  ],
+  "link": "/cern/antimateria?par=3",
+  "lab": "/cern/antimateria?par=3"
+ },
+ {
+  "key": "cern/capitolo/antimateria/3-l-antimateria-cade/1",
+  "kind": "CERN",
+  "node": "cern:antimateria",
+  "heading": "CERN, la fabbrica di antimateria: Gli esperimenti, L’antimateria cade",
+  "body": "Nel 2023 ALPHA apre la trappola in verticale e conta da che parte escono gli anti-atomi. Escono in basso, con accelerazione\n\n$$a = (0{,}75\\pm0{,}13\\pm0{,}16)\\,g$$\n\ncompatibile con $g$. L'antigravità, cara alla fantascienza, è esclusa. Resta da vedere se cade **esattamente** come la materia.",
+  "sources": [
+   {
+    "title": "CERN, l'antimateria in camion",
+    "url": "https://home.cern/base-experiment-cern-succeeds-transporting-antimatter/"
+   },
+   {
+    "title": "CERN, ALPHA e la gravità",
+    "url": "https://home.cern/alpha-experiment-at-cern-observes-the-influence-of-gravity-on-antimatter/"
+   },
+   {
+    "title": "CERN, ALPHA e il laser",
+    "url": "https://home.cern/alpha-cools-antimatter-using-laser-light-for-the-first-time/"
+   },
+   {
+    "title": "CERN, ioni di berillio",
+    "url": "https://home.cern/breakthrough-antimatter-production/"
+   },
+   {
+    "title": "CERN, AEgIS",
+    "url": "https://home.cern/aegis-experiment-paves-way-new-set-antimatter-studies-laser-cooling-positronium/"
+   }
+  ],
+  "link": "/cern/antimateria?par=3",
+  "lab": "/cern/antimateria?par=3"
+ },
+ {
+  "key": "cern/capitolo/antimateria/3-antimateria-in-camion/1",
+  "kind": "CERN",
+  "node": "cern:antimateria",
+  "heading": "CERN, la fabbrica di antimateria: Gli esperimenti, Antimateria in camion",
+  "body": "Il 24 marzo 2026 BASE carica su un camion una trappola con **92 antiprotoni**, le fa attraversare il CERN e riprende a misurare all'arrivo. Il motivo è pratico: i magneti della fabbrica disturbano le misure con fluttuazioni di un miliardesimo di tesla. L'obiettivo è consegnare antiprotoni a laboratori tranquilli, a cominciare da Düsseldorf.",
+  "sources": [
+   {
+    "title": "CERN, l'antimateria in camion",
+    "url": "https://home.cern/base-experiment-cern-succeeds-transporting-antimatter/"
+   },
+   {
+    "title": "CERN, ALPHA e la gravità",
+    "url": "https://home.cern/alpha-experiment-at-cern-observes-the-influence-of-gravity-on-antimatter/"
+   },
+   {
+    "title": "CERN, ALPHA e il laser",
+    "url": "https://home.cern/alpha-cools-antimatter-using-laser-light-for-the-first-time/"
+   },
+   {
+    "title": "CERN, ioni di berillio",
+    "url": "https://home.cern/breakthrough-antimatter-production/"
+   },
+   {
+    "title": "CERN, AEgIS",
+    "url": "https://home.cern/aegis-experiment-paves-way-new-set-antimatter-studies-laser-cooling-positronium/"
+   }
+  ],
+  "link": "/cern/antimateria?par=3",
+  "lab": "/cern/antimateria?par=3"
+ },
+ {
+  "key": "cern/capitolo/antimateria/4-un-arma-o-un-carburante/1",
+  "kind": "CERN",
+  "node": "cern:antimateria",
+  "heading": "CERN, la fabbrica di antimateria: Un’arma o un carburante?",
+  "body": "**Il conto.** Un grammo di antimateria con un grammo di materia libererebbe $2\\cdot10^{-3}\\cdot9\\cdot10^{16} = 1{,}8\\cdot10^{14}$ J, circa 43 chilotoni. Ma con dieci milioni di antiprotoni al minuto, il ritmo della fabbrica, per un grammo servirebbero oltre **cento miliardi di anni**. E produrla costa miliardi di volte l'energia che restituisce. Tutta quella mai fatta al CERN basterebbe ad accendere una lampadina per pochi minuti.",
+  "sources": [
+   {
+    "title": "CERN, l'antimateria in camion",
+    "url": "https://home.cern/base-experiment-cern-succeeds-transporting-antimatter/"
+   },
+   {
+    "title": "CERN, ALPHA e la gravità",
+    "url": "https://home.cern/alpha-experiment-at-cern-observes-the-influence-of-gravity-on-antimatter/"
+   },
+   {
+    "title": "CERN, ALPHA e il laser",
+    "url": "https://home.cern/alpha-cools-antimatter-using-laser-light-for-the-first-time/"
+   },
+   {
+    "title": "CERN, ioni di berillio",
+    "url": "https://home.cern/breakthrough-antimatter-production/"
+   },
+   {
+    "title": "CERN, AEgIS",
+    "url": "https://home.cern/aegis-experiment-paves-way-new-set-antimatter-studies-laser-cooling-positronium/"
+   }
+  ],
+  "link": "/cern/antimateria?par=4",
+  "lab": "/cern/antimateria?par=4"
+ },
+ {
+  "key": "cern/capitolo/antimateria/5-esercizi-e-fonti/esercizio-1",
+  "kind": "CERN",
+  "node": "cern:antimateria",
+  "heading": "CERN, la fabbrica di antimateria, esercizio svolto 1",
+  "body": "Quanta energia liberano i 92 antiprotoni del camion, se si annichilano tutti?\n\nSoluzione. Ciascuno con un protone: $2\\cdot938$ MeV. In tutto $92\\cdot1876 = 1{,}7\\cdot10^5$ MeV, cioè $2{,}8\\cdot10^{-8}$ J. È circa un sesto dell'energia di moto di una zanzara in volo.",
+  "sources": [
+   {
+    "title": "CERN, l'antimateria in camion",
+    "url": "https://home.cern/base-experiment-cern-succeeds-transporting-antimatter/"
+   },
+   {
+    "title": "CERN, ALPHA e la gravità",
+    "url": "https://home.cern/alpha-experiment-at-cern-observes-the-influence-of-gravity-on-antimatter/"
+   },
+   {
+    "title": "CERN, ALPHA e il laser",
+    "url": "https://home.cern/alpha-cools-antimatter-using-laser-light-for-the-first-time/"
+   },
+   {
+    "title": "CERN, ioni di berillio",
+    "url": "https://home.cern/breakthrough-antimatter-production/"
+   },
+   {
+    "title": "CERN, AEgIS",
+    "url": "https://home.cern/aegis-experiment-paves-way-new-set-antimatter-studies-laser-cooling-positronium/"
+   }
+  ],
+  "link": "/cern/antimateria?par=5",
+  "lab": "/cern/antimateria?par=5"
+ },
+ {
+  "key": "cern/capitolo/antimateria/5-esercizi-e-fonti/esercizio-2",
+  "kind": "CERN",
+  "node": "cern:antimateria",
+  "heading": "CERN, la fabbrica di antimateria, esercizio svolto 2",
+  "body": "Qual è l'energia minima di un protone contro un protone fermo per creare un antiprotone?\n\nSoluzione. Si conserva il numero di barioni: $pp \\to ppp\\bar p$. Alla soglia le quattro particelle sono ferme tra loro: $E_{cm} = 4m_pc^2$. Con $E_{cm}^2 = 2m_pc^2(E+m_pc^2)$ si trova $E = 7m_pc^2$, cioè un'energia cinetica di $6m_pc^2 = 5{,}6$ GeV. Per questo l'antiprotone fu scoperto solo nel 1955, a Berkeley, con una macchina costruita apposta.",
+  "sources": [
+   {
+    "title": "CERN, l'antimateria in camion",
+    "url": "https://home.cern/base-experiment-cern-succeeds-transporting-antimatter/"
+   },
+   {
+    "title": "CERN, ALPHA e la gravità",
+    "url": "https://home.cern/alpha-experiment-at-cern-observes-the-influence-of-gravity-on-antimatter/"
+   },
+   {
+    "title": "CERN, ALPHA e il laser",
+    "url": "https://home.cern/alpha-cools-antimatter-using-laser-light-for-the-first-time/"
+   },
+   {
+    "title": "CERN, ioni di berillio",
+    "url": "https://home.cern/breakthrough-antimatter-production/"
+   },
+   {
+    "title": "CERN, AEgIS",
+    "url": "https://home.cern/aegis-experiment-paves-way-new-set-antimatter-studies-laser-cooling-positronium/"
+   }
+  ],
+  "link": "/cern/antimateria?par=5",
+  "lab": "/cern/antimateria?par=5"
+ },
+ {
+  "key": "cern/capitolo/oggi/1-la-lunga-pausa/1",
+  "kind": "CERN",
+  "node": "cern:oggi",
+  "heading": "CERN, i progetti attuali: Adesso, La lunga pausa",
+  "body": "Il 29 giugno 2026 l'LHC si è fermato per il **terzo lungo arresto**, il più grande cantiere dalla sua costruzione. A dicembre sono già usciti dal tunnel 48 magneti e 800 metri di condotte, circa 600 tonnellate, ai lati di ATLAS e CMS. Dieci metri più in alto, in gallerie nuove, sono in posa le condotte dell'elio.\n\nChi legge che «l'LHC sta facendo scontrare protoni» oggi legge una notizia vecchia. I fasci ripartiranno nel 2030, con la macchina nuova. Intanto si continua ad **analizzare** i dati raccolti, e i risultati escono ogni settimana.",
+  "sources": [
+   {
+    "title": "CERN, dallo smontaggio al montaggio, 18 dicembre 2026",
+    "url": "https://home.cern/hilumi-lhc-from-dismantling-to-installation/"
+   },
+   {
+    "title": "CERN, HiLumi LHC",
+    "url": "https://home.cern/science/accelerators/hilumi-lhc/"
+   },
+   {
+    "title": "CERN, l'arresto di giugno",
+    "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+   },
+   {
+    "title": "CERN, la strategia europea 2026",
+    "url": "https://home.cern/the-cern-council-decided-to-update-the-european-strategy-for-particle-physics/"
+   },
+   {
+    "title": "CERN, il futuro anello",
+    "url": "https://home.cern/science/accelerators/future-circular-collider/"
+   },
+   {
+    "title": "LHCb, novembre 2026",
+    "url": "https://home.cern/lhcb-finds-evidence-of-one-in-ten-billion-particle-decay/"
+   },
+   {
+    "title": "ATLAS, dicembre 2026",
+    "url": "https://home.cern/atlas-sees-possible-hint-of-instantons/"
+   },
+   {
+    "title": "CERN, le ricadute",
+    "url": "https://home.cern/about/what-we-do/our-impact"
+   }
+  ],
+  "link": "/cern/oggi",
+  "lab": "/cern/oggi"
+ },
+ {
+  "key": "cern/capitolo/oggi/2-piu-scontri-non-piu-energia/1",
+  "kind": "CERN",
+  "node": "cern:oggi",
+  "heading": "CERN, i progetti attuali: HiLumi LHC, Più scontri, non più energia",
+  "body": "L'LHC ad alta luminosità, atteso per il **2030**, avrà la stessa energia ma raccoglierà fino a dieci volte i dati previsti dal progetto originale.\n\n- Nuovi magneti in niobio e stagno stringono il fascio subito prima dello scontro.\n- Cavità «a granchio» ruotano i pacchetti, perché si incontrino di fronte e non di striscio.\n- Vanno sostituiti **1,2 km** di macchina su 27.\n- A ogni incrocio ci saranno da 140 a 200 scontri sovrapposti, contro i 60 di oggi: ATLAS e CMS cambiano gran parte dei sensori, e misureranno anche **l'istante** di ogni traccia.\n\n**A che cosa serve.** Produrre 380 milioni di bosoni di Higgs, contro i 55 finora. Si vuole capire se il campo di Higgs interagisce con sé stesso come previsto: da questo dipende la stabilità del vuoto.",
+  "sources": [
+   {
+    "title": "CERN, dallo smontaggio al montaggio, 18 dicembre 2026",
+    "url": "https://home.cern/hilumi-lhc-from-dismantling-to-installation/"
+   },
+   {
+    "title": "CERN, HiLumi LHC",
+    "url": "https://home.cern/science/accelerators/hilumi-lhc/"
+   },
+   {
+    "title": "CERN, l'arresto di giugno",
+    "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+   },
+   {
+    "title": "CERN, la strategia europea 2026",
+    "url": "https://home.cern/the-cern-council-decided-to-update-the-european-strategy-for-particle-physics/"
+   },
+   {
+    "title": "CERN, il futuro anello",
+    "url": "https://home.cern/science/accelerators/future-circular-collider/"
+   },
+   {
+    "title": "LHCb, novembre 2026",
+    "url": "https://home.cern/lhcb-finds-evidence-of-one-in-ten-billion-particle-decay/"
+   },
+   {
+    "title": "ATLAS, dicembre 2026",
+    "url": "https://home.cern/atlas-sees-possible-hint-of-instantons/"
+   },
+   {
+    "title": "CERN, le ricadute",
+    "url": "https://home.cern/about/what-we-do/our-impact"
+   }
+  ],
+  "link": "/cern/oggi?par=2",
+  "lab": "/cern/oggi?par=2"
+ },
+ {
+  "key": "cern/capitolo/oggi/3-fcc/1",
+  "kind": "CERN",
+  "node": "cern:oggi",
+  "heading": "CERN, i progetti attuali: Il futuro anello, FCC",
+  "body": "Il *Future Circular Collider* sarebbe un tunnel di **91 km** a circa 200 metri di profondità, in parte sotto il lago di Ginevra. Prima ospiterebbe elettroni e positroni, per studiare Higgs e Z con precisione; decenni dopo, forse, protoni fino a 100 TeV.\n\nIl 22 maggio 2026 il Consiglio del CERN lo ha indicato come opzione preferita per il dopo LHC. **Non è un via libera**: la decisione è attesa entro il 2028, i lavori nei primi anni Trenta, i primi fasci dopo il 2045.",
+  "sources": [
+   {
+    "title": "CERN, dallo smontaggio al montaggio, 18 dicembre 2026",
+    "url": "https://home.cern/hilumi-lhc-from-dismantling-to-installation/"
+   },
+   {
+    "title": "CERN, HiLumi LHC",
+    "url": "https://home.cern/science/accelerators/hilumi-lhc/"
+   },
+   {
+    "title": "CERN, l'arresto di giugno",
+    "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+   },
+   {
+    "title": "CERN, la strategia europea 2026",
+    "url": "https://home.cern/the-cern-council-decided-to-update-the-european-strategy-for-particle-physics/"
+   },
+   {
+    "title": "CERN, il futuro anello",
+    "url": "https://home.cern/science/accelerators/future-circular-collider/"
+   },
+   {
+    "title": "LHCb, novembre 2026",
+    "url": "https://home.cern/lhcb-finds-evidence-of-one-in-ten-billion-particle-decay/"
+   },
+   {
+    "title": "ATLAS, dicembre 2026",
+    "url": "https://home.cern/atlas-sees-possible-hint-of-instantons/"
+   },
+   {
+    "title": "CERN, le ricadute",
+    "url": "https://home.cern/about/what-we-do/our-impact"
+   }
+  ],
+  "link": "/cern/oggi?par=3",
+  "lab": "/cern/oggi?par=3"
+ },
+ {
+  "key": "cern/capitolo/oggi/3-le-ragioni-pro-e-contro/1",
+  "kind": "CERN",
+  "node": "cern:oggi",
+  "heading": "CERN, i progetti attuali: Il futuro anello, Le ragioni pro e contro",
+  "body": "- È il modo più sicuro per misurare l’Higgs in dettaglio; Contro: Costa circa 15 miliardi di franchi, un terzo per lo scavo\n- Il tunnel servirebbe per due macchine, fino a fine secolo; Contro: Nessuna teoria garantisce che ci sia qualcosa da scoprire\n- Mantiene in Europa competenze e industria; Contro: Assorbirebbe risorse di altri settori della fisica\n- La precisione può rivelare particelle troppo pesanti per essere prodotte; Contro: Consumi, scavi e impatto sul territorio sono contestati dalle comunità locali\n\nLe alternative discusse sono un acceleratore lineare o uno di muoni. Il secondo sarebbe più piccolo, ma nessuno ha ancora dimostrato che si può costruire.",
+  "sources": [
+   {
+    "title": "CERN, dallo smontaggio al montaggio, 18 dicembre 2026",
+    "url": "https://home.cern/hilumi-lhc-from-dismantling-to-installation/"
+   },
+   {
+    "title": "CERN, HiLumi LHC",
+    "url": "https://home.cern/science/accelerators/hilumi-lhc/"
+   },
+   {
+    "title": "CERN, l'arresto di giugno",
+    "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+   },
+   {
+    "title": "CERN, la strategia europea 2026",
+    "url": "https://home.cern/the-cern-council-decided-to-update-the-european-strategy-for-particle-physics/"
+   },
+   {
+    "title": "CERN, il futuro anello",
+    "url": "https://home.cern/science/accelerators/future-circular-collider/"
+   },
+   {
+    "title": "LHCb, novembre 2026",
+    "url": "https://home.cern/lhcb-finds-evidence-of-one-in-ten-billion-particle-decay/"
+   },
+   {
+    "title": "ATLAS, dicembre 2026",
+    "url": "https://home.cern/atlas-sees-possible-hint-of-instantons/"
+   },
+   {
+    "title": "CERN, le ricadute",
+    "url": "https://home.cern/about/what-we-do/our-impact"
+   }
+  ],
+  "link": "/cern/oggi?par=3",
+  "lab": "/cern/oggi?par=3"
+ },
+ {
+  "key": "cern/capitolo/oggi/4-fine-2026/1",
+  "kind": "CERN",
+  "node": "cern:oggi",
+  "heading": "CERN, i progetti attuali: Le notizie più recenti, Fine 2026",
+  "body": "**Un decadimento su dieci miliardi.** A novembre LHCb trova indizi, a 3,2 sigma, di una particella con quark beauty che si trasforma in due muoni. Il valore è in accordo con la teoria.\n\n**Istantoni.** A dicembre ATLAS vede, a 3,5 sigma, un possibile segno di salti quantistici del vuoto della forza forte: un [effetto tunnel](/schrodinger/tunnel) tra configurazioni equivalenti. Non è ancora una scoperta.\n\n**Nuovi scontri.** Nell’estate 2025 per la prima volta nuclei di ossigeno e di neon, per capire da quale dimensione in su si forma il plasma di quark e gluoni.\n\n**Antimateria.** Ioni raffreddati con il laser per produrne otto volte di più, e il primo viaggio in camion.",
+  "sources": [
+   {
+    "title": "CERN, dallo smontaggio al montaggio, 18 dicembre 2026",
+    "url": "https://home.cern/hilumi-lhc-from-dismantling-to-installation/"
+   },
+   {
+    "title": "CERN, HiLumi LHC",
+    "url": "https://home.cern/science/accelerators/hilumi-lhc/"
+   },
+   {
+    "title": "CERN, l'arresto di giugno",
+    "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+   },
+   {
+    "title": "CERN, la strategia europea 2026",
+    "url": "https://home.cern/the-cern-council-decided-to-update-the-european-strategy-for-particle-physics/"
+   },
+   {
+    "title": "CERN, il futuro anello",
+    "url": "https://home.cern/science/accelerators/future-circular-collider/"
+   },
+   {
+    "title": "LHCb, novembre 2026",
+    "url": "https://home.cern/lhcb-finds-evidence-of-one-in-ten-billion-particle-decay/"
+   },
+   {
+    "title": "ATLAS, dicembre 2026",
+    "url": "https://home.cern/atlas-sees-possible-hint-of-instantons/"
+   },
+   {
+    "title": "CERN, le ricadute",
+    "url": "https://home.cern/about/what-we-do/our-impact"
+   }
+  ],
+  "link": "/cern/oggi?par=4",
+  "lab": "/cern/oggi?par=4"
+ },
+ {
+  "key": "cern/capitolo/oggi/5-dove-si-usa/1",
+  "kind": "CERN",
+  "node": "cern:oggi",
+  "heading": "CERN, i progetti attuali: Fuori dal laboratorio, Dove si usa",
+  "body": "**Curare i tumori.** Fasci di protoni e ioni depositano l’energia a una profondità precisa. Il centro CNAO di Pavia usa una macchina nata da uno studio coordinato dal CERN.\n\n**Vedere dentro il corpo.** I cristalli sviluppati per gli esperimenti degli anni Ottanta sono oggi negli scanner PET. I sensori Medipix danno radiografie a colori.\n\n**Calcolo.** La rete mondiale di computer nata per i dati dell’LHC ha anticipato il cloud.\n\n**Energia.** Cavi superconduttori studiati per i magneti si provano per aerei elettrici e linee ad alta potenza.",
+  "sources": [
+   {
+    "title": "CERN, dallo smontaggio al montaggio, 18 dicembre 2026",
+    "url": "https://home.cern/hilumi-lhc-from-dismantling-to-installation/"
+   },
+   {
+    "title": "CERN, HiLumi LHC",
+    "url": "https://home.cern/science/accelerators/hilumi-lhc/"
+   },
+   {
+    "title": "CERN, l'arresto di giugno",
+    "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+   },
+   {
+    "title": "CERN, la strategia europea 2026",
+    "url": "https://home.cern/the-cern-council-decided-to-update-the-european-strategy-for-particle-physics/"
+   },
+   {
+    "title": "CERN, il futuro anello",
+    "url": "https://home.cern/science/accelerators/future-circular-collider/"
+   },
+   {
+    "title": "LHCb, novembre 2026",
+    "url": "https://home.cern/lhcb-finds-evidence-of-one-in-ten-billion-particle-decay/"
+   },
+   {
+    "title": "ATLAS, dicembre 2026",
+    "url": "https://home.cern/atlas-sees-possible-hint-of-instantons/"
+   },
+   {
+    "title": "CERN, le ricadute",
+    "url": "https://home.cern/about/what-we-do/our-impact"
+   }
+  ],
+  "link": "/cern/oggi?par=5",
+  "lab": "/cern/oggi?par=5"
+ },
+ {
+  "key": "cern/capitolo/equivoci/1-equivoci/1",
+  "kind": "CERN",
+  "node": "cern:equivoci",
+  "heading": "CERN, equivoci e problemi: Equivoci",
+  "body": "**Può creare un buco nero che ci inghiotte.** Secondo la relatività generale l’energia è troppo bassa. Teorie speculative prevedono buchi neri minuscoli, che però [evaporerebbero](/buchi-neri/hawking) subito. E i raggi cosmici producono urti più violenti da miliardi di anni.\n\n**La particella di Dio.** È il titolo di un libro di Leon Lederman del 1993. L’autore raccontò che voleva chiamarla «maledetta», perché non si trovava, e che fu l’editore a cambiare. I fisici non usano questo nome.\n\n**Ricrea il big bang.** Ricrea per un istante, in un volume minuscolo, la temperatura di circa un milionesimo di secondo dopo. Non l’origine.\n\n**Fa ricerca nucleare o militare.** La convenzione del 1953 lo vieta e impone di pubblicare tutto.\n\n**Ha dimostrato neutrini più veloci della luce.** Nel 2011 un esperimento al Gran Sasso, con neutrini partiti dal CERN, misurò un anticipo di 60 ns. Era un cavo in fibra collegato male. Lo trovarono gli stessi autori.\n\n**Il CERN ha inventato Internet.** Ha inventato il web, che usa Internet. La rete esisteva da vent’anni.",
+  "sources": [
+   {
+    "title": "CERN, domande sull'LHC",
+    "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+   },
+   {
+    "title": "CERN, la nostra storia",
+    "url": "https://home.cern/about/who-we-are/our-history"
+   }
+  ],
+  "link": "/cern/equivoci",
+  "lab": "/cern/equivoci"
+ },
+ {
+  "key": "cern/capitolo/equivoci/2-problemi-finali/esercizio-1",
+  "kind": "CERN",
+  "node": "cern:equivoci",
+  "heading": "CERN, equivoci e problemi, esercizio svolto 1",
+  "body": "Quanto pesa, in termini di massa a riposo, tutto l'idrogeno di un fascio dell'LHC? 2500 pacchetti da $1{,}6\\cdot10^{11}$ protoni.\n\nSoluzione. $4\\cdot10^{14}\\cdot1{,}67\\cdot10^{-27} = 6{,}7\\cdot10^{-13}$ kg: meno di un miliardesimo di grammo.",
+  "sources": [
+   {
+    "title": "CERN, domande sull'LHC",
+    "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+   },
+   {
+    "title": "CERN, la nostra storia",
+    "url": "https://home.cern/about/who-we-are/our-history"
+   }
+  ],
+  "link": "/cern/equivoci?par=2",
+  "lab": "/cern/equivoci?par=2"
+ },
+ {
+  "key": "cern/capitolo/equivoci/2-problemi-finali/esercizio-2",
+  "kind": "CERN",
+  "node": "cern:equivoci",
+  "heading": "CERN, equivoci e problemi, esercizio svolto 2",
+  "body": "Lo stesso principio vale per una galassia e per un protone: $R = p/eB$. Che raggio di curvatura ha un protone da $10^{11}$ GeV, un raggio cosmico estremo, nel campo della Via Lattea di $3\\cdot10^{-10}$ T?\n\nSoluzione. $R = 10^{11}/(0{,}3\\cdot3\\cdot10^{-10}) = 1{,}1\\cdot10^{21}$ m, circa 117.000 anni luce: più della Galassia. Quel protone non può essere trattenuto, quindi viene da fuori.",
+  "sources": [
+   {
+    "title": "CERN, domande sull'LHC",
+    "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+   },
+   {
+    "title": "CERN, la nostra storia",
+    "url": "https://home.cern/about/who-we-are/our-history"
+   }
+  ],
+  "link": "/cern/equivoci?par=2",
+  "lab": "/cern/equivoci?par=2"
+ },
+ {
+  "key": "cern/capitolo/equivoci/2-problemi-finali/esercizio-3",
+  "kind": "CERN",
+  "node": "cern:equivoci",
+  "heading": "CERN, equivoci e problemi, esercizio svolto 3",
+  "body": "Il FCC con elettroni avrà un anello 3,4 volte più lungo del LEP. A parità di luce persa per giro, di quanto può salire l'energia?\n\nSoluzione. La perdita va come $E^4/R$. A parità di perdita $E \\propto R^{1/4}$: $3{,}4^{0{,}25} = 1{,}36$, da 104 a circa 142 GeV per fascio. Si guadagna poco in energia, moltissimo in numero di scontri: a energie più basse la perdita crolla e si possono far circolare fasci molto più intensi.",
+  "sources": [
+   {
+    "title": "CERN, domande sull'LHC",
+    "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+   },
+   {
+    "title": "CERN, la nostra storia",
+    "url": "https://home.cern/about/who-we-are/our-history"
+   }
+  ],
+  "link": "/cern/equivoci?par=2",
+  "lab": "/cern/equivoci?par=2"
+ },
+ {
+  "key": "relativita/capitolo/quota/1-che-cosa-succede/1",
+  "kind": "RELATIVITA",
+  "node": "relativita:quota",
+  "heading": "Relatività, il tempo in montagna: Più in alto, più in fretta, Che cosa succede",
+  "body": "Porta un orologio perfetto in un rifugio, lascia l'altro in pianura e dopo un mese confrontali. Quello salito in montagna è **avanti**. Non è un guasto, né un effetto del freddo o della pressione: in alto il tempo scorre davvero più in fretta, per gli atomi, per il cuore, per tutto.\n\nVicino alla Terra ogni chilometro di dislivello vale circa **9,4 nanosecondi al giorno**, cioè 3,4 microsecondi all'anno.\n\nFigura. Anticipo di un orologio in quota rispetto a uno al livello del mare. Raddoppiando la quota raddoppia l’anticipo.\n\n**Chi vive in montagna invecchia prima?** Sì, ma di niente. Dopo 80 anni a 2000 metri ha vissuto mezzo millesimo di secondo in più di chi è rimasto al mare. Aria, dieta e abitudini contano miliardi di volte di più.",
+  "sources": [
+   {
+    "title": "Briatore e Leschiutta, 1977",
+    "url": "https://ui.adsabs.harvard.edu/abs/1977NCimB..37..219B/abstract"
+   },
+   {
+    "title": "APS, l'esperimento di Pound e Rebka",
+    "url": "https://physics.aps.org/story/v16/st1"
+   },
+   {
+    "title": "NIST, 33 centimetri",
+    "url": "https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale"
+   },
+   {
+    "title": "l'orologio trasportabile al Fréjus",
+    "url": "https://arxiv.org/abs/1705.04089"
+   },
+   {
+    "title": "RIKEN, Skytree",
+    "url": "https://www.riken.jp/en/news_pubs/research_news/pr/2020/20200407_2/index.html"
+   },
+   {
+    "title": "JILA, un millimetro",
+    "url": "https://arxiv.org/abs/2109.12238"
+   },
+   {
+    "title": "orologi a latitudini diverse, 2026",
+    "url": "https://arxiv.org/abs/2611.27588"
+   },
+   {
+    "title": "ESA, ACES",
+    "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/aces-atomic-clock-ensemble-in-space"
+   },
+   {
+    "title": "BIPM, il nuovo secondo",
+    "url": "https://www.bipm.org/en/faq-redefinition-second"
+   }
+  ],
+  "link": "/relativita/quota",
+  "lab": "/relativita/quota"
+ },
+ {
+  "key": "relativita/capitolo/quota/1-che-cosa-non-c-entra/1",
+  "kind": "RELATIVITA",
+  "node": "relativita:quota",
+  "heading": "Relatività, il tempo in montagna: Più in alto, più in fretta, Che cosa non c’entra",
+  "body": "- **La gravità più debole.** Tra mare e vetta $g$ cambia di pochissimo. Conta il **dislivello**, cioè l'energia che serve per salire, non quanto forte si è attratti.\n- **Il tipo di orologio.** Un pendolo in quota rallenta, perché $g$ è un po' minore: è un effetto meccanico, molto più grande e di segno opposto. Per vedere quello relativistico serve un orologio che non dipenda dalla gravità, come un atomo.\n- **La velocità.** È un effetto distinto, trattato nel laboratorio [Orologi](/relativita/orologi). In montagna e in pianura si è entrambi fermi rispetto al suolo.",
+  "sources": [
+   {
+    "title": "Briatore e Leschiutta, 1977",
+    "url": "https://ui.adsabs.harvard.edu/abs/1977NCimB..37..219B/abstract"
+   },
+   {
+    "title": "APS, l'esperimento di Pound e Rebka",
+    "url": "https://physics.aps.org/story/v16/st1"
+   },
+   {
+    "title": "NIST, 33 centimetri",
+    "url": "https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale"
+   },
+   {
+    "title": "l'orologio trasportabile al Fréjus",
+    "url": "https://arxiv.org/abs/1705.04089"
+   },
+   {
+    "title": "RIKEN, Skytree",
+    "url": "https://www.riken.jp/en/news_pubs/research_news/pr/2020/20200407_2/index.html"
+   },
+   {
+    "title": "JILA, un millimetro",
+    "url": "https://arxiv.org/abs/2109.12238"
+   },
+   {
+    "title": "orologi a latitudini diverse, 2026",
+    "url": "https://arxiv.org/abs/2611.27588"
+   },
+   {
+    "title": "ESA, ACES",
+    "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/aces-atomic-clock-ensemble-in-space"
+   },
+   {
+    "title": "BIPM, il nuovo secondo",
+    "url": "https://www.bipm.org/en/faq-redefinition-second"
+   }
+  ],
+  "link": "/relativita/quota",
+  "lab": "/relativita/quota"
+ },
+ {
+  "key": "relativita/capitolo/quota/2-con-un-razzo/1",
+  "kind": "RELATIVITA",
+  "node": "relativita:quota",
+  "heading": "Relatività, il tempo in montagna: Perché, Con un razzo",
+  "body": "Einstein ci arriva nel 1907 con un ragionamento semplice. In un razzo chiuso che accelera non si può distinguere la spinta del motore dal peso: è il **principio di equivalenza**.\n\nFigura. Un segnale parte dall’orologio in basso. Mentre sale, l’orologio in alto fugge via e lo riceve più lento. Per il principio di equivalenza lo stesso vale in un edificio.\n\nNel razzo lungo $h$, con accelerazione $g$:\n\n1. la luce impiega $t = h/c$ ad arrivare in cima;\n2. intanto la cima ha guadagnato velocità $\\Delta v = gt = gh/c$;\n3. allontanandosi, riceve una frequenza più bassa per effetto Doppler: $\\dfrac{\\Delta\\nu}{\\nu} = -\\dfrac{\\Delta v}{c} = -\\dfrac{gh}{c^2}$.\n\nChi sta in alto vede arrivare, per ogni miliardo di battiti dell'orologio basso, un po' meno battiti di quanti ne conti il suo. Nessun battito si perde per strada. L'unica conclusione possibile è che **l'orologio in basso ne produce di meno**:\n\n$$\\frac{\\Delta t}{t} = \\frac{gh}{c^2}$$",
+  "sources": [
+   {
+    "title": "Briatore e Leschiutta, 1977",
+    "url": "https://ui.adsabs.harvard.edu/abs/1977NCimB..37..219B/abstract"
+   },
+   {
+    "title": "APS, l'esperimento di Pound e Rebka",
+    "url": "https://physics.aps.org/story/v16/st1"
+   },
+   {
+    "title": "NIST, 33 centimetri",
+    "url": "https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale"
+   },
+   {
+    "title": "l'orologio trasportabile al Fréjus",
+    "url": "https://arxiv.org/abs/1705.04089"
+   },
+   {
+    "title": "RIKEN, Skytree",
+    "url": "https://www.riken.jp/en/news_pubs/research_news/pr/2020/20200407_2/index.html"
+   },
+   {
+    "title": "JILA, un millimetro",
+    "url": "https://arxiv.org/abs/2109.12238"
+   },
+   {
+    "title": "orologi a latitudini diverse, 2026",
+    "url": "https://arxiv.org/abs/2611.27588"
+   },
+   {
+    "title": "ESA, ACES",
+    "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/aces-atomic-clock-ensemble-in-space"
+   },
+   {
+    "title": "BIPM, il nuovo secondo",
+    "url": "https://www.bipm.org/en/faq-redefinition-second"
+   }
+  ],
+  "link": "/relativita/quota?par=2",
+  "lab": "/relativita/quota?par=2"
+ },
+ {
+  "key": "relativita/capitolo/quota/2-con-la-metrica/1",
+  "kind": "RELATIVITA",
+  "node": "relativita:quota",
+  "heading": "Relatività, il tempo in montagna: Perché, Con la metrica",
+  "body": "La relatività generale lo conferma. Attorno a una massa sferica un orologio fermo a distanza $r$ dal centro segna\n\n$$d\\tau = \\sqrt{1-\\frac{2GM}{rc^2}}\\;dt$$\n\nPer la Terra $2GM/rc^2 \\simeq 1{,}4\\cdot10^{-9}$ è minuscolo, e la radice si sviluppa in $1-GM/rc^2$. Il rapporto tra due quote $h_1$ e $h_2$ diventa\n\n$$\\frac{\\Delta t}{t} = \\frac{GM}{c^2}\\left(\\frac{1}{R+h_1}-\\frac{1}{R+h_2}\\right) = \\frac{\\Delta\\Phi}{c^2}$$\n\ncioè la differenza di potenziale gravitazionale divisa per $c^2$. Se $h$ è piccolo rispetto al raggio $R$ della Terra, con $g = GM/R^2$ si ritrova $gh/c^2$. All'altezza dell'Everest l'errore dell'approssimazione è lo 0,14%.\n\n**Un passo in più.** Un oggetto lasciato libero segue il percorso che rende massimo il proprio tempo. Dato che in alto si guadagna tempo ma per salire bisogna muoversi, e il moto ne fa perdere, il compromesso migliore è una parabola. La caduta dei gravi viene da qui, come racconta la [rete della gravità](/relativita/rete).",
+  "sources": [
+   {
+    "title": "Briatore e Leschiutta, 1977",
+    "url": "https://ui.adsabs.harvard.edu/abs/1977NCimB..37..219B/abstract"
+   },
+   {
+    "title": "APS, l'esperimento di Pound e Rebka",
+    "url": "https://physics.aps.org/story/v16/st1"
+   },
+   {
+    "title": "NIST, 33 centimetri",
+    "url": "https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale"
+   },
+   {
+    "title": "l'orologio trasportabile al Fréjus",
+    "url": "https://arxiv.org/abs/1705.04089"
+   },
+   {
+    "title": "RIKEN, Skytree",
+    "url": "https://www.riken.jp/en/news_pubs/research_news/pr/2020/20200407_2/index.html"
+   },
+   {
+    "title": "JILA, un millimetro",
+    "url": "https://arxiv.org/abs/2109.12238"
+   },
+   {
+    "title": "orologi a latitudini diverse, 2026",
+    "url": "https://arxiv.org/abs/2611.27588"
+   },
+   {
+    "title": "ESA, ACES",
+    "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/aces-atomic-clock-ensemble-in-space"
+   },
+   {
+    "title": "BIPM, il nuovo secondo",
+    "url": "https://www.bipm.org/en/faq-redefinition-second"
+   }
+  ],
+  "link": "/relativita/quota?par=2",
+  "lab": "/relativita/quota?par=2"
+ },
+ {
+  "key": "relativita/capitolo/quota/3-torino-e-plateau-rosa/1",
+  "kind": "RELATIVITA",
+  "node": "relativita:quota",
+  "heading": "Relatività, il tempo in montagna: Formule svolte, Torino e Plateau Rosa",
+  "body": "**Dati.** Quote 250 m e 3500 m, quindi $h = 3250$ m. $g = 9{,}81$ m/s², $c = 2{,}998\\cdot10^8$ m/s.\n\n**1.** Differenza relativa:\n\n$$\\frac{gh}{c^2} = \\frac{9{,}81\\cdot3250}{(2{,}998\\cdot10^8)^2} = \\frac{3{,}188\\cdot10^4}{8{,}988\\cdot10^{16}} = 3{,}55\\cdot10^{-13}$$\n\n**2.** Un giorno dura $86\\,400$ s:\n\n$$\\Delta t = 3{,}55\\cdot10^{-13}\\cdot86\\,400 = 3{,}06\\cdot10^{-8}\\ \\text{s} \\simeq 31\\ \\text{ns}$$\n\n**3.** Che cosa vuol dire: in 31 ns la luce percorre 9 metri.",
+  "sources": [
+   {
+    "title": "Briatore e Leschiutta, 1977",
+    "url": "https://ui.adsabs.harvard.edu/abs/1977NCimB..37..219B/abstract"
+   },
+   {
+    "title": "APS, l'esperimento di Pound e Rebka",
+    "url": "https://physics.aps.org/story/v16/st1"
+   },
+   {
+    "title": "NIST, 33 centimetri",
+    "url": "https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale"
+   },
+   {
+    "title": "l'orologio trasportabile al Fréjus",
+    "url": "https://arxiv.org/abs/1705.04089"
+   },
+   {
+    "title": "RIKEN, Skytree",
+    "url": "https://www.riken.jp/en/news_pubs/research_news/pr/2020/20200407_2/index.html"
+   },
+   {
+    "title": "JILA, un millimetro",
+    "url": "https://arxiv.org/abs/2109.12238"
+   },
+   {
+    "title": "orologi a latitudini diverse, 2026",
+    "url": "https://arxiv.org/abs/2611.27588"
+   },
+   {
+    "title": "ESA, ACES",
+    "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/aces-atomic-clock-ensemble-in-space"
+   },
+   {
+    "title": "BIPM, il nuovo secondo",
+    "url": "https://www.bipm.org/en/faq-redefinition-second"
+   }
+  ],
+  "link": "/relativita/quota?par=3",
+  "lab": "/relativita/quota?par=3"
+ },
+ {
+  "key": "relativita/capitolo/quota/3-una-vita-sul-monte-bianco/1",
+  "kind": "RELATIVITA",
+  "node": "relativita:quota",
+  "heading": "Relatività, il tempo in montagna: Formule svolte, Una vita sul Monte Bianco",
+  "body": "**Dati.** $h = 4806$ m, durata 80 anni, cioè $80\\cdot3{,}156\\cdot10^7 = 2{,}52\\cdot10^9$ s.\n\n$$\\frac{gh}{c^2} = \\frac{9{,}81\\cdot4806}{8{,}988\\cdot10^{16}} = 5{,}25\\cdot10^{-13}, \\qquad \\Delta t = 5{,}25\\cdot10^{-13}\\cdot2{,}52\\cdot10^9 = 1{,}3\\cdot10^{-3}\\ \\text{s}$$\n\nIn tutta la vita si guadagna **poco più di un millesimo di secondo**.",
+  "sources": [
+   {
+    "title": "Briatore e Leschiutta, 1977",
+    "url": "https://ui.adsabs.harvard.edu/abs/1977NCimB..37..219B/abstract"
+   },
+   {
+    "title": "APS, l'esperimento di Pound e Rebka",
+    "url": "https://physics.aps.org/story/v16/st1"
+   },
+   {
+    "title": "NIST, 33 centimetri",
+    "url": "https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale"
+   },
+   {
+    "title": "l'orologio trasportabile al Fréjus",
+    "url": "https://arxiv.org/abs/1705.04089"
+   },
+   {
+    "title": "RIKEN, Skytree",
+    "url": "https://www.riken.jp/en/news_pubs/research_news/pr/2020/20200407_2/index.html"
+   },
+   {
+    "title": "JILA, un millimetro",
+    "url": "https://arxiv.org/abs/2109.12238"
+   },
+   {
+    "title": "orologi a latitudini diverse, 2026",
+    "url": "https://arxiv.org/abs/2611.27588"
+   },
+   {
+    "title": "ESA, ACES",
+    "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/aces-atomic-clock-ensemble-in-space"
+   },
+   {
+    "title": "BIPM, il nuovo secondo",
+    "url": "https://www.bipm.org/en/faq-redefinition-second"
+   }
+  ],
+  "link": "/relativita/quota?par=3",
+  "lab": "/relativita/quota?par=3"
+ },
+ {
+  "key": "relativita/capitolo/quota/3-un-volo-di-linea/1",
+  "kind": "RELATIVITA",
+  "node": "relativita:quota",
+  "heading": "Relatività, il tempo in montagna: Formule svolte, Un volo di linea",
+  "body": "In aereo i due effetti si oppongono. A 11 km, 250 m/s, per 10 ore ($3{,}6\\cdot10^4$ s):\n\n$$\\text{quota:}\\quad \\frac{gh}{c^2} = 1{,}20\\cdot10^{-12} \\;\\Rightarrow\\; +43\\ \\text{ns}$$\n\n$$\\text{velocità:}\\quad -\\frac{v^2}{2c^2} = -\\frac{6{,}25\\cdot10^4}{1{,}80\\cdot10^{17}} = -3{,}5\\cdot10^{-13} \\;\\Rightarrow\\; -12{,}5\\ \\text{ns}$$\n\nIl totale è circa **+31 ns**: chi vola invecchia di più. Il conto vero dipende anche dalla direzione, perché verso est ci si somma alla rotazione della Terra e verso ovest ci si sottrae. È l'esperimento di Hafele e Keating del 1971, con orologi al cesio su aerei di linea.",
+  "sources": [
+   {
+    "title": "Briatore e Leschiutta, 1977",
+    "url": "https://ui.adsabs.harvard.edu/abs/1977NCimB..37..219B/abstract"
+   },
+   {
+    "title": "APS, l'esperimento di Pound e Rebka",
+    "url": "https://physics.aps.org/story/v16/st1"
+   },
+   {
+    "title": "NIST, 33 centimetri",
+    "url": "https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale"
+   },
+   {
+    "title": "l'orologio trasportabile al Fréjus",
+    "url": "https://arxiv.org/abs/1705.04089"
+   },
+   {
+    "title": "RIKEN, Skytree",
+    "url": "https://www.riken.jp/en/news_pubs/research_news/pr/2020/20200407_2/index.html"
+   },
+   {
+    "title": "JILA, un millimetro",
+    "url": "https://arxiv.org/abs/2109.12238"
+   },
+   {
+    "title": "orologi a latitudini diverse, 2026",
+    "url": "https://arxiv.org/abs/2611.27588"
+   },
+   {
+    "title": "ESA, ACES",
+    "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/aces-atomic-clock-ensemble-in-space"
+   },
+   {
+    "title": "BIPM, il nuovo secondo",
+    "url": "https://www.bipm.org/en/faq-redefinition-second"
+   }
+  ],
+  "link": "/relativita/quota?par=3",
+  "lab": "/relativita/quota?par=3"
+ },
+ {
+  "key": "relativita/capitolo/quota/3-e-la-rotazione-della-terra/1",
+  "kind": "RELATIVITA",
+  "node": "relativita:quota",
+  "heading": "Relatività, il tempo in montagna: Formule svolte, E la rotazione della Terra?",
+  "body": "All'equatore ci si muove a 465 m/s, al polo si è fermi. L'effetto della velocità vale\n\n$$-\\frac{v^2}{2c^2} = -\\frac{465^2}{1{,}80\\cdot10^{17}} = -1{,}2\\cdot10^{-12} \\;\\Rightarrow\\; -104\\ \\text{ns al giorno}$$\n\nUn orologio all'equatore dovrebbe restare indietro. Ma la Terra è schiacciata: all'equatore si sta 21 km più lontani dal centro, e questo fa **guadagnare** tempo. I due effetti si annullano **esattamente**, perché la superficie del mare è quella su cui la somma di gravità e forza centrifuga è costante.\n\nConseguenza: **tutti gli orologi al livello del mare battono insieme**, a ogni latitudine. Per questo la quota si conta dal mare, e per questo il tempo mondiale è definito lì.",
+  "sources": [
+   {
+    "title": "Briatore e Leschiutta, 1977",
+    "url": "https://ui.adsabs.harvard.edu/abs/1977NCimB..37..219B/abstract"
+   },
+   {
+    "title": "APS, l'esperimento di Pound e Rebka",
+    "url": "https://physics.aps.org/story/v16/st1"
+   },
+   {
+    "title": "NIST, 33 centimetri",
+    "url": "https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale"
+   },
+   {
+    "title": "l'orologio trasportabile al Fréjus",
+    "url": "https://arxiv.org/abs/1705.04089"
+   },
+   {
+    "title": "RIKEN, Skytree",
+    "url": "https://www.riken.jp/en/news_pubs/research_news/pr/2020/20200407_2/index.html"
+   },
+   {
+    "title": "JILA, un millimetro",
+    "url": "https://arxiv.org/abs/2109.12238"
+   },
+   {
+    "title": "orologi a latitudini diverse, 2026",
+    "url": "https://arxiv.org/abs/2611.27588"
+   },
+   {
+    "title": "ESA, ACES",
+    "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/aces-atomic-clock-ensemble-in-space"
+   },
+   {
+    "title": "BIPM, il nuovo secondo",
+    "url": "https://www.bipm.org/en/faq-redefinition-second"
+   }
+  ],
+  "link": "/relativita/quota?par=3",
+  "lab": "/relativita/quota?par=3"
+ },
+ {
+  "key": "relativita/capitolo/quota/3-tabella/1",
+  "kind": "RELATIVITA",
+  "node": "relativita:quota",
+  "heading": "Relatività, il tempo in montagna: Formule svolte, Tabella",
+  "body": "- 1 cm; Differenza relativa: $1{,}1\\cdot10^{-18}$; In un giorno: 0,09 ps; In un anno: 34 ps\n- 1 m, pavimento e tavolo; Differenza relativa: $1{,}1\\cdot10^{-16}$; In un giorno: 9,4 ps; In un anno: 3,4 ns\n- 30 m, dieci piani; Differenza relativa: $3{,}3\\cdot10^{-15}$; In un giorno: 0,28 ns; In un anno: 0,10 µs\n- 1000 m; Differenza relativa: $1{,}1\\cdot10^{-13}$; In un giorno: 9,4 ns; In un anno: 3,4 µs\n- 4806 m, Monte Bianco; Differenza relativa: $5{,}2\\cdot10^{-13}$; In un giorno: 45 ns; In un anno: 17 µs\n- 8849 m, Everest; Differenza relativa: $9{,}6\\cdot10^{-13}$; In un giorno: 83 ns; In un anno: 30 µs",
+  "sources": [
+   {
+    "title": "Briatore e Leschiutta, 1977",
+    "url": "https://ui.adsabs.harvard.edu/abs/1977NCimB..37..219B/abstract"
+   },
+   {
+    "title": "APS, l'esperimento di Pound e Rebka",
+    "url": "https://physics.aps.org/story/v16/st1"
+   },
+   {
+    "title": "NIST, 33 centimetri",
+    "url": "https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale"
+   },
+   {
+    "title": "l'orologio trasportabile al Fréjus",
+    "url": "https://arxiv.org/abs/1705.04089"
+   },
+   {
+    "title": "RIKEN, Skytree",
+    "url": "https://www.riken.jp/en/news_pubs/research_news/pr/2020/20200407_2/index.html"
+   },
+   {
+    "title": "JILA, un millimetro",
+    "url": "https://arxiv.org/abs/2109.12238"
+   },
+   {
+    "title": "orologi a latitudini diverse, 2026",
+    "url": "https://arxiv.org/abs/2611.27588"
+   },
+   {
+    "title": "ESA, ACES",
+    "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/aces-atomic-clock-ensemble-in-space"
+   },
+   {
+    "title": "BIPM, il nuovo secondo",
+    "url": "https://www.bipm.org/en/faq-redefinition-second"
+   }
+  ],
+  "link": "/relativita/quota?par=3",
+  "lab": "/relativita/quota?par=3"
+ },
+ {
+  "key": "relativita/capitolo/quota/4-laboratorio/1",
+  "kind": "RELATIVITA",
+  "node": "relativita:quota",
+  "heading": "Relatività, il tempo in montagna: Laboratorio",
+  "body": "**Che cosa provare.** Scegli «Torino e Plateau Rosa» e confronta con il conto svolto. Poi passa al grafico fino a 40.000 km: la retta $gh/c^2$ si stacca dalla curva vera, perché lontano dalla Terra la gravità si indebolisce. Un satellite GPS si trova dove la curva ha già piegato.",
+  "sources": [
+   {
+    "title": "Briatore e Leschiutta, 1977",
+    "url": "https://ui.adsabs.harvard.edu/abs/1977NCimB..37..219B/abstract"
+   },
+   {
+    "title": "APS, l'esperimento di Pound e Rebka",
+    "url": "https://physics.aps.org/story/v16/st1"
+   },
+   {
+    "title": "NIST, 33 centimetri",
+    "url": "https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale"
+   },
+   {
+    "title": "l'orologio trasportabile al Fréjus",
+    "url": "https://arxiv.org/abs/1705.04089"
+   },
+   {
+    "title": "RIKEN, Skytree",
+    "url": "https://www.riken.jp/en/news_pubs/research_news/pr/2020/20200407_2/index.html"
+   },
+   {
+    "title": "JILA, un millimetro",
+    "url": "https://arxiv.org/abs/2109.12238"
+   },
+   {
+    "title": "orologi a latitudini diverse, 2026",
+    "url": "https://arxiv.org/abs/2611.27588"
+   },
+   {
+    "title": "ESA, ACES",
+    "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/aces-atomic-clock-ensemble-in-space"
+   },
+   {
+    "title": "BIPM, il nuovo secondo",
+    "url": "https://www.bipm.org/en/faq-redefinition-second"
+   }
+  ],
+  "link": "/relativita/quota?par=4",
+  "lab": "/relativita/quota?par=4"
+ },
+ {
+  "key": "relativita/capitolo/quota/5-l-esperimento-italiano/1",
+  "kind": "RELATIVITA",
+  "node": "relativita:quota",
+  "heading": "Relatività, il tempo in montagna: Come si è misurato, L’esperimento italiano",
+  "body": "Figura. Plateau Rosa, a quasi 3500 metri, tra Valle d’Aosta e Svizzera. Qui nel 1975 fu portato un orologio atomico al cesio.\n\nA metà degli anni Settanta Luigi Briatore e Sigfrido Leschiutta, dell'Istituto elettrotecnico nazionale di Torino, confrontano due orologi al cesio: uno in città, a 250 m, l'altro nel laboratorio di Plateau Rosa, a 3500 m. La differenza misurata sta tra **33,8 e 36,5 ns al giorno**.\n\nLa formula ne prevede 31. Gli autori, tenendo conto degli errori possibili, conclusero che non c'era contrasto con la relatività generale. Fu tra i primi confronti diretti tra due orologi a terra, senza razzi né aerei.",
+  "sources": [
+   {
+    "title": "Briatore e Leschiutta, 1977",
+    "url": "https://ui.adsabs.harvard.edu/abs/1977NCimB..37..219B/abstract"
+   },
+   {
+    "title": "APS, l'esperimento di Pound e Rebka",
+    "url": "https://physics.aps.org/story/v16/st1"
+   },
+   {
+    "title": "NIST, 33 centimetri",
+    "url": "https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale"
+   },
+   {
+    "title": "l'orologio trasportabile al Fréjus",
+    "url": "https://arxiv.org/abs/1705.04089"
+   },
+   {
+    "title": "RIKEN, Skytree",
+    "url": "https://www.riken.jp/en/news_pubs/research_news/pr/2020/20200407_2/index.html"
+   },
+   {
+    "title": "JILA, un millimetro",
+    "url": "https://arxiv.org/abs/2109.12238"
+   },
+   {
+    "title": "orologi a latitudini diverse, 2026",
+    "url": "https://arxiv.org/abs/2611.27588"
+   },
+   {
+    "title": "ESA, ACES",
+    "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/aces-atomic-clock-ensemble-in-space"
+   },
+   {
+    "title": "BIPM, il nuovo secondo",
+    "url": "https://www.bipm.org/en/faq-redefinition-second"
+   }
+  ],
+  "link": "/relativita/quota?par=5",
+  "lab": "/relativita/quota?par=5"
+ },
+ {
+  "key": "relativita/capitolo/quota/5-da-una-torre-a-un-millimetro/1",
+  "kind": "RELATIVITA",
+  "node": "relativita:quota",
+  "heading": "Relatività, il tempo in montagna: Come si è misurato, Da una torre a un millimetro",
+  "body": "- 1960; Chi e dove: Pound e Rebka, torre dell’Università di Harvard, con raggi gamma; Dislivello: 22,5 m\n- 1971; Chi e dove: Hafele e Keating, orologi su aerei di linea; Dislivello: circa 9 km\n- 1975; Chi e dove: Briatore e Leschiutta, Torino e Plateau Rosa; Dislivello: 3250 m\n- 1976; Chi e dove: Gravity Probe A, orologio su un razzo; Dislivello: 10.000 km\n- 2010; Chi e dove: NIST, due orologi ad alluminio in laboratorio; Dislivello: 33 cm\n- 2018; Chi e dove: orologio trasportabile nel tunnel del Fréjus, confrontato con Torino; Dislivello: circa 1000 m\n- 2020; Chi e dove: due orologi trasportabili sulla torre Skytree di Tokyo; Dislivello: 450 m\n- 2022; Chi e dove: JILA, dentro una sola nube di stronzio; Dislivello: 1 mm\n\nNell'ultimo caso la parte alta e quella bassa dello **stesso** campione di atomi segnano tempi diversi.\n\nA novembre 2026 un gruppo tedesco ha usato il punto sulla rotazione visto prima: due orologi a latitudini diverse, dove gravità e forza centrifuga si compensano in parte. Così la verifica raddoppia di precisione, a **4,6 parti su centomila**, la migliore ottenuta a terra.",
+  "sources": [
+   {
+    "title": "Briatore e Leschiutta, 1977",
+    "url": "https://ui.adsabs.harvard.edu/abs/1977NCimB..37..219B/abstract"
+   },
+   {
+    "title": "APS, l'esperimento di Pound e Rebka",
+    "url": "https://physics.aps.org/story/v16/st1"
+   },
+   {
+    "title": "NIST, 33 centimetri",
+    "url": "https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale"
+   },
+   {
+    "title": "l'orologio trasportabile al Fréjus",
+    "url": "https://arxiv.org/abs/1705.04089"
+   },
+   {
+    "title": "RIKEN, Skytree",
+    "url": "https://www.riken.jp/en/news_pubs/research_news/pr/2020/20200407_2/index.html"
+   },
+   {
+    "title": "JILA, un millimetro",
+    "url": "https://arxiv.org/abs/2109.12238"
+   },
+   {
+    "title": "orologi a latitudini diverse, 2026",
+    "url": "https://arxiv.org/abs/2611.27588"
+   },
+   {
+    "title": "ESA, ACES",
+    "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/aces-atomic-clock-ensemble-in-space"
+   },
+   {
+    "title": "BIPM, il nuovo secondo",
+    "url": "https://www.bipm.org/en/faq-redefinition-second"
+   }
+  ],
+  "link": "/relativita/quota?par=5",
+  "lab": "/relativita/quota?par=5"
+ },
+ {
+  "key": "relativita/capitolo/quota/6-oggi/1",
+  "kind": "RELATIVITA",
+  "node": "relativita:quota",
+  "heading": "Relatività, il tempo in montagna: A che cosa serve, Oggi",
+  "body": "**Misurare le quote.** Con un orologio preciso a $10^{-18}$ si legge un dislivello di un centimetro senza guardare il terreno. Due Paesi separati dal mare possono così accordare le loro altezze sul livello del mare.\n\n**Il tempo mondiale.** Gli orologi campione stanno a quote diverse. Quello del NIST a Boulder, a circa 1650 m, corre 16 ns al giorno di troppo: prima di fare la media si riporta tutto al livello del mare.\n\n**Vulcani e falde.** Il magma o l’acqua che si spostano sottoterra cambiano il potenziale. Una rete di orologi potrebbe accorgersene. Per ora è un progetto, non un servizio.\n\n**ACES.** Da aprile 2025 sulla Stazione spaziale c’è PHARAO, un orologio che usa atomi di cesio raffreddati con il laser. Si confronta con quelli a terra per verificare la formula.\n\n**Una nuova definizione di secondo.** Il percorso internazionale punta a sostituire il cesio con una transizione ottica attorno al 2030. A quella precisione la quota dell’orologio va conosciuta al centimetro.\n\n**L’ora della Luna.** Sulla Luna un orologio corre circa 56 µs al giorno più che sulla Terra. Per le missioni future serve un tempo lunare ufficiale.\n\nGli orologi che permettono tutto questo funzionano con atomi quasi fermi: come si ottengono è nel capitolo [Raffreddare gli atomi](/laser/raffreddamento).",
+  "sources": [
+   {
+    "title": "Briatore e Leschiutta, 1977",
+    "url": "https://ui.adsabs.harvard.edu/abs/1977NCimB..37..219B/abstract"
+   },
+   {
+    "title": "APS, l'esperimento di Pound e Rebka",
+    "url": "https://physics.aps.org/story/v16/st1"
+   },
+   {
+    "title": "NIST, 33 centimetri",
+    "url": "https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale"
+   },
+   {
+    "title": "l'orologio trasportabile al Fréjus",
+    "url": "https://arxiv.org/abs/1705.04089"
+   },
+   {
+    "title": "RIKEN, Skytree",
+    "url": "https://www.riken.jp/en/news_pubs/research_news/pr/2020/20200407_2/index.html"
+   },
+   {
+    "title": "JILA, un millimetro",
+    "url": "https://arxiv.org/abs/2109.12238"
+   },
+   {
+    "title": "orologi a latitudini diverse, 2026",
+    "url": "https://arxiv.org/abs/2611.27588"
+   },
+   {
+    "title": "ESA, ACES",
+    "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/aces-atomic-clock-ensemble-in-space"
+   },
+   {
+    "title": "BIPM, il nuovo secondo",
+    "url": "https://www.bipm.org/en/faq-redefinition-second"
+   }
+  ],
+  "link": "/relativita/quota?par=6",
+  "lab": "/relativita/quota?par=6"
+ },
+ {
+  "key": "relativita/capitolo/quota/7-esercizi-e-fonti/esercizio-1",
+  "kind": "RELATIVITA",
+  "node": "relativita:quota",
+  "heading": "Relatività, il tempo in montagna, esercizio svolto 1",
+  "body": "Quanto anticipa in un anno un orologio in un rifugio a 2500 m rispetto a uno al mare?\n\nSoluzione. $gh/c^2 = 9{,}81\\cdot2500/8{,}988\\cdot10^{16} = 2{,}73\\cdot10^{-13}$. Per $3{,}156\\cdot10^7$ s: $8{,}6\\cdot10^{-6}$ s, circa 8,6 µs.",
+  "sources": [
+   {
+    "title": "Briatore e Leschiutta, 1977",
+    "url": "https://ui.adsabs.harvard.edu/abs/1977NCimB..37..219B/abstract"
+   },
+   {
+    "title": "APS, l'esperimento di Pound e Rebka",
+    "url": "https://physics.aps.org/story/v16/st1"
+   },
+   {
+    "title": "NIST, 33 centimetri",
+    "url": "https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale"
+   },
+   {
+    "title": "l'orologio trasportabile al Fréjus",
+    "url": "https://arxiv.org/abs/1705.04089"
+   },
+   {
+    "title": "RIKEN, Skytree",
+    "url": "https://www.riken.jp/en/news_pubs/research_news/pr/2020/20200407_2/index.html"
+   },
+   {
+    "title": "JILA, un millimetro",
+    "url": "https://arxiv.org/abs/2109.12238"
+   },
+   {
+    "title": "orologi a latitudini diverse, 2026",
+    "url": "https://arxiv.org/abs/2611.27588"
+   },
+   {
+    "title": "ESA, ACES",
+    "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/aces-atomic-clock-ensemble-in-space"
+   },
+   {
+    "title": "BIPM, il nuovo secondo",
+    "url": "https://www.bipm.org/en/faq-redefinition-second"
+   }
+  ],
+  "link": "/relativita/quota?par=7",
+  "lab": "/relativita/quota?par=7"
+ },
+ {
+  "key": "relativita/capitolo/quota/7-esercizi-e-fonti/esercizio-2",
+  "kind": "RELATIVITA",
+  "node": "relativita:quota",
+  "heading": "Relatività, il tempo in montagna, esercizio svolto 2",
+  "body": "Un orologio al cesio ha incertezza relativa $10^{-13}$, uno ottico $10^{-18}$. Quale dislivello può vedere ciascuno?\n\nSoluzione. $h = uc^2/g$. Con $10^{-13}$: $8{,}988\\cdot10^{16}\\cdot10^{-13}/9{,}81 = 916$ m. Con $10^{-18}$: 9 mm. Per questo negli anni Settanta serviva una montagna e oggi basta un tavolo.",
+  "sources": [
+   {
+    "title": "Briatore e Leschiutta, 1977",
+    "url": "https://ui.adsabs.harvard.edu/abs/1977NCimB..37..219B/abstract"
+   },
+   {
+    "title": "APS, l'esperimento di Pound e Rebka",
+    "url": "https://physics.aps.org/story/v16/st1"
+   },
+   {
+    "title": "NIST, 33 centimetri",
+    "url": "https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale"
+   },
+   {
+    "title": "l'orologio trasportabile al Fréjus",
+    "url": "https://arxiv.org/abs/1705.04089"
+   },
+   {
+    "title": "RIKEN, Skytree",
+    "url": "https://www.riken.jp/en/news_pubs/research_news/pr/2020/20200407_2/index.html"
+   },
+   {
+    "title": "JILA, un millimetro",
+    "url": "https://arxiv.org/abs/2109.12238"
+   },
+   {
+    "title": "orologi a latitudini diverse, 2026",
+    "url": "https://arxiv.org/abs/2611.27588"
+   },
+   {
+    "title": "ESA, ACES",
+    "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/aces-atomic-clock-ensemble-in-space"
+   },
+   {
+    "title": "BIPM, il nuovo secondo",
+    "url": "https://www.bipm.org/en/faq-redefinition-second"
+   }
+  ],
+  "link": "/relativita/quota?par=7",
+  "lab": "/relativita/quota?par=7"
+ },
+ {
+  "key": "relativita/capitolo/quota/7-esercizi-e-fonti/esercizio-3",
+  "kind": "RELATIVITA",
+  "node": "relativita:quota",
+  "heading": "Relatività, il tempo in montagna, esercizio svolto 3",
+  "body": "A quale velocità un'auto annulla l'anticipo dovuto a un valico a 2000 m?\n\nSoluzione. Si pone $v^2/2c^2 = gh/c^2$, da cui $v = \\sqrt{2gh} = \\sqrt{2\\cdot9{,}81\\cdot2000} = 198$ m/s, cioè 713 km/h. È la stessa velocità con cui si arriverebbe a terra cadendo da 2000 m senz'aria: non è un caso, i due effetti misurano la stessa energia.",
+  "sources": [
+   {
+    "title": "Briatore e Leschiutta, 1977",
+    "url": "https://ui.adsabs.harvard.edu/abs/1977NCimB..37..219B/abstract"
+   },
+   {
+    "title": "APS, l'esperimento di Pound e Rebka",
+    "url": "https://physics.aps.org/story/v16/st1"
+   },
+   {
+    "title": "NIST, 33 centimetri",
+    "url": "https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale"
+   },
+   {
+    "title": "l'orologio trasportabile al Fréjus",
+    "url": "https://arxiv.org/abs/1705.04089"
+   },
+   {
+    "title": "RIKEN, Skytree",
+    "url": "https://www.riken.jp/en/news_pubs/research_news/pr/2020/20200407_2/index.html"
+   },
+   {
+    "title": "JILA, un millimetro",
+    "url": "https://arxiv.org/abs/2109.12238"
+   },
+   {
+    "title": "orologi a latitudini diverse, 2026",
+    "url": "https://arxiv.org/abs/2611.27588"
+   },
+   {
+    "title": "ESA, ACES",
+    "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/aces-atomic-clock-ensemble-in-space"
+   },
+   {
+    "title": "BIPM, il nuovo secondo",
+    "url": "https://www.bipm.org/en/faq-redefinition-second"
+   }
+  ],
+  "link": "/relativita/quota?par=7",
+  "lab": "/relativita/quota?par=7"
+ },
+ {
+  "key": "relativita/capitolo/quota/7-esercizi-e-fonti/esercizio-4",
+  "kind": "RELATIVITA",
+  "node": "relativita:quota",
+  "heading": "Relatività, il tempo in montagna, esercizio svolto 4",
+  "body": "Mostra che, salendo all'infinito, l'anticipo giornaliero tende a un massimo e calcolalo.\n\nSoluzione. $\\dfrac{\\Delta t}{t} = \\dfrac{GM}{c^2}\\left(\\dfrac1R-\\dfrac1{R+h}\\right) \\to \\dfrac{GM}{Rc^2}$. Con $GM = 3{,}986\\cdot10^{14}$ e $R = 6{,}371\\cdot10^6$: $6{,}96\\cdot10^{-10}$, cioè 60 µs al giorno. È quanto il nostro tempo resta indietro rispetto a chi è lontano da ogni massa, contando la sola Terra.",
+  "sources": [
+   {
+    "title": "Briatore e Leschiutta, 1977",
+    "url": "https://ui.adsabs.harvard.edu/abs/1977NCimB..37..219B/abstract"
+   },
+   {
+    "title": "APS, l'esperimento di Pound e Rebka",
+    "url": "https://physics.aps.org/story/v16/st1"
+   },
+   {
+    "title": "NIST, 33 centimetri",
+    "url": "https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale"
+   },
+   {
+    "title": "l'orologio trasportabile al Fréjus",
+    "url": "https://arxiv.org/abs/1705.04089"
+   },
+   {
+    "title": "RIKEN, Skytree",
+    "url": "https://www.riken.jp/en/news_pubs/research_news/pr/2020/20200407_2/index.html"
+   },
+   {
+    "title": "JILA, un millimetro",
+    "url": "https://arxiv.org/abs/2109.12238"
+   },
+   {
+    "title": "orologi a latitudini diverse, 2026",
+    "url": "https://arxiv.org/abs/2611.27588"
+   },
+   {
+    "title": "ESA, ACES",
+    "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/aces-atomic-clock-ensemble-in-space"
+   },
+   {
+    "title": "BIPM, il nuovo secondo",
+    "url": "https://www.bipm.org/en/faq-redefinition-second"
+   }
+  ],
+  "link": "/relativita/quota?par=7",
+  "lab": "/relativita/quota?par=7"
  },
  {
   "key": "fondamenti/capitolo/quanti/1-che-cosa-si-misurava/1",

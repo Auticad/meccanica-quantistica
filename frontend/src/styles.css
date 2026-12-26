@@ -382,8 +382,10 @@ body { background: #f6f8fb; }
 @media (max-width: 767px) { .wide-svg > svg { min-width: 560px; } }
 
 /* Buchi neri: immagine calcolata dalla scheda grafica */
-.readouts + .reading-line, .chart + .chart, .reading-line + .chart { margin-top: 1rem; }
+.readouts + .reading-line, .chart + .chart, .reading-line + .chart, .reading-line + .text-secondary { margin-top: 1rem; }
 .bh-image { display: block; width: 100%; aspect-ratio: 5 / 3; background: #000; border-radius: var(--tblr-card-border-radius) var(--tblr-card-border-radius) 0 0; }
+
+.cool-canvas { display: block; width: 100%; height: min(320px, 80vw); background: #0b0d17; border-radius: var(--tblr-card-border-radius) var(--tblr-card-border-radius) 0 0; }
 
 /* Rete della gravità */
 .net-canvas { display: block; width: 100%; height: min(clamp(380px, 62vh, 620px), 115vw); background: #05060f; border-radius: var(--tblr-card-border-radius) var(--tblr-card-border-radius) 0 0; touch-action: pan-y; cursor: grab; }

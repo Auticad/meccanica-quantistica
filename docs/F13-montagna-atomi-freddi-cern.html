@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F13: Tempo in montagna, atomi freddi e CERN</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+html, body { background: #fff; }
+body { margin: 0; color: #1c1c1c; font: 16px/1.62 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
+.page { max-width: 860px; margin: 0 auto; padding: 40px 28px 72px; }
+.cover { border-bottom: 3px solid #e6a817; padding-bottom: 20px; margin-bottom: 24px; }
+.kicker, .meta { font-size: 13px; color: #5f5f5f; margin: 0; }
+h1 { font-size: 36px; line-height: 1.15; margin: 10px 0; color: #e6a817; }
+.subtitle { font-size: 18px; margin: 0 0 8px; }
+h2 { font-size: 25px; line-height: 1.25; color: #e6a817; margin: 46px 0 14px; }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+li { margin: 4px 0; }
+a { color: #8a6200; }
+.summary, .toc { background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 20px; margin: 0 0 24px; }
+.summary p { margin: 0; }
+.toc ol { margin: 4px 0 0; padding-left: 22px; }
+.toc a { color: #1c1c1c; text-decoration: none; }
+code { font-family: "IBM Plex Mono", Consolas, monospace; font-size: .88em; background: #f0ede8; color: #8b4513; padding: 1px 5px; border-radius: 3px; }
+.label { display: inline-block; background: #f5edd8; color: #5c4a14; font: 12px "IBM Plex Mono", Consolas, monospace; padding: 3px 10px; border-left: 3px solid #e6a817; }
+pre { margin: 0 0 18px; background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 16px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; }
+pre code { background: none; color: #000; padding: 0; font-size: inherit; }
+pre .k { color: #b8860b; font-weight: 600; }
+pre .s { color: #2e7d32; }
+pre .v { color: #6a1b9a; font-style: italic; }
+pre .c { color: #6a6a6a; font-style: italic; }
+pre .f { color: #1565c0; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 14.5px; }
+thead th { background: #e6a817; color: #1c1c1c; text-align: left; padding: 8px 10px; }
+td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
+.warn { background: #fff8e1; border-left: 3px solid #e6a817; padding: 12px 16px; margin: 0 0 18px; }
+.ok { background: #e8f5e9; border-left: 3px solid #2e7d32; padding: 12px 16px; margin: 0 0 18px; }
+@media print {
+  @page { size: A4; margin: 14mm 0; }
+  body { font-size: 11pt; }
+  .page { max-width: none; padding: 0 12mm; }
+  pre { white-space: pre-wrap; }
+  pre, table, .warn, .ok, .summary, .toc { break-inside: avoid; }
+}
+p code, li code, td code { overflow-wrap: anywhere; }
+.eq { text-align: center; font: 17px "IBM Plex Mono", Consolas, monospace; background: #fffdf0; padding: 10px; margin: 0 0 14px; overflow-wrap: anywhere; }
+sup, sub { font-size: .72em; line-height: 0; }
+</style>
+</head>
+<body>
+<div class="page">
+<header class="cover">
+<p class="kicker">Meccanica Quantistica</p>
+<h1>F13: Tempo in montagna, atomi freddi e CERN</h1>
+<p class="subtitle">Un capitolo di relatività, uno sui laser e una sezione nuova con otto capitoli.</p>
+<p class="meta">26 dicembre 2026</p>
+</header>
+<div class="summary"><p><strong>In sintesi.</strong> Relatività spiega perché in montagna il tempo corre di più, con grafici e conti svolti. Laser mostra come la luce raffredda gli atomi. CERN ha una voce propria nel menu: storia, struttura, esperimenti, scoperte e progetti, aggiornati al 26 dicembre 2026.</p></div>
+<nav class="toc"><strong>Indice</strong><ol>
+<li><a href="#s1">Dove trovarli</a></li><li><a href="#s2">Il tempo in montagna</a></li><li><a href="#s3">Raffreddare gli atomi</a></li><li><a href="#s4">Gli otto capitoli sul CERN</a></li><li><a href="#s5">I cinque laboratori nuovi</a></li><li><a href="#s6">Che cosa provare sul PC</a></li><li><a href="#s7">Verifiche e limiti</a></li></ol></nav>
+
+<h2 id="s1">1. Dove trovarli</h2>
+<table><thead><tr><th>Argomento</th><th>Nel menu</th><th>Indirizzo</th></tr></thead><tbody>
+<tr><td>Il tempo in montagna</td><td>Relatività, terza scheda «Pianura e montagna»</td><td><code>/relativita/quota</code></td></tr>
+<tr><td>Raffreddare gli atomi</td><td>Laser, capitolo che segue le applicazioni</td><td><code>/laser/raffreddamento</code></td></tr>
+<tr><td>CERN</td><td>voce propria, dopo Laser</td><td><code>/cern</code></td></tr>
+</tbody></table>
+<p>Tutti entrano anche nella ricerca, nella chat, nella mappa 3D e nel quiz, che passa da 150 a 170 domande.</p>
+
+<h2 id="s2">2. Il tempo in montagna</h2>
+<p>In alto il tempo scorre più in fretta. Il principio di equivalenza, spiegato con un razzo, porta alla formula:</p>
+<p class="eq">Δt / t = g h / c²</p>
+<p><strong>Torino e Plateau Rosa.</strong> Con h = 3250 m: 9,81 · 3250 / (2,998 · 10<sup>8</sup>)² = 3,55 · 10<sup>−13</sup>. In un giorno, 86.400 secondi, fanno <strong>31 miliardesimi di secondo</strong>. L'esperimento italiano degli anni Settanta ne misurò tra 33,8 e 36,5; gli autori lo giudicarono compatibile, tenendo conto degli errori.</p>
+<table><thead><tr><th>Dove</th><th>Anticipo in un giorno</th><th>Anticipo in un anno</th></tr></thead><tbody>
+<tr><td>1000 m</td><td>9,4 ns</td><td>3,4 µs</td></tr>
+<tr><td>Monte Bianco</td><td>45 ns</td><td>17 µs</td></tr>
+<tr><td>Everest</td><td>83 ns</td><td>30 µs</td></tr>
+</tbody></table>
+<p>Il capitolo svolge anche una vita sul Monte Bianco, un volo di linea, dove quota e velocità si oppongono, e la rotazione della Terra: al livello del mare tutti gli orologi battono insieme, dal polo all'equatore.</p>
+
+<h2 id="s3">3. Raffreddare gli atomi</h2>
+<p>Un atomo che va incontro a un fascio laser lo vede più blu. Se il laser è appena sotto la riga, assorbe quasi solo da quel lato e frena. Il limite è:</p>
+<p class="eq">k T = ħ Γ / 2 &nbsp; → &nbsp; 146 µK per il rubidio</p>
+<p>Seguono la trappola magneto-ottica, il raffreddamento di Sisifo, l'evaporazione e i condensati.</p>
+<div class="warn"><strong>Una precisazione sul CERN.</strong> Il raffreddamento laser non è nato al CERN e non serve a raffreddare l'LHC, i cui magneti usano elio liquido. Al CERN lo impiegano gli esperimenti sull'antimateria: ALPHA sugli anti-atomi (2021) e sugli ioni che raffreddano i positroni (2025), AEgIS sul positronio (2024).</div>
+
+<h2 id="s4">4. Gli otto capitoli sul CERN</h2>
+<table><thead><tr><th>Capitolo</th><th>Che cosa contiene</th></tr></thead><tbody>
+<tr><td>La storia</td><td>nascita nel 1954, le macchine, il web</td></tr>
+<tr><td>Com'è organizzato</td><td>Consiglio, bilancio 2026, quota italiana, catena degli acceleratori, impianti minori</td></tr>
+<tr><td>Come funziona l'LHC</td><td>la formula p = 0,3 B R svolta, perché due fasci, luminosità, energia del fascio</td></tr>
+<tr><td>I rivelatori e gli esperimenti</td><td>strati, massa invariante, i nove esperimenti dell'LHC</td></tr>
+<tr><td>Le scoperte</td><td>correnti neutre, W e Z, tre neutrini, Higgs, e che cosa non si è trovato</td></tr>
+<tr><td>La fabbrica di antimateria</td><td>come si produce, caduta libera, il viaggio in camion del 2026</td></tr>
+<tr><td>I progetti attuali</td><td>arresto del 2026, HiLumi, il futuro anello con ragioni a favore e contro, risultati di fine anno</td></tr>
+<tr><td>Equivoci e problemi</td><td>sei frasi da correggere, tre problemi</td></tr>
+</tbody></table>
+<p>L'LHC è <strong>fermo dal 29 giugno 2026</strong> e ripartirà nel 2030. Il capitolo sui progetti riporta la data dell'ultimo aggiornamento: è quello che invecchierà prima.</p>
+
+<h2 id="s5">5. I cinque laboratori nuovi</h2>
+<table><thead><tr><th>Laboratorio</th><th>Che cosa mostra</th></tr></thead><tbody>
+<tr><td>Due orologi a quote diverse</td><td>anticipo per ogni coppia di quote, fino ai satelliti</td></tr>
+<tr><td>Raffredda una nube di atomi</td><td>centinaia di atomi e un fotone alla volta; sopra la riga il gas si scalda</td></tr>
+<tr><td>Progetta un acceleratore</td><td>anello, magneti e particelle; con gli elettroni comanda la luce persa in curva</td></tr>
+<tr><td>Conta i neutrini</td><td>altezza e larghezza del picco della Z</td></tr>
+<tr><td>Scoperta o fluttuazione?</td><td>dati simulati, da 1 a 80 fb⁻¹; con «Non dirmelo» devi decidere tu</td></tr>
+</tbody></table>
+
+<h2 id="s6">6. Che cosa provare sul PC</h2>
+<ol>
+<li>Apri l'app dall'icona sul Desktop: la prima volta prepara la nuova versione, in alcuni minuti.</li>
+<li>Relatività, «Pianura e montagna», paragrafo 4: scegli «Torino e Plateau Rosa» e confronta con il conto svolto.</li>
+<li>Laser, «Raffreddare gli atomi», paragrafo 3: premi Avvia, poi «Sopra: scalda».</li>
+<li>CERN, «Le scoperte», paragrafo 3: scegli «Non dirmelo», parti da 5 fb⁻¹ e aumenta.</li>
+<li>In Stato ripeti la misura della ricerca: ora ha 84 domande.</li>
+</ol>
+<h3>Commit</h3>
+<pre><code><span class="k">cd</span> <span class="s">C:\dev\meccanica-quantistica</span>
+<span class="k">git</span> add <span class="f">-A</span>
+<span class="k">git</span> commit <span class="f">-m</span> <span class="s">"F13: tempo in montagna, raffreddamento laser e sezione CERN"</span>
+<span class="k">git</span> push</code></pre>
+
+<h2 id="s7">7. Verifiche e limiti</h2>
+<div class="ok"><strong>Superate.</strong> 77 prove del frontend e 31 del backend. Le formule sono confrontate con valori noti: Plateau Rosa, limite Doppler del rubidio, energia dell'LHC, larghezza della Z. Tutte le pagine della demo sono state aperte a larghezza da computer e da telefono; i laboratori anche ai valori estremi.</div>
+<ul>
+<li><strong>Testi.</strong> Li ha scritti un'intelligenza artificiale a partire dalle fonti citate. Non li ha riletti un fisico.</li>
+<li><strong>Ricerca.</strong> Con le sole parole trova la risposta giusta in 72 casi su 84. La misura con le chiavi va fatta sul tuo PC.</li>
+<li><strong>Atomi freddi.</strong> Il modello ha due soli livelli: non scende sotto il limite Doppler, mentre gli atomi veri sì.</li>
+<li><strong>Picco dell'Higgs.</strong> I dati sono simulati, con numeri verosimili. Non sono dati del CERN.</li>
+<li><strong>Foto.</strong> Sono nove, con licenza libera o di pubblico dominio, caricate da Wikimedia Commons: serve la connessione.</li>
+</ul>
+</div>
+</body>
+</html>
