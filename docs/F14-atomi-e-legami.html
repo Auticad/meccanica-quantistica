@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F14: Atomi e legami</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+html, body { background: #fff; }
+body { margin: 0; color: #1c1c1c; font: 16px/1.62 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
+.page { max-width: 860px; margin: 0 auto; padding: 40px 28px 72px; }
+.cover { border-bottom: 3px solid #e6a817; padding-bottom: 20px; margin-bottom: 24px; }
+.kicker, .meta { font-size: 13px; color: #5f5f5f; margin: 0; }
+h1 { font-size: 36px; line-height: 1.15; margin: 10px 0; color: #e6a817; }
+.subtitle { font-size: 18px; margin: 0 0 8px; }
+h2 { font-size: 25px; line-height: 1.25; color: #e6a817; margin: 46px 0 14px; }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+li { margin: 4px 0; }
+a { color: #8a6200; }
+.summary, .toc { background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 20px; margin: 0 0 24px; }
+.summary p { margin: 0; }
+.toc ol { margin: 4px 0 0; padding-left: 22px; }
+.toc a { color: #1c1c1c; text-decoration: none; }
+code { font-family: "IBM Plex Mono", Consolas, monospace; font-size: .88em; background: #f0ede8; color: #8b4513; padding: 1px 5px; border-radius: 3px; }
+.label { display: inline-block; background: #f5edd8; color: #5c4a14; font: 12px "IBM Plex Mono", Consolas, monospace; padding: 3px 10px; border-left: 3px solid #e6a817; }
+pre { margin: 0 0 18px; background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 16px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; }
+pre code { background: none; color: #000; padding: 0; font-size: inherit; }
+pre .k { color: #b8860b; font-weight: 600; }
+pre .s { color: #2e7d32; }
+pre .v { color: #6a1b9a; font-style: italic; }
+pre .c { color: #6a6a6a; font-style: italic; }
+pre .f { color: #1565c0; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 14.5px; }
+thead th { background: #e6a817; color: #1c1c1c; text-align: left; padding: 8px 10px; }
+td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
+.warn { background: #fff8e1; border-left: 3px solid #e6a817; padding: 12px 16px; margin: 0 0 18px; }
+.ok { background: #e8f5e9; border-left: 3px solid #2e7d32; padding: 12px 16px; margin: 0 0 18px; }
+@media print {
+  @page { size: A4; margin: 14mm 0; }
+  body { font-size: 11pt; }
+  .page { max-width: none; padding: 0 12mm; }
+  pre { white-space: pre-wrap; }
+  pre, table, .warn, .ok, .summary, .toc { break-inside: avoid; }
+}
+p code, li code, td code { overflow-wrap: anywhere; }
+.eq { text-align: center; font: 17px "IBM Plex Mono", Consolas, monospace; background: #fffdf0; padding: 10px; margin: 0 0 14px; overflow-wrap: anywhere; }
+sup, sub { font-size: .72em; line-height: 0; }
+</style>
+</head>
+<body>
+<div class="page">
+<header class="cover">
+<p class="kicker">Meccanica Quantistica</p>
+<h1>F14: Atomi e legami</h1>
+<p class="subtitle">Atomi in 3D, coppie che si legano o no, molecole, reazioni e legami deboli.</p>
+<p class="meta">2 gennaio 2027</p>
+</header>
+<div class="summary"><p><strong>In sintesi.</strong> Una sezione nuova mostra gli atomi in 3D, come nel video, e fa scegliere due atomi da un elenco di venti: l'app dice se si legano e spiega il motivo chimico e quello fisico. Ho aggiunto le molecole comuni, cinque reazioni e i legami deboli.</p></div>
+<nav class="toc"><strong>Indice</strong><ol>
+<li><a href="#s1">Dove si trova</a></li><li><a href="#s2">I cinque capitoli</a></li><li><a href="#s3">Orbite o nuvole</a></li><li><a href="#s4">Come decide se due atomi si legano</a></li><li><a href="#s5">Che cosa provare sul PC</a></li><li><a href="#s6">Verifiche e limiti</a></li></ol></nav>
+
+<h2 id="s1">1. Dove si trova</h2>
+<p>Nel menu c'è la voce nuova <strong>Atomi e legami</strong>, dopo CERN (indirizzo <code>/atomi</code>). Sono cinque capitoli, ciascuno con un laboratorio in 3D, esercizi svolti e fonti. Entrano anche nella ricerca, nella chat, nella mappa 3D e nel quiz, che passa da 170 a 183 domande.</p>
+
+<h2 id="s2">2. I cinque capitoli</h2>
+<table><thead><tr><th>Capitolo</th><th>Laboratorio</th><th>Che cosa si fa</th></tr></thead><tbody>
+<tr><td>Com'è fatto un atomo</td><td>Un atomo in 3D</td><td>20 elementi, a orbite o a nuvole; gusci, carica schermata, energia di ionizzazione</td></tr>
+<tr><td>Si legano o no?</td><td>Avvicina due atomi</td><td>scegli la coppia, avvicinali: risposta, motivo chimico, motivo fisico, curva di energia</td></tr>
+<tr><td>Le molecole comuni</td><td>Monta una molecola</td><td>18 molecole con forma, angoli, polarità; si montano atomo per atomo</td></tr>
+<tr><td>Rompere e rifare i legami</td><td>Da dove viene il calore</td><td>5 reazioni: legami rotti, legami formati, confronto con il valore misurato</td></tr>
+<tr><td>I legami deboli</td><td>Dal gas alla goccia</td><td>64 atomi di argon che condensano quando li raffreddi</td></tr>
+</tbody></table>
+
+<h2 id="s3">3. Orbite o nuvole</h2>
+<p>Il video da cui sei partito mostra gli elettroni su orbite. È il modello di Bohr: utile per contare gli elettroni, ma gli elettroni veri non hanno traiettorie. Per questo ogni atomo ha due viste, con un tasto:</p>
+<ul>
+<li><strong>a orbite</strong>, come nel video: nucleo luminoso, gusci colorati, elettroni che girano;</li>
+<li><strong>a nuvole</strong>: ogni punto è una posizione probabile, estratta dalla densità calcolata con le regole di Slater.</li>
+</ul>
+<p>Il nucleo è ingrandito migliaia di volte, altrimenti non si vedrebbe. Una barra indica sempre 1 ångström.</p>
+
+<h2 id="s4">4. Come decide se due atomi si legano</h2>
+<p>Le coppie possibili tra 20 elementi sono 210. Per ciascuna il laboratorio applica le stesse regole:</p>
+<table><thead><tr><th>Caso</th><th>Regola</th><th>Esempi</th></tr></thead><tbody>
+<tr><td>Nessun legame</td><td>uno dei due è un gas nobile: guscio pieno, ordine di legame zero</td><td>He + He, Ne + Na</td></tr>
+<tr><td>Covalente</td><td>due non metalli; polare se le elettronegatività differiscono di almeno 0,5</td><td>H + H, H + O</td></tr>
+<tr><td>Ionico</td><td>metallo dei gruppi 1 e 2 con un non metallo, oppure differenza di almeno 1,7</td><td>Na + Cl, Mg + O</td></tr>
+<tr><td>Metallico</td><td>due metalli</td><td>Cu + Cu, Na + K</td></tr>
+</tbody></table>
+<p><strong>Motivo chimico:</strong> quanti elettroni mancano a ciascuno e chi li attira di più. <strong>Motivo fisico:</strong> l'energia. Per il sale, ad esempio:</p>
+<p class="eq">5,14 − 3,61 = 1,53 eV di costo &nbsp;→&nbsp; ripagato sotto 14,4 / 1,53 = 9,4 Å</p>
+<table><thead><tr><th>Dato</th><th>Da dove viene</th></tr></thead><tbody>
+<tr><td>Distanza di equilibrio</td><td>misurata per 92 coppie (NIST), stimata dai raggi per le altre</td></tr>
+<tr><td>Energia di legame</td><td>tabelle di valori medi, per 35 tipi di legame</td></tr>
+<tr><td>Ordine di legame</td><td>calcolato riempiendo gli orbitali molecolari</td></tr>
+<tr><td>Composto che si forma</td><td>scelto tra i composti noti per 103 coppie; per altre 50 viene dalla regola, e il laboratorio lo scrive; 57 non si legano</td></tr>
+</tbody></table>
+
+<h2 id="s5">5. Che cosa provare sul PC</h2>
+<ol>
+<li>Apri l'app dall'icona sul Desktop: la prima volta prepara la nuova versione, in alcuni minuti.</li>
+<li>Atomi e legami, «Si legano o no?», paragrafo 2: premi <strong>H + H</strong> e poi Avvia. Ripeti con <strong>He + He</strong>.</li>
+<li>Premi <strong>Na + Cl</strong> e trascina la distanza: l'elettrone salta a 9,4 Å. Cambia vista in «A nuvole».</li>
+<li>«Le molecole comuni», paragrafo 2: porta a zero «Atomi montati» e premi Avvia con l'etanolo.</li>
+<li>«I legami deboli», paragrafo 2: avvia a 300 K, poi scendi a 40 K.</li>
+<li>In Stato ripeti la misura della ricerca: ora ha 92 domande.</li>
+</ol>
+<h3>Commit</h3>
+<pre><code><span class="k">cd</span> <span class="s">C:\dev\meccanica-quantistica</span>
+<span class="k">git</span> add <span class="f">-A</span>
+<span class="k">git</span> commit <span class="f">-m</span> <span class="s">"F14: sezione Atomi e legami con atomi 3D, coppie, molecole e reazioni"</span>
+<span class="k">git</span> push</code></pre>
+
+<h2 id="s6">6. Verifiche e limiti</h2>
+<div class="ok"><strong>Superate.</strong> 85 prove del frontend e 31 del backend. Le prove controllano tutte le 210 coppie, gli ordini di legame noti (azoto 3, ossigeno 2 con due elettroni spaiati, elio 0), gli angoli delle molecole e il bilancio delle cinque reazioni, entro il 6% dal valore misurato. Le pagine sono state aperte a larghezza da computer e da telefono.</div>
+<ul>
+<li><strong>Testi.</strong> Li ha scritti un'intelligenza artificiale a partire dalle fonti citate. Non li ha riletti un chimico.</li>
+<li><strong>Curve di energia.</strong> Distanza e profondità sono dati; la forma è un modello (Morse, ioni, Lennard-Jones).</li>
+<li><strong>Composti.</strong> Nomi e formule delle 103 coppie comuni vengono dalle mie conoscenze di chimica, non da una fonte per ciascuno.</li>
+<li><strong>Cinquanta coppie.</strong> Per quelle meno comuni la formula viene dalla regola degli elettroni mancanti e può non corrispondere a un composto reale.</li>
+<li><strong>Ferro e rame.</strong> Sono semplificati: i loro elettroni 3d contano più di quanto appare.</li>
+<li><strong>Molecole.</strong> Distanze, angoli e dipoli sono i valori sperimentali di uso comune; non li ho ricontrollati uno a uno su una fonte.</li>
+<li><strong>Reazioni.</strong> Il passaggio per atomi liberi è un conto, non il percorso vero.</li>
+<li><strong>Ricerca.</strong> Con le sole parole trova la risposta giusta in 80 casi su 92.</li>
+</ul>
+</div>
+</body>
+</html>

@@ -8,7 +8,7 @@ import { CavityScheme, CpaScheme, Eye, GaussianScheme, Harmonic, Levels, LineSha
 
 export const FIGURES: Record<FigureKey, ComponentType> = { Ultraviolet, Photoelectric, Compton, Scale, Processes, LineShape, Levels, OutputPower, CavityScheme, GaussianScheme, CpaScheme, TypesMap, Harmonic, Eye, SingleSlit, PhaseSpace, AtomSize, SternGerlach, NeutronTurns, Zeeman, EnergyParts, MoDiagram, StarFates, LightCones, ShadowRays, DiskJet, AreaLaw, PageCurve, MassScale, MountainClocks, Elevator, CoolingIdea, TrapScheme, AcceleratorChain, DetectorLayers, Particles }
 
-const labs = () => import('../pages/LaserLabs'), basics = () => import('../pages/FoundationLabs'), holes = () => import('../pages/BlackHoleLabs'), cern = () => import('../pages/CernLabs')
+const labs = () => import('../pages/LaserLabs'), basics = () => import('../pages/FoundationLabs'), holes = () => import('../pages/BlackHoleLabs'), cern = () => import('../pages/CernLabs'), atoms = () => import('../pages/AtomLabs')
 export const LABS: Record<LabKey, ComponentType> = {
   amplificatore: lazy(() => labs().then((m) => ({ default: m.AmplifierLab }))),
   bilancio: lazy(() => labs().then((m) => ({ default: m.RateLab }))),
@@ -33,4 +33,9 @@ export const LABS: Record<LabKey, ComponentType> = {
   anello: lazy(() => cern().then((m) => ({ default: m.RingLab }))),
   zeta: lazy(() => cern().then((m) => ({ default: m.ZetaLab }))),
   picco: lazy(() => cern().then((m) => ({ default: m.PeakLab }))),
+  atomo3d: lazy(() => atoms().then((m) => ({ default: m.AtomLab }))),
+  coppia: lazy(() => atoms().then((m) => ({ default: m.PairLab }))),
+  molecola: lazy(() => atoms().then((m) => ({ default: m.MoleculeLab }))),
+  reazione: lazy(() => atoms().then((m) => ({ default: m.ReactionLab }))),
+  gas: lazy(() => atoms().then((m) => ({ default: m.GasLab }))),
 }

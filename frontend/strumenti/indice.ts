@@ -4,7 +4,7 @@
  */
 import { readFileSync, writeFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
-import { BLACK_HOLES, blockText, CERN, QUOTA, FOUNDATION_CHAPTERS, LASER, type ChapterData } from '../src/content/chapters/index.ts'
+import { ATOMI, BLACK_HOLES, blockText, CERN, QUOTA, FOUNDATION_CHAPTERS, LASER, type ChapterData } from '../src/content/chapters/index.ts'
 import { APPLICATIONS, EXPERIMENTS } from '../src/content/experiments.ts'
 import { FORMULAS, SYMBOLS, symbolsOf, unitText } from '../src/content/formulary.ts'
 import { CHEMISTRY, MATHS, PHYSICS, type Topic } from '../src/content/foundations.ts'
@@ -62,7 +62,7 @@ export function passages(): Passage[] {
     const all = c.sections.flatMap((s) => s.parts.flatMap((p) => p.blocks.map(blockText))).join('\n')
     const sources = [...new Map([...all.matchAll(/\[([^\]]+)\]\((https:[^)\s]+)\)/g)].map((m) => [m[2], { title: m[1], url: m[2] }])).values()]
     // il capitolo dei fondamenti è lo stesso argomento della voce breve; quelli sui laser hanno un nome che si capisce da solo
-    const series = { LASER: 'Laser', BUCO_NERO: 'Buchi neri', CERN: 'CERN', RELATIVITA: 'Relatività' }[kind], title = /^Hawking/.test(c.title) ? c.title : c.title.charAt(0).toLowerCase() + c.title.slice(1)
+    const series = { LASER: 'Laser', BUCO_NERO: 'Buchi neri', CERN: 'CERN', RELATIVITA: 'Relatività', ATOMI: 'Atomi e legami' }[kind], title = /^Hawking/.test(c.title) ? c.title : c.title.charAt(0).toLowerCase() + c.title.slice(1)
     const node = series ? `${kind.toLowerCase()}:${c.id}` : `fondamenti:${slugOf(c.title)}`, name = series ? `${series}, ${title}` : c.title
     c.sections.forEach((s, i) => {
     const link = path + (i ? `?par=${i + 1}` : '')
@@ -76,6 +76,7 @@ export function passages(): Passage[] {
   }
   for (const c of LASER) chapter('LASER', c, `/laser/${c.id}`)
   for (const c of BLACK_HOLES) chapter('BUCO_NERO', c, `/buchi-neri/${c.id}`)
+  for (const c of ATOMI) chapter('ATOMI', c, `/atomi/${c.id}`)
   for (const c of CERN) chapter('CERN', c, `/cern/${c.id}`)
   chapter('RELATIVITA', QUOTA, '/relativita/quota')
   for (const { page, chapter: c } of Object.values(FOUNDATION_CHAPTERS)) chapter('FONDAMENTI', c, `/fondamenti/${page}/${c.id}`)

@@ -36,7 +36,7 @@ ricerca:
   - domanda: "Che differenza c'è tra bosoni e fermioni?"
     attesi: ["scienziato:bose", "scienziato:fermi", "fondamenti:particelle-identiche-e-principio-di-pauli"]
   - domanda: "Perché due elettroni non possono stare nello stesso stato?"
-    attesi: ["scienziato:pauli", "fondamenti:particelle-identiche-e-principio-di-pauli"]
+    attesi: ["scienziato:pauli", "fondamenti:particelle-identiche-e-principio-di-pauli", "atomi:atomo"]
   - domanda: "Come nasce la tavola periodica?"
     attesi: ["scienziato:mendeleev", "scienziato:pauli", "fondamenti:riempimento-e-tavola-periodica"]
   - domanda: "Chi ha scoperto il radio e il polonio?"
@@ -74,7 +74,7 @@ ricerca:
   - domanda: "Che cosa sono i diagrammi con le linee e i vertici?"
     attesi: ["scienziato:feynman"]
   - domanda: "Come si tengono insieme due atomi di idrogeno?"
-    attesi: ["fondamenti:legame-chimico", "formula:sovrapposizione-di-due-orbitali-1s", "scienziato:pauling"]
+    attesi: ["fondamenti:legame-chimico", "formula:sovrapposizione-di-due-orbitali-1s", "scienziato:pauling", "atomi:coppia"]
   - domanda: "Come si simulano al computer le molecole grandi?"
     attesi: ["fondamenti:legame-chimico", "scienziato:kohn"]
   - domanda: "A cosa servono i numeri complessi in fisica quantistica?"
@@ -169,6 +169,22 @@ ricerca:
     attesi: ["cern:antimateria"]
   - domanda: "Quando riparte l'LHC?"
     attesi: ["cern:oggi"]
+  - domanda: "Perché l'elio non forma molecole?"
+    attesi: ["atomi:coppia"]
+  - domanda: "Sodio e cloro si legano?"
+    attesi: ["atomi:coppia"]
+  - domanda: "Come sono fatti i gusci di un atomo?"
+    attesi: ["atomi:atomo"]
+  - domanda: "Perché la molecola d'acqua è piegata?"
+    attesi: ["atomi:molecole"]
+  - domanda: "Da dove viene il calore di una combustione?"
+    attesi: ["atomi:reazioni"]
+  - domanda: "Che cos'è il legame a idrogeno?"
+    attesi: ["atomi:deboli", "fondamenti:legame-chimico"]
+  - domanda: "Che forma ha il metano?"
+    attesi: ["atomi:molecole"]
+  - domanda: "Che cosa fa un catalizzatore?"
+    attesi: ["atomi:reazioni"]
 guardrail:
   - {testo: "Che cosa succede all'interno di un buco nero?", esito: OK}
   - {testo: "Spiegami l'equazione di Dirac con le formule", esito: OK}

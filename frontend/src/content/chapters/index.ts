@@ -6,6 +6,7 @@ import { LASER_B } from './laserB.ts'
 import { LEGAME } from './legame.ts'
 import { QUANTI } from './quanti.ts'
 import { SPIN } from './spin.ts'
+import { ATOMI } from './atomi.ts'
 import { CERN_A } from './cernA.ts'
 import { CERN_B } from './cernB.ts'
 import { QUOTA } from './quota.ts'
@@ -16,6 +17,7 @@ export type { ChapterData } from './types.ts'
 const AT = LASER_B.findIndex((c) => c.id === 'applicazioni') + 1
 export const LASER = [...LASER_A, ...LASER_B.slice(0, AT), RAFFREDDAMENTO, ...LASER_B.slice(AT)]
 export const CERN = [...CERN_A, ...CERN_B]
+export { ATOMI }
 /** Capitolo aperto come scheda della pagina Relatività. */
 export { QUOTA }
 export const BLACK_HOLES = [...HOLES_A, ...HOLES_B]

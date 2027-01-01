@@ -2,11 +2,12 @@ import { IconChevronRight } from '@tabler/icons-react'
 import { useEffect } from 'react'
 import { Link, Navigate, useParams } from 'react-router-dom'
 import Chapter from '../components/Chapter'
-import { BLACK_HOLES, CERN, LASER } from '../content/chapters'
+import { ATOMI, BLACK_HOLES, CERN, LASER } from '../content/chapters'
 
 const SERIES = {
   laser: { name: 'Laser', chapters: LASER, intro: 'Tredici capitoli, dal ragionamento di Einstein agli atomi quasi fermi. Si possono leggere in ordine o uno alla volta; nove hanno una prova interattiva.' },
   'buchi-neri': { name: 'Buchi neri', chapters: BLACK_HOLES, intro: 'Nove capitoli, dalle stelle oscure del Settecento alle fusioni registrate nel 2025. Si possono leggere in ordine o uno alla volta; cinque hanno un laboratorio.' },
+  atomi: { name: 'Atomi e legami', chapters: ATOMI, intro: 'Cinque capitoli, ciascuno con un laboratorio in 3D: com’è fatto un atomo, che cosa succede quando due atomi si incontrano, le molecole comuni, le reazioni e i legami deboli.' },
   cern: { name: 'CERN', chapters: CERN, intro: 'Otto capitoli: come nasce, com’è fatto, che cosa ha scoperto e a che cosa lavora oggi. Si possono leggere in ordine o uno alla volta; due hanno un laboratorio.' },
 }
 type Name = keyof typeof SERIES

@@ -6247,6 +6247,1132 @@
   "lab": "/buchi-neri/domande?par=3"
  },
  {
+  "key": "atomi/capitolo/atomo/1-il-disegno-che-tutti-conoscono/1",
+  "kind": "ATOMI",
+  "node": "atomi:atomo",
+  "heading": "Atomi e legami, com’è fatto un atomo: Orbite o nuvole?, Il disegno che tutti conoscono",
+  "body": "Un nucleo al centro e gli elettroni che gli girano attorno come pianeti: è l'immagine di Bohr, del 1913. Serve ancora per **contare** gli elettroni, guscio per guscio. Ma non descrive ciò che accade.\n\nUn elettrone non ha una traiettoria. Ha una **nuvola di probabilità**: zone dove è facile trovarlo e zone dove è quasi impossibile. Il laboratorio qui sotto mostra entrambe le viste, per lo stesso atomo.",
+  "sources": [
+   {
+    "title": "energie di ionizzazione",
+    "url": "https://en.wikipedia.org/wiki/Ionization_energies_of_the_elements_(data_page"
+   },
+   {
+    "title": "affinità elettroniche",
+    "url": "https://en.wikipedia.org/wiki/Electron_affinity_(data_page"
+   },
+   {
+    "title": "elettronegatività",
+    "url": "https://en.wikipedia.org/wiki/Electronegativities_of_the_elements_(data_page"
+   },
+   {
+    "title": "raggi covalenti",
+    "url": "https://en.wikipedia.org/wiki/Covalent_radius"
+   }
+  ],
+  "link": "/atomi/atomo",
+  "lab": "/atomi/atomo"
+ },
+ {
+  "key": "atomi/capitolo/atomo/1-perche-l-atomo-non-crolla/1",
+  "kind": "ATOMI",
+  "node": "atomi:atomo",
+  "heading": "Atomi e legami, com’è fatto un atomo: Orbite o nuvole?, Perché l’atomo non crolla",
+  "body": "Una carica che gira irradia energia. Secondo la fisica classica l'elettrone cadrebbe sul nucleo in un centesimo di miliardesimo di secondo.\n\nLa meccanica quantistica lo impedisce con il principio di [indeterminazione](/fondamenti/fisica/indeterminazione): chiudere l'elettrone in una regione di raggio $r$ gli dà un impulso dell'ordine di $\\hbar/r$, quindi energia cinetica. L'energia totale è\n\n$$E(r) \\simeq \\frac{\\hbar^2}{2mr^2}-\\frac{e^2}{4\\pi\\varepsilon_0 r}$$\n\nPiù vicino al nucleo l'attrazione cresce come $1/r$, ma il costo cinetico cresce come $1/r^2$ e vince. Il minimo si trova derivando:\n\n$$r = \\frac{4\\pi\\varepsilon_0\\hbar^2}{me^2} = a_0 = 0{,}529\\ \\text{Å}, \\qquad E = -13{,}6\\ \\text{eV}$$\n\nSono il raggio di Bohr e l'energia dell'[idrogeno](/schrodinger/idrogeno). La dimensione degli atomi è un compromesso tra attrazione elettrica e indeterminazione.",
+  "sources": [
+   {
+    "title": "energie di ionizzazione",
+    "url": "https://en.wikipedia.org/wiki/Ionization_energies_of_the_elements_(data_page"
+   },
+   {
+    "title": "affinità elettroniche",
+    "url": "https://en.wikipedia.org/wiki/Electron_affinity_(data_page"
+   },
+   {
+    "title": "elettronegatività",
+    "url": "https://en.wikipedia.org/wiki/Electronegativities_of_the_elements_(data_page"
+   },
+   {
+    "title": "raggi covalenti",
+    "url": "https://en.wikipedia.org/wiki/Covalent_radius"
+   }
+  ],
+  "link": "/atomi/atomo",
+  "lab": "/atomi/atomo"
+ },
+ {
+  "key": "atomi/capitolo/atomo/2-laboratorio/1",
+  "kind": "ATOMI",
+  "node": "atomi:atomo",
+  "heading": "Atomi e legami, com’è fatto un atomo: Laboratorio",
+  "body": "**Che cosa provare.** Confronta sodio e cloro: undici e diciassette elettroni, ma il sodio è più grande. Passa alla vista a nuvole e guarda quanto è lontano il suo unico elettrone esterno. Poi scegli neon: tutto compatto, nessun posto libero.",
+  "sources": [
+   {
+    "title": "energie di ionizzazione",
+    "url": "https://en.wikipedia.org/wiki/Ionization_energies_of_the_elements_(data_page"
+   },
+   {
+    "title": "affinità elettroniche",
+    "url": "https://en.wikipedia.org/wiki/Electron_affinity_(data_page"
+   },
+   {
+    "title": "elettronegatività",
+    "url": "https://en.wikipedia.org/wiki/Electronegativities_of_the_elements_(data_page"
+   },
+   {
+    "title": "raggi covalenti",
+    "url": "https://en.wikipedia.org/wiki/Covalent_radius"
+   }
+  ],
+  "link": "/atomi/atomo?par=2",
+  "lab": "/atomi/atomo?par=2"
+ },
+ {
+  "key": "atomi/capitolo/atomo/3-due-elettroni-per-stato/1",
+  "kind": "ATOMI",
+  "node": "atomi:atomo",
+  "heading": "Atomi e legami, com’è fatto un atomo: I gusci, Due elettroni per stato",
+  "body": "Due elettroni non possono stare nello stesso stato: è il principio di esclusione di [Pauli](/scienziati/pauli). Ogni orbitale ne ospita due, con [spin](/fondamenti/fisica/spin) opposto. Per questo gli elettroni si dispongono a strati.\n\n- 1 (K); Orbitali: 1s; Posti: 2\n- 2 (L); Orbitali: 2s, 2p; Posti: 8\n- 3 (M); Orbitali: 3s, 3p, 3d; Posti: 18\n- 4 (N); Orbitali: 4s, 4p, 4d, 4f; Posti: 32\n\nL'ordine di riempimento non segue sempre il numero del guscio: il 4s si riempie prima del 3d, quindi potassio e calcio hanno già elettroni nel quarto guscio. Il rame fa eccezione: preferisce il 3d completo e un solo elettrone 4s.\n\nContano soprattutto gli **elettroni esterni**. Un guscio esterno completo, con 8 elettroni (2 per l'elio), è particolarmente stabile: è la regola dell'ottetto.",
+  "sources": [
+   {
+    "title": "energie di ionizzazione",
+    "url": "https://en.wikipedia.org/wiki/Ionization_energies_of_the_elements_(data_page"
+   },
+   {
+    "title": "affinità elettroniche",
+    "url": "https://en.wikipedia.org/wiki/Electron_affinity_(data_page"
+   },
+   {
+    "title": "elettronegatività",
+    "url": "https://en.wikipedia.org/wiki/Electronegativities_of_the_elements_(data_page"
+   },
+   {
+    "title": "raggi covalenti",
+    "url": "https://en.wikipedia.org/wiki/Covalent_radius"
+   }
+  ],
+  "link": "/atomi/atomo?par=3",
+  "lab": "/atomi/atomo?par=3"
+ },
+ {
+  "key": "atomi/capitolo/atomo/4-quanto-tiene-i-suoi-elettroni/1",
+  "kind": "ATOMI",
+  "node": "atomi:atomo",
+  "heading": "Atomi e legami, com’è fatto un atomo: Tre numeri che decidono, Quanto tiene i suoi elettroni",
+  "body": "**Energia di ionizzazione.** Quanto costa strappare un elettrone. Bassa nei metalli (sodio 5,1 eV), altissima nei gas nobili (neon 21,6 eV).\n\n**Affinità elettronica.** Quanto si guadagna aggiungendone uno. Massima nel cloro (3,6 eV); negativa nei gas nobili, che non lo trattengono.\n\n**Elettronegatività.** Quanto un atomo attira gli elettroni di un legame. Nella scala di Pauling va da 0,8 (potassio) a 4,0 (fluoro). Segue all’incirca la media delle prime due.\n\n- Na; Ionizzazione (eV): 5,14; Affinità (eV): 0,55; Elettronegatività: 0,93\n- C; Ionizzazione (eV): 11,26; Affinità (eV): 1,26; Elettronegatività: 2,55\n- O; Ionizzazione (eV): 13,62; Affinità (eV): 1,46; Elettronegatività: 3,44\n- Cl; Ionizzazione (eV): 12,97; Affinità (eV): 3,61; Elettronegatività: 3,16\n- F; Ionizzazione (eV): 17,42; Affinità (eV): 3,40; Elettronegatività: 3,98\n- Ne; Ionizzazione (eV): 21,56; Affinità (eV): negativa; Elettronegatività: non definita",
+  "sources": [
+   {
+    "title": "energie di ionizzazione",
+    "url": "https://en.wikipedia.org/wiki/Ionization_energies_of_the_elements_(data_page"
+   },
+   {
+    "title": "affinità elettroniche",
+    "url": "https://en.wikipedia.org/wiki/Electron_affinity_(data_page"
+   },
+   {
+    "title": "elettronegatività",
+    "url": "https://en.wikipedia.org/wiki/Electronegativities_of_the_elements_(data_page"
+   },
+   {
+    "title": "raggi covalenti",
+    "url": "https://en.wikipedia.org/wiki/Covalent_radius"
+   }
+  ],
+  "link": "/atomi/atomo?par=4",
+  "lab": "/atomi/atomo?par=4"
+ },
+ {
+  "key": "atomi/capitolo/atomo/4-da-dove-vengono-la-carica-schermata/1",
+  "kind": "ATOMI",
+  "node": "atomi:atomo",
+  "heading": "Atomi e legami, com’è fatto un atomo: Tre numeri che decidono, Da dove vengono, la carica schermata",
+  "body": "Un elettrone esterno non sente tutta la carica del nucleo: quelli interni la **schermano**. Le regole di Slater (1930) danno una stima rapida. Ogni elettrone dello stesso guscio scherma 0,35, ogni elettrone del guscio sotto 0,85, quelli più interni 1.\n\n**Sodio**, $1s^2\\,2s^22p^6\\,3s^1$: $Z_{eff} = 11-(8\\cdot0{,}85+2\\cdot1) = 2{,}2$.\n\n**Cloro**, $1s^2\\,2s^22p^6\\,3s^23p^5$: $Z_{eff} = 17-(6\\cdot0{,}35+8\\cdot0{,}85+2\\cdot1) = 6{,}1$.\n\nStesso guscio, ma il cloro tiene i suoi elettroni con una carica quasi tripla. Ecco perché il sodio cede e il cloro prende: è il punto di partenza del capitolo [Si legano o no?](/atomi/coppia).",
+  "sources": [
+   {
+    "title": "energie di ionizzazione",
+    "url": "https://en.wikipedia.org/wiki/Ionization_energies_of_the_elements_(data_page"
+   },
+   {
+    "title": "affinità elettroniche",
+    "url": "https://en.wikipedia.org/wiki/Electron_affinity_(data_page"
+   },
+   {
+    "title": "elettronegatività",
+    "url": "https://en.wikipedia.org/wiki/Electronegativities_of_the_elements_(data_page"
+   },
+   {
+    "title": "raggi covalenti",
+    "url": "https://en.wikipedia.org/wiki/Covalent_radius"
+   }
+  ],
+  "link": "/atomi/atomo?par=4",
+  "lab": "/atomi/atomo?par=4"
+ },
+ {
+  "key": "atomi/capitolo/atomo/5-esercizi-e-fonti/esercizio-1",
+  "kind": "ATOMI",
+  "node": "atomi:atomo",
+  "heading": "Atomi e legami, com’è fatto un atomo, esercizio svolto 1",
+  "body": "Quanti elettroni ha il calcio ($Z = 20$) in ogni guscio, e quanti sono esterni?\n\nSoluzione. 2, 8, 8, 2. Gli esterni sono 2: per questo forma ioni $\\text{Ca}^{2+}$.",
+  "sources": [
+   {
+    "title": "energie di ionizzazione",
+    "url": "https://en.wikipedia.org/wiki/Ionization_energies_of_the_elements_(data_page"
+   },
+   {
+    "title": "affinità elettroniche",
+    "url": "https://en.wikipedia.org/wiki/Electron_affinity_(data_page"
+   },
+   {
+    "title": "elettronegatività",
+    "url": "https://en.wikipedia.org/wiki/Electronegativities_of_the_elements_(data_page"
+   },
+   {
+    "title": "raggi covalenti",
+    "url": "https://en.wikipedia.org/wiki/Covalent_radius"
+   }
+  ],
+  "link": "/atomi/atomo?par=5",
+  "lab": "/atomi/atomo?par=5"
+ },
+ {
+  "key": "atomi/capitolo/atomo/5-esercizi-e-fonti/esercizio-2",
+  "kind": "ATOMI",
+  "node": "atomi:atomo",
+  "heading": "Atomi e legami, com’è fatto un atomo, esercizio svolto 2",
+  "body": "Calcola con le regole di Slater la carica vista da un elettrone esterno dell'ossigeno.\n\nSoluzione. $1s^2\\,2s^22p^4$. Gli altri 5 del secondo guscio schermano $5\\cdot0{,}35 = 1{,}75$, i 2 interni $2\\cdot0{,}85 = 1{,}7$. $Z_{eff} = 8-3{,}45 = 4{,}55$.",
+  "sources": [
+   {
+    "title": "energie di ionizzazione",
+    "url": "https://en.wikipedia.org/wiki/Ionization_energies_of_the_elements_(data_page"
+   },
+   {
+    "title": "affinità elettroniche",
+    "url": "https://en.wikipedia.org/wiki/Electron_affinity_(data_page"
+   },
+   {
+    "title": "elettronegatività",
+    "url": "https://en.wikipedia.org/wiki/Electronegativities_of_the_elements_(data_page"
+   },
+   {
+    "title": "raggi covalenti",
+    "url": "https://en.wikipedia.org/wiki/Covalent_radius"
+   }
+  ],
+  "link": "/atomi/atomo?par=5",
+  "lab": "/atomi/atomo?par=5"
+ },
+ {
+  "key": "atomi/capitolo/atomo/5-esercizi-e-fonti/esercizio-3",
+  "kind": "ATOMI",
+  "node": "atomi:atomo",
+  "heading": "Atomi e legami, com’è fatto un atomo, esercizio svolto 3",
+  "body": "Ricava il raggio di Bohr minimizzando $E(r) = \\hbar^2/2mr^2 - e^2/4\\pi\\varepsilon_0r$.\n\nSoluzione. $dE/dr = -\\hbar^2/mr^3 + e^2/4\\pi\\varepsilon_0r^2 = 0$, da cui $r = 4\\pi\\varepsilon_0\\hbar^2/me^2$. Sostituendo, $E = -me^4/2(4\\pi\\varepsilon_0)^2\\hbar^2 = -13{,}6$ eV. La stima dà il valore esatto: in generale fissa solo l'ordine di grandezza.",
+  "sources": [
+   {
+    "title": "energie di ionizzazione",
+    "url": "https://en.wikipedia.org/wiki/Ionization_energies_of_the_elements_(data_page"
+   },
+   {
+    "title": "affinità elettroniche",
+    "url": "https://en.wikipedia.org/wiki/Electron_affinity_(data_page"
+   },
+   {
+    "title": "elettronegatività",
+    "url": "https://en.wikipedia.org/wiki/Electronegativities_of_the_elements_(data_page"
+   },
+   {
+    "title": "raggi covalenti",
+    "url": "https://en.wikipedia.org/wiki/Covalent_radius"
+   }
+  ],
+  "link": "/atomi/atomo?par=5",
+  "lab": "/atomi/atomo?par=5"
+ },
+ {
+  "key": "atomi/capitolo/coppia/1-una-buca-di-energia/1",
+  "kind": "ATOMI",
+  "node": "atomi:coppia",
+  "heading": "Atomi e legami, si legano o no?: La regola, Una buca di energia",
+  "body": "Prendi due atomi lontani e avvicinali. Se a una certa distanza l'energia scende sotto quella di partenza, si forma una **buca**: per separarli bisogna restituire quell'energia. È un legame.\n\nCi sono tre modi di scavare la buca, e uno in cui non si scava:\n\n- **covalente:** gli elettroni vengono messi in comune;\n- **ionico:** uno o più elettroni passano da un atomo all'altro;\n- **metallico:** gli elettroni esterni diventano di tutti;\n- **nessun legame:** i gusci sono già pieni.\n\nLa chimica dice quale caso si verifica contando gli elettroni. La fisica spiega perché, con l'energia.",
+  "sources": [
+   {
+    "title": "NIST, distanze delle molecole biatomiche",
+    "url": "https://cccbdb.nist.gov/diatomicexpbondx.asp"
+   },
+   {
+    "title": "LibreTexts, energie medie di legame",
+    "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Inorganic_Chemistry_(Wikibook"
+   },
+   {
+    "title": "UT Austin, energie di legame",
+    "url": "https://gchem.cm.utexas.edu/data/section2.php?target=bond-energies-table4.php"
+   },
+   {
+    "title": "diagrammi degli orbitali molecolari",
+    "url": "https://en.wikipedia.org/wiki/Molecular_orbital_diagram"
+   },
+   {
+    "title": "elettronegatività",
+    "url": "https://en.wikipedia.org/wiki/Electronegativities_of_the_elements_(data_page"
+   }
+  ],
+  "link": "/atomi/coppia",
+  "lab": "/atomi/coppia"
+ },
+ {
+  "key": "atomi/capitolo/coppia/2-laboratorio/1",
+  "kind": "ATOMI",
+  "node": "atomi:coppia",
+  "heading": "Atomi e legami, si legano o no?: Laboratorio",
+  "body": "**Che cosa provare.** Parti da H + H e premi Avvia: gli elettroni finiscono tra i nuclei. Poi He + He: non succede nulla. Con Na + Cl guarda il grafico: l'elettrone salta quando i due atomi sono ancora lontani, poi gli ioni si attirano. Cambia vista per vedere le nuvole fondersi.",
+  "sources": [
+   {
+    "title": "NIST, distanze delle molecole biatomiche",
+    "url": "https://cccbdb.nist.gov/diatomicexpbondx.asp"
+   },
+   {
+    "title": "LibreTexts, energie medie di legame",
+    "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Inorganic_Chemistry_(Wikibook"
+   },
+   {
+    "title": "UT Austin, energie di legame",
+    "url": "https://gchem.cm.utexas.edu/data/section2.php?target=bond-energies-table4.php"
+   },
+   {
+    "title": "diagrammi degli orbitali molecolari",
+    "url": "https://en.wikipedia.org/wiki/Molecular_orbital_diagram"
+   },
+   {
+    "title": "elettronegatività",
+    "url": "https://en.wikipedia.org/wiki/Electronegativities_of_the_elements_(data_page"
+   }
+  ],
+  "link": "/atomi/coppia?par=2",
+  "lab": "/atomi/coppia?par=2"
+ },
+ {
+  "key": "atomi/capitolo/coppia/3-elettroni-tra-i-nuclei/1",
+  "kind": "ATOMI",
+  "node": "atomi:coppia",
+  "heading": "Atomi e legami, si legano o no?: Legame covalente, Elettroni tra i nuclei",
+  "body": "Due atomi di idrogeno hanno un elettrone ciascuno e posto per due. Quando si avvicinano, le due nuvole si sommano: gli elettroni passano più tempo **tra** i nuclei e li attirano entrambi. L'energia scende di 436 kJ/mol, cioè 4,5 eV per molecola. La derivazione è nel capitolo sul [legame chimico](/fondamenti/chimica/legame).\n\nLe nuvole possono anche sottrarsi. Ne risulta un orbitale **antilegante**, con un vuoto tra i nuclei e un'energia più alta. Ogni coppia di atomi ha entrambi: tutto dipende da quanti elettroni ci sono da sistemare.",
+  "sources": [
+   {
+    "title": "NIST, distanze delle molecole biatomiche",
+    "url": "https://cccbdb.nist.gov/diatomicexpbondx.asp"
+   },
+   {
+    "title": "LibreTexts, energie medie di legame",
+    "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Inorganic_Chemistry_(Wikibook"
+   },
+   {
+    "title": "UT Austin, energie di legame",
+    "url": "https://gchem.cm.utexas.edu/data/section2.php?target=bond-energies-table4.php"
+   },
+   {
+    "title": "diagrammi degli orbitali molecolari",
+    "url": "https://en.wikipedia.org/wiki/Molecular_orbital_diagram"
+   },
+   {
+    "title": "elettronegatività",
+    "url": "https://en.wikipedia.org/wiki/Electronegativities_of_the_elements_(data_page"
+   }
+  ],
+  "link": "/atomi/coppia?par=3",
+  "lab": "/atomi/coppia?par=3"
+ },
+ {
+  "key": "atomi/capitolo/coppia/3-contare-leganti-e-antileganti/1",
+  "kind": "ATOMI",
+  "node": "atomi:coppia",
+  "heading": "Atomi e legami, si legano o no?: Legame covalente, Contare leganti e antileganti",
+  "body": "$$\\text{ordine di legame} = \\frac{\\text{elettroni leganti}-\\text{elettroni antileganti}}{2}$$\n\n- H–H; Leganti: 2; Antileganti: 0; Ordine: 1; Energia (kJ/mol): 436; Distanza (Å): 0,741\n- He–He; Leganti: 2; Antileganti: 2; Ordine: 0; Energia (kJ/mol): nessun legame; Distanza (Å): –\n- N≡N; Leganti: 8; Antileganti: 2; Ordine: 3; Energia (kJ/mol): 941; Distanza (Å): 1,098\n- O=O; Leganti: 8; Antileganti: 4; Ordine: 2; Energia (kJ/mol): 495; Distanza (Å): 1,208\n- F–F; Leganti: 8; Antileganti: 6; Ordine: 1; Energia (kJ/mol): 155; Distanza (Å): 1,412\n- Ne–Ne; Leganti: 8; Antileganti: 8; Ordine: 0; Energia (kJ/mol): nessun legame; Distanza (Å): 3,100\n\nSolo gli elettroni esterni. Più alto l’ordine, più forte e corto il legame.\n\nNell'ossigeno gli ultimi due elettroni occupano due orbitali diversi della stessa energia e restano **spaiati**. Per questo l'ossigeno liquido resta appeso tra i poli di una calamita: un fatto che il disegno con i trattini, O=O, non prevede.",
+  "sources": [
+   {
+    "title": "NIST, distanze delle molecole biatomiche",
+    "url": "https://cccbdb.nist.gov/diatomicexpbondx.asp"
+   },
+   {
+    "title": "LibreTexts, energie medie di legame",
+    "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Inorganic_Chemistry_(Wikibook"
+   },
+   {
+    "title": "UT Austin, energie di legame",
+    "url": "https://gchem.cm.utexas.edu/data/section2.php?target=bond-energies-table4.php"
+   },
+   {
+    "title": "diagrammi degli orbitali molecolari",
+    "url": "https://en.wikipedia.org/wiki/Molecular_orbital_diagram"
+   },
+   {
+    "title": "elettronegatività",
+    "url": "https://en.wikipedia.org/wiki/Electronegativities_of_the_elements_(data_page"
+   }
+  ],
+  "link": "/atomi/coppia?par=3",
+  "lab": "/atomi/coppia?par=3"
+ },
+ {
+  "key": "atomi/capitolo/coppia/3-quando-gli-atomi-sono-diversi/1",
+  "kind": "ATOMI",
+  "node": "atomi:coppia",
+  "heading": "Atomi e legami, si legano o no?: Legame covalente, Quando gli atomi sono diversi",
+  "body": "Se uno dei due attira di più, gli elettroni condivisi si spostano dalla sua parte: il legame è **polare**. Pauling stimò la quota ionica dalla differenza di elettronegatività $\\Delta\\chi$:\n\n$$\\text{carattere ionico} \\simeq 1-e^{-\\Delta\\chi^2/4}$$\n\n- H–H; Δχ: 0; Carattere ionico: 0%\n- C–H; Δχ: 0,35; Carattere ionico: 3%\n- H–Cl; Δχ: 0,96; Carattere ionico: 21%\n- O–H; Δχ: 1,24; Carattere ionico: 32%\n- Na–Cl; Δχ: 2,23; Carattere ionico: 71%\n\nNon c'è un confine netto tra covalente e ionico: è una scala continua.",
+  "sources": [
+   {
+    "title": "NIST, distanze delle molecole biatomiche",
+    "url": "https://cccbdb.nist.gov/diatomicexpbondx.asp"
+   },
+   {
+    "title": "LibreTexts, energie medie di legame",
+    "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Inorganic_Chemistry_(Wikibook"
+   },
+   {
+    "title": "UT Austin, energie di legame",
+    "url": "https://gchem.cm.utexas.edu/data/section2.php?target=bond-energies-table4.php"
+   },
+   {
+    "title": "diagrammi degli orbitali molecolari",
+    "url": "https://en.wikipedia.org/wiki/Molecular_orbital_diagram"
+   },
+   {
+    "title": "elettronegatività",
+    "url": "https://en.wikipedia.org/wiki/Electronegativities_of_the_elements_(data_page"
+   }
+  ],
+  "link": "/atomi/coppia?par=3",
+  "lab": "/atomi/coppia?par=3"
+ },
+ {
+  "key": "atomi/capitolo/coppia/4-il-conto-del-sale/1",
+  "kind": "ATOMI",
+  "node": "atomi:coppia",
+  "heading": "Atomi e legami, si legano o no?: Legame ionico, Il conto del sale",
+  "body": "Sodio e cloro, passo per passo.\n\n1. Strappare un elettrone al sodio costa $5{,}14$ eV.\n2. Il cloro, catturandolo, ne restituisce $3{,}61$.\n3. Il saldo è un **costo** di $1{,}53$ eV: a distanza, il passaggio non conviene.\n4. Ma ora ci sono due ioni, e si attirano con energia\n\n$$U = -\\frac{e^2}{4\\pi\\varepsilon_0 r} = -\\frac{14{,}4\\ \\text{eV·Å}}{r}$$\n\n5. L'attrazione ripaga il costo quando $14{,}4/r = 1{,}53$, cioè a $r = 9{,}4$ Å: lì l'elettrone salta. I chimici lo chiamano meccanismo dell'arpione.\n6. Alla distanza di equilibrio, $2{,}36$ Å, l'attrazione vale $6{,}1$ eV.\n\nNel cristallo ogni ione ha sei vicini di segno opposto e il guadagno cresce ancora. Per questo il sale fonde solo a 801 °C.",
+  "sources": [
+   {
+    "title": "NIST, distanze delle molecole biatomiche",
+    "url": "https://cccbdb.nist.gov/diatomicexpbondx.asp"
+   },
+   {
+    "title": "LibreTexts, energie medie di legame",
+    "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Inorganic_Chemistry_(Wikibook"
+   },
+   {
+    "title": "UT Austin, energie di legame",
+    "url": "https://gchem.cm.utexas.edu/data/section2.php?target=bond-energies-table4.php"
+   },
+   {
+    "title": "diagrammi degli orbitali molecolari",
+    "url": "https://en.wikipedia.org/wiki/Molecular_orbital_diagram"
+   },
+   {
+    "title": "elettronegatività",
+    "url": "https://en.wikipedia.org/wiki/Electronegativities_of_the_elements_(data_page"
+   }
+  ],
+  "link": "/atomi/coppia?par=4",
+  "lab": "/atomi/coppia?par=4"
+ },
+ {
+  "key": "atomi/capitolo/coppia/5-elettroni-di-tutti/1",
+  "kind": "ATOMI",
+  "node": "atomi:coppia",
+  "heading": "Atomi e legami, si legano o no?: Legame metallico, Elettroni di tutti",
+  "body": "Due atomi di metallo tengono entrambi poco i loro elettroni esterni. Nessuno li strappa all'altro, e in due soli il legame è debole: due atomi di magnesio restano a 3,89 Å, quasi slegati.\n\nIn tanti è diverso. Gli elettroni esterni si distribuiscono sull'intero cristallo, con molto più spazio: la loro energia cinetica scende, ed è questo a tenere insieme il metallo. Il legame non ha direzione, quindi gli strati di atomi scorrono senza rompersi. Gli elettroni liberi portano corrente e calore, e riflettono la luce.",
+  "sources": [
+   {
+    "title": "NIST, distanze delle molecole biatomiche",
+    "url": "https://cccbdb.nist.gov/diatomicexpbondx.asp"
+   },
+   {
+    "title": "LibreTexts, energie medie di legame",
+    "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Inorganic_Chemistry_(Wikibook"
+   },
+   {
+    "title": "UT Austin, energie di legame",
+    "url": "https://gchem.cm.utexas.edu/data/section2.php?target=bond-energies-table4.php"
+   },
+   {
+    "title": "diagrammi degli orbitali molecolari",
+    "url": "https://en.wikipedia.org/wiki/Molecular_orbital_diagram"
+   },
+   {
+    "title": "elettronegatività",
+    "url": "https://en.wikipedia.org/wiki/Electronegativities_of_the_elements_(data_page"
+   }
+  ],
+  "link": "/atomi/coppia?par=5",
+  "lab": "/atomi/coppia?par=5"
+ },
+ {
+  "key": "atomi/capitolo/coppia/6-gusci-pieni/1",
+  "kind": "ATOMI",
+  "node": "atomi:coppia",
+  "heading": "Atomi e legami, si legano o no?: Quando non si legano, Gusci pieni",
+  "body": "Elio, neon e argon hanno il guscio esterno completo. Mettere in comune gli elettroni non serve: tanti andrebbero in orbitali leganti quanti in antileganti, e l'ordine di legame è zero. È ancora il principio di Pauli.\n\nResta un'attrazione debolissima, di cui parla il capitolo sui [legami deboli](/atomi/deboli). Due atomi di argon stanno a 3,76 Å, contro 1,10 Å dei due atomi dell'azoto: si sfiorano, non si legano.",
+  "sources": [
+   {
+    "title": "NIST, distanze delle molecole biatomiche",
+    "url": "https://cccbdb.nist.gov/diatomicexpbondx.asp"
+   },
+   {
+    "title": "LibreTexts, energie medie di legame",
+    "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Inorganic_Chemistry_(Wikibook"
+   },
+   {
+    "title": "UT Austin, energie di legame",
+    "url": "https://gchem.cm.utexas.edu/data/section2.php?target=bond-energies-table4.php"
+   },
+   {
+    "title": "diagrammi degli orbitali molecolari",
+    "url": "https://en.wikipedia.org/wiki/Molecular_orbital_diagram"
+   },
+   {
+    "title": "elettronegatività",
+    "url": "https://en.wikipedia.org/wiki/Electronegativities_of_the_elements_(data_page"
+   }
+  ],
+  "link": "/atomi/coppia?par=6",
+  "lab": "/atomi/coppia?par=6"
+ },
+ {
+  "key": "atomi/capitolo/coppia/7-limiti-del-laboratorio/1",
+  "kind": "ATOMI",
+  "node": "atomi:coppia",
+  "heading": "Atomi e legami, si legano o no?: Limiti del laboratorio",
+  "body": "**Che cosa è misurato e che cosa è stimato.** Le distanze di 92 coppie sono misure del NIST; le energie vengono da tabelle di valori medi. Per circa 50 coppie meno comuni la risposta viene dalle regole generali, e il laboratorio lo segnala. La forma delle curve è un modello. Ferro e rame sono trattati in modo semplificato: i loro elettroni 3d contano più di quanto qui appaia.",
+  "sources": [
+   {
+    "title": "NIST, distanze delle molecole biatomiche",
+    "url": "https://cccbdb.nist.gov/diatomicexpbondx.asp"
+   },
+   {
+    "title": "LibreTexts, energie medie di legame",
+    "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Inorganic_Chemistry_(Wikibook"
+   },
+   {
+    "title": "UT Austin, energie di legame",
+    "url": "https://gchem.cm.utexas.edu/data/section2.php?target=bond-energies-table4.php"
+   },
+   {
+    "title": "diagrammi degli orbitali molecolari",
+    "url": "https://en.wikipedia.org/wiki/Molecular_orbital_diagram"
+   },
+   {
+    "title": "elettronegatività",
+    "url": "https://en.wikipedia.org/wiki/Electronegativities_of_the_elements_(data_page"
+   }
+  ],
+  "link": "/atomi/coppia?par=7",
+  "lab": "/atomi/coppia?par=7"
+ },
+ {
+  "key": "atomi/capitolo/coppia/8-esercizi-e-fonti/esercizio-1",
+  "kind": "ATOMI",
+  "node": "atomi:coppia",
+  "heading": "Atomi e legami, si legano o no?, esercizio svolto 1",
+  "body": "Che legame formano potassio e fluoro, e con quale formula?\n\nSoluzione. Ionico. Il potassio ha 1 elettrone esterno, al fluoro ne manca 1: $\\text{KF}$, con ioni $\\text{K}^+$ e $\\text{F}^-$.",
+  "sources": [
+   {
+    "title": "NIST, distanze delle molecole biatomiche",
+    "url": "https://cccbdb.nist.gov/diatomicexpbondx.asp"
+   },
+   {
+    "title": "LibreTexts, energie medie di legame",
+    "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Inorganic_Chemistry_(Wikibook"
+   },
+   {
+    "title": "UT Austin, energie di legame",
+    "url": "https://gchem.cm.utexas.edu/data/section2.php?target=bond-energies-table4.php"
+   },
+   {
+    "title": "diagrammi degli orbitali molecolari",
+    "url": "https://en.wikipedia.org/wiki/Molecular_orbital_diagram"
+   },
+   {
+    "title": "elettronegatività",
+    "url": "https://en.wikipedia.org/wiki/Electronegativities_of_the_elements_(data_page"
+   }
+  ],
+  "link": "/atomi/coppia?par=8",
+  "lab": "/atomi/coppia?par=8"
+ },
+ {
+  "key": "atomi/capitolo/coppia/8-esercizi-e-fonti/esercizio-2",
+  "kind": "ATOMI",
+  "node": "atomi:coppia",
+  "heading": "Atomi e legami, si legano o no?, esercizio svolto 2",
+  "body": "A quale distanza salta l'elettrone tra potassio (ionizzazione 4,34 eV) e cloro (affinità 3,61 eV)?\n\nSoluzione. Costo: $4{,}34-3{,}61 = 0{,}73$ eV. $r = 14{,}4/0{,}73 = 19{,}7$ Å, il doppio che per il sodio: il potassio cede l'elettrone ancora più volentieri.",
+  "sources": [
+   {
+    "title": "NIST, distanze delle molecole biatomiche",
+    "url": "https://cccbdb.nist.gov/diatomicexpbondx.asp"
+   },
+   {
+    "title": "LibreTexts, energie medie di legame",
+    "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Inorganic_Chemistry_(Wikibook"
+   },
+   {
+    "title": "UT Austin, energie di legame",
+    "url": "https://gchem.cm.utexas.edu/data/section2.php?target=bond-energies-table4.php"
+   },
+   {
+    "title": "diagrammi degli orbitali molecolari",
+    "url": "https://en.wikipedia.org/wiki/Molecular_orbital_diagram"
+   },
+   {
+    "title": "elettronegatività",
+    "url": "https://en.wikipedia.org/wiki/Electronegativities_of_the_elements_(data_page"
+   }
+  ],
+  "link": "/atomi/coppia?par=8",
+  "lab": "/atomi/coppia?par=8"
+ },
+ {
+  "key": "atomi/capitolo/coppia/8-esercizi-e-fonti/esercizio-3",
+  "kind": "ATOMI",
+  "node": "atomi:coppia",
+  "heading": "Atomi e legami, si legano o no?, esercizio svolto 3",
+  "body": "Lo ione $\\text{O}_2^+$ ha un elettrone in meno dell'ossigeno. Il suo legame è più forte o più debole?\n\nSoluzione. L'elettrone tolto era antilegante. Restano 8 leganti e 3 antileganti: ordine $(8-3)/2 = 2{,}5$, più di 2. Il legame è più forte e più corto, anche se c'è un elettrone in meno.",
+  "sources": [
+   {
+    "title": "NIST, distanze delle molecole biatomiche",
+    "url": "https://cccbdb.nist.gov/diatomicexpbondx.asp"
+   },
+   {
+    "title": "LibreTexts, energie medie di legame",
+    "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Inorganic_Chemistry_(Wikibook"
+   },
+   {
+    "title": "UT Austin, energie di legame",
+    "url": "https://gchem.cm.utexas.edu/data/section2.php?target=bond-energies-table4.php"
+   },
+   {
+    "title": "diagrammi degli orbitali molecolari",
+    "url": "https://en.wikipedia.org/wiki/Molecular_orbital_diagram"
+   },
+   {
+    "title": "elettronegatività",
+    "url": "https://en.wikipedia.org/wiki/Electronegativities_of_the_elements_(data_page"
+   }
+  ],
+  "link": "/atomi/coppia?par=8",
+  "lab": "/atomi/coppia?par=8"
+ },
+ {
+  "key": "atomi/capitolo/molecole/1-gli-elettroni-si-evitano/1",
+  "kind": "ATOMI",
+  "node": "atomi:molecole",
+  "heading": "Atomi e legami, le molecole comuni: Perché hanno una forma, Gli elettroni si evitano",
+  "body": "Attorno a un atomo, legami e coppie solitarie sono zone di carica negativa. Si respingono e si dispongono **il più lontano possibile**. Basta contarle.\n\n- 2; Disposizione: retta; Angolo: 180°; Esempi: CO₂, acetilene\n- 3; Disposizione: triangolo piano; Angolo: 120°; Esempi: etilene; con una coppia solitaria SO₂, ozono\n- 4; Disposizione: tetraedro; Angolo: 109,5°; Esempi: metano; ammoniaca (1 coppia solitaria); acqua (2)\n\nLe coppie solitarie non si vedono nella forma, ma occupano posto e spingono più dei legami. Nell'ammoniaca l'angolo scende a 106,7°, nell'acqua a 104,45°.",
+  "sources": [
+   {
+    "title": "geometria molecolare",
+    "url": "https://en.wikipedia.org/wiki/Molecular_geometry"
+   },
+   {
+    "title": "NIST, distanze delle molecole biatomiche",
+    "url": "https://cccbdb.nist.gov/diatomicexpbondx.asp"
+   },
+   {
+    "title": "LibreTexts, energie medie di legame",
+    "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Inorganic_Chemistry_(Wikibook"
+   }
+  ],
+  "link": "/atomi/molecole",
+  "lab": "/atomi/molecole"
+ },
+ {
+  "key": "atomi/capitolo/molecole/2-laboratorio/1",
+  "kind": "ATOMI",
+  "node": "atomi:molecole",
+  "heading": "Atomi e legami, le molecole comuni: Laboratorio",
+  "body": "**Che cosa provare.** Porta a zero «Atomi montati» e premi Avvia. Confronta acqua e anidride carbonica: tre atomi ciascuna, forme opposte. Con «A grandezza reale» si vede quanto poco spazio vuoto c'è.",
+  "sources": [
+   {
+    "title": "geometria molecolare",
+    "url": "https://en.wikipedia.org/wiki/Molecular_geometry"
+   },
+   {
+    "title": "NIST, distanze delle molecole biatomiche",
+    "url": "https://cccbdb.nist.gov/diatomicexpbondx.asp"
+   },
+   {
+    "title": "LibreTexts, energie medie di legame",
+    "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Inorganic_Chemistry_(Wikibook"
+   }
+  ],
+  "link": "/atomi/molecole?par=2",
+  "lab": "/atomi/molecole?par=2"
+ },
+ {
+  "key": "atomi/capitolo/molecole/3-il-momento-di-dipolo/1",
+  "kind": "ATOMI",
+  "node": "atomi:molecole",
+  "heading": "Atomi e legami, le molecole comuni: Polare o no, Il momento di dipolo",
+  "body": "Un legame tra atomi diversi ha un lato negativo. Se i legami di una molecola si compensano, la molecola nel complesso non è polare.\n\n- **CO₂:** due legami polari uguali e opposti. Dipolo zero.\n- **H₂O:** due legami polari a 104°. Non si annullano: 1,85 debye.\n\nDa qui vengono molte proprietà dell'acqua. Scioglie il sale perché le molecole circondano gli ioni con il lato giusto. Il forno a microonde scalda il cibo facendo ruotare le sue molecole d'acqua, che seguono il campo elettrico. E le molecole si attraggono tra loro: è il [legame a idrogeno](/atomi/deboli).",
+  "sources": [
+   {
+    "title": "geometria molecolare",
+    "url": "https://en.wikipedia.org/wiki/Molecular_geometry"
+   },
+   {
+    "title": "NIST, distanze delle molecole biatomiche",
+    "url": "https://cccbdb.nist.gov/diatomicexpbondx.asp"
+   },
+   {
+    "title": "LibreTexts, energie medie di legame",
+    "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Inorganic_Chemistry_(Wikibook"
+   }
+  ],
+  "link": "/atomi/molecole?par=3",
+  "lab": "/atomi/molecole?par=3"
+ },
+ {
+  "key": "atomi/capitolo/molecole/4-piu-elettroni-piu-corto/1",
+  "kind": "ATOMI",
+  "node": "atomi:molecole",
+  "heading": "Atomi e legami, le molecole comuni: Singoli, doppi, tripli, Più elettroni, più corto",
+  "body": "- C–C; Energia media (kJ/mol): 348; Dove: etano, diamante\n- C=C; Energia media (kJ/mol): 614; Dove: etilene\n- C≡C; Energia media (kJ/mol): 839; Dove: acetilene\n- C–O; Energia media (kJ/mol): 358; Dove: alcol\n- C=O; Energia media (kJ/mol): 799; Dove: anidride carbonica\n- C≡O; Energia media (kJ/mol): 1072; Dove: monossido di carbonio\n\nIl doppio legame non vale il doppio del singolo: il secondo paio di elettroni sta ai lati dell'asse e lega meno. Nel benzene i sei legami dell'anello sono tutti uguali, lunghi 1,40 Å: a metà tra il singolo e il doppio. Il perché è nel laboratorio di [Hückel](/fondamenti/chimica/legame?par=5).",
+  "sources": [
+   {
+    "title": "geometria molecolare",
+    "url": "https://en.wikipedia.org/wiki/Molecular_geometry"
+   },
+   {
+    "title": "NIST, distanze delle molecole biatomiche",
+    "url": "https://cccbdb.nist.gov/diatomicexpbondx.asp"
+   },
+   {
+    "title": "LibreTexts, energie medie di legame",
+    "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Inorganic_Chemistry_(Wikibook"
+   }
+  ],
+  "link": "/atomi/molecole?par=4",
+  "lab": "/atomi/molecole?par=4"
+ },
+ {
+  "key": "atomi/capitolo/molecole/5-esercizi-e-fonti/esercizio-1",
+  "kind": "ATOMI",
+  "node": "atomi:molecole",
+  "heading": "Atomi e legami, le molecole comuni, esercizio svolto 1",
+  "body": "Che forma ha il metano, e perché non è polare?\n\nSoluzione. Tetraedro: quattro zone di elettroni uguali. I quattro legami C–H sono poco polari e disposti in modo simmetrico: si compensano.",
+  "sources": [
+   {
+    "title": "geometria molecolare",
+    "url": "https://en.wikipedia.org/wiki/Molecular_geometry"
+   },
+   {
+    "title": "NIST, distanze delle molecole biatomiche",
+    "url": "https://cccbdb.nist.gov/diatomicexpbondx.asp"
+   },
+   {
+    "title": "LibreTexts, energie medie di legame",
+    "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Inorganic_Chemistry_(Wikibook"
+   }
+  ],
+  "link": "/atomi/molecole?par=5",
+  "lab": "/atomi/molecole?par=5"
+ },
+ {
+  "key": "atomi/capitolo/molecole/5-esercizi-e-fonti/esercizio-2",
+  "kind": "ATOMI",
+  "node": "atomi:molecole",
+  "heading": "Atomi e legami, le molecole comuni, esercizio svolto 2",
+  "body": "L’ammoniaca ha quattro zone di elettroni come il metano. Perché è una piramide e non un tetraedro?\n\nSoluzione. Una delle quattro zone è una coppia solitaria: occupa un vertice del tetraedro ma non ha un atomo. Restano l’azoto in punta e i tre idrogeni alla base, con angoli di 106,7°.",
+  "sources": [
+   {
+    "title": "geometria molecolare",
+    "url": "https://en.wikipedia.org/wiki/Molecular_geometry"
+   },
+   {
+    "title": "NIST, distanze delle molecole biatomiche",
+    "url": "https://cccbdb.nist.gov/diatomicexpbondx.asp"
+   },
+   {
+    "title": "LibreTexts, energie medie di legame",
+    "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Inorganic_Chemistry_(Wikibook"
+   }
+  ],
+  "link": "/atomi/molecole?par=5",
+  "lab": "/atomi/molecole?par=5"
+ },
+ {
+  "key": "atomi/capitolo/molecole/5-esercizi-e-fonti/esercizio-3",
+  "kind": "ATOMI",
+  "node": "atomi:molecole",
+  "heading": "Atomi e legami, le molecole comuni, esercizio svolto 3",
+  "body": "Nell'acqua ogni legame O–H ha un dipolo di circa 1,5 D e l'angolo è 104,45°. Quanto vale il dipolo totale?\n\nSoluzione. Le componenti lungo la bisettrice si sommano: $2\\cdot1{,}5\\cdot\\cos(52{,}2°) = 1{,}84$ D, vicino al valore misurato di 1,85 D.",
+  "sources": [
+   {
+    "title": "geometria molecolare",
+    "url": "https://en.wikipedia.org/wiki/Molecular_geometry"
+   },
+   {
+    "title": "NIST, distanze delle molecole biatomiche",
+    "url": "https://cccbdb.nist.gov/diatomicexpbondx.asp"
+   },
+   {
+    "title": "LibreTexts, energie medie di legame",
+    "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Inorganic_Chemistry_(Wikibook"
+   }
+  ],
+  "link": "/atomi/molecole?par=5",
+  "lab": "/atomi/molecole?par=5"
+ },
+ {
+  "key": "atomi/capitolo/reazioni/1-idrogeno-e-ossigeno/1",
+  "kind": "ATOMI",
+  "node": "atomi:reazioni",
+  "heading": "Atomi e legami, rompere e rifare i legami: Il conto, Idrogeno e ossigeno",
+  "body": "$$2\\,\\text{H}_2+\\text{O}_2 \\to 2\\,\\text{H}_2\\text{O}$$\n\n**Da rompere:** 2 legami H–H e 1 legame O=O.\n\n$$2\\cdot436+495 = 1367\\ \\text{kJ}$$\n\n**Da formare:** 4 legami O–H.\n\n$$4\\cdot463 = 1852\\ \\text{kJ}$$\n\n**Bilancio:** $1367-1852 = -485$ kJ. Il valore misurato è $-483{,}6$ kJ. Il segno meno dice che l'energia esce: i legami nuovi sono più forti dei vecchi.",
+  "sources": [
+   {
+    "title": "entalpie standard di formazione",
+    "url": "https://en.wikipedia.org/wiki/Standard_enthalpy_of_formation"
+   },
+   {
+    "title": "LibreTexts, energie medie di legame",
+    "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Inorganic_Chemistry_(Wikibook"
+   },
+   {
+    "title": "energie di dissociazione",
+    "url": "https://en.wikipedia.org/wiki/Bond-dissociation_energy"
+   }
+  ],
+  "link": "/atomi/reazioni",
+  "lab": "/atomi/reazioni"
+ },
+ {
+  "key": "atomi/capitolo/reazioni/2-laboratorio/1",
+  "kind": "ATOMI",
+  "node": "atomi:reazioni",
+  "heading": "Atomi e legami, rompere e rifare i legami: Laboratorio",
+  "body": "**Che cosa provare.** Fai avanzare la reazione e segui il grafico: prima si sale, poi si scende più in basso del punto di partenza. Confronta la sintesi dell'ammoniaca: il guadagno finale è piccolo, la salita iniziale enorme.",
+  "sources": [
+   {
+    "title": "entalpie standard di formazione",
+    "url": "https://en.wikipedia.org/wiki/Standard_enthalpy_of_formation"
+   },
+   {
+    "title": "LibreTexts, energie medie di legame",
+    "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Inorganic_Chemistry_(Wikibook"
+   },
+   {
+    "title": "energie di dissociazione",
+    "url": "https://en.wikipedia.org/wiki/Bond-dissociation_energy"
+   }
+  ],
+  "link": "/atomi/reazioni?par=2",
+  "lab": "/atomi/reazioni?par=2"
+ },
+ {
+  "key": "atomi/capitolo/reazioni/3-la-barriera/1",
+  "kind": "ATOMI",
+  "node": "atomi:reazioni",
+  "heading": "Atomi e legami, rompere e rifare i legami: Perché serve una scintilla, La barriera",
+  "body": "Idrogeno e ossigeno mescolati a temperatura ambiente non fanno nulla. La reazione conviene, ma per cominciare bisogna allentare i legami esistenti: c'è una **barriera**, l'energia di attivazione $E_a$. Solo le molecole che si urtano con abbastanza energia la superano, e la loro quota cresce in fretta con la temperatura:\n\n$$k = A\\,e^{-E_a/RT}$$\n\nUna scintilla scalda un punto; il calore liberato lì accende il resto.\n\nUn **catalizzatore** offre una strada con una barriera più bassa. Non cambia il bilancio: punto di partenza e di arrivo restano gli stessi.",
+  "sources": [
+   {
+    "title": "entalpie standard di formazione",
+    "url": "https://en.wikipedia.org/wiki/Standard_enthalpy_of_formation"
+   },
+   {
+    "title": "LibreTexts, energie medie di legame",
+    "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Inorganic_Chemistry_(Wikibook"
+   },
+   {
+    "title": "energie di dissociazione",
+    "url": "https://en.wikipedia.org/wiki/Bond-dissociation_energy"
+   }
+  ],
+  "link": "/atomi/reazioni?par=3",
+  "lab": "/atomi/reazioni?par=3"
+ },
+ {
+  "key": "atomi/capitolo/reazioni/4-stima-e-misura/1",
+  "kind": "ATOMI",
+  "node": "atomi:reazioni",
+  "heading": "Atomi e legami, rompere e rifare i legami: Cinque reazioni a confronto, Stima e misura",
+  "body": "- 2 H₂ + O₂ → 2 H₂O; Conto dei legami (kJ): −485; Misurato (kJ): −483,6\n- CH₄ + 2 O₂ → CO₂ + 2 H₂O; Conto dei legami (kJ): −808; Misurato (kJ): −802,3\n- N₂ + 3 H₂ → 2 NH₃; Conto dei legami (kJ): −97; Misurato (kJ): −92,2\n- H₂ + Cl₂ → 2 HCl; Conto dei legami (kJ): −184; Misurato (kJ): −184,6\n- 2 CO + O₂ → 2 CO₂; Conto dei legami (kJ): −557; Misurato (kJ): −566,0\n\nTutte le sostanze allo stato gassoso.\n\nIl conto sbaglia di qualche punto percentuale perché usa energie **medie**: un legame O–H non vale lo stesso in ogni molecola. Per molecole grandi, o quando ci sono liquidi e solidi, l'errore cresce.\n\n**Per grammo** l'idrogeno rende 120 kJ, il metano 50. È il motivo per cui i razzi lo usano, nonostante sia difficile da conservare.",
+  "sources": [
+   {
+    "title": "entalpie standard di formazione",
+    "url": "https://en.wikipedia.org/wiki/Standard_enthalpy_of_formation"
+   },
+   {
+    "title": "LibreTexts, energie medie di legame",
+    "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Inorganic_Chemistry_(Wikibook"
+   },
+   {
+    "title": "energie di dissociazione",
+    "url": "https://en.wikipedia.org/wiki/Bond-dissociation_energy"
+   }
+  ],
+  "link": "/atomi/reazioni?par=4",
+  "lab": "/atomi/reazioni?par=4"
+ },
+ {
+  "key": "atomi/capitolo/reazioni/5-esercizi-e-fonti/esercizio-1",
+  "kind": "ATOMI",
+  "node": "atomi:reazioni",
+  "heading": "Atomi e legami, rompere e rifare i legami, esercizio svolto 1",
+  "body": "Stima il calore di $\\text{H}_2+\\text{Cl}_2 \\to 2\\,\\text{HCl}$ con H–H 436, Cl–Cl 242, H–Cl 431 kJ/mol.\n\nSoluzione. Rotti: $436+242 = 678$. Formati: $2\\cdot431 = 862$. Bilancio $-184$ kJ.",
+  "sources": [
+   {
+    "title": "entalpie standard di formazione",
+    "url": "https://en.wikipedia.org/wiki/Standard_enthalpy_of_formation"
+   },
+   {
+    "title": "LibreTexts, energie medie di legame",
+    "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Inorganic_Chemistry_(Wikibook"
+   },
+   {
+    "title": "energie di dissociazione",
+    "url": "https://en.wikipedia.org/wiki/Bond-dissociation_energy"
+   }
+  ],
+  "link": "/atomi/reazioni?par=5",
+  "lab": "/atomi/reazioni?par=5"
+ },
+ {
+  "key": "atomi/capitolo/reazioni/5-esercizi-e-fonti/esercizio-2",
+  "kind": "ATOMI",
+  "node": "atomi:reazioni",
+  "heading": "Atomi e legami, rompere e rifare i legami, esercizio svolto 2",
+  "body": "Bruciando un grammo di metano, quanta energia si ottiene? La reazione libera 802,3 kJ per mole.\n\nSoluzione. Una mole pesa 16,04 g: $802{,}3/16{,}04 = 50{,}0$ kJ per grammo.",
+  "sources": [
+   {
+    "title": "entalpie standard di formazione",
+    "url": "https://en.wikipedia.org/wiki/Standard_enthalpy_of_formation"
+   },
+   {
+    "title": "LibreTexts, energie medie di legame",
+    "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Inorganic_Chemistry_(Wikibook"
+   },
+   {
+    "title": "energie di dissociazione",
+    "url": "https://en.wikipedia.org/wiki/Bond-dissociation_energy"
+   }
+  ],
+  "link": "/atomi/reazioni?par=5",
+  "lab": "/atomi/reazioni?par=5"
+ },
+ {
+  "key": "atomi/capitolo/reazioni/5-esercizi-e-fonti/esercizio-3",
+  "kind": "ATOMI",
+  "node": "atomi:reazioni",
+  "heading": "Atomi e legami, rompere e rifare i legami, esercizio svolto 3",
+  "body": "Con $E_a = 50$ kJ/mol, di quanto cresce la velocità passando da 300 a 310 K?\n\nSoluzione. $k_2/k_1 = \\exp\\!\\left[\\dfrac{E_a}{R}\\left(\\dfrac1{300}-\\dfrac1{310}\\right)\\right] = \\exp(6014\\cdot1{,}075\\cdot10^{-4}) = 1{,}9$. Quasi il doppio: è la regola pratica dei dieci gradi.",
+  "sources": [
+   {
+    "title": "entalpie standard di formazione",
+    "url": "https://en.wikipedia.org/wiki/Standard_enthalpy_of_formation"
+   },
+   {
+    "title": "LibreTexts, energie medie di legame",
+    "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Inorganic_Chemistry_(Wikibook"
+   },
+   {
+    "title": "energie di dissociazione",
+    "url": "https://en.wikipedia.org/wiki/Bond-dissociation_energy"
+   }
+  ],
+  "link": "/atomi/reazioni?par=5",
+  "lab": "/atomi/reazioni?par=5"
+ },
+ {
+  "key": "atomi/capitolo/deboli/1-nuvole-che-oscillano/1",
+  "kind": "ATOMI",
+  "node": "atomi:deboli",
+  "heading": "Atomi e legami, i legami deboli: Attrazione senza legame, Nuvole che oscillano",
+  "body": "La nuvola di un atomo non è ferma: in ogni istante è un po' spostata da una parte. Questo squilibrio sposta la nuvola dell'atomo vicino, e i due si attirano. Fritz London lo spiegò nel 1930. L'attrazione cala come $1/r^6$; a distanza troppo piccola i gusci pieni si respingono. Il modello più usato è di Lennard-Jones:\n\n$$V(r) = 4\\varepsilon\\left[\\left(\\frac{\\sigma}{r}\\right)^{12}-\\left(\\frac{\\sigma}{r}\\right)^{6}\\right]$$\n\nPer l'argon $\\varepsilon/k_B = 120$ K e $\\sigma = 0{,}34$ nm. Il minimo cade a $2^{1/6}\\sigma = 0{,}38$ nm, in accordo con la distanza misurata tra due atomi di argon, 0,376 nm.",
+  "sources": [
+   {
+    "title": "potenziale di Lennard-Jones",
+    "url": "https://en.wikipedia.org/wiki/Lennard-Jones_potential"
+   },
+   {
+    "title": "composti dell'idrogeno con ossigeno, zolfo, selenio e tellurio",
+    "url": "https://en.wikipedia.org/wiki/Hydrogen_chalcogenide"
+   },
+   {
+    "title": "gas nobili",
+    "url": "https://en.wikipedia.org/wiki/Noble_gas"
+   },
+   {
+    "title": "NIST, distanze delle molecole biatomiche",
+    "url": "https://cccbdb.nist.gov/diatomicexpbondx.asp"
+   }
+  ],
+  "link": "/atomi/deboli",
+  "lab": "/atomi/deboli"
+ },
+ {
+  "key": "atomi/capitolo/deboli/2-laboratorio/1",
+  "kind": "ATOMI",
+  "node": "atomi:deboli",
+  "heading": "Atomi e legami, i legami deboli: Laboratorio",
+  "body": "**Che cosa provare.** Avvia a 300 K, poi scendi a 40 K e aspetta qualche secondo: gli atomi si raccolgono. Risali a 150 K e la goccia evapora. Nessun legame si è formato o rotto: è cambiata solo l'agitazione termica.",
+  "sources": [
+   {
+    "title": "potenziale di Lennard-Jones",
+    "url": "https://en.wikipedia.org/wiki/Lennard-Jones_potential"
+   },
+   {
+    "title": "composti dell'idrogeno con ossigeno, zolfo, selenio e tellurio",
+    "url": "https://en.wikipedia.org/wiki/Hydrogen_chalcogenide"
+   },
+   {
+    "title": "gas nobili",
+    "url": "https://en.wikipedia.org/wiki/Noble_gas"
+   },
+   {
+    "title": "NIST, distanze delle molecole biatomiche",
+    "url": "https://cccbdb.nist.gov/diatomicexpbondx.asp"
+   }
+  ],
+  "link": "/atomi/deboli?par=2",
+  "lab": "/atomi/deboli?par=2"
+ },
+ {
+  "key": "atomi/capitolo/deboli/3-il-confronto/1",
+  "kind": "ATOMI",
+  "node": "atomi:deboli",
+  "heading": "Atomi e legami, i legami deboli: Quanto sono deboli, Il confronto",
+  "body": "- Legame O–H nell’acqua; Energia: 463 kJ/mol; Rispetto a kT a 25 °C: 190 volte\n- Legame a idrogeno; Energia: 5–40 kJ/mol; Rispetto a kT a 25 °C: da 2 a 16 volte\n- Van der Waals, argon; Energia: 1,0 kJ/mol; Rispetto a kT a 25 °C: 0,4 volte\n- Agitazione termica, kT; Energia: 2,5 kJ/mol; Rispetto a kT a 25 °C: 1\n\nIl confronto con $kT$ decide tutto. Un legame covalente resiste a temperatura ambiente. L'attrazione tra atomi di argon no: l'argon è un gas, e diventa liquido solo a 87 K. Il neon bolle a 27 K, l'elio a circa 4 K.",
+  "sources": [
+   {
+    "title": "potenziale di Lennard-Jones",
+    "url": "https://en.wikipedia.org/wiki/Lennard-Jones_potential"
+   },
+   {
+    "title": "composti dell'idrogeno con ossigeno, zolfo, selenio e tellurio",
+    "url": "https://en.wikipedia.org/wiki/Hydrogen_chalcogenide"
+   },
+   {
+    "title": "gas nobili",
+    "url": "https://en.wikipedia.org/wiki/Noble_gas"
+   },
+   {
+    "title": "NIST, distanze delle molecole biatomiche",
+    "url": "https://cccbdb.nist.gov/diatomicexpbondx.asp"
+   }
+  ],
+  "link": "/atomi/deboli?par=3",
+  "lab": "/atomi/deboli?par=3"
+ },
+ {
+  "key": "atomi/capitolo/deboli/4-l-anomalia-dell-acqua/1",
+  "kind": "ATOMI",
+  "node": "atomi:deboli",
+  "heading": "Atomi e legami, i legami deboli: Il legame a idrogeno, L’anomalia dell’acqua",
+  "body": "- H₂Te; Bolle a: −4 °C\n- H₂Se; Bolle a: −41 °C\n- H₂S; Bolle a: −60 °C\n- H₂O; Bolle a: +100 °C\n\nMolecole simili, sempre più leggere, bollono a temperature sempre più basse. Seguendo la tendenza, l'acqua dovrebbe bollire sotto i −60 °C. Bolle a +100.\n\nNell'acqua l'idrogeno, legato a un atomo molto elettronegativo, resta quasi scoperto e attira una coppia solitaria dell'ossigeno di un'altra molecola. Ogni molecola ne tiene fino a quattro. È un'attrazione dieci volte più forte di quella di van der Waals, e ha una direzione.\n\n**Il ghiaccio galleggia.** I legami a idrogeno tengono le molecole in una struttura aperta, meno densa del liquido. I laghi gelano dall’alto.\n\n**La doppia elica.** I due filamenti del DNA sono uniti da legami a idrogeno: abbastanza forti da restare, abbastanza deboli da aprirsi per la copia.\n\n**Le proteine.** La forma di una proteina è tenuta da centinaia di legami deboli. Il calore li rompe: è ciò che accade cuocendo un uovo.\n\n**Il geco.** Cammina sul vetro grazie alle forze di van der Waals tra milioni di setole e la superficie.",
+  "sources": [
+   {
+    "title": "potenziale di Lennard-Jones",
+    "url": "https://en.wikipedia.org/wiki/Lennard-Jones_potential"
+   },
+   {
+    "title": "composti dell'idrogeno con ossigeno, zolfo, selenio e tellurio",
+    "url": "https://en.wikipedia.org/wiki/Hydrogen_chalcogenide"
+   },
+   {
+    "title": "gas nobili",
+    "url": "https://en.wikipedia.org/wiki/Noble_gas"
+   },
+   {
+    "title": "NIST, distanze delle molecole biatomiche",
+    "url": "https://cccbdb.nist.gov/diatomicexpbondx.asp"
+   }
+  ],
+  "link": "/atomi/deboli?par=4",
+  "lab": "/atomi/deboli?par=4"
+ },
+ {
+  "key": "atomi/capitolo/deboli/5-esercizi-e-fonti/esercizio-1",
+  "kind": "ATOMI",
+  "node": "atomi:deboli",
+  "heading": "Atomi e legami, i legami deboli, esercizio svolto 1",
+  "body": "Quanto vale $kT$ a 87 K, in millesimi di elettronvolt? $k_B = 0{,}0862$ meV/K.\n\nSoluzione. $0{,}0862\\cdot87 = 7{,}5$ meV, poco meno della buca dell'argon (10,3 meV): è la temperatura a cui l'argon bolle.",
+  "sources": [
+   {
+    "title": "potenziale di Lennard-Jones",
+    "url": "https://en.wikipedia.org/wiki/Lennard-Jones_potential"
+   },
+   {
+    "title": "composti dell'idrogeno con ossigeno, zolfo, selenio e tellurio",
+    "url": "https://en.wikipedia.org/wiki/Hydrogen_chalcogenide"
+   },
+   {
+    "title": "gas nobili",
+    "url": "https://en.wikipedia.org/wiki/Noble_gas"
+   },
+   {
+    "title": "NIST, distanze delle molecole biatomiche",
+    "url": "https://cccbdb.nist.gov/diatomicexpbondx.asp"
+   }
+  ],
+  "link": "/atomi/deboli?par=5",
+  "lab": "/atomi/deboli?par=5"
+ },
+ {
+  "key": "atomi/capitolo/deboli/5-esercizi-e-fonti/esercizio-2",
+  "kind": "ATOMI",
+  "node": "atomi:deboli",
+  "heading": "Atomi e legami, i legami deboli, esercizio svolto 2",
+  "body": "Ricava la distanza del minimo del potenziale di Lennard-Jones.\n\nSoluzione. $dV/dr = 4\\varepsilon\\left[-12\\sigma^{12}/r^{13}+6\\sigma^6/r^7\\right] = 0$ dà $r^6 = 2\\sigma^6$, cioè $r = 2^{1/6}\\sigma = 1{,}12\\,\\sigma$. Lì $V = -\\varepsilon$.",
+  "sources": [
+   {
+    "title": "potenziale di Lennard-Jones",
+    "url": "https://en.wikipedia.org/wiki/Lennard-Jones_potential"
+   },
+   {
+    "title": "composti dell'idrogeno con ossigeno, zolfo, selenio e tellurio",
+    "url": "https://en.wikipedia.org/wiki/Hydrogen_chalcogenide"
+   },
+   {
+    "title": "gas nobili",
+    "url": "https://en.wikipedia.org/wiki/Noble_gas"
+   },
+   {
+    "title": "NIST, distanze delle molecole biatomiche",
+    "url": "https://cccbdb.nist.gov/diatomicexpbondx.asp"
+   }
+  ],
+  "link": "/atomi/deboli?par=5",
+  "lab": "/atomi/deboli?par=5"
+ },
+ {
+  "key": "atomi/capitolo/deboli/5-esercizi-e-fonti/esercizio-3",
+  "kind": "ATOMI",
+  "node": "atomi:deboli",
+  "heading": "Atomi e legami, i legami deboli, esercizio svolto 3",
+  "body": "Perché l’elio resta liquido fino allo zero assoluto, a pressione ordinaria?\n\nSoluzione. La buca tra due atomi di elio è profonda meno di 1 meV, e l'atomo è leggerissimo. Chiuderlo in un sito del cristallo gli darebbe, per l'indeterminazione, un'energia cinetica paragonabile alla buca: il solido non regge. Serve una pressione di circa 25 atmosfere.",
+  "sources": [
+   {
+    "title": "potenziale di Lennard-Jones",
+    "url": "https://en.wikipedia.org/wiki/Lennard-Jones_potential"
+   },
+   {
+    "title": "composti dell'idrogeno con ossigeno, zolfo, selenio e tellurio",
+    "url": "https://en.wikipedia.org/wiki/Hydrogen_chalcogenide"
+   },
+   {
+    "title": "gas nobili",
+    "url": "https://en.wikipedia.org/wiki/Noble_gas"
+   },
+   {
+    "title": "NIST, distanze delle molecole biatomiche",
+    "url": "https://cccbdb.nist.gov/diatomicexpbondx.asp"
+   }
+  ],
+  "link": "/atomi/deboli?par=5",
+  "lab": "/atomi/deboli?par=5"
+ },
+ {
   "key": "cern/capitolo/storia/1-un-laboratorio-per-la-pace/1",
   "kind": "CERN",
   "node": "cern:storia",
@@ -11741,7 +12867,7 @@
   "kind": "FONDAMENTI",
   "node": "fondamenti:legame-chimico",
   "heading": "Legame chimico: I legami deboli",
-  "body": "Anche atomi che non condividono elettroni si attirano. Le nuvole fluttuano, e la fluttuazione di una orienta quella dell'altra: ne risulta un'attrazione che cala come $1/r^6$, spiegata da London nel 1930. È la forza di **van der Waals**.\n\nIl **legame a idrogeno** è più forte. Un idrogeno legato a un atomo elettronegativo resta quasi scoperto e attira una coppia di elettroni di un'altra molecola.\n\n- Covalente; Energia tipica: 150–950 kJ/mol; Dove: dentro le molecole\n- A idrogeno; Energia tipica: 5–40 kJ/mol; Dove: acqua, DNA, proteine\n- Van der Waals; Energia tipica: 0,5–10 kJ/mol; Dove: gas liquefatti, grafite, zampe del geco\n- Agitazione termica a 25 °C; Energia tipica: 2,5 kJ/mol; Dove: il termine di paragone\n\nLa vita sfrutta questa differenza. I legami forti conservano la struttura, quelli deboli si aprono e si chiudono a temperatura ambiente: così due filamenti di DNA si separano senza rompersi.",
+  "body": "Anche atomi che non condividono elettroni si attirano. Le nuvole fluttuano, e la fluttuazione di una orienta quella dell'altra: ne risulta un'attrazione che cala come $1/r^6$, spiegata da London nel 1930. È la forza di **van der Waals**.\n\nIl **legame a idrogeno** è più forte. Un idrogeno legato a un atomo elettronegativo resta quasi scoperto e attira una coppia di elettroni di un'altra molecola.\n\n- Covalente; Energia tipica: 150–950 kJ/mol; Dove: dentro le molecole\n- A idrogeno; Energia tipica: 5–40 kJ/mol; Dove: acqua, DNA, proteine\n- Van der Waals; Energia tipica: 0,5–10 kJ/mol; Dove: gas liquefatti, grafite, zampe del geco\n- Agitazione termica a 25 °C; Energia tipica: 2,5 kJ/mol; Dove: il termine di paragone\n\nIl laboratorio [Dal gas alla goccia](/atomi/deboli?par=2) mostra la forza di van der Waals all'opera.\n\nLa vita sfrutta questa differenza. I legami forti conservano la struttura, quelli deboli si aprono e si chiudono a temperatura ambiente: così due filamenti di DNA si separano senza rompersi.",
   "sources": [
    {
     "title": "Levine e Head-Gordon, origine del legame covalente, 2020",

@@ -16,6 +16,7 @@ Laboratori che risolvono le equazioni della fisica quantistica e confrontano il 
 - **Buchi neri:** nove capitoli a livello universitario, cinque laboratori (immagine calcolata, caduta, rotazione in 3D, fusione da ascoltare, evaporazione), foto con licenza libera, 24 problemi risolti.
 - **Il tempo in montagna:** perché in quota gli orologi corrono, con conti svolti, storia delle misure e laboratorio.
 - **Laser:** tredici capitoli a livello universitario, nove laboratori (cavità in 3D, impulsi, fascio gaussiano, coerenza, atomi raffreddati), 39 problemi risolti.
+- **Atomi e legami:** atomi in 3D a orbite o a nuvole per 20 elementi; scegli due atomi e vedi se si legano, con il motivo chimico e quello fisico e la curva di energia; 18 molecole comuni da montare, cinque reazioni con il bilancio dei legami, un gas di argon che condensa.
 - **CERN:** otto capitoli su storia, struttura, LHC, esperimenti, scoperte, antimateria e progetti a fine 2026, con tre laboratori (progetto di un anello, conteggio dei neutrini, picco dell'Higgs simulato).
 - **Fondamenti** di matematica, fisica e chimica: 21 argomenti con esercizi svolti, quattro con un capitolo completo e laboratori propri (quanti, indeterminazione, spin, legame chimico), serie di Fourier, corpo nero, legame di H₂⁺, tavola periodica.
 - **Approfondimenti:** otto esperimenti storici con i numeri da provare, falsi miti, interpretazioni a confronto, applicazioni, formulario di 58 formule con unità e fonti.
@@ -30,7 +31,7 @@ I laboratori sulle equazioni hanno la teoria su due livelli, intuizione e deriva
 
 **Schede su richiesta:** se chiedi di uno scienziato in tema che manca, puoi crearne la scheda da Wikipedia. Entra solo ciò che ha una frase di riscontro nella fonte; la scheda resta segnata come generata e si può eliminare.
 
-**Quiz:** 170 domande con spiegazione, fonte e ripasso degli errori. **Mappa 3D:** legami documentati tra scienziati e laboratori e, separata, la somiglianza calcolata sui testi.
+**Quiz:** 183 domande con spiegazione, fonte e ripasso degli errori. **Mappa 3D:** legami documentati tra scienziati e laboratori e, separata, la somiglianza calcolata sui testi.
 
 Le foto dei capitoli vengono da Wikimedia Commons, con autore e licenza indicati sotto ciascuna: non rientrano nella licenza MIT e si caricano solo con la connessione.
 

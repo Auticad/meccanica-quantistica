@@ -40,6 +40,8 @@ export default function App() {
         <Route path="/fondamenti/:lab/:chapter" element={<FoundationChapterPage />} />
         <Route path="/buchi-neri" element={<SeriesPage of="buchi-neri" />} />
         <Route path="/buchi-neri/:chapter" element={<SeriesChapterPage of="buchi-neri" />} />
+        <Route path="/atomi" element={<SeriesPage of="atomi" />} />
+        <Route path="/atomi/:chapter" element={<SeriesChapterPage of="atomi" />} />
         <Route path="/cern" element={<SeriesPage of="cern" />} />
         <Route path="/cern/:chapter" element={<SeriesChapterPage of="cern" />} />
         <Route path="/laser" element={<SeriesPage of="laser" />} />

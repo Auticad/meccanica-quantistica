@@ -390,3 +390,7 @@ body { background: #f6f8fb; }
 /* Rete della gravità */
 .net-canvas { display: block; width: 100%; height: min(clamp(380px, 62vh, 620px), 115vw); background: #05060f; border-radius: var(--tblr-card-border-radius) var(--tblr-card-border-radius) 0 0; touch-action: pan-y; cursor: grab; }
 .net-canvas:active { cursor: grabbing; }
+.atom-stage { border-radius: var(--tblr-border-radius); overflow: hidden; height: 430px; }
+@media (max-width: 900px) { .atom-stage { height: 340px; } }
+.verdict { font-size: 1.3rem; font-weight: 600; margin: .9rem 0 .2rem; }
+.verdict.yes { color: #2b8a3e; } .verdict.no { color: #c92a2a; }

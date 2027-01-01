@@ -104,6 +104,8 @@ Anche atomi che non condividono elettroni si attirano. Le nuvole fluttuano, e la
 
 Il **legame a idrogeno** è più forte. Un idrogeno legato a un atomo elettronegativo resta quasi scoperto e attira una coppia di elettroni di un'altra molecola.`,
       { table: ['Legame', 'Energia tipica', 'Dove'], rows: [['Covalente', '150–950 kJ/mol', 'dentro le molecole'], ['A idrogeno', '5–40 kJ/mol', 'acqua, DNA, proteine'], ['Van der Waals', '0,5–10 kJ/mol', 'gas liquefatti, grafite, zampe del geco'], ['Agitazione termica a 25 °C', '2,5 kJ/mol', 'il termine di paragone']] }, r`
+Il laboratorio [Dal gas alla goccia](/atomi/deboli?par=2) mostra la forza di van der Waals all'opera.
+
 La vita sfrutta questa differenza. I legami forti conservano la struttura, quelli deboli si aprono e si chiudono a temperatura ambiente: così due filamenti di DNA si separano senza rompersi.`] }] },
     { title: 'Oggi', parts: [{ title: 'Oggi', blocks: [{ cards: [
       { name: 'Il funzionale della densità', text: r`Con $N$ elettroni la funzione d'onda dipende da $3N$ coordinate. Kohn mostrò che per lo stato più basso basta la **densità**, che ne ha tre. Il metodo gli valse il Nobel nel 1998 ed è il cavallo da lavoro della chimica al calcolatore: farmaci, batterie, catalizzatori.` },
